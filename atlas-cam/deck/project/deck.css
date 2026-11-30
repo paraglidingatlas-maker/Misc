@@ -116,6 +116,17 @@ p { margin: 0; }
 .markwords { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 36px; font-weight: 700; letter-spacing: 12px; color: var(--paper); margin-top: 8px; width: 560px; text-align: center; }
 .markwords span { color: var(--orange); }
 .brandcol { display: flex; flex-direction: column; align-items: flex-start; }
+/* Atlas Cam wordmark (official, 30 Nov 2026): Michroma, ATLAS paper, CAM orange, red REC dot */
+.wm-line { font-family: 'Michroma', Arial, sans-serif; font-size: 56px; line-height: 1.0; letter-spacing: 2px; white-space: nowrap; color: var(--paper); }
+.wm-atlas { font-weight: 400; color: var(--paper); }
+.wm-cam { font-weight: 400; color: var(--orange); }
+.wm-tag { font-family: 'Lexend Exa', Arial, sans-serif; font-size: 24px; font-weight: 300; letter-spacing: 6px; white-space: nowrap; color: var(--soft); margin-top: 16px; }
+.wm-rec { color: #FF3B30; }
+.brandcol .wm-line, .brandcol .wm-tag { width: 560px; text-align: center; }
+.brandcol .wm-line { margin-top: 12px; }
+.wm-pin { position: absolute; left: 1192px; top: 120px; width: 600px; display: flex; flex-direction: column; align-items: flex-end; }
+.wm-pin .wm-line { font-size: 40px; }
+.wm-pin .wm-tag { font-size: 24px; letter-spacing: 4px; margin-top: 12px; }
 .wordmark { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 40px; font-weight: 700; letter-spacing: 6px; color: var(--orange); }
 .cover-title { font-size: 136px; font-weight: 700; line-height: 1.0; color: var(--paper); width: 1100px; }
 .cover-sub { font-size: 40px; line-height: 1.35; color: var(--soft); width: 900px; margin-top: 40px; }

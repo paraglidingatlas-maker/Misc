@@ -15,6 +15,7 @@ Chat series: **Paragliding dash cam** (chat 1, 29–30 Nov 2026), **Paragliding 
 
 - `atlas-cam/logo/`: final logo, SVG and transparent PNG, white (dark backgrounds) and dark (light backgrounds).
   `build/hud.js` regenerates them with Playwright (`cd atlas-cam/logo/build && node hud.js`); `arc_path.txt` is the Atlas arc traced from `airtribune-redesign/concepts/img/atlas-logo-dark.png`.
+- `atlas-cam/logo/wordmark/`: official wordmark (owner, 30 Nov): "ATLAS  CAM" in Michroma (ATLAS paper/ink, CAM orange #E8661C, wide gap), tagline "● PARAGLIDING DASH CAM" in Lexend Exa 300, red REC dot #FF3B30. PNGs: wordmark and lockup (arc mark above), white (dark bg) and dark (light bg). Rebuild: `cd atlas-cam/logo/wordmark && node build.js`.
 - `atlas-cam/deck/project/`: deck source (Slides artifact type: `deck.json`, `deck.css`, one HTML file per slide).
   To republish: Artifact publish with `url` = the deck link, `root` = `atlas-cam/deck`, `file_path` = a changed file.
   Images are uploaded assets in the deck (`/_blob/<id>`); local originals are in `airtribune-redesign/events/img/` (owner's SRS Tapalpa photos) and `.../events/img/places/srs-2027-*` (organisers' photos, credited "via Airtribune").
@@ -31,6 +32,7 @@ Chat series: **Paragliding dash cam** (chat 1, 29–30 Nov 2026), **Paragliding 
   collapse flags, 8 h) · **V3** full flight data recorder (240 fps triggers, 2–3 cameras, live alerts, broadcast).
 - Storage rule: normal flights overwrite oldest first; flagged flights protected until downloaded; never stop recording.
 - Events: pilots collect units at briefing, dock overnight; footage offloaded only when needed, otherwise overwritten next day.
+- Wordmark: based on the Canva mockup's "ATLAS CAM" text, current logo colours added; used on cover, slide 9 (top right) and close (CSS `.wm-*` in deck.css).
 - Logo: the Atlas arc unchanged, no letters, a drawn camera lens with viewfinder-style HUD (segmented side bars, bracket winglets,
   dotted horizon, red REC dot) centred under the arc.
 - Product shape: like the logo with small variations; flat magnetic mounting surface; mostly straight plastic parts to cut cost.
