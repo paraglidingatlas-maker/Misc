@@ -35,11 +35,12 @@ Chat series: **Paragliding dash cam** (chat 1, 29–30 Nov 2026), **Paragliding 
 - Product shape: like the logo with small variations; flat magnetic mounting surface; mostly straight plastic parts to cut cost.
 - Deck: investor-first, partner value included; gradients, photos, minimal text; motion light.
 - Founder line in the Pitch tab mentioning Airtribune work: approved (30 Nov).
+- Third Canva mockup (MAHcW4ufGIw, from the logo alone): approved (30 Nov).
+- Deck: no credit line on the owner's own photos (30 Nov); organisers' photos keep "Photo: SRS event organiser, via Airtribune".
 - A friend in China will approach suppliers with the Supplier brief tab (send that tab only, after an NNN agreement).
 
 ## Open items
 
 - Deck closing slide: owner's email and phone are in the published deck (30 Nov). The repo copy keeps [email] · [phone] because this repo is public; republish `close.html` from the published copy, not the repo one.
 - Estimates marked "≈ … *" (raise ≈ €250k for ≈ 15 %, use of funds, prices, milestone) wait for market research and supplier quotes (owner: leave pending).
-- Product mockup: third try made from the logo alone with a back view (MAHcW4ufGIw); owner to review.
 - Possible next: HUD lens-flare streak on photo slides; thinner logo side bars; mockup into the deck.
