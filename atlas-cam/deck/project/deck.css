@@ -51,8 +51,8 @@ p { margin: 0; }
 .shadeup { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: linear-gradient(0deg, rgba(15,26,44,0.92) 0%, rgba(15,26,44,0.35) 55%, rgba(15,26,44,0.0) 100%); }
 .motif { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
 .halfimg { position: absolute; left: 1040px; top: 0; width: 880px; height: 1080px; object-fit: cover; }
-.credit { font-size: 24px; color: var(--soft); }
-.creditdark { font-size: 24px; color: var(--muted); }
+.credit { font-size: 24px; color: var(--soft); position: absolute; left: 128px; bottom: 56px; width: 1300px; }
+.creditdark { font-size: 24px; color: var(--muted); position: absolute; left: 128px; bottom: 56px; width: 1300px; }
 
 /* layout */
 .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; margin-top: 56px; }
@@ -113,6 +113,8 @@ p { margin: 0; }
 .logo { width: 288px; height: 60px; object-fit: contain; }
 .mark { width: 560px; height: 127px; object-fit: contain; }
 .markS { width: 300px; height: 68px; object-fit: contain; }
+/* brand pin: same top-right spot on every slide except cover and close */
+.pin { position: absolute; left: 1552px; top: 48px; width: 240px; height: 54px; object-fit: contain; }
 .markwords { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 36px; font-weight: 700; letter-spacing: 12px; color: var(--paper); margin-top: 8px; width: 560px; text-align: center; }
 .markwords span { color: var(--orange); }
 .brandcol { display: flex; flex-direction: column; align-items: flex-start; }

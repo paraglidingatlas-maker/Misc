@@ -32,6 +32,7 @@ Chat series: **Paragliding dash cam** (chat 1, 29–30 Nov 2026), **Paragliding 
   collapse flags, 8 h) · **V3** full flight data recorder (240 fps triggers, 2–3 cameras, live alerts, broadcast).
 - Storage rule: normal flights overwrite oldest first; flagged flights protected until downloaded; never stop recording.
 - Events: pilots collect units at briefing, dock overnight; footage offloaded only when needed, otherwise overwritten next day.
+- Deck layout rules (audit, 30 Nov): small arc logo `.pin` in the same top-right spot (x 1552, y 48, 240 px) on every slide except cover and close; white on dark slides, dark (`/_blob/6f9cfbad6522e093dc92405b6f168229`) on light; photo credits pinned as one footer row (`.credit`/`.creditdark`, bottom 56 px). Slide 9 stacks the pin above the wordmark.
 - Wordmark: based on the Canva mockup's "ATLAS CAM" text, current logo colours added; used on cover, slide 9 (top right) and close (CSS `.wm-*` in deck.css).
 - Logo: the Atlas arc unchanged, no letters, a drawn camera lens with viewfinder-style HUD (segmented side bars, bracket winglets,
   dotted horizon, red REC dot) centred under the arc.
