@@ -9,6 +9,7 @@ Chat series: **Paragliding dash cam** (chat 1, 29–30 Nov 2026), **Paragliding 
   Tabs: Pitch · Versions · Appendix · Practicalities · Supplier brief.
 - Investor and partner deck (28 slides): https://claude.ai/artifact/RQ3QDQHCL6917eU4CbxQbe
 - Canva product mockups: https://www.canva.com/M/MAHcUkXKbq8 (first) and https://www.canva.com/M/MAHcUsxKZVY (flat magnetic back, straighter plastics).
+  Third try (30 Nov, from the logo alone, front + magnetic back): https://www.canva.com/M/MAHcW4ufGIw
 
 ## Sources in this repo
 
@@ -33,12 +34,12 @@ Chat series: **Paragliding dash cam** (chat 1, 29–30 Nov 2026), **Paragliding 
   dotted horizon, red REC dot) centred under the arc.
 - Product shape: like the logo with small variations; flat magnetic mounting surface; mostly straight plastic parts to cut cost.
 - Deck: investor-first, partner value included; gradients, photos, minimal text; motion light.
+- Founder line in the Pitch tab mentioning Airtribune work: approved (30 Nov).
 - A friend in China will approach suppliers with the Supplier brief tab (send that tab only, after an NNN agreement).
 
 ## Open items
 
-- Deck: owner's email and phone on the closing slide (left as [email] · [phone]).
-- Estimates marked "≈ … *" (raise ≈ €250k for ≈ 15 %, use of funds, prices, milestone) wait for market research and supplier quotes.
-- Founder line in the Pitch tab mentions Airtribune work: owner to confirm.
-- Product mockup: latest Canva image still close to the first; next try from the logo alone, plus a back view of the magnetic plate.
+- Deck closing slide: owner's email and phone are in the published deck (30 Nov). The repo copy keeps [email] · [phone] because this repo is public; republish `close.html` from the published copy, not the repo one.
+- Estimates marked "≈ … *" (raise ≈ €250k for ≈ 15 %, use of funds, prices, milestone) wait for market research and supplier quotes (owner: leave pending).
+- Product mockup: third try made from the logo alone with a back view (MAHcW4ufGIw); owner to review.
 - Possible next: HUD lens-flare streak on photo slides; thinner logo side bars; mockup into the deck.
