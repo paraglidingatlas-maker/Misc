@@ -18,6 +18,7 @@ Chat series: **Paragliding dash cam** (chat 1, 29–30 Nov 2026), **Paragliding 
 - `atlas-cam/deck/project/`: deck source (Slides artifact type: `deck.json`, `deck.css`, one HTML file per slide).
   To republish: Artifact publish with `url` = the deck link, `root` = `atlas-cam/deck`, `file_path` = a changed file.
   Images are uploaded assets in the deck (`/_blob/<id>`); local originals are in `airtribune-redesign/events/img/` (owner's SRS Tapalpa photos) and `.../events/img/places/srs-2027-*` (organisers' photos, credited "via Airtribune").
+- `atlas-cam/mockup/`: approved third mockup (transparent PNG, full and deck crop). On deck slide 9 (`device`) as asset `/_blob/f853f267e307249a7ed76a4e58d78e88`.
 - `atlas-cam/deck/task3-track-path.txt`: SVG path of a real SRS Tapalpa Task 3 track used as a line motif.
 
 ## Decisions the owner made
@@ -43,4 +44,5 @@ Chat series: **Paragliding dash cam** (chat 1, 29–30 Nov 2026), **Paragliding 
 
 - Deck closing slide: owner's email and phone are in the published deck (30 Nov). The repo copy keeps [email] · [phone] because this repo is public; republish `close.html` from the published copy, not the repo one.
 - Estimates marked "≈ … *" (raise ≈ €250k for ≈ 15 %, use of funds, prices, milestone) wait for market research and supplier quotes (owner: leave pending).
-- Possible next: HUD lens-flare streak on photo slides; thinner logo side bars; mockup into the deck.
+- Possible next: HUD lens-flare streak on photo slides; thinner logo side bars.
+- Slide 9 labels (heat plate, tether loop, connector, clip) are not visible in the mockup; owner may want them trimmed or a mockup that shows them.
