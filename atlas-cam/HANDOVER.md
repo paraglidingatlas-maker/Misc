@@ -1,0 +1,44 @@
+# Atlas Cam: handover
+
+Product concept by Aninder Singh / Paragliding Atlas: a paragliding "dash cam", the black box for paragliding.
+Chat series: **Paragliding dash cam** (chat 1, 29–30 Nov 2026), **Paragliding dash cam 2**, and so on.
+
+## Live links (private claude.ai artifacts; owner shares from each page's Share menu)
+
+- Concept doc: https://claude.ai/artifact/H96GgzMsnGynTwXKDDAJ5e
+  Tabs: Pitch · Versions · Appendix · Practicalities · Supplier brief.
+- Investor and partner deck (28 slides): https://claude.ai/artifact/RQ3QDQHCL6917eU4CbxQbe
+- Canva product mockups: https://www.canva.com/M/MAHcUkXKbq8 (first) and https://www.canva.com/M/MAHcUsxKZVY (flat magnetic back, straighter plastics).
+
+## Sources in this repo
+
+- `atlas-cam/logo/`: final logo, SVG and transparent PNG, white (dark backgrounds) and dark (light backgrounds).
+  `build/hud.js` regenerates them with Playwright (`cd atlas-cam/logo/build && node hud.js`); `arc_path.txt` is the Atlas arc traced from `airtribune-redesign/concepts/img/atlas-logo-dark.png`.
+- `atlas-cam/deck/project/`: deck source (Slides artifact type: `deck.json`, `deck.css`, one HTML file per slide).
+  To republish: Artifact publish with `url` = the deck link, `root` = `atlas-cam/deck`, `file_path` = a changed file.
+  Images are uploaded assets in the deck (`/_blob/<id>`); local originals are in `airtribune-redesign/events/img/` (owner's SRS Tapalpa photos) and `.../events/img/places/srs-2027-*` (organisers' photos, credited "via Airtribune").
+- `atlas-cam/deck/task3-track-path.txt`: SVG path of a real SRS Tapalpa Task 3 track used as a line motif.
+
+## Decisions the owner made
+
+- Name: **Atlas Cam** (working name; trademark check before suppliers see it).
+- Single-purpose device, one compact cockpit unit, one lens; no front view; not built into a tracker.
+- Versions: **V0** pilot run on a white-labelled existing camera (~150 units, ~$20k–50k est.) · **V1** purpose-built dashcam
+  (1440×1080 at 100 fps, step-down 60 fps / 720p when hot, magnet on = recording, 6 h + external power, 128 GB, G-sensor lock,
+  signed files, sealed IP68, breakaway clip, event dock) · **V2** smart recorder (take-off detection, 1 kHz synced IMU, cloud and
+  collapse flags, 8 h) · **V3** full flight data recorder (240 fps triggers, 2–3 cameras, live alerts, broadcast).
+- Storage rule: normal flights overwrite oldest first; flagged flights protected until downloaded; never stop recording.
+- Events: pilots collect units at briefing, dock overnight; footage offloaded only when needed, otherwise overwritten next day.
+- Logo: the Atlas arc unchanged, no letters, a drawn camera lens with viewfinder-style HUD (segmented side bars, bracket winglets,
+  dotted horizon, red REC dot) centred under the arc.
+- Product shape: like the logo with small variations; flat magnetic mounting surface; mostly straight plastic parts to cut cost.
+- Deck: investor-first, partner value included; gradients, photos, minimal text; motion light.
+- A friend in China will approach suppliers with the Supplier brief tab (send that tab only, after an NNN agreement).
+
+## Open items
+
+- Deck: owner's email and phone on the closing slide (left as [email] · [phone]).
+- Estimates marked "≈ … *" (raise ≈ €250k for ≈ 15 %, use of funds, prices, milestone) wait for market research and supplier quotes.
+- Founder line in the Pitch tab mentions Airtribune work: owner to confirm.
+- Product mockup: latest Canva image still close to the first; next try from the logo alone, plus a back view of the magnetic plate.
+- Possible next: HUD lens-flare streak on photo slides; thinner logo side bars; mockup into the deck.

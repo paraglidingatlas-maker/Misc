@@ -23,6 +23,14 @@ How to hand over (do all of it, in this order):
 
 Do not wait to be asked. Say in one line that you are switching and why.
 
+### Other chat series (owner, 30 Nov 2026)
+
+Any chat in this repository that is not an Airtribune chat follows the same handover steps, with these differences:
+the new chat keeps the **same title with the next number at the end** ("Paragliding dash cam" → "Paragliding dash cam 2" →
+"Paragliding dash cam 3"), and the handover note lives with that project instead of `docs/handover.md`.
+
+- **Atlas Cam** (the "Paragliding dash cam" chats): handover note `atlas-cam/HANDOVER.md`; sources in `atlas-cam/`.
+
 ## Project conventions (Airtribune redesign concept)
 
 - The owner is **officially hired by Airtribune** for this project (owner, 25 Nov 2026): no "concept / not affiliated" banner or footer wording. Keep factual notes where data is illustrative (feed, thumbnail study).
