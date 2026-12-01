@@ -554,10 +554,10 @@ const DIR16 = d => ["N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSW"
    [u, v] = km/h toward east / north. From the task package (wind.grid, baked by src/pipeline/shared.py fetch_wind); null = use ALOFT only. */
 /*WINDGRID*/
 const WINDGRID = (PKG.wind && PKG.wind.grid) || null;
-/* wind animation (Windy-style streaks over the 3D map, on a canvas above it). Particles live on the ground in lon/lat
+/* wind animation (Windy-style particle trails over the 3D map, on a canvas above it). Particles live on the ground in lon/lat
    and drift with the model wind at the replay time; real drift is a few km/h, so on screen they move at about
-   10 px/s + 6 px/s per km/h, in the true direction. Off by default on phones and with reduced motion
-   (with reduced motion the streaks stand still). */
+   5 px/s + 3 px/s per km/h (up to 26), in the true direction. Off by default on phones and with reduced motion
+   (with reduced motion the trails stand still). */
 const reduceM = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const WIND = { on: innerWidth >= 760 && !reduceM, ps: [], at: 0 };
 function windUV(lat, lon, hr) {
@@ -570,29 +570,44 @@ function windUV(lat, lon, hr) {
     for (let k = 0; k < 2; k++) o[k] += wt * ((H[j][i][k] * (1 - b) + H[j][i + 1][k] * b) * (1 - a) + (H[j + 1][i][k] * (1 - b) + H[j + 1][i + 1][k] * b) * a); }
   return o;
 }
+/* Windy / meteoblue style: thin particles dragging a fading trail of their last ~1.5 s, kept in lon/lat so trails stay on
+   the ground when the camera moves; each particle's speed varies ±35 % so the trails don't line up like rain. */
+const WTR = 30, WSTEP = 1 / 20;
 function windDraw(sec) {
   const cv = $("windfx"), W = innerWidth, H = innerHeight, dpr = Math.min(2, devicePixelRatio || 1);
   if (cv.width !== Math.round(W * dpr) || cv.height !== Math.round(H * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); WIND.ps = []; }
   const g = cv.getContext("2d"); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
   if (!WIND.on) return;
   const t = performance.now(), dt = reduceM ? 0 : Math.min(.05, (t - (WIND.at || t)) / 1000); WIND.at = t;
-  const hr = sec / 3600, n = Math.round(Math.min(420, W * H / 3200)), y0 = H * .28;   // stay below the horizon
-  const spawn = p => { const ll = map.unproject([Math.random() * W, y0 + Math.random() * (H - y0)]); p.lon = ll.lng; p.lat = ll.lat; p.age = reduceM ? .5 : 0; p.life = 2.5 + Math.random() * 3; return p; };
+  const hr = sec / 3600, n = Math.round(Math.min(380, W * H / 3200)), y0 = H * .28;   // stay below the horizon
+  const kx = 1 / (111.32 * Math.cos(LAT0)), ky = 1 / 110.574;
+  // move a particle by its screen speed: px per km measured here, so the speed on screen stays even across the view
+  const move = (p, d) => { const uv = windUV(p.lat, p.lon, hr), kmh = Math.hypot(uv[0], uv[1]) || .01, ux = uv[0] / kmh, uy = uv[1] / kmh;
+    const h = map.project([p.lon, p.lat]), q = map.project([p.lon + ux * .1 * kx, p.lat + uy * .1 * ky]), pxkm = Math.hypot(q.x - h.x, q.y - h.y) * 10 || 1;
+    const km = Math.min(26, 5 + 3 * kmh) * p.sp * d / pxkm; p.lon += ux * km * kx; p.lat += uy * km * ky; return pxkm; };
+  const spawn = p => { const ll = map.unproject([Math.random() * W, y0 + Math.random() * (H - y0)]); p.lon = ll.lng; p.lat = ll.lat; p.tr = [p.lon, p.lat]; p.acc = 0;
+    p.age = 0; p.life = 4 + Math.random() * 5; p.sp = .65 + Math.random() * .7;
+    if (reduceM) { for (let i = 0; i < WTR; i++) { move(p, WSTEP); p.tr.push(p.lon, p.lat); } p.age = .5; }
+    return p; };
   while (WIND.ps.length < n) WIND.ps.push(spawn({}));
   WIND.ps.length = n;
-  const B = [[], [], [], []], kx = 1 / (111.32 * Math.cos(LAT0)), ky = 1 / 110.574;
+  const NB = 7, B = Array.from({ length: NB }, () => []);
   for (const p of WIND.ps) {
-    const uv = windUV(p.lat, p.lon, hr), kmh = Math.hypot(uv[0], uv[1]) || .01, ux = uv[0] / kmh, uy = uv[1] / kmh;
-    const h = map.project([p.lon, p.lat]), q = map.project([p.lon + ux * .1 * kx, p.lat + uy * .1 * ky]);
-    const pxkm = Math.hypot(q.x - h.x, q.y - h.y) * 10 || 1, pxs = Math.min(40, 10 + 6 * kmh), L = Math.min(26, 8 + 2.5 * kmh) / pxkm;
-    if (p.age >= 1 || h.x < -20 || h.y < y0 - 40 || h.x > W + 20 || h.y > H + 20 || pxkm > 4000) { spawn(p); continue; }
-    const d = pxs * dt / pxkm; p.lon += ux * d * kx; p.lat += uy * d * ky; p.age += dt / p.life;
-    const tl = map.project([p.lon - ux * L * kx, p.lat - uy * L * ky]), hd = map.project([p.lon, p.lat]), a = Math.sin(Math.PI * p.age);
-    if (Math.hypot(tl.x - hd.x, tl.y - hd.y) > 40 || tl.y < y0 - 40) { spawn(p); continue; }   // near the horizon a few metres can span the screen
-    B[Math.min(3, Math.floor(a * 4))].push(tl.x, tl.y, hd.x, hd.y);
+    let pxkm = 1;
+    if (dt) { pxkm = move(p, dt); p.age += dt / p.life; p.acc += dt;
+      if (p.acc >= WSTEP) { p.acc = 0; p.tr.push(p.lon, p.lat); if (p.tr.length > WTR * 2) p.tr.splice(0, 2); } }
+    const h = map.project([p.lon, p.lat]);
+    if (p.age >= 1 || h.x < -30 || h.y < y0 - 40 || h.x > W + 30 || h.y > H + 30 || pxkm > 4000) { spawn(p); continue; }
+    const f = Math.min(1, p.age / .15, (1 - p.age) / .2), m = p.tr.length / 2;
+    let q0 = map.project([p.tr[0], p.tr[1]]), bad = false; const segs = [];
+    for (let i = 1; i <= m; i++) { const q = i < m ? map.project([p.tr[2 * i], p.tr[2 * i + 1]]) : h;
+      if (Math.abs(q.x - q0.x) + Math.abs(q.y - q0.y) > 30) { bad = true; break; }   // near the horizon a few metres can span the screen
+      segs.push(Math.min(NB - 1, Math.floor(f * (i / m) ** 1.3 * NB)), q0.x, q0.y, q.x, q.y); q0 = q; }
+    if (bad) { spawn(p); continue; }
+    for (let j = 0; j < segs.length; j += 5) B[segs[j]].push(segs[j + 1], segs[j + 2], segs[j + 3], segs[j + 4]);
   }
-  g.lineCap = "round"; g.lineWidth = 1.4;
-  B.forEach((L, k) => { if (!L.length) return; g.strokeStyle = `rgba(210,240,255,${(.1 + k * .1).toFixed(2)})`; g.beginPath();
+  g.lineCap = "round"; g.lineWidth = 1;
+  B.forEach((L, k) => { if (!L.length || !k) return; g.strokeStyle = `rgba(226,244,255,${(k * .05).toFixed(3)})`; g.beginPath();
     for (let q = 0; q < L.length; q += 4) { g.moveTo(L[q], L[q + 1]); g.lineTo(L[q + 2], L[q + 3]); } g.stroke(); });
 }
 function setWind(on) { WIND.on = on; WIND.ps = []; windKey = ""; document.querySelectorAll("[data-wind]").forEach(b => b.setAttribute("aria-pressed", (b.dataset.wind === "1") === on)); }
@@ -605,7 +620,7 @@ function instruments() {
   const hh = String(Math.floor(sec / 3600) % 24).padStart(2, "0") + ":00", key = hh + DIR16(w.from) + Math.round(w.kmh);
   if (key !== windKey) { windKey = key;
     $("windV").innerHTML = `<i>Wind</i>${DIR16(w.from)} ${Math.max(1, Math.round(w.kmh))} km/h`; $("windS").textContent = `${ALOFT.lvl} · ${hh} · ${ALOFT.src}`;
-    $("windc").title = `Wind at ${ALOFT.lvl} (700 hPa) over take-off around ${hh} local: from ${Math.round(w.from)}° at ${w.kmh.toFixed(1)} km/h. Model: ECMWF IFS 0.25° via Open-Meteo. The blue mark on the compass shows where it blows from.${WIND.on ? ` Streaks: wind field from ${WINDGRID ? "25 model points over the task area" : "the take-off value"}, drift speed exaggerated so it shows.` : ""}`; }
+    $("windc").title = `Wind at ${ALOFT.lvl} (700 hPa) over take-off around ${hh} local: from ${Math.round(w.from)}° at ${w.kmh.toFixed(1)} km/h. Model: ECMWF IFS 0.25° via Open-Meteo. The blue mark on the compass shows where it blows from.${WIND.on ? ` Wind particles: field from ${WINDGRID ? "25 model points over the task area" : "the take-off value"}, drift speed exaggerated so it shows.` : ""}`; }
   windDraw(sec);
 }
 function frame(ts) {

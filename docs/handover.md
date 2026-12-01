@@ -80,6 +80,13 @@ Review page for the owner (private): https://claude.ai/artifact/9VDf1zcmDsh12PpV
 - `assets/drag.js` (loaded by the calendar and the event pages): any element with `data-drag` scrolls sideways when grabbed with the mouse, with a throw and snap on release; a drag swallows the click so links still work on a plain click. Touch and trackpads keep native scrolling. Used on the calendar strip (`#strip`), the season timeline (`.gantt-scroll`) and the event-page "On the hill" strip (`.gal-row`, set in `src/build/photos.py`).
 - Tour maps (calendar, `panZoom()` in `src/season-calendar.html`): d3.zoom on both maps. Drag to move (works at the default zoom too, out to the whole world / Europe from Scotland to Sicily); Ctrl/⌘ + scroll or trackpad pinch to zoom (plain scroll still scrolls the page); +/− and reset buttons top-right; two fingers on phones, one finger once zoomed in. Labels and dots follow the map; dots shrink as you zoom. Hint line in the map key.
 
+## DONE 1 Dec 2026 (chat 19, owner's screenshot notes, awaiting owner review)
+
+- Live tracker top bar no longer cuts off "Landed" between 821 and 1460 px: tighter padding below 1460, "Highest pilot" hidden below 1340, REPLAY pill and SRS logo hidden below 1240.
+- Gaggles panel moved off the map into the left column, docked under the race order (the race order scrolls above it). Still hidden on phones, as before.
+- Wind animation redone Windy / meteoblue style on the live tracker and the 3D fly-through: thin particles with fading trails (~1.5–2 s, kept in map space), slower (5 px/s + 3 px/s per km/h), speed ±35 % per particle, much fainter. Replaces the short bright streaks the owner said looked like raindrops.
+- Full-screen map button (solid orange, bottom-right corner of the map; key F): browser full screen where supported, else the map fills the window; hides the top bar and side columns, keeps the playback bar. Skyways credit moved left of it.
+
 ## FIRST, ASK THE OWNER (chat 18 → 19, 27 Nov 2026)
 
 Before doing any work, ask the owner these questions (they asked for them to be asked here):
