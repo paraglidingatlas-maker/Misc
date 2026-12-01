@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Airtribune Redesign Concept</title>
+<title>Airtribune Redesign</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -25,13 +25,26 @@ a.card:hover,a.card:focus-visible{transform:translateY(-3px);border-color:var(--
 .brandbar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:40px}.brandlock{font-size:24px}
 footer{margin-top:48px;color:var(--muted);font-size:13px}
 @media (prefers-reduced-motion:reduce){a.card{transition:none}}
+/* opening photo: full bleed behind the title, drifting slower than the page and fading into it */
+html,body{overflow-x:clip}
+.top{position:relative;margin:-64px calc(50% - 50vw) 0;padding:64px calc(50vw - 50%) 0;min-height:min(78vh,720px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.top-img{position:absolute;inset:-12% 0;background:url("events/img/orange-pod.jpg") 70% 40%/cover}
+.top::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,14,19,.55) 0%,rgba(12,14,19,.15) 35%,rgba(12,14,19,.75) 75%,var(--bg) 100%),linear-gradient(90deg,rgba(12,14,19,.8) 0%,rgba(12,14,19,0) 60%)}
+.top > *:not(.top-img):not(.credit){position:relative;z-index:1}
+.top .brandbar{margin-bottom:auto;padding-top:0}
+.credit{position:absolute;z-index:1;right:16px;bottom:8px;font:italic 300 11px "Archivo",sans-serif;color:rgba(255,255,255,.45)}
+a.card{background:rgba(21,25,34,.82)}
 </style>
 </head>
 <body>
 <main>
+  <section class="top">
+  <div class="top-img" data-depth=".2" role="img" aria-label="A racing paraglider's orange pod harness, SRS Tapalpa 2026"></div>
   <div class="brandbar"><span class="brandlock" data-brand></span></div>
   <h1>Airtribune<br>redesign</h1>
   <p class="lede">The redesign of airtribune.com, the live-tracking and competition platform for paragliding. Event names, dates and photos come from the live site; the live tracker replays real SRS Tapalpa 2026 data.</p>
+  <span class="credit">© Aninder Singh · Paragliding Atlas</span>
+  </section>
   <div class="grid">
     <a class="card" href="events/"><span class="k">01 · EVENTS</span><h2>Season calendar</h2><p>Race-series world calendar: photo hero, live countdown, SRS spotlight, calendar strip, world tour map, timeline and every round with its event photos.</p><span class="go">OPEN →</span></a>
     <a class="card" href="events/live.html"><span class="k">02 · LIVE</span><h2>Live tracker</h2><p>SailGP-style race viewer for an SRS task: nation-coloured pilots, re-sorting leaderboard, telemetry, follow-cam, 3D tilt and race feed.</p><span class="go">OPEN →</span></a>
@@ -40,8 +53,10 @@ footer{margin-top:48px;color:var(--muted);font-size:13px}
     <a class="card" href="logo/"><span class="k">06 · LOGO</span><h2>Logo study</h2><p>Final: Heritage. One shape from today's grid, red and blue kept, and a lowercase wordmark with triangle dots on the i's.</p><span class="go">OPEN →</span></a>
     <a class="card" href="thumbnails/"><span class="k">05 · STUDY</span><h2>Thumbnail options</h2><p>Four paragliding-accurate thumbnail styles compared: task map, GPS tracklog, barogram and live race.</p><span class="go">OPEN →</span></a>
   </div>
-  <footer>Concept by Paragliding Atlas · 2026</footer>
+  <footer>Design by Paragliding Atlas · 2026 · Photo: Aninder Singh / Paragliding Atlas, SRS Tapalpa 2026</footer>
 </main>
 <script src="assets/brand.js" defer></script>
+<script src="assets/lenis.min.js"></script>
+<script src="assets/scrollfx.js" data-line="h1" data-rv=".lede, footer" data-stagger=".grid"></script>
 </body>
 </html>

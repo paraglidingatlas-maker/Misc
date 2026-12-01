@@ -80,6 +80,31 @@ Review page for the owner (private): https://claude.ai/artifact/9VDf1zcmDsh12PpV
 - `assets/drag.js` (loaded by the calendar and the event pages): any element with `data-drag` scrolls sideways when grabbed with the mouse, with a throw and snap on release; a drag swallows the click so links still work on a plain click. Touch and trackpads keep native scrolling. Used on the calendar strip (`#strip`), the season timeline (`.gantt-scroll`) and the event-page "On the hill" strip (`.gal-row`, set in `src/build/photos.py`).
 - Tour maps (calendar, `panZoom()` in `src/season-calendar.html`): d3.zoom on both maps. Drag to move (works at the default zoom too, out to the whole world / Europe from Scotland to Sicily); Ctrl/⌘ + scroll or trackpad pinch to zoom (plain scroll still scrolls the page); +/− and reset buttons top-right; two fingers on phones, one finger once zoomed in. Labels and dots follow the map; dots shrink as you zoom. Hint line in the map key.
 
+## DONE 1 Dec 2026 (chat 19): immersion + Get2Gether-style scroll across the content pages (awaiting owner review)
+
+Owner: "this page isn't immersive at all … apply immersiveness to the whole site where it matters, don't overdo it", then
+"look into our Get2Gether site, their scroll is quite good, apply it here if it makes sense". Get2Gether (repo
+paraglidingatlas-maker/get2gether, one index.html) uses Lenis smooth scroll, reveal-on-scroll, a pinned sideways gallery.
+- **`assets/scrollfx.js`** (shared) + **`assets/lenis.min.js`** (Lenis 1.3.27, MIT, copied from Get2Gether). Configured per page
+  with attributes on the script tag: `data-rv` (fade/rise), `data-img` (photo opens from a clip with a slight zoom-out),
+  `data-line` (headline slides up from a mask), `data-stagger` (children one after another), `data-prevent` (elements that keep
+  the wheel, e.g. maps), `data-offset` (sticky bar height for anchors). `data-depth` on an element = parallax (CSS `translate`,
+  so it never fights Ken Burns or other transforms). `data-pin` + `data-pin-track` = pinned sideways row (mouse/trackpad,
+  ≥900×600 only, skipped if the row moves < 160 px). Reduced motion: no Lenis, no parallax, no pinning, everything shown.
+  Jumps (End key, anchors) and the page end reveal anything skipped.
+- **Event pages** (`src/build/srs-template.html`, `photos.py`; rebuild with build_srs.py + build_bwo.py): hero drifts; intro photo
+  bleeds off the right edge with a soft fade (desktop); new full-bleed **vista** band before the info tabs (`vista` in
+  `photos.PHOTOS`: Lijak g04 "Over the Vipava Valley", Montclar s00, Krushevo s01, St André the owner's pink-forest
+  "The season's closing round" (trip card now pod-closeup), Gemona s03 "Above the Tagliamento", BWO s03 "Over the Sahyadri");
+  "On the hill" gallery pins and slides sideways; prizes are a typographic list (no boxes). Lijak photo2 is now g01 (gallery 3 photos).
+- **Replays index** (`events/tasks/index.html`, hand-written): each event opens on its package's relief + skyways (full bleed,
+  fading into the page), so every new comp gets its own terrain automatically; scroll module loads after the list renders.
+- **Landing** (`index.html`): full-bleed owner photo (orange-pod) behind the title, with credit; cards stagger in. Removed the
+  leftover "Concept" wording (title, footer) per CLAUDE.md.
+- **Calendar**: Lenis + light reveals on headings, Gemona feature photo drifts; maps keep their wheel (`#mapbox`).
+- Not touched on purpose: live tracker and 3D fly-through (app screens with their own scroll/zoom), feed, logo and thumbnail studies.
+- Checked at 1440/390 on every changed page (and reduced motion): no console errors, no horizontal scroll.
+
 ## DONE 1 Dec 2026 (chat 19, owner's screenshot notes, awaiting owner review)
 
 - Live tracker top bar no longer cuts off "Landed" between 821 and 1460 px: tighter padding below 1460, "Highest pilot" hidden below 1340, REPLAY pill and SRS logo hidden below 1240.
