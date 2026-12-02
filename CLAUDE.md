@@ -30,6 +30,8 @@ the new chat keeps the **same title with the next number at the end** ("Paraglid
 "Paragliding dash cam 3"), and the handover note lives with that project instead of `docs/handover.md`.
 
 - **Atlas Cam** (the "Paragliding dash cam" chats): handover note `atlas-cam/HANDOVER.md`; sources in `atlas-cam/`.
+- **Flight display app** (the "Paragliding App UI" chats; owner, 2 Dec 2026): next chats are "Paragliding App UI 2", "3" and so on.
+  Handover note `flight-display/HANDOVER.md`; sources in `flight-display/`.
 
 ## Project conventions (Airtribune redesign concept)
 
