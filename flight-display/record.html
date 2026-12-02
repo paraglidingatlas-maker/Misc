@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Record tab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=IBM+Plex+Sans+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cockpit instrument, calm and exact
+   IDEA: racing a ghost round an out-and-return course
+   PICTURE: the phone screen itself, flying a simulated record attempt
+   COLOUR and TYPE: Glacier screen; teal ahead, orange behind, yellow tight; Barlow Condensed numerals
+   LAYOUT: situations above, phone left, your numbers right; stacks on a phone */
+:root{--page:#ECEAE5;--ink:#15161A;--sub:#5A5650;--chip:#FFFFFF;--chipline:#D6D1C7;--on:#15161A;--onInk:#FFFFFF}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--page:#060709;--ink:#EDEDE8;--sub:#A3A29C;--chip:#1D1E22;--chipline:#33343A;--on:#EDEDE8;--onInk:#121316}}
+:root[data-theme="dark"]{--page:#060709;--ink:#EDEDE8;--sub:#A3A29C;--chip:#1D1E22;--chipline:#33343A;--on:#EDEDE8;--onInk:#121316}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--page);color:var(--ink);font-family:'IBM Plex Sans Condensed',sans-serif;overflow-x:clip}
+.wrap{max-width:1100px;margin:0 auto;padding:28px 16px 48px}
+h1{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:38px;line-height:1}
+.lead{margin:8px 0 0;color:var(--sub);font-size:16px;max-width:660px;line-height:1.45}
+.controls{margin:18px 0 8px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.controls>span{font-size:14px;color:var(--sub)}
+.seg{display:inline-flex;flex-wrap:wrap;padding:3px;border-radius:24px;border:1px solid var(--chipline);background:var(--chip)}
+.seg button,.btn{min-height:44px;padding:0 14px;border:0;border-radius:22px;background:transparent;color:var(--ink);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--on);color:var(--onInk)}
+.btn{background:#FF5F00;color:#fff}
+button:focus-visible,input:focus-visible{outline:2px solid #2E8CFF;outline-offset:2px}
+.grid{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:36px;align-items:start;margin-top:14px}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.phone{max-width:420px;width:100%}
+.frame{position:relative;width:100%;aspect-ratio:390/844;border-radius:40px;overflow:hidden;background:#07090C;box-shadow:0 18px 44px rgba(0,0,0,.3)}
+.screen{position:absolute;top:0;left:0;width:390px;height:844px;transform-origin:0 0}
+.screen svg{display:block;touch-action:none;user-select:none}
+.side h2{font-family:'Barlow Condensed',sans-serif;font-size:28px;margin:0 0 4px;line-height:1.05}
+.side p{color:var(--sub);font-size:16px;line-height:1.45;margin:0 0 14px;max-width:60ch}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 14px;max-width:520px}
+.form label{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--sub)}
+.form input{min-height:44px;font:inherit;font-size:16px;padding:0 12px;border-radius:12px;border:1px solid var(--chipline);background:var(--chip);color:var(--ink);width:100%}
+.note{font-size:14px;color:var(--sub);margin:10px 0 0}
+.read{margin:26px 0 0;padding:0;list-style:none;max-width:560px}
+.read li{padding:10px 0;border-top:1px solid var(--chipline);font-size:16px;line-height:1.4}
+.read b{font-family:'Barlow Condensed',sans-serif;font-size:19px;font-weight:700;margin-right:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Record tab</h1>
+<p class="lead">Your race against the record ghost on an out-and-return. The big number is time ahead of or behind record pace; the hairpin is the course, with the record (R) and your PB ghosts on it. Pull down on the screen for the details sheet.</p>
+<div class="controls"><span>Situation</span>
+<div class="seg" id="scn"><button data-v="auto" aria-pressed="true">Auto cycle</button><button data-v="ahead">Ahead</button><button data-v="tp">Turnpoint</button><button data-v="behind">Behind, weak climb</button><button data-v="late">Late in the day</button><button data-v="final">Final glide</button></div>
+</div>
+<div class="controls"><span>Course</span>
+<div class="seg" id="dist"><button data-v="100" aria-pressed="true">100 km</button><button data-v="200">200 km</button></div>
+<button class="btn" id="sheetBtn" type="button">Details sheet</button>
+</div>
+<div class="grid">
+<div class="phone"><div class="frame" id="frame"><div class="screen"><svg id="S" width="390" height="844" viewBox="0 0 390 844" role="img" aria-label="Record tab of the flight display"></svg></div></div></div>
+<div class="side">
+<h2>Your numbers</h2>
+<p>These are sample values until you send me yours. Change any of them and the screen recalculates; your browser keeps them.</p>
+<form class="form" id="nums" onsubmit="return false">
+<label>Record speed, 100 km (km/h)<input id="rec100" type="number" step="0.1" inputmode="decimal"></label>
+<label>Record speed, 200 km (km/h)<input id="rec200" type="number" step="0.1" inputmode="decimal"></label>
+<label>Your PB, 100 km (km/h)<input id="pb100" type="number" step="0.1" inputmode="decimal"></label>
+<label>Your PB, 200 km (km/h)<input id="pb200" type="number" step="0.1" inputmode="decimal"></label>
+<label>Typical Kerio climb (m/s)<input id="climb" type="number" step="0.1" inputmode="decimal"></label>
+<label>Cylinder radius (m)<input id="cyl" type="number" step="50" inputmode="numeric"></label>
+<label>Start time<input id="start" type="time"></label>
+<label>Thermals end<input id="tend" type="time"></label>
+<label>Valley wind along course (km/h)<input id="wind" type="number" step="1" inputmode="numeric"></label>
+</form>
+<p class="note">Wind is a headwind going out and a tailwind coming home. Glider polar is a generic EN-C/D; I can swap in yours.</p>
+<ul class="read">
+<li><b>+4:10</b>Time ahead of record pace. Teal ahead, yellow within a minute, orange behind. Steps in 5 s so it doesn't flicker.</li>
+<li><b>Hairpin</b>Out on the top lane, home on the bottom. Coloured gap = you vs the record ghost. Turnpoint fills with a tick when tagged.</li>
+<li><b>Speed needed</b>Average you must hold for the rest of the course. The bar is your average so far; the white tick is the need.</li>
+<li><b>Take climbs</b>Weakest climb still worth stopping for at that pace. While circling, the bar shows this climb against it.</li>
+</ul>
+</div>
+</div>
+</div>
+<script>
+{
+const K={bg:'#07090C',card:'rgba(255,255,255,.055)',line:'rgba(255,255,255,.09)',text:'#F4F4F0',muted:'#9C9CA8',ok:'#5EF0D8',mid:'#FFE066',bad:'#FF6B3D',wing:'#FFC53D',lift:'#B5F56A'};
+const BC='font-family="Barlow Condensed"',PC='font-family="IBM Plex Sans Condensed"';
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const DEF={rec100:25,rec200:22,pb100:22,pb200:19.5,climb:2.5,cyl:400,start:'10:45',tend:'16:30',wind:5};
+let P={...DEF};
+try{const s=JSON.parse(localStorage.getItem('rec-proto')||'null');if(s)P={...DEF,...s};}catch(e){}
+const hm2s=x=>{const[a,b]=String(x||'0:0').split(':').map(Number);return((a||0)*60+(b||0))*60;};
+const s2hm=s=>{const m=((Math.round(s/60)%1440)+1440)%1440;return `${String(Math.floor(m/60)).padStart(2,'0')}:${String(m%60).padStart(2,'0')}`;};
+const ms=sec=>{const a=Math.abs(Math.round(sec)),h=Math.floor(a/3600),m=Math.floor(a%3600/60),s=a%60;return (h?`${h}:${String(m).padStart(2,'0')}`:`${m}`)+':'+String(s).padStart(2,'0');};
+const sgn=sec=>(sec>=0?'+':'−')+ms(sec);
+const hmin=sec=>{const m=Math.max(0,Math.round(sec/60));return m>=60?`${Math.floor(m/60)} h ${String(m%60).padStart(2,'0')}`:`${m} min`;};
+const polar=v=>1.0+0.003*(v-35)**2; // generic sink (m/s) at airspeed v (km/h)
+let D=100;
+const Vr=()=>+(D===100?P.rec100:P.rec200)||25,Vp=()=>+(D===100?P.pb100:P.pb200)||20;
+const SC={
+  ahead:{s:d=>.36*d,delta:265,pace:1.07,phase:'glide',ph:40},
+  tp:{s:d=>d/2-1.4,delta:70,pace:1.0,phase:'glide',ph:0},
+  behind:{s:d=>.3*d,delta:-205,pace:.93,phase:'climb',ph:5,cOv:1.3},
+  late:{s:d=>.6*d,delta:-140,pace:.97,phase:'glide',ph:0,late:true},
+  final:{s:d=>d-3.5,delta:35,pace:1,phase:'glide',ph:0}
+};
+const ORDER=['ahead','tp','behind','late','final'];
+let mode='auto',tt=0,hist=[];
+const sim={};
+function snap(key){
+  const c=SC[key],vr=Vr();
+  sim.key=key;sim.s=c.s(D);sim.t=Math.max(120,sim.s/vr*3600-c.delta);sim.pace=c.pace;
+  sim.phase=c.phase;sim.ph=c.ph;sim.cOv=c.cOv||null;sim.cNow=c.cOv||+P.climb;sim.Tc=150;sim.finished=false;
+  sim.start=c.late?hm2s(P.tend)-50*60-sim.t:hm2s(P.start);
+  sim.tagged=sim.s>=D/2;sim.tagAt=sim.tagged?sim.start+sim.t*(D/2)/sim.s:null;sim.flash=-9;hist=[];
+}
+function step(dtS){
+  if(sim.finished)return;
+  const vr=Vr(),back=sim.s>=D/2,w=back?+P.wind:-P.wind,g=45+w;
+  const fin=back&&D-sim.s<=8,nearTP=!sim.tagged&&D/2-sim.s<3,Tg=240;
+  const Tc=clamp(Tg*(g/(sim.pace*vr)-1),30,420);
+  sim.ph+=dtS;
+  if(sim.phase==='glide'){
+    sim.s+=g*dtS/3600;
+    if(sim.ph>=Tg&&!fin&&!nearTP){sim.phase='climb';sim.ph=0;sim.Tc=Tc;sim.cNow=sim.cOv??clamp(polar(45)*Tg/Tc*(0.85+Math.random()*0.3),0.6,4.8);sim.cOv=null;}
+  }else if(sim.ph>=sim.Tc){sim.phase='glide';sim.ph=0;}
+  sim.t+=dtS;
+  if(!sim.tagged&&sim.s>=D/2){sim.tagged=true;sim.tagAt=sim.start+sim.t;sim.flash=tt;}
+  if(sim.s>=D){sim.s=D;sim.finished=true;}
+}
+// steady numbers: ease, then only change the shown value when it has really moved
+const AN={},ST={};
+const ease=(k,v,tau,dt)=>{if(!isFinite(v)){AN[k]=null;return v;}if(AN[k]==null)AN[k]=v;else AN[k]+=(v-AN[k])*(1-Math.exp(-dt/tau));return AN[k];};
+const steady=(k,v,step,hy)=>{if(!isFinite(v)){ST[k]=v;return v;}if(ST[k]==null||!isFinite(ST[k])||Math.abs(v-ST[k])>=step*hy)ST[k]=Math.round(v/step)*step;return ST[k];};
+const hexRGB=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+let colNow=null;
+const easeCol=(t,dt)=>{const c=hexRGB(t);if(!colNow)colNow=c.slice();colNow=colNow.map((x,i)=>x+(c[i]-x)*(1-Math.exp(-dt/0.4)));return `rgb(${colNow.map(Math.round).join(',')})`;};
+const SH={open:0,target:0,drag:null};
+const DEFS=`<filter id="gl" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>`;
+const status=t=>`<text x="16" y="38" font-size="20" font-weight="600" fill="${K.muted}" ${BC}>${t}</text><circle cx="296" cy="32" r="4" fill="${K.ok}"/><g fill="${K.muted}"><rect x="312" y="34" width="3" height="4" rx="1"/><rect x="317" y="31" width="3" height="7" rx="1"/><rect x="322" y="28" width="3" height="10" rx="1"/><rect x="327" y="24" width="3" height="14" rx="1"/></g><rect x="342.75" y="25.75" width="20.5" height="10.5" rx="2.5" fill="none" stroke="${K.muted}" stroke-width="1.5"/><rect x="344.5" y="27.5" width="13" height="7" rx="1.2" fill="${K.muted}"/>`;
+const nav=()=>{let s=`<rect x="16" y="772" width="276" height="56" rx="28" fill="${K.card}" stroke="rgba(255,255,255,.06)"/>`;
+  ['Thermal','Glide','Record','Map'].forEach((t,i)=>{const cx=50.5+i*69,on=t==='Record';if(on)s+=`<rect x="${cx-34}" y="776" width="68" height="48" rx="24" fill="${K.text}"/>`;s+=`<text x="${cx}" y="806" text-anchor="middle" font-size="14" font-weight="600" fill="${on?K.bg:K.muted}" opacity="${t==='Map'?.45:1}" ${PC}>${t}</text>`;});
+  return s+`<rect x="302" y="772" width="72" height="56" rx="28" fill="#D92D20"/><text x="338" y="806" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="1" ${PC}>SOS</text>`;};
+// course hairpin: out on the top lane, round the turnpoint, home on the bottom lane
+const XL=52,XR=312,YT=338,R=36,YB=YT+2*R,L=XR-XL,TOT=2*L+Math.PI*R;
+const HP=`M${XL} ${YT}H${XR}A${R} ${R} 0 0 1 ${XR} ${YB}H${XL}`;
+const pt=p=>{if(p<=L)return[XL+p,YT];if(p<=L+Math.PI*R){const a=(p-L)/R;return[XR+R*Math.sin(a),YT+R-R*Math.cos(a)];}return[XR-(p-L-Math.PI*R),YB];};
+function render(dt){
+  const vr=Vr(),vp=Vp(),back=sim.s>=D/2,w=back?+P.wind:-P.wind,rem=D-sim.s;
+  const delta=sim.s/vr*3600-sim.t,tLeft=D/vr*3600-sim.t;
+  const need=tLeft>0?rem/(tLeft/3600):Infinity;
+  let cMin=Infinity,stf=null;
+  if(rem<=0)cMin=0;else if(isFinite(need)&&need<60)for(let v=32;v<=60;v+=0.5){const vg=v+w;if(vg<=need)continue;const c=need*polar(v)/(vg-need);if(c<cMin){cMin=c;stf=v;}}
+  const avg=sim.s/(sim.t/3600),now=sim.start+sim.t;
+  const projFin=sim.finished?now:sim.start+D/avg*3600,recFin=sim.start+D/vr*3600,tend=hm2s(P.tend);
+  const fin=back&&rem<=8&&!sim.finished,arrDelta=D/vr*3600-(sim.t+rem/(45+w)*3600);
+  hist.push([sim.t,delta]);while(hist.length>2&&hist[0][0]<sim.t-600)hist.shift();const trend=delta-hist[0][1];
+  const V=ease('vz',sim.phase==='climb'&&!sim.finished?sim.cNow+0.3*Math.sin(tt*0.9):-polar(45),0.6,dt);
+  const dS=steady('d',ease('d',delta,0.5,dt),5,1);
+  const needS=steady('n',ease('n',need,0.8,dt),0.5,0.8),cS=steady('c',ease('c',cMin,0.8,dt),0.1,1.5);
+  const avgS=steady('a',ease('a',avg,0.8,dt),0.1,1.5),stfS=stf?steady('f',stf,1,2):null;
+  const colT=sim.finished?(delta>=0?K.ok:K.bad):dS>60?K.ok:dS>=-60?K.mid:K.bad;
+  const col=easeCol(colT,dt);
+  // main screen
+  let h=`<defs>${DEFS}<radialGradient id="amb" cx="195" cy="200" r="460" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${col}" stop-opacity=".2"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></radialGradient>${SH.open>0.01?`<filter id="bl"><feGaussianBlur stdDeviation="${(7*SH.open).toFixed(1)}"/></filter>`:''}</defs>`;
+  h+=`<g ${SH.open>0.01?'filter="url(#bl)"':''}><rect width="390" height="844" fill="${K.bg}"/><rect width="390" height="844" fill="url(#amb)"/>`;
+  const lab=sim.finished?(delta>=0?'RECORD PACE BEATEN':'RECORD MISSED'):(dS>=0?'AHEAD OF RECORD':'BEHIND RECORD');
+  h+=`<text x="18" y="86" font-size="13" font-weight="600" letter-spacing="1.8" fill="${col}" ${PC}>${lab}</text><text x="372" y="88" text-anchor="end" font-size="22" font-weight="600" fill="${K.muted}" ${BC}><tspan fill="${K.text}">${sim.s.toFixed(1)}</tspan> / ${D} km</text>`;
+  h+=`<text x="12" y="212" font-size="136" font-weight="800" fill="${col}" filter="url(#gl)" ${BC}>${sgn(dS)}</text>`;
+  const pbD=steady('pb',sim.s/vp*3600-sim.t,5,1);
+  const tr=Math.abs(trend)<15?['steady',K.muted,'']:trend>0?['gaining',K.ok,'M0 6l7-10 7 10z']:['losing',K.bad,'M0 -4l7 10 7-10z'];
+  h+=`<text x="18" y="252" font-size="22" font-weight="600" fill="${K.muted}" ${BC}>PB <tspan fill="${K.text}">${sgn(pbD)}</tspan></text>`;
+  h+=`<g transform="translate(372 252)"><text text-anchor="end" font-size="16" font-weight="600" fill="${tr[1]}" ${PC}>${tr[0]}</text>${tr[2]?`<path d="${tr[2]}" transform="translate(${-tr[0].length*8.4-24} -11)" fill="${tr[1]}"/>`:''}</g>`;
+  // course card
+  h+=`<rect x="16" y="272" width="358" height="180" rx="24" fill="${K.card}" stroke="${K.line}"/>`;
+  h+=`<text x="34" y="300" font-size="11" letter-spacing="1.8" fill="${K.muted}" ${PC}>${sim.finished?'FINISHED':back?'LEG 2 · HOME':'LEG 1 · OUT'}</text>`;
+  h+=`<g font-size="11" fill="${K.muted}" ${PC}><circle cx="262" cy="296" r="6" fill="${K.bg}" stroke="${K.text}" stroke-width="1.5"/><text x="272" y="300">record</text><circle cx="325" cy="296" r="6" fill="${K.bg}" stroke="${K.muted}" stroke-width="1.5" stroke-dasharray="2 2"/><text x="335" y="300">PB</text></g>`;
+  const p=sim.s/D*TOT,pR=Math.min(D,vr*sim.t/3600)/D*TOT,pP=Math.min(D,vp*sim.t/3600)/D*TOT;
+  h+=`<path d="M${XL} ${YT-12}V${YB+12}" stroke="${K.muted}" stroke-width="2" stroke-dasharray="3 4"/><text x="${XL}" y="${YT-16}" font-size="11" letter-spacing="1.5" fill="${K.muted}" ${PC}>START</text><text x="${XL}" y="${YB+28}" font-size="11" letter-spacing="1.5" fill="${K.muted}" ${PC}>FINISH</text>`;
+  h+=`<path d="${HP}" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="10" stroke-linecap="round"/><path d="${HP}" fill="none" stroke="rgba(244,244,240,.45)" stroke-width="4" stroke-linecap="round" stroke-dasharray="${p.toFixed(1)} ${TOT+20}"/>`;
+  const g0=Math.min(p,pR),gl=Math.abs(p-pR);
+  if(gl>0.5)h+=`<path d="${HP}" fill="none" stroke="${col}" stroke-width="10" stroke-opacity=".85" stroke-dasharray="0 ${g0.toFixed(1)} ${gl.toFixed(1)} ${TOT+20}"/>`;
+  const [tx,ty]=pt(L+Math.PI*R/2);
+  if(sim.tagged){h+=`<circle cx="${tx}" cy="${ty}" r="11" fill="${K.ok}"/><path d="M${tx-5} ${ty}l3.5 4 7-8" fill="none" stroke="${K.bg}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`;
+    const k=(tt-sim.flash)/1.6;if(k>=0&&k<1)h+=`<circle cx="${tx}" cy="${ty}" r="${11+46*k}" fill="none" stroke="${K.ok}" stroke-width="3" opacity="${(1-k).toFixed(2)}"/>`;}
+  else h+=`<circle cx="${tx}" cy="${ty}" r="10" fill="none" stroke="${K.mid}" stroke-width="2" stroke-dasharray="3 3"/>`;
+  h+=`<text x="${tx-18}" y="${ty+5}" text-anchor="end" font-size="15" font-weight="700" fill="${sim.tagged?K.ok:K.text}" ${BC}>TP</text>`;
+  const [px,py]=pt(pP),[rx,ry]=pt(pR),[mx,my]=pt(p);
+  h+=`<circle cx="${px}" cy="${py}" r="9" fill="${K.bg}" stroke="${K.muted}" stroke-width="1.5" stroke-dasharray="2 2"/><text x="${px}" y="${py+3.5}" text-anchor="middle" font-size="9" font-weight="700" fill="${K.muted}" ${PC}>PB</text>`;
+  h+=`<circle cx="${rx}" cy="${ry}" r="10" fill="${K.bg}" stroke="${K.text}" stroke-width="2"/><text x="${rx}" y="${ry+4.5}" text-anchor="middle" font-size="13" font-weight="800" fill="${K.text}" ${BC}>R</text>`;
+  h+=`<circle cx="${mx}" cy="${my}" r="${(12+3*Math.sin(tt*4)).toFixed(1)}" fill="${K.wing}" opacity=".22"/><circle cx="${mx}" cy="${my}" r="7.5" fill="${K.wing}" stroke="${K.bg}" stroke-width="2" filter="url(#gl)"/>`;
+  // tiles
+  const tile=(x,label)=>`<rect x="${x}" y="464" width="173" height="192" rx="22" fill="${K.card}" stroke="${K.line}"/><text x="${x+16}" y="490" font-size="11" letter-spacing="1.8" fill="${K.muted}" ${PC}>${label}</text>`;
+  const big=(x,v,u)=>`<text x="${x+16}" y="556" font-size="64" font-weight="800" fill="${K.text}" ${BC}>${v}<tspan font-size="16" font-weight="500" fill="${K.muted}" dx="5">${u}</tspan></text>`;
+  const bar=(x,f,c)=>`<rect x="${x+16}" y="582" width="141" height="8" rx="4" fill="rgba(255,255,255,.1)"/>${f>0?`<rect x="${x+16}" y="582" width="${(141*clamp(f,0,1)).toFixed(1)}" height="8" rx="4" fill="${c}"/>`:''}`;
+  const tick=(x,f,c,w2)=>`<path d="M${(x+16+141*clamp(f,0,1)).toFixed(1)} 572V600" stroke="${c}" stroke-width="${w2}" stroke-linecap="round"/>`;
+  if(sim.finished){
+    h+=tile(16,'AVERAGE')+big(16,avgS.toFixed(1),'km/h')+`<text x="32" y="632" font-size="14" fill="${K.muted}" ${PC}>record ${vr}</text>`;
+    h+=tile(201,'TIME')+big(201,ms(sim.t).replace(/:\d\d$/,''),'h:mm')+`<text x="217" y="632" font-size="14" fill="${K.muted}" ${PC}>record ${ms(D/vr*3600).replace(/:\d\d$/,'')}</text>`;
+  }else{
+    const nOk=avg>=need;
+    h+=tile(16,'SPEED NEEDED')+big(16,isFinite(needS)?needS.toFixed(1):'—',isFinite(needS)?'km/h':'')+bar(16,(avg-10)/35,nOk?K.ok:K.bad)+(isFinite(needS)?tick(16,(needS-10)/35,K.text,3):'');
+    h+=`<text x="32" y="632" font-size="14" fill="${K.muted}" ${PC}>avg <tspan fill="${nOk?K.ok:K.bad}" font-weight="600">${avgS.toFixed(1)}</tspan></text>`;
+    if(stfS)h+=`<text x="173" y="632" text-anchor="end" font-size="12" font-weight="700" fill="${K.ok}" ${PC}>FLY ${stfS}</text>`;
+    const climbing=sim.phase==='climb';const cOk=V>=cMin-0.1;
+    h+=tile(201,'TAKE CLIMBS')+big(201,isFinite(cS)?cS.toFixed(1):'—',isFinite(cS)?'m/s +':'');
+    h+=bar(201,climbing?V/5:0,cOk?K.lift:K.bad)+tick(201,P.climb/5,K.muted,2)+(isFinite(cS)?tick(201,cS/5,K.text,3):'');
+    h+=climbing?`<text x="217" y="632" font-size="14" fill="${K.muted}" ${PC}>this one <tspan fill="${cOk?K.lift:K.bad}" font-weight="600">${V.toFixed(1)}</tspan></text>`:`<text x="217" y="632" font-size="14" fill="${K.muted}" ${PC}>typical ${(+P.climb).toFixed(1)}</text>`;
+  }
+  // action line
+  const cTxt=isFinite(cS)?cS.toFixed(1):'any';
+  let a;
+  if(sim.finished)a=['Finished',delta>=0?`Under record time by ${ms(delta)}. Land and save the track.`:`${ms(-delta)} over record time. Land and save the track.`,delta>=0?K.ok:K.bad];
+  else if(tt-sim.flash<4)a=['Tagged',`Turnpoint at ${s2hm(sim.tagAt)}. Head home.`,K.ok];
+  else if(!sim.tagged&&D/2-sim.s<3)a=['Turnpoint',`${(D/2-sim.s).toFixed(1)} km to the ${P.cyl} m cylinder.`,K.mid];
+  else if(fin)a=['Final glide',arrDelta>=0?`You beat the record by ${ms(arrDelta)}.`:`You miss it by ${ms(-arrDelta)}. Find one more climb.`,arrDelta>=60?K.ok:arrDelta>=0?K.mid:K.bad];
+  else if(projFin>tend-10*60)a=['Hurry',`Thermals end ${P.tend}, before you finish.`,K.mid];
+  else if(sim.phase==='climb')a=V<cMin-0.1?['Leave',`This climb is ${V.toFixed(1)}. Under ${cTxt} is too slow.`,K.mid]:['Climb','Worth it. Top up and go.',K.lift];
+  else if(!isFinite(need))a=['Record gone','Fly for your PB now.',K.bad];
+  else if(dS>=0)a=['On pace',`${ms(dS)} ahead. Skip climbs under ${cTxt}.`,K.ok];
+  else a=['Push',`${ms(-dS)} behind. Take ${cTxt}+ only${stfS?`, fly ${stfS}`:''}.`,K.bad];
+  if(a[0]!==AN.act){AN.act=a[0];AN.actT=tt;}
+  const ai=Math.min(1,(tt-AN.actT)/0.35),ae=ai*ai*(3-2*ai);
+  h+=`<rect x="16" y="670" width="358" height="88" rx="24" fill="${K.card}" stroke="${a[2]}" stroke-opacity="${(0.35+0.4*(1-ae)).toFixed(2)}"/><g opacity="${ae.toFixed(2)}" transform="translate(${(12*(1-ae)).toFixed(1)} 0)"><text x="36" y="710" font-size="32" font-weight="800" fill="${a[2]}" ${BC}>${a[0].toUpperCase()}</text><text x="36" y="738" font-size="15" fill="${K.text}" opacity=".85" ${PC}>${a[1]}</text></g>`;
+  h+=nav()+`</g>`;
+  // details sheet, pulled down from the top
+  if(SH.open>0.005){
+    const o=SH.open,oy=-(1-o)*620;
+    h+=`<rect width="390" height="844" fill="#000" opacity="${(0.35*o).toFixed(2)}"/><g transform="translate(0 ${oy.toFixed(1)})"><rect x="0" y="-40" width="390" height="650" rx="30" fill="rgba(14,16,21,.9)" stroke="rgba(255,255,255,.12)"/>`;
+    const left=tend-now,fits=projFin<=tend;
+    const rows=[
+      ['AVERAGE SPEED',avgS.toFixed(1),'km/h',`record ${vr} · PB ${vp}`,K.muted,K.text],
+      ['PROJECTED FINISH',s2hm(projFin),'',projFin<=recFin?`${ms(recFin-projFin)} inside record`:`${ms(projFin-recFin)} over record`,projFin<=recFin?K.ok:K.bad,K.text],
+      ['TURNPOINT',sim.tagged?s2hm(sim.tagAt):(D/2-sim.s).toFixed(1),sim.tagged?'':'km',sim.tagged?`✓ Tagged · ${P.cyl} m cylinder`:`Not tagged · ${P.cyl} m cylinder`,sim.tagged?K.ok:K.muted,sim.tagged?K.ok:K.text],
+      ['THERMALS END',P.tend,'',left>0?`${hmin(left)} left · finish ${fits?'fits':'after'}`:'Thermals over',fits?K.ok:K.mid,K.text],
+      ['LOGGER','REC','',`IGC · 1 s fixes · GPS 3D`,K.muted,K.ok]
+    ];
+    rows.forEach((r,i)=>{const y=74+i*92;
+      h+=`<text x="24" y="${y+24}" font-size="11" letter-spacing="1.8" fill="${K.muted}" ${PC}>${r[0]}</text><text x="24" y="${y+52}" font-size="15" fill="${r[4]}" ${PC}>${r[3]}</text><text x="366" y="${y+52}" text-anchor="end" font-size="46" font-weight="800" fill="${r[5]}" ${BC}>${r[1]}${r[2]?`<tspan font-size="15" font-weight="500" fill="${K.muted}" dx="5">${r[2]}</tspan>`:''}</text>`;
+      if(i===4)h+=`<circle cx="${366-78}" cy="${y+36}" r="7" fill="#FF3B30" opacity="${(0.55+0.45*Math.sin(tt*4)).toFixed(2)}"/>`;
+      if(i===3){const x0=24,x1=366,f=t=>x0+(x1-x0)*clamp((t-sim.start)/(tend-sim.start),0,1);h+=`<rect x="${x0}" y="${y+64}" width="${x1-x0}" height="4" rx="2" fill="rgba(255,255,255,.1)"/><rect x="${x0}" y="${y+64}" width="${(f(now)-x0).toFixed(1)}" height="4" rx="2" fill="${K.text}" opacity=".6"/><path d="M${f(projFin).toFixed(1)} ${y+58}V${y+74}" stroke="${fits?K.ok:K.mid}" stroke-width="3" stroke-linecap="round"/>`;}
+      if(i<4)h+=`<path d="M24 ${y+84}H366" stroke="rgba(255,255,255,.08)"/>`;});
+    h+=`<rect x="175" y="550" width="40" height="5" rx="2.5" fill="rgba(255,255,255,.35)"/><text x="195" y="580" text-anchor="middle" font-size="12" fill="${K.muted}" ${PC}>swipe up to close</text></g>`;
+  }
+  // pull handle and status bar always on top
+  const bob=SH.open<0.05&&tt<8?Math.abs(Math.sin(tt*3))*4:0;
+  h+=`<rect x="175" y="${(50+bob).toFixed(1)}" width="40" height="5" rx="2.5" fill="rgba(255,255,255,.3)" opacity="${(1-SH.open).toFixed(2)}"/>`+status(s2hm(now));
+  svg.innerHTML=h;
+}
+const svg=document.getElementById('S');
+const toY=e=>{const r=svg.getBoundingClientRect();return(e.clientY-r.top)*844/r.height;};
+svg.addEventListener('pointerdown',e=>{const y=toY(e);if(SH.open<0.5&&y>460)return;SH.drag={y0:y,o0:SH.open,moved:false};try{svg.setPointerCapture(e.pointerId);}catch(_){}});
+svg.addEventListener('pointermove',e=>{if(!SH.drag)return;const dy=toY(e)-SH.drag.y0;if(Math.abs(dy)>6)SH.drag.moved=true;if(SH.drag.moved){SH.open=clamp(SH.drag.o0+dy/600,0,1);SH.target=SH.open;}});
+const end=e=>{const d=SH.drag;if(!d)return;SH.drag=null;if(!d.moved){if(d.o0>0.5)SH.target=0;else if(toY(e)<90)SH.target=1;return;}SH.target=d.o0<0.5?(SH.open>0.2?1:0):(SH.open<0.8?0:1);};
+svg.addEventListener('pointerup',end);svg.addEventListener('pointercancel',end);
+document.getElementById('sheetBtn').addEventListener('click',()=>{SH.target=SH.target>0.5?0:1;});
+let last=performance.now();
+function loop(nowMs){
+  const dt=Math.max(0.001,Math.min(0.05,(nowMs-last)/1000));last=nowMs;tt+=dt;
+  if(mode==='auto'){const k=ORDER[Math.floor(tt/14)%ORDER.length];if(k!==sim.key)snap(k);}
+  step(dt*12);
+  if(!SH.drag)SH.open+=(SH.target-SH.open)*(1-Math.exp(-dt/0.12));
+  render(dt);
+  requestAnimationFrame(loop);
+}
+const pick=(id,fn)=>document.getElementById(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll(`#${id} button`).forEach(x=>x.setAttribute('aria-pressed',String(x===b)));fn(b.dataset.v);});
+pick('scn',v=>{mode=v;snap(v==='auto'?ORDER[Math.floor(tt/14)%ORDER.length]:v);});
+pick('dist',v=>{D=+v;snap(sim.key);});
+for(const k of Object.keys(DEF)){const el=document.getElementById(k);el.value=P[k];el.addEventListener('change',()=>{P[k]=el.type==='time'?el.value:(el.value===''?DEF[k]:+el.value);try{localStorage.setItem('rec-proto',JSON.stringify(P));}catch(e){}snap(sim.key);});}
+function fit(){const f=document.getElementById('frame');f.querySelector('.screen').style.transform=`scale(${f.clientWidth/390})`;}
+fit();new ResizeObserver(fit).observe(document.getElementById('frame'));
+snap('ahead');requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>
