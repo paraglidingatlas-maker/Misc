@@ -21,6 +21,10 @@ Only stop where it says **owner checks**.
 5. **Trailer** by the recipe below: paper script (**owner checks**), render, one batched feedback round.
 6. **YouTube kit** (episode-pack skill, Pass 1; Pass 2 after the final edit). Then optional extras: 9:16 vertical,
    release date on the end card.
+6b. **Episode overlays** (owner, 3 Dec 2026): look **B · Atlas map** is final. Concept board:
+   https://claude.ai/artifact/QrJq9MzrGedW9wGDkw42Mp. It is in thumbnail colours (red #E3120B to orange #FF6A00,
+   black #0C0C0D, white, Atlas logo). Type is Space Grotesk, with JetBrains Mono for small labels. Sections are
+   "Waypoint NN / NN", with faint contour lines and a coordinates line under the name. The set of overlays is being agreed.
 7. **Two thumbnails, every episode** (owner, 3 Dec 2026). Both are made in Canva from the owner's templates. With the
    Canva connector, copy the template, then swap only the guest photo, the headline and the name. Keep everything else.
    - **YouTube thumbnail**, 1280×720, Canva design `DAHV6ktrqSU`: a red-to-orange background, and the guest cut out on
