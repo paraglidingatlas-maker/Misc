@@ -34,6 +34,8 @@ the new chat keeps the **same title with the next number at the end** ("Paraglid
   the chat gets long. This repo is public, so unreleased episode material (transcripts, quotes, clip lists) never goes in it:
   the handover note is `HANDOVER.md` in the episode's Google Drive folder `Paragliding Atlas Episodes/<slug>/`, read with the
   Google Drive connector. Give the new chat the Drive folder link in its first message.
+  **Trailers:** follow `episode-pack/trailer/STANDARD.md` (owner's agreed Diary-of-a-CEO-style recipe, 3 Dec 2026) and
+  build them with `episode-pack/trailer/trailer.py`. Paper script approved before any render; no subtitles; music well under voices.
 
 ## Project conventions (Airtribune redesign concept)
 

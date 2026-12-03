@@ -1,0 +1,123 @@
+# Podcast trailer standard (Paragliding Atlas)
+
+The owner's agreed recipe for episode trailers. Agreed on 3 Dec 2026 after three versions of the
+first trailer; version 3 was accepted as the standard.
+Follow it as written: every rule below fixes something the owner had to send back.
+
+**Privacy:** this repo is public. Never put episode material here: no transcripts, quotes, clip lists or
+edit lists. Each episode's edit list (`trailer-edl.json`) and handover note live in its private Drive folder
+`Paragliding Atlas Episodes/<slug>/`.
+
+## The look and sound the owner wants
+- **Style:** Diary-of-a-CEO-like tension. It is mostly the **guest**, with pauses, silences, reactions and music
+  changes in between. **Never** a question → answer → question → answer ping-pong. The owner rejected that as
+  "repetitive" with "cuts abruptly appearing".
+- **Host questions:** 3 or 4 at most. Most are heard **over the guest's listening face**. Same moment in the
+  recording, other half of the frame.
+- **No subtitles** (owner, v3). Only two cards, both white Inter on black: the guest's name after the cold open,
+  and an end card with the name, "PARAGLIDING ATLAS PODCAST · FULL EPISODE COMING SOON" (or the release date).
+- **Music sits well under the voices.** Version 2 was "a bit too loud in a lot of places". Use v3 levels: music
+  volumes about 0.3 (Tension-type beds), boosted quiet intros about 1.4, plus sidechain ducking
+  threshold 0.012, ratio 8. Final loudness −14 LUFS, true peak −1.5 dB.
+- **Words never get clipped,** neither at the start nor at the end. This was the owner's main complaint in
+  v1 and v2.
+- **Length** about 85–90 s, in 16:9. A vertical 9:16 version is optional (ask).
+- **Framing:** the 4:3 speaker window from the Riverside side-by-side layout, scaled to 1440×1080, on a dark
+  blurred copy of itself. Slow push-ins (1.0→1.08) on emotional lines, static punch-ins (1.13–1.2) on punchlines
+  and to hide jump cuts.
+
+## Structure (six acts, about 88 s)
+1. **Hook (0–11 s), no music.** The guest's strongest "big idea" line from a fade-up, a 1 s silent hold on his
+   face, then the payoff line. Then a **boom** and the name card on black, and the music starts.
+2. **Curiosity (about 18 s), low tension bed.** 3 to 5 short guest punchlines, one host question over the guest's
+   face, a funny or absurd answer, and a host reaction ("damn") as release. Whooshes go into topic changes.
+3. **Turn (about 10 s).** The **music stops dead**. A real 1.4 s silence on the guest's face (a muted
+   listening shot), then the host's quiet "big" question and a short, raw guest answer.
+4. **Emotion (about 12 s), soft music swelling from near-silence.** The personal story, and one shot of the
+   host listening while the guest's voice continues (J-cut). End with a 1 s dip to black.
+5. **Build (about 17 s).** A riser whose peak lands on the **track's drop**, and the drop lands on the first
+   fragment. 5 or 6 fragments of 1–4 s each, ending on the strongest line, then a **boom** and the music cut.
+6. **Cliffhanger (about 12 s), low drone.** The host's last question over the guest's face, then the guest's best
+   story, **hard-cut to black mid-sentence just before the payoff**. 1.6 s of silence, then the end card with a
+   boom.
+
+## How to cut (exact steps)
+1. **Material.** The owner exports Q&A blocks as one file from CapCut (1080p, H.264), or sends the raw video,
+   plus Epidemic Sound tracks and SFX. Everything goes into the episode's Drive folder. The Drive connector
+   cannot fetch files over a few MB. Ask the owner to set the file to "Anyone with the link" (Viewer), then
+   download it with `curl -L "https://drive.usercontent.google.com/download?id=<FILE_ID>&export=download&confirm=t"`.
+   Afterwards ask them to set it back to Restricted: the connector cannot change sharing on their uploads.
+2. **Word timings, never caption times.** Auto-captions are about 0.5 s off, and v1 clipped words because of
+   them. Run `trailer.py words` (faster-whisper `medium.en`; about 10 min for 13 min of audio on 4 CPUs).
+3. **Choose lines, then write a one-page paper script** of the six acts: each line and what the music does.
+   Send it to the owner and get one "go" or one batch of changes **before rendering anything**.
+4. **Confirm every cut point by ear-proxy.** `trailer.py probe T…` prints the speech level every 30 ms. Speech
+   sits around −20 to −30 dB and real pauses around −50 to −75. Rules:
+   - The in-point goes in the dip just before the first word. The out-point goes in the dip after the last
+     word, not at the word timestamp.
+   - When the speaker runs straight into the next word with no dip, end about 0.1 s after the word and set
+     `fade_out: 0.12` (v3 fix for "…to be a good person").
+   - Short host interjections ("damn", "wow") have unreliable word times. Probe ±1 s and take the whole
+     voiced stretch (v3 fix: the "damn bro" had been cut short).
+   - Lines that straddle a CapCut block boundary are damaged. Don't use them.
+   - Mid-line "uh"s can be cut out by splitting the line into two shots.
+5. **Music.** Analyse each track (loudness every 4 s, and librosa onsets to find the drop, e.g. "Tension 5"
+   drops at 58.28 s). Use `land_at` to put the drop on the first build fragment. Mixing tracks is fine. A quiet
+   intro of a track works as the emotional bed.
+6. **Write `trailer-edl.json`** (format below), run `trailer.py render`, check about 10 frames in one contact sheet
+   and the per-second music level (silent where it must be silent). Then send the MP4 to the owner in chat. The
+   Drive connector cannot upload a video that size.
+7. **One feedback round,** batched in one message. Save the final EDL to the episode's Drive folder.
+
+## Tools: `trailer.py`
+```
+python3 -m venv venv && venv/bin/pip install faster-whisper soundfile librosa
+venv/bin/python trailer.py words  <video.mp4> --work <dir>      # words.json, words.txt, env.npy
+venv/bin/python trailer.py find   --work <dir> "phrase to find"
+venv/bin/python trailer.py probe  --work <dir> 66.99 74.30       # levels around cut points
+python3 trailer.py render <trailer-edl.json> --work <dir> --out trailer.mp4 [--assets <dir with video+audio>]
+```
+`render` reuses `env.npy` from `--work` to level every shot's speech to the same loudness, so run `words` with
+the same `--work` first. Each music and SFX layer is rendered to its own file before mixing: putting them all in
+one ffmpeg graph leaked sound into the silent "turn".
+
+### EDL format (`trailer-edl.json`, private, in Drive)
+```json
+{
+  "source": "blocks.mp4", "regions": {"G": [0, 0], "H": [960, 200]}, "region_size": [960, 720],
+  "subtitles": false, "lufs": -14, "duck": {"threshold": 0.012, "ratio": 8, "attack": 10, "release": 450},
+  "shots": [
+    {"a": 60.66, "b": 66.99, "view": "G", "zoom": [1.0, 1.07], "text": "for the paper script only"},
+    {"a": 82.60, "b": 83.55, "view": "G", "zoom": [1.07, 1.075], "mute_until": 99999},
+    {"black": 1.9, "title": "GUEST NAME"},
+    {"a": 395.60, "b": 403.27, "view": "G", "zoom": [1.0, 1.1], "mute_until": 397.02},
+    {"a": 540.90, "b": 542.16, "view": "G", "zoom": [1.2, 1.2], "fade_out": 0.12},
+    {"a": 709.90, "b": 717.68, "view": "G", "zoom": [1.04, 1.14], "hard_cut": true},
+    {"black": 4.2, "title": "GUEST NAME", "sub": "PARAGLIDING ATLAS PODCAST  ·  FULL EPISODE COMING SOON"}
+  ],
+  "music": [
+    {"file": "track.mp3", "from": 4.2, "start_shot": 3, "end_shot": 11, "volume": 0.30, "fade_out": 0.12},
+    {"file": "track.mp3", "from": 56.9, "land_at": {"shot": 21, "track_time": 58.28},
+     "end_shot": 27, "volume": 0.34, "fade_in": 0.5, "fade_out": 0.08}
+  ],
+  "sfx": [
+    {"file": "builtin:boom", "shot": 3},
+    {"file": "riser.mp3", "shot": 21, "peak": 2.7, "volume": 0.5},
+    {"file": "whoosh.mp3", "shot": 9, "offset": -0.35, "trim": [0, 0.8], "volume": 0.5}
+  ]
+}
+```
+- `view` picks the speaker window: `G` is the guest (left half), `H` the host (right half). A host question
+  shown over `G` gives the guest's listening face at the same moment.
+- `mute_until` is a source time: the picture plays and the sound starts there. Use it for silent holds.
+- Music `start_shot` / `end_shot` are shot indexes, with optional `start_offset` / `end_offset` in seconds.
+- SFX: `anchor: "end"` uses the shot's end. `peak` is where the loud part sits inside the SFX file, so the peak
+  lands on the anchor.
+
+## Before sending, check
+- [ ] Paper script approved by the owner.
+- [ ] Every in and out point probed: no clipped first or last word.
+- [ ] Turn silence and pre-end-card black are truly silent (per-second music level shows −inf).
+- [ ] Music well under the voices. Loudness −14 LUFS.
+- [ ] No subtitles. Name card and end card present.
+- [ ] Contact sheet of about 10 frames looks right (framing, zooms, cards).
