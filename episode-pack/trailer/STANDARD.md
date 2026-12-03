@@ -5,8 +5,26 @@ first trailer; version 3 was accepted as the standard.
 Follow it as written: every rule below fixes something the owner had to send back.
 
 **Privacy:** this repo is public. Never put episode material here: no transcripts, quotes, clip lists or
-edit lists. Each episode's edit list (`trailer-edl.json`) and handover note live in its private Drive folder
-`Paragliding Atlas Episodes/<slug>/`.
+edit lists. Episode work stays in the chat; when something must be saved (a handover note, an edit list for a new chat) it goes
+in the episode's private Drive folder `Paragliding Atlas Episodes/<slug>/`.
+
+## The episode drill (owner, 3 Dec 2026: the template for every episode)
+The owner hands over an episode (raw video or a link) and nothing else. Run these steps in order without being asked.
+Only stop where it says **owner checks**.
+1. **Transcribe** with word timings (`trailer.py words`).
+2. **Sections.** List the episode's topic sections in chat: start and end time, a one-line topic, and a keep / trim / cut note.
+3. **Cuts.** List every cut needed in chat: start and end time, and why (dead air, false start, repeat, tangent,
+   off-the-record, tech trouble, sponsor or name to check).
+4. **CapCut prompt.** Write one ready-to-paste block for the owner's CapCut edit: the cut list in CapCut timecode
+   (MM:SS or HH:MM:SS), the section order, and which Q&A blocks to export as one file for the trailer.
+   **Owner checks** steps 2–4 in one go, then edits in CapCut and sends the export back.
+5. **Trailer** by the recipe below: paper script (**owner checks**), render, one batched feedback round.
+6. **YouTube kit** (episode-pack skill, Pass 1; Pass 2 after the final edit). Then optional extras: 9:16 vertical,
+   release date on the end card.
+
+**Where the work lives:** in the chat. Section lists, cut lists, CapCut prompt, paper script and edit list are posted in
+the chat and carried forward from there. Nothing is saved to Drive or anywhere else unless it is needed at that moment
+(for example a handover note when the chat gets long, or a file too big for the chat). Episode material never goes in this repo.
 
 ## The look and sound the owner wants
 - **Style:** Diary-of-a-CEO-like tension. It is mostly the **guest**, with pauses, silences, reactions and music
@@ -67,7 +85,7 @@ edit lists. Each episode's edit list (`trailer-edl.json`) and handover note live
 6. **Write `trailer-edl.json`** (format below), run `trailer.py render`, check about 10 frames in one contact sheet
    and the per-second music level (silent where it must be silent). Then send the MP4 to the owner in chat. The
    Drive connector cannot upload a video that size.
-7. **One feedback round,** batched in one message. Save the final EDL to the episode's Drive folder.
+7. **One feedback round,** batched in one message. Post the final EDL in the chat; save it to Drive only if a handover needs it.
 
 ## Tools: `trailer.py`
 ```
