@@ -21,6 +21,19 @@ Only stop where it says **owner checks**.
 5. **Trailer** by the recipe below: paper script (**owner checks**), render, one batched feedback round.
 6. **YouTube kit** (episode-pack skill, Pass 1; Pass 2 after the final edit). Then optional extras: 9:16 vertical,
    release date on the end card.
+7. **Two thumbnails, every episode** (owner, 3 Dec 2026). Both are made in Canva from the owner's templates. With the
+   Canva connector, copy the template, then swap only the guest photo, the headline and the name. Keep everything else.
+   - **YouTube thumbnail**, 1280×720, Canva design `DAHV6ktrqSU`: a red-to-orange background, and the guest cut out on
+     the right (background removed). On the left a 2–3 line headline in heavy white capitals on black boxes, with one
+     word or phrase in white on no box. Bottom left: the guest name in a rounded pill with a mic icon. Bottom centre:
+     the Atlas arc logo. A footer strip reads "New Episodes Every Week · www.paraglidingatlas.com · Streaming On" plus
+     the platform icons.
+   - **Square cover art** (podcast platforms), 3000×3000, Canva design `DAHGf8Lbkx0`: a red background with a faint
+     repeated ATLAS logo pattern, the guest cut out and centred, a dark fade at the bottom, and the guest name in big
+     white letters.
+   - The headline is the episode's big idea in 3–5 words, taken from the guest's own line where possible. Offer 3
+     headline options in chat. Use a sharp, well-lit guest photo: ask the owner for one, or use the best video frame.
+     **Owner checks** both before they are used.
 
 **Where the work lives:** in the chat. Section lists, cut lists, CapCut prompt, paper script and edit list are posted in
 the chat and carried forward from there. Nothing is saved to Drive or anywhere else unless it is needed at that moment

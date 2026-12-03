@@ -37,7 +37,7 @@ the new chat keeps the **same title with the next number at the end** ("Paraglid
   **Trailers:** follow `episode-pack/trailer/STANDARD.md` (owner's agreed Diary-of-a-CEO-style recipe, 3 Dec 2026) and
   build them with `episode-pack/trailer/trailer.py`. Paper script approved before any render; no subtitles; music well under voices.
   **Every episode runs the same drill** (STANDARD.md, "The episode drill"): sections → cuts → CapCut prompt → trailer →
-  YouTube kit. Work stays in the chat; save to Drive only when needed (handover, oversized files).
+  YouTube kit → two Canva thumbnails (YouTube 16:9 + square cover). Work stays in the chat; save to Drive only when needed (handover, oversized files).
 
 ## Project conventions (Airtribune redesign concept)
 
