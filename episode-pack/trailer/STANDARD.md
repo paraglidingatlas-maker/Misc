@@ -39,6 +39,11 @@ Only stop where it says **owner checks**.
    The Atlas logo stays **top right** (owner, 4 Dec). **Subscribe** uses the owner's own animation
    `YT_Sub_Animation.mov` from now on: 1920×1080, 25 fps, 7 s, transparent qtrle. It shows a YouTube bar
    (Like / Subscribe / bell clicked) centred in the frame. Subscribe moves to the **bottom centre**, over the split, slightly smaller (owner, 4 Dec).
+   **Delivery (owner, 4 Dec):** the owner only wants **one transparent overlay file** to drop on his CapCut timeline at
+   0:00. Build it on the **raw recording timeline** from the raw transcript (.srt); ask him for nothing else. He then
+   cuts across all tracks at once, so the overlays stay in sync. The newsletter L-bar is a separate 15 s clip with its
+   two timestamps. Assets: the subscribe animation is on Drive at "Overlay Kit/YT_Sub_Animation.mov" and the logo in
+   "Overlay Kit/atlas_overlay_kit/assets".
    **Timing rules (owner, 4 Dec):**
    - **One overlay at a time, never two together.** Fixed-time items come first: name bars, section markers, the
      newsletter L-bar and the end card. The logo and subscribe fill the gaps, with at least 3 s of clear screen between
