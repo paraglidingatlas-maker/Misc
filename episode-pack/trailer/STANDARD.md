@@ -25,6 +25,10 @@ Only stop where it says **owner checks**.
    https://claude.ai/artifact/QrJq9MzrGedW9wGDkw42Mp. It is in thumbnail colours (red #E3120B to orange #FF6A00,
    black #0C0C0D, white, Atlas logo). Type is Space Grotesk, with JetBrains Mono for small labels. Sections are
    "Waypoint NN / NN", with faint contour lines and a coordinates line under the name. The set of overlays is being agreed.
+   Episodes are a constant host/guest split screen, so nothing covers a face. Each name bar goes under its own person.
+   The Atlas logo stays **top right** (owner, 4 Dec). **Subscribe** uses the owner's own animation
+   `YT_Sub_Animation.mov` from now on: 1920×1080, 25 fps, 7 s, transparent qrtle. It shows a YouTube bar
+   (Like / Subscribe / bell clicked) centred in the frame. A newsletter QR code appears while the owner talks about it.
 7. **Two thumbnails, every episode** (owner, 3 Dec 2026). Both are made in Canva from the owner's templates. With the
    Canva connector, copy the template, then swap only the guest photo, the headline and the name. Keep everything else.
    - **YouTube thumbnail**, 1280×720, Canva design `DAHV6ktrqSU`: a red-to-orange background, and the guest cut out on
