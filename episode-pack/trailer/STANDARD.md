@@ -26,7 +26,9 @@ Only stop where it says **owner checks**.
    - **A layout:** a short red→orange bar (64×4 px at 1280 wide; #E3120B→#FF6A00) above a white name in capitals,
      with the role underneath.
    - **C fonts:** Michroma for names and headlines, Barlow Condensed 600 (letter-spaced capitals) for labels.
-   - **B's dark:** a soft fade behind the text, rgba(12,12,13,0.62)→0, never a solid box.
+   - **B's dark:** a fade behind every text block, strong enough to read on any background: rgba(12,12,13,0.85) at the
+     edge to 0.6 at 40 % to 0 (about 300 px tall at 1280), plus a soft radial tint right behind the words. Never a solid box
+     (owner, 4 Dec: the lighter fade was unreadable). Names must fit inside their own half; shrink the font for long names.
    - A **permanent thin red→orange divider** with faint contour lines runs down the middle of the split.
    - The **section marker** goes **top right** ("02 / 06" plus the topic). It shares the corner with the logo, which
      is fine because only one overlay shows at a time.
