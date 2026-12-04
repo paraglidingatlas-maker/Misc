@@ -29,6 +29,14 @@ Only stop where it says **owner checks**.
    The Atlas logo stays **top right** (owner, 4 Dec). **Subscribe** uses the owner's own animation
    `YT_Sub_Animation.mov` from now on: 1920×1080, 25 fps, 7 s, transparent qtrle. It shows a YouTube bar
    (Like / Subscribe / bell clicked) centred in the frame. Subscribe moves to the **bottom centre**, over the split, slightly smaller (owner, 4 Dec).
+   **Timing rules (owner, 4 Dec):**
+   - **One overlay at a time, never two together.** Fixed-time items come first: name bars, section markers, the
+     newsletter L-bar and the end card. The logo and subscribe fill the gaps, with at least 3 s of clear screen between
+     any two overlays.
+   - **Subscribe** appears at random times, and less often as the episode goes on. The first one is between 2 and 4 min.
+     Each following gap is about 1.6× the previous one, ±20 % random (e.g. 3, 8, 16, 29 min…). None in the last 2 min.
+   - **Logo** (top right) fades in and out regularly: about 8 s on screen, every 2–3 min. Skip it when another overlay
+     is showing.
    **Newsletter L-bar** (owner, 4 Dec): a cricket-style squeeze-back. A red-orange L fills the left and bottom: on the
    left "FREE NEWSLETTER", the QR code and a short link; along the bottom "SCAN TO JOIN MY NEWSLETTER". It is a
    transparent MOV with the top-right 77.5 % left empty. The **owner shrinks the video himself** in CapCut to fit the hole.
