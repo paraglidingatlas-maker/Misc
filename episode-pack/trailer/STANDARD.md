@@ -44,16 +44,23 @@ Only stop where it says **owner checks**.
    cuts across all tracks at once, so the overlays stay in sync. The newsletter L-bar is a separate 15 s clip with its
    two timestamps. Assets: the subscribe animation is on Drive at "Overlay Kit/YT_Sub_Animation.mov" and the logo in
    "Overlay Kit/atlas_overlay_kit/assets".
-   **Timing rules (owner, 4 Dec):**
-   - **One overlay at a time, never two together.** Fixed-time items come first: name bars, section markers, the
-     newsletter L-bar and the end card. The logo and subscribe fill the gaps, with at least 3 s of clear screen between
-     any two overlays.
-   - **Subscribe** appears at random times, and less often as the episode goes on. The first one is between 2 and 4 min.
-     Each following gap is about 1.6× the previous one, ±20 % random (e.g. 3, 8, 16, 29 min…). None in the last 2 min.
-   - **Patreon line** (bottom centre, ~6 s): shown **twice** per episode, one in each half of the
-     episode. No place tags, fact chips or route line (owner, 4 Dec).
-   - **Logo** (top right) fades in and out regularly: about 8 s on screen, every 2–3 min. Skip it when another overlay
-     is showing.
+   **Timing rules (owner, 4 Dec; the pattern for every episode):**
+   - **One overlay at a time, never two together**, with at least 3 s of clear screen between any two. The thin centre
+     divider stays on throughout, except during the two newsletter slots (the video is shrunk there).
+   - **The first 10–15 min are busy on purpose:** that is when most viewers decide to stay.
+   - **Name bars** (~6 s, each under its own person): host at ~0:04, guest when they first speak, then alternating
+     about every 1–2 min (host while the host talks, guest while the guest talks) until ~14 min, about 8 in all.
+     Both once more near the midpoint, clear of any section marker.
+   - **Section markers** (top right, ~6 s) at each chapter start from chapter 02, nudged to the host's question.
+   - **Subscribe** (owner's animation, bottom centre, 7 s): first at ~1:20. Each following gap is ~1.4× the previous
+     one, ±15 % random, starting from a ~3½ min gap (e.g. 1:20, 5, 9½, 17, 26, 40, 59, 83 min). At least 20 s clear of
+     any other overlay. None in the last 2 min.
+   - **Patreon line** (bottom centre, ~6 s): **twice in the first 10 min**, plus once in each half of the rest of
+     the episode (4 in all), always during a long guest answer. No place tags, fact chips or route line.
+   - **Newsletter L-bar:** twice in the first 10 min (see below).
+   - **Logo** (top right, ~8 s) about every 2–3 min, at least 25 s clear of any other overlay.
+   - **End card** for the last 20 s.
+   - Before rendering, post the full appearance timetable (time, what, where) for the owner's OK.
    **Newsletter L-bar** (owner, 4 Dec): a cricket-style squeeze-back. A red-orange L fills the left and bottom: on the
    left "FREE NEWSLETTER", the QR code and "Link in the description"; along the bottom "SCAN TO JOIN MY NEWSLETTER". It is a
    transparent MOV with the top-right 77.5 % left empty. The **owner shrinks the video himself** in CapCut to fit the hole.
