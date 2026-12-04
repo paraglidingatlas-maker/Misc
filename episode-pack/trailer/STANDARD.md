@@ -52,7 +52,10 @@ Only stop where it says **owner checks**.
    **Newsletter L-bar** (owner, 4 Dec): a cricket-style squeeze-back. A red-orange L fills the left and bottom: on the
    left "FREE NEWSLETTER", the QR code and "Link in the description"; along the bottom "SCAN TO JOIN MY NEWSLETTER". It is a
    transparent MOV with the top-right 77.5 % left empty. The **owner shrinks the video himself** in CapCut to fit the hole.
-   It shows **twice in the first 10 minutes**, about 15 s each. Sign-up form (in the QR): https://docs.google.com/forms/d/e/1FAIpQLSco1Z6NKAtOLNK9s7k2UyuzKRbvr5cpMfDEGQ2rvhfMrFa5XA/viewform
+   It shows **twice in the first 10 minutes**, about 15 s each. The owner does **not** mention the newsletter
+   on air, so pick the two slots yourself: one around 3–4 min and one around 7–9 min, both during a long guest answer
+   (a calm stretch, not a section start, punchline or emotional peak), clear of every other overlay. Give the owner both
+   timestamps, so he knows where to place the clip and shrink the video. Sign-up form (in the QR): https://docs.google.com/forms/d/e/1FAIpQLSco1Z6NKAtOLNK9s7k2UyuzKRbvr5cpMfDEGQ2rvhfMrFa5XA/viewform
 7. **Two thumbnails, every episode** (owner, 3 Dec 2026). Both are made in Canva from the owner's templates. With the
    Canva connector, copy the template, then swap only the guest photo, the headline and the name. Keep everything else.
    - **YouTube thumbnail**, 1280×720, Canva design `DAHV6ktrqSU`: a red-to-orange background, and the guest cut out on
