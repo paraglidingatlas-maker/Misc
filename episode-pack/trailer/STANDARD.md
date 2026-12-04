@@ -21,10 +21,17 @@ Only stop where it says **owner checks**.
 5. **Trailer** by the recipe below: paper script (**owner checks**), render, one batched feedback round.
 6. **YouTube kit** (episode-pack skill, Pass 1; Pass 2 after the final edit). Then optional extras: 9:16 vertical,
    release date on the end card.
-6b. **Episode overlays** (owner, 3 Dec 2026): look **B · Atlas map** is final. Concept board:
-   https://claude.ai/artifact/QrJq9MzrGedW9wGDkw42Mp. It is in thumbnail colours (red #E3120B to orange #FF6A00,
-   black #0C0C0D, white, Atlas logo). Type is Space Grotesk, with JetBrains Mono for small labels. Sections are
-   "Waypoint NN / NN", with faint contour lines and a coordinates line under the name. The set of overlays is being agreed.
+6b. **Episode overlays** (owner, 4 Dec 2026, final). Board: https://claude.ai/artifact/QrJq9MzrGedW9wGDkw42Mp
+   (page "Final set"). Style: **A layout + C fonts + a hint of B's dark**.
+   - **A layout:** a short red→orange bar (64×4 px at 1280 wide; #E3120B→#FF6A00) above a white name in capitals,
+     with the role underneath.
+   - **C fonts:** Michroma for names and headlines, Barlow Condensed 600 (letter-spaced capitals) for labels.
+   - **B's dark:** a soft fade behind the text, rgba(12,12,13,0.62)→0, never a solid box.
+   - A **permanent thin red→orange divider** with faint contour lines runs down the middle of the split.
+   - The **section marker** goes **top right** ("02 / 06" plus the topic). It shares the corner with the logo, which
+     is fine because only one overlay shows at a time.
+   - Patreon line text: "Support the podcast · patreon.com/ParaglidingAtlas". The newsletter QR uses the full Google
+     Form link and has "Link in the description" printed under it.
    Episodes are a constant host/guest split screen, so nothing covers a face. Each name bar goes under its own person.
    The Atlas logo stays **top right** (owner, 4 Dec). **Subscribe** uses the owner's own animation
    `YT_Sub_Animation.mov` from now on: 1920×1080, 25 fps, 7 s, transparent qtrle. It shows a YouTube bar
@@ -35,15 +42,14 @@ Only stop where it says **owner checks**.
      any two overlays.
    - **Subscribe** appears at random times, and less often as the episode goes on. The first one is between 2 and 4 min.
      Each following gap is about 1.6× the previous one, ±20 % random (e.g. 3, 8, 16, 29 min…). None in the last 2 min.
-   - **Patreon line** (B style, bottom of the host's half, ~6 s): shown **twice** per episode, one in each half of the
+   - **Patreon line** (bottom of the host's half, ~6 s): shown **twice** per episode, one in each half of the
      episode. No place tags, fact chips or route line (owner, 4 Dec).
    - **Logo** (top right) fades in and out regularly: about 8 s on screen, every 2–3 min. Skip it when another overlay
      is showing.
    **Newsletter L-bar** (owner, 4 Dec): a cricket-style squeeze-back. A red-orange L fills the left and bottom: on the
-   left "FREE NEWSLETTER", the QR code and a short link; along the bottom "SCAN TO JOIN MY NEWSLETTER". It is a
+   left "FREE NEWSLETTER", the QR code and "Link in the description"; along the bottom "SCAN TO JOIN MY NEWSLETTER". It is a
    transparent MOV with the top-right 77.5 % left empty. The **owner shrinks the video himself** in CapCut to fit the hole.
-   It shows **twice in the first 10 minutes**, about 15 s each. Sign-up form: the Google Form linked from the owner's
-   newsletter (ask for its forms.gle short link).
+   It shows **twice in the first 10 minutes**, about 15 s each. Sign-up form (in the QR): https://docs.google.com/forms/d/e/1FAIpQLSco1Z6NKAtOLNK9s7k2UyuzKRbvr5cpMfDEGQ2rvhfMrFa5XA/viewform
 7. **Two thumbnails, every episode** (owner, 3 Dec 2026). Both are made in Canva from the owner's templates. With the
    Canva connector, copy the template, then swap only the guest photo, the headline and the name. Keep everything else.
    - **YouTube thumbnail**, 1280×720, Canva design `DAHV6ktrqSU`: a red-to-orange background, and the guest cut out on
