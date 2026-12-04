@@ -35,6 +35,8 @@ Only stop where it says **owner checks**.
      any two overlays.
    - **Subscribe** appears at random times, and less often as the episode goes on. The first one is between 2 and 4 min.
      Each following gap is about 1.6× the previous one, ±20 % random (e.g. 3, 8, 16, 29 min…). None in the last 2 min.
+   - **Patreon line** (B style, bottom of the host's half, ~6 s): shown **twice** per episode, one in each half of the
+     episode. No place tags, fact chips or route line (owner, 4 Dec).
    - **Logo** (top right) fades in and out regularly: about 8 s on screen, every 2–3 min. Skip it when another overlay
      is showing.
    **Newsletter L-bar** (owner, 4 Dec): a cricket-style squeeze-back. A red-orange L fills the left and bottom: on the
