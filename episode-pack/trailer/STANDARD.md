@@ -81,6 +81,11 @@ Only stop where it says **owner checks**.
    - The headline is the episode's big idea in 3–5 words, taken from the guest's own line where possible. Offer 3
      headline options in chat. Use a sharp, well-lit guest photo: ask the owner for one, or use the best video frame.
      **Owner checks** both before they are used.
+   - **Watermark check (4 Dec 2026):** the account has no Canva Pro, so paid elements in the templates export with a
+     faint "Canva" watermark. In the YouTube template that is the hexagon name pill and a large hidden decoration; in
+     the cover it is the bottom fade. Replace them with plain shapes (a rounded pill with a #9EFF1F outline; stacked black
+     bands for the fade). Background removal is also Pro-only, so cut the guest out locally. Always zoom into the
+     exported file before sending it.
 
 **Where the work lives:** in the chat. Section lists, cut lists, CapCut prompt, paper script and edit list are posted in
 the chat and carried forward from there. Nothing is saved to Drive or anywhere else unless it is needed at that moment
