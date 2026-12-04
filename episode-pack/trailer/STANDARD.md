@@ -26,10 +26,14 @@ Only stop where it says **owner checks**.
    - **A layout:** a short red→orange bar (64×4 px at 1280 wide; #E3120B→#FF6A00) above a white name in capitals,
      with the role underneath.
    - **C fonts:** Michroma for names and headlines, Barlow Condensed 600 (letter-spaced capitals) for labels.
-   - **B's dark:** a fade behind every text block, strong enough to read on any background: rgba(12,12,13,0.85) at the
-     edge to 0.6 at 40 % to 0 (about 300 px tall at 1280), plus a soft radial tint right behind the words. Never a solid box
-     (owner, 4 Dec: the lighter fade was unreadable). Names must fit inside their own half; shrink the font for long names.
-   - A **permanent thin red→orange divider** with faint contour lines runs down the middle of the split.
+   - **B's dark:** a short fade behind every text block, strong enough to read on any background but **never reaching a
+     face** (owner, 4 Dec: a 450 px fade darkened half the face, rejected). At 1920×1080: name bars rgba(12,12,13,0.8) at
+     the bottom edge → 0.55 at 45 % → 0 over **250 px**; section marker the same from the top over 200 px; Patreon the same
+     over 250 px, only across the centre (x 560–1360, soft sides). No extra radial tint. Never a solid box.
+     Names must fit inside their own half; shrink the font for long names.
+   - A **permanent thin red→orange divider** (one plain straight 4 px line at x 958) runs down the middle of the split.
+     No wavy contour lines: over real footage they looked like a glitch (owner, 4 Dec). The line fades out behind the
+     bottom-centre text (Patreon, subscribe) so it doesn't cut through the words.
    - The **section marker** goes **top right** ("02 / 06" plus the topic). It shares the corner with the logo, which
      is fine because only one overlay shows at a time.
    - **Patreon line: bottom centre** over the split (owner, 4 Dec). It reads "Support the podcast",
@@ -40,7 +44,10 @@ Only stop where it says **owner checks**.
    `YT_Sub_Animation.mov` from now on: 1920×1080, 25 fps, 7 s, transparent qtrle. It shows a YouTube bar
    (Like / Subscribe / bell clicked) centred in the frame. Subscribe moves to the **bottom centre**, over the split, slightly smaller (owner, 4 Dec).
    **Delivery (owner, 4 Dec):** the owner only wants **one transparent overlay file** to drop on his CapCut timeline at
-   0:00. Build it on the **raw recording timeline** from the raw transcript (.srt); ask him for nothing else. He then
+   0:00. **Ask for his final media length (h:mm:ss:ff) and make the file exactly that long**, with the end card in the
+   last 20 s; never take the length from the transcript (it ends at the last word, and his media ran 1½ min longer).
+   **Before sending, composite every overlay type over real frames of the episode** (pull frames from his video with
+   ffmpeg) and look at them at full size: shading must stay off faces, the centre line must sit on the split. Build it on the **raw recording timeline** from the raw transcript (.srt); ask him for nothing else. He then
    cuts across all tracks at once, so the overlays stay in sync. The newsletter L-bar is a separate 15 s clip with its
    two timestamps. Assets: the subscribe animation is on Drive at "Overlay Kit/YT_Sub_Animation.mov" and the logo in
    "Overlay Kit/atlas_overlay_kit/assets".
