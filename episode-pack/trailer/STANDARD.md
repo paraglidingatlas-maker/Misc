@@ -30,7 +30,8 @@ Only stop where it says **owner checks**.
    - A **permanent thin red→orange divider** with faint contour lines runs down the middle of the split.
    - The **section marker** goes **top right** ("02 / 06" plus the topic). It shares the corner with the logo, which
      is fine because only one overlay shows at a time.
-   - Patreon line text: "Support the podcast · patreon.com/ParaglidingAtlas". The newsletter QR uses the full Google
+   - **Patreon line: bottom centre** over the split (owner, 4 Dec). It reads "Support the podcast",
+     "patreon.com/ParaglidingAtlas" and then "LINK IN THE DESCRIPTION", over a subtle radial dark gradient. The newsletter QR uses the full Google
      Form link and has "Link in the description" printed under it.
    Episodes are a constant host/guest split screen, so nothing covers a face. Each name bar goes under its own person.
    The Atlas logo stays **top right** (owner, 4 Dec). **Subscribe** uses the owner's own animation
@@ -42,7 +43,7 @@ Only stop where it says **owner checks**.
      any two overlays.
    - **Subscribe** appears at random times, and less often as the episode goes on. The first one is between 2 and 4 min.
      Each following gap is about 1.6× the previous one, ±20 % random (e.g. 3, 8, 16, 29 min…). None in the last 2 min.
-   - **Patreon line** (bottom of the host's half, ~6 s): shown **twice** per episode, one in each half of the
+   - **Patreon line** (bottom centre, ~6 s): shown **twice** per episode, one in each half of the
      episode. No place tags, fact chips or route line (owner, 4 Dec).
    - **Logo** (top right) fades in and out regularly: about 8 s on screen, every 2–3 min. Skip it when another overlay
      is showing.
