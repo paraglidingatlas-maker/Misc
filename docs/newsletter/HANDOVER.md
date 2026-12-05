@@ -43,6 +43,9 @@ Last updated: 5 Dec 2026 (Newsletter Hub 2).
 - **Two designs on the mock-up page** (switch at the top): A "Cards" (`email-a.html`) and B "Big words"
   (`email-b.html`): giant TAPALPA / INDIA behind the photo with the wing cut out in front, like the homepage's KENYA hero;
   centred; lessons as a numbered list; a 2027 month strip (Apr and May lit orange). Owner to pick A, B or a mix.
+  B uses real video frames (i.ytimg.com `maxres1-3.jpg`), not YouTube thumbnails: Brett at the whiteboard above the
+  lessons, JB portrait with his verbatim line "We try to create every seven seconds, 10 seconds a new emotion." (≈22:09),
+  the Vapor interview at Coupe Icare.
 - Rebuild the big-word images: `build/compose.html` + `build/compose.js` (Playwright, Poppins from Google Fonts) layer
   `*-base.jpg`, the giant word and the wing cut-out `*-cut.png` (made with a PIL hue mask), then screenshot to `img/*-big.jpg`.
 - References: Patagonia (one column, short copy, strong photos) and Atlas Obscura (dark, photo-led) emails; the
