@@ -31,21 +31,26 @@ Last updated: 5 Dec 2026 (Newsletter Hub 2).
 
 - Owner's brief: the first letter is about a **good first impression** and **educating, not advertising**. It tells
   what happened since August and teaches something real; the "Incredible India" spring tour (Bir Billing, 15 to 24 Apr
-  and 25 Apr to 4 May 2027, £1,100, 6 places, 1:3) comes last as a soft invitation, no big button.
+  and 25 Apr to 4 May 2027, £1,100, 6 places, 1:3) comes last as a soft invitation with one button.
 - Mock-up: https://claude.ai/artifact/A5poLBoC7j3VB3yK9xheU8 ; source in `docs/newsletter/mockups/letter-01/`
   (`email.html` is email-safe tables; images are local, swap to hosted URLs when built in MailerLite).
 - **Design (owner, 5 Dec 2026): dark, like the website, and short.** Tokens taken from paraglidingatlas.com: bg #141519,
   cards #202127, orange #ff7517, text #f6f4f4 / #b4b4b4, Poppins headings, DM Sans body, square orange button with
   dark text (#171712), uppercase letter-spaced labels, the site's Dates / Length / Launch / From trip strip.
-  About 400 words: each section is a photo or card, a headline, one or two lines, one link.
-- Sections: intro with portrait, 4 numbers, four lesson cards (Brett Janaway x2, JB Chandelier, Luc Armant, each linked
-  to the minute), new JB episode, SRS + Coupe Icare cards, library line, India with trip strip and button, P.S.
-- **Two designs on the mock-up page** (switch at the top): A "Cards" (`email-a.html`) and B "Big words"
-  (`email-b.html`): giant TAPALPA / INDIA behind the photo with the wing cut out in front, like the homepage's KENYA hero;
-  centred; lessons as a numbered list; a 2027 month strip (Apr and May lit orange). Owner to pick A, B or a mix.
-  B uses real video frames (i.ytimg.com `maxres1-3.jpg`), not YouTube thumbnails: Brett at the whiteboard above the
-  lessons, JB portrait with his verbatim line "We try to create every seven seconds, 10 seconds a new emotion." (≈22:09),
-  the Vapor interview at Coupe Icare.
+  Short: each section is thumbnails or a photo, a headline, one line, one link.
+- **B "Thumbnails" is the current version** (`email-b.html`, 5 Dec 2026). The owner liked the old Cowork JB email's
+  "straightforward thumbnails and less text", so B was rebuilt in that style: TAPALPA hero, a two-line origin story
+  ("began with one tandem flight: mine, as a child, in the foothills of the Himalaya"), four numbers (10+ years flying,
+  500+ guided flights, 86 conversations, 136 countries listening; check on send day), four lessons as thumbnail rows
+  linked to the minute, the new JB episode big with his verbatim line "We try to create every seven seconds, 10 seconds
+  a new emotion." (≈22:09), "the other eight since August" as a thumbnail list, SRS Piedrahita and Tapalpa and Coupe Icare
+  as rows of three thumbnails, "What you'll get here" (3 lines), a 2027 month strip, then INDIA hero, four short
+  learning rows (You'll fly / Every day / Your guides / Arrive with), trip strip, one button, forward-to-a-friend box, P.S.
+  A "Cards" (`email-a.html`) is the earlier version with older wording, kept only to compare.
+- Thumbnails are YouTube's `mqdefault.jpg` (320x180) saved as `img/t-<video id>.jpg`; the JB one is `hqdefault.jpg`
+  cropped (`img/jb-big.jpg`; this video has no maxres thumbnail). Lesson 02 and 03 use real frames (`img/l-brett.jpg`,
+  `img/l-jb.jpg`) so the same thumbnail doesn't repeat.
+- Owner still to confirm: B as the final look, the four numbers, the promise "Trip news here first".
 - Rebuild the big-word images: `build/compose.html` + `build/compose.js` (Playwright, Poppins from Google Fonts) layer
   `*-base.jpg`, the giant word and the wing cut-out `*-cut.png` (made with a PIL hue mask), then screenshot to `img/*-big.jpg`.
 - References: Patagonia (one column, short copy, strong photos) and Atlas Obscura (dark, photo-led) emails; the
