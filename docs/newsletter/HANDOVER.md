@@ -29,13 +29,16 @@ Last updated: 5 Dec 2026 (Newsletter Hub 2).
 
 ## Letter No. 1 (in progress, 5 Dec 2026)
 
-- Owner's first newsletter announces the **"Incredible India"** spring tour: India Tour 1, Bir Billing, 15 to 24 Apr 2027
-  (Tour 2: 25 Apr to 4 May), £1,100, 6 places, 1 guide : 3 pilots, IPPI 2. Facts from paraglidingatlas.com/destinations/india.html.
-- Direction agreed in chat: a personal monthly letter (where the flying is good, one trip per issue), broadcast-style numbers,
-  a "my year in the air" departures list, one orange button. Kenya left out (not running).
+- Owner's brief: the first letter is about a **good first impression** and **educating, not advertising**. It tells
+  what happened since August and teaches something real; the "Incredible India" spring tour (Bir Billing, 15 to 24 Apr
+  and 25 Apr to 4 May 2027, £1,100, 6 places, 1:3) comes last as a soft invitation, no big button.
 - Mock-up: https://claude.ai/artifact/A5poLBoC7j3VB3yK9xheU8 ; source in `docs/newsletter/mockups/letter-01/`
   (`email.html` is email-safe tables; images are local, swap to hosted URLs when built in MailerLite).
-- Open questions put to the owner: tour name vs site, photo credits, seats left, postal address, subject line.
+- Sections: intro + promise, numbers, four lessons with verbatim quotes and timestamp links (Brett Janaway x2, JB
+  Chandelier, Luc Armant, from caption transcripts), new JB episode, SRS Piedrahita/Tapalpa, Coupe Icare, library, India, P.S.
+- "Since August" facts come from the deleted Cowork issue saved at `docs/emails/2026-12-newsletter-01-jean-baptiste-chandelier.html`.
+- Tom de Dorlodot has no transcript yet (vidIQ credits ran out; they refill 20 Dec 2026).
+- Open: photo credit for the Himalaya snow photo, subject line, numbers refreshed on send day.
 
 ## Open flags (from the website, not yet fixed)
 
