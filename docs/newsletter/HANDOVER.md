@@ -53,6 +53,12 @@ Last updated: 5 Dec 2026 (Newsletter Hub 2).
 - Thumbnails are YouTube's `mqdefault.jpg` (320x180) saved as `img/t-<video id>.jpg`; the JB one is `hqdefault.jpg`
   cropped (`img/jb-big.jpg`; this video has no maxres thumbnail). Lesson 02 and 03 use real frames (`img/l-brett.jpg`,
   `img/l-jb.jpg`) so the same thumbnail doesn't repeat.
+- **Newsletter Hub 3 changes (5 Dec 2026, owner's asks):** the wing cut-outs (`build/img/*-cut.png`) had see-through holes
+  where the colour mask missed the blue/dark panels; masks now filled (morphological closing + hole fill), TAPALPA and INDIA
+  images rebuilt. Polish on B: soft orange radial glow behind each section heading (sits inside the section, no hard edge),
+  rounded thumbnails, gradient episode cards with a border, a glowing quote panel, glowing lesson numbers and "136",
+  a soft glow under the solid orange buttons, a warm gradient forward box, slightly brighter body text. Gradients and glows
+  are extras: clients that drop them (Gmail, Outlook) fall back to the plain dark colours. Live version `1796514729-1abf`.
 - Owner still to confirm: B as the final look, the four numbers, the promise "Trip news here first".
 - Rebuild the big-word images: `build/compose.html` + `build/compose.js` (Playwright, Poppins from Google Fonts) layer
   `*-base.jpg`, the giant word and the wing cut-out `*-cut.png` (made with a PIL hue mask), then screenshot to `img/*-big.jpg`.
