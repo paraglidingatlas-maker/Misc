@@ -32,8 +32,11 @@ Last updated: 5 Dec 2026 (Newsletter Hub 2).
 - Owner's brief: the first letter is about a **good first impression** and **educating, not advertising**. It tells
   what happened since August and teaches something real; the "Incredible India" spring tour (Bir Billing, 15 to 24 Apr
   and 25 Apr to 4 May 2027, £1,100, 6 places, 1:3) comes last as a soft invitation with one button.
-- Mock-up: https://claude.ai/artifact/A5poLBoC7j3VB3yK9xheU8 ; source in `docs/newsletter/mockups/letter-01/`
-  (`email.html` is email-safe tables; images are local, swap to hosted URLs when built in MailerLite).
+- Mock-up: https://claude.ai/artifact/A5poLBoC7j3VB3yK9xheU8 (artifact slug `498eae19-cdc4-4719-b5c0-9ea73f104089`,
+  live version `1796514252-7caf` on 5 Dec 2026; republish with `publish_files`, mode `replace`, all files in the folder
+  except `build/`). Source in `docs/newsletter/mockups/letter-01/`: `index.html` (the review page with A/B and
+  desktop/phone switches), `email-b.html` and `email-a.html` (email-safe tables, 600 px, stacks under 620 px).
+  Images are local; swap them to hosted URLs when the email is built in MailerLite.
 - **Design (owner, 5 Dec 2026): dark, like the website, and short.** Tokens taken from paraglidingatlas.com: bg #141519,
   cards #202127, orange #ff7517, text #f6f4f4 / #b4b4b4, Poppins headings, DM Sans body, square orange button with
   dark text (#171712), uppercase letter-spaced labels, the site's Dates / Length / Launch / From trip strip.
@@ -59,6 +62,17 @@ Last updated: 5 Dec 2026 (Newsletter Hub 2).
 - Tom de Dorlodot has no transcript yet (vidIQ credits ran out; they refill 20 Dec 2026).
 - Open: photo credit for the Himalaya snow photo, subject line, numbers refreshed on send day.
 
+### Next steps (for Newsletter Hub 3)
+
+1. Wait for the owner's verdict on version B (mock-up link above). Make any changes they ask for, check the email at
+   600 and 375 px and the review page at 1440 and 390 px with Playwright, republish the artifact, push the sources.
+2. Once the owner approves: build it in MailerLite as a **draft only** for the Newsletter group. Host the images
+   (MailerLite file manager, or another public URL) and swap the `img/` paths. Never send or schedule it without the
+   owner's explicit yes.
+3. Owner questions still open: B as the final look; the four numbers; "Trip news here first"; the Himalaya photo
+   credit; the subject line ("Four months above the clouds" or "What I learned this season"); and whether the website
+   chats still need a heads-up before docs-only pushes to `main` (Website chat 31 said they only need one for website
+   files; until the owner answers, keep sending a one-line heads-up).
 ## Open flags (from the website, not yet fixed)
 
 - The site's episode library stops at **Ep 80 (8 Sep)**.
@@ -88,4 +102,4 @@ These are website or YouTube fixes; raise them with the website chats or the own
 | N | Date | What | Link |
 |---|------|------|------|
 | 1 | to 5 Dec 2026 | Cowork chat: built issue 01 (Jean-Baptiste Chandelier) | Cowork |
-| 2 | 5 Dec 2026 | Set-up in this repo; handover, template copy, CLAUDE.md rule; issue 01 draft deleted, restart from scratch; 10 old drafts deleted on owner's choice | https://claude.ai/code/session_018Da7i64jkVYnPWHYqbtuEi |
+| 2 | 5 Dec 2026 | Set-up in this repo; handover, template copy, CLAUDE.md rule; issue 01 draft deleted, restart from scratch; 10 old drafts deleted on owner's choice; Letter 01 mock-ups A and B, B rebuilt with thumbnails and less text | https://claude.ai/code/session_018Da7i64jkVYnPWHYqbtuEi |
