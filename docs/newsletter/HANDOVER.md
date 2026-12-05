@@ -8,19 +8,30 @@ Last updated: 5 Dec 2026 (Newsletter Hub 2).
 
 ## Where things stand
 
-- **Current issue:** MailerLite draft campaign `205785147959674662`
-  ("Newsletter 01 · Jean-Baptiste Chandelier + everything since August").
-  - Subject: "Jean-Baptiste Chandelier, and everything since August"
-  - From: Aninder, Paragliding Atlas (aninder@paraglidingatlas.com)
-  - Audience: the **Newsletter** group (31 subscribers)
-  - Email ID inside the campaign: `205785147981694763` (custom HTML, `builder_html`)
-  - Status: **draft, not scheduled.** The owner is deciding whether to send it at 17:00 on 6 Dec 2026.
-  - Its HTML is the **design template for future issues**. Copy saved at
-    `docs/emails/2026-12-newsletter-01-jean-baptiste-chandelier.html` (taken 5 Dec 2026).
-    Re-save it if the draft changes before it goes out.
-- **Superseded:** the older draft `203910238840031114` ("Newsletter 01 · Tapalpa (draft, chat 22)").
-  **Never send it.** Delete it, or any other old draft, only with the owner's yes.
-  The website chats were told on 5 Dec 2026 that it is superseded and that newsletters live here now.
+- **Starting from scratch (owner, 5 Dec 2026).** The next issue is built new. Nothing is scheduled.
+- **Issue 01 draft deleted by mistake.** The owner asked to delete all drafts, then changed their mind to keep them.
+  The first delete had already gone through: draft `205785147959674662`
+  ("Newsletter 01 · Jean-Baptiste Chandelier + everything since August", subject "Jean-Baptiste Chandelier, and
+  everything since August", Newsletter group) is gone from MailerLite. Its full HTML is saved at
+  `docs/emails/2026-12-newsletter-01-jean-baptiste-chandelier.html`, so it can be rebuilt as a new draft if the owner wants it.
+- **Old drafts stay, unsent.** Never send, schedule or reuse any of them without checking with the owner first:
+
+  | ID | Name | Audience |
+  |----|------|----------|
+  | 204637964903384074 | Kenya · Book a call before December | Newsletter |
+  | 203910238840031114 | Newsletter 01 · Tapalpa (draft, chat 22) | all active subscribers |
+  | 201100942820509297 | Kenya 2027 launch · Kerio Valley | Newsletter |
+  | 200388930129889120 | Patreon update · Website edition | Patrons |
+  | 199876925082044097 | Patreon C2 · Daylight | Patrons |
+  | 199876750107214935 | Patreon C2 · Ember | Patrons |
+  | 199876584195229036 | Patreon C2 · Royal HUD | Patrons |
+  | 199876223832163368 | Patreon C2 · Night nav | Patrons |
+  | 199795407480424404 | India last call · Bir Billing 21 Oct and 3 Nov 2026 | Newsletter |
+  | 199529673210725683 | Patreon update · 2,000 subscribers | Patrons |
+  | 195684993204225157 | Untitled campaign - 2026-08-13 (empty) | none |
+  | 195669589924775380 | Untitled campaign - 2026-08-13 ("Kenya from a god's eye view") | none |
+
+  Several are out of date (Kenya isn't running; the Bir Billing dates have passed). The Tapalpa one goes to **all** subscribers.
 - **Patrons:** the MailerLite Patrons group is empty, so Patron updates go out as **Patreon posts**, not MailerLite.
 
 ## Open flags (from the website, not yet fixed)
@@ -34,6 +45,7 @@ These are website or YouTube fixes; raise them with the website chats or the own
 ## How the owner works
 
 - **Drafts only.** Never send, schedule or delete anything without the owner's explicit yes.
+- **Never send an old draft** (table above) before checking with the owner.
 - Written as the owner: first person singular, British spelling, **no em-dashes**.
 - Short replies that lead with what changed and what to check.
 - The repo is public: no subscriber lists or personal data in it.
@@ -51,4 +63,4 @@ These are website or YouTube fixes; raise them with the website chats or the own
 | N | Date | What | Link |
 |---|------|------|------|
 | 1 | to 5 Dec 2026 | Cowork chat: built issue 01 (Jean-Baptiste Chandelier) | Cowork |
-| 2 | 5 Dec 2026 | Set-up in this repo; handover, template copy, CLAUDE.md rule | https://claude.ai/code/session_018Da7i64jkVYnPWHYqbtuEi |
+| 2 | 5 Dec 2026 | Set-up in this repo; handover, template copy, CLAUDE.md rule; issue 01 draft deleted, restart from scratch | https://claude.ai/code/session_018Da7i64jkVYnPWHYqbtuEi |

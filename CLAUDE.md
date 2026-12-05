@@ -45,6 +45,8 @@ Paragliding Atlas newsletters (MailerLite) live in the **Newsletter Hub** chats 
 not in the website chats. Handover note: `docs/newsletter/HANDOVER.md`; email HTML copies: `docs/emails/`.
 
 - Drafts only: never send, schedule or delete a campaign, draft or subscriber without the owner's explicit yes.
+- The old MailerLite drafts stay in the account, unsent (owner, 5 Dec 2026). Never send or schedule any of them, or reuse one,
+  without checking with the owner first. New issues start from scratch.
 - Write as the owner: first person singular, British spelling, no em-dashes. Short replies that lead with what changed and what to check.
 - Before any push to `main`, message the active website chat (they share `main`), then push.
 - When the chat gets long (same triggers as above), do this without waiting to be asked:
