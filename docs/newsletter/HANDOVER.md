@@ -34,8 +34,14 @@ Last updated: 5 Dec 2026 (Newsletter Hub 2).
   and 25 Apr to 4 May 2027, £1,100, 6 places, 1:3) comes last as a soft invitation, no big button.
 - Mock-up: https://claude.ai/artifact/A5poLBoC7j3VB3yK9xheU8 ; source in `docs/newsletter/mockups/letter-01/`
   (`email.html` is email-safe tables; images are local, swap to hosted URLs when built in MailerLite).
-- Sections: intro + promise, numbers, four lessons with verbatim quotes and timestamp links (Brett Janaway x2, JB
-  Chandelier, Luc Armant, from caption transcripts), new JB episode, SRS Piedrahita/Tapalpa, Coupe Icare, library, India, P.S.
+- **Design (owner, 5 Dec 2026): dark, like the website, and short.** Tokens taken from paraglidingatlas.com: bg #141519,
+  cards #202127, orange #ff7517, text #f6f4f4 / #b4b4b4, Poppins headings, DM Sans body, square orange button with
+  dark text (#171712), uppercase letter-spaced labels, the site's Dates / Length / Launch / From trip strip.
+  About 400 words: each section is a photo or card, a headline, one or two lines, one link.
+- Sections: intro with portrait, 4 numbers, four lesson cards (Brett Janaway x2, JB Chandelier, Luc Armant, each linked
+  to the minute), new JB episode, SRS + Coupe Icare cards, library line, India with trip strip and button, P.S.
+- References: Patagonia (one column, short copy, strong photos) and Atlas Obscura (dark, photo-led) emails; the
+  emaillove.com gallery blocks automated reading, so they weren't studied in detail.
 - "Since August" facts come from the deleted Cowork issue saved at `docs/emails/2026-12-newsletter-01-jean-baptiste-chandelier.html`.
 - Tom de Dorlodot has no transcript yet (vidIQ credits ran out; they refill 20 Dec 2026).
 - Open: photo credit for the Himalaya snow photo, subject line, numbers refreshed on send day.

@@ -4,31 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Letter No. 1 mock-up</title>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a proof on the editor's desk, quiet around the work
    IDEA: the email as a printed proof, with margin notes beside it
    PICTURE: the email itself, at real width, switchable to phone
    COLOUR and TYPE: warm desk grey, ink, orange from the brand; Barlow
    LAYOUT: proof left, notes right; stacks on phones */
-:root{color-scheme:light dark;--bg:light-dark(#e9e6e1,#151b21);--card:light-dark(#fff,#1f2730);--ink:light-dark(#0e1a24,#e9eef2);--mute:light-dark(#5d6b77,#a3b1bc);--line:light-dark(#d9d3ca,#33404c);--acc:#FF5F00}
+:root{color-scheme:dark;--bg:#0d0e11;--card:#1a1b20;--ink:#f6f4f4;--mute:#8c8c8c;--line:#2b2c33;--acc:#ff7517}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,Helvetica,Arial,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",Helvetica,Arial,sans-serif;overflow-x:clip}
 header{padding:28px max(4vw,16px) 8px;max-width:1240px;margin:0 auto}
-h1{font:700 clamp(32px,4.4vw,46px)/1.05 "Barlow Condensed",Arial,sans-serif;margin:0 0 6px}
+h1{font:700 clamp(32px,4.4vw,46px)/1.05 "Poppins",Arial,sans-serif;margin:0 0 6px}
 header p{margin:0;color:var(--mute);max-width:70ch}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;max-width:1240px;margin:0 auto;padding:18px max(4vw,16px) 48px;align-items:start}
 .tog{display:flex;gap:8px;margin-bottom:14px}
-.tog button{min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Barlow,sans-serif;cursor:pointer}
-.tog button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.tog button{min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px "DM Sans",sans-serif;cursor:pointer}
+.tog button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#171712}
 button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .stage{display:flex;justify-content:center}
-iframe{border:0;width:648px;max-width:100%;background:#e9e6e1;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.18);transition:width .3s}
+iframe{border:0;width:648px;max-width:100%;background:#0d0e11;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.18);transition:width .3s}
 .stage.phone iframe{width:390px}
 aside{position:sticky;top:16px;display:grid;gap:16px}
 .note{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
-.note h2{font:700 21px/1.1 "Barlow Condensed",Arial,sans-serif;margin:0 0 8px}
+.note h2{font:700 21px/1.1 "Poppins",Arial,sans-serif;margin:0 0 8px}
 .note ol,.note ul{margin:0;padding-left:20px}
 .note li{margin:0 0 8px;font-size:15px}
 .note li:last-child{margin-bottom:0}
@@ -40,8 +40,8 @@ aside{position:sticky;top:16px;display:grid;gap:16px}
 </head>
 <body>
 <header>
- <h1>Letter No. 1: a first impression</h1>
- <p>Mock-up of your first newsletter, as it would land in an inbox. Mostly what you've learned and done since August; the India trip comes last, as an invitation. A page only: nothing is in MailerLite yet.</p>
+ <h1>Letter 01, dark edition</h1>
+ <p>Your first newsletter in your website's dark look. About a third of the words, photo-led, each section a few lines and one link. A page only: nothing is in MailerLite yet.</p>
 </header>
 <div class="layout">
  <main>
@@ -53,30 +53,20 @@ aside{position:sticky;top:16px;display:grid;gap:16px}
  </main>
  <aside>
   <section class="note">
-   <h2>How it's built</h2>
+   <h2>What changed</h2>
    <ol>
-    <li><strong>Who I am and a promise:</strong> no inbox full of offers.</li>
-    <li><strong>Four real lessons</strong> from Brett Janaway, Jean-Baptiste Chandelier and Luc Armant, quoted from the transcripts, each linked to the exact minute.</li>
-    <li><strong>What happened:</strong> the new episode, the SRS comps, Coupe Icare, the rebuilt library.</li>
-    <li><strong>India last,</strong> as an invitation, not an advert. One link, no big button.</li>
-    <li><strong>P.S. asks what they want to learn</strong>, so replies feed your next interviews.</li>
+    <li><strong>Your site's look:</strong> background #141519, orange #ff7517, Poppins headings, DM Sans text, square orange button with dark text.</li>
+    <li><strong>About 330 words</strong>, down from about 1,000. Every section is a photo or card, a headline, one or two lines and one link.</li>
+    <li><strong>The four lessons are cards</strong>, each linking to the exact minute in the episode.</li>
+    <li><strong>India uses your website's trip strip:</strong> Dates, Length, Launch, From.</li>
    </ol>
   </section>
   <section class="note">
    <h2>What to check</h2>
    <ol>
-    <li><strong>Photo credits.</strong> The Tapalpa and gaggle shots are yours. Who took the Himalaya snow photo?</li>
-    <li><strong>Lesson wording.</strong> The four lessons are my summaries in your voice; the quotes are verbatim from the captions.</li>
-    <li><strong>Numbers</strong> (2,260 subscribers, 86 episodes) are from 5 December. I'll refresh them on send day.</li>
+    <li>Who took the Himalaya snow photo, for the credit.</li>
+    <li>Subject line: "Four months above the clouds", or "What I learned this season"?</li>
    </ol>
-  </section>
-  <section class="note subj">
-   <h2>Subject line options</h2>
-   <ul>
-    <li>Four months above the clouds<small>Matches the headline</small></li>
-    <li>What I learned this season<small>Leads with the value</small></li>
-    <li>Letter No. 1: four things worth taking into the air<small>Most specific</small></li>
-   </ul>
   </section>
  </aside>
 </div>
