@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letter No. 1 mock-up</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a proof on the editor's desk, quiet around the work
+   IDEA: the email as a printed proof, with margin notes beside it
+   PICTURE: the email itself, at real width, switchable to phone
+   COLOUR and TYPE: warm desk grey, ink, orange from the brand; Barlow
+   LAYOUT: proof left, notes right; stacks on phones */
+:root{color-scheme:light dark;--bg:light-dark(#e9e6e1,#151b21);--card:light-dark(#fff,#1f2730);--ink:light-dark(#0e1a24,#e9eef2);--mute:light-dark(#5d6b77,#a3b1bc);--line:light-dark(#d9d3ca,#33404c);--acc:#FF5F00}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,Helvetica,Arial,sans-serif;overflow-x:clip}
+header{padding:28px max(4vw,16px) 8px;max-width:1240px;margin:0 auto}
+h1{font:700 clamp(32px,4.4vw,46px)/1.05 "Barlow Condensed",Arial,sans-serif;margin:0 0 6px}
+header p{margin:0;color:var(--mute);max-width:70ch}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;max-width:1240px;margin:0 auto;padding:18px max(4vw,16px) 48px;align-items:start}
+.tog{display:flex;gap:8px;margin-bottom:14px}
+.tog button{min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Barlow,sans-serif;cursor:pointer}
+.tog button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.stage{display:flex;justify-content:center}
+iframe{border:0;width:648px;max-width:100%;background:#e9e6e1;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.18);transition:width .3s}
+.stage.phone iframe{width:390px}
+aside{position:sticky;top:16px;display:grid;gap:16px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.note h2{font:700 21px/1.1 "Barlow Condensed",Arial,sans-serif;margin:0 0 8px}
+.note ol,.note ul{margin:0;padding-left:20px}
+.note li{margin:0 0 8px;font-size:15px}
+.note li:last-child{margin-bottom:0}
+.subj li{font-weight:600}
+.subj small{display:block;font-weight:400;color:var(--mute)}
+@media(max-width:960px){.layout{grid-template-columns:minmax(0,1fr)}aside{position:static}}
+@media (prefers-reduced-motion:reduce){iframe{transition:none}}
+</style>
+</head>
+<body>
+<header>
+ <h1>Letter No. 1: Incredible India</h1>
+ <p>A mock-up of your first newsletter, as it would land in an inbox. It's a page only: nothing is in MailerLite yet. Every fact comes from your India page on paraglidingatlas.com.</p>
+</header>
+<div class="layout">
+ <main>
+  <div class="tog" role="group" aria-label="Preview width">
+   <button type="button" id="bDesk" aria-pressed="true">Desktop</button>
+   <button type="button" id="bPhone" aria-pressed="false">Phone</button>
+  </div>
+  <div class="stage" id="stage"><iframe id="mail" src="email.html" title="Newsletter mock-up" height="3600"></iframe></div>
+ </main>
+ <aside>
+  <section class="note">
+   <h2>What to check</h2>
+   <ol>
+    <li><strong>The name.</strong> Your site calls it "India Tour 1, Bir Billing", not "Incredible India". Keep both, or rename the site to match?</li>
+    <li><strong>Photo credits.</strong> The pictures are from your India page. Tell me who took them and I'll credit them in the footer.</li>
+    <li><strong>Kenya is left out</strong> of the 2027 list, because it isn't running. Your site still shows it as booking open.</li>
+    <li><strong>Seats.</strong> I've written "6 places" on each departure. If some are already taken, I'll show the seats that are left.</li>
+    <li><strong>Postal address.</strong> The footer needs one before MailerLite will send.</li>
+   </ol>
+  </section>
+  <section class="note subj">
+   <h2>Subject line options</h2>
+   <ul>
+    <li>Incredible India: the Himalaya in April<small>Matches the headline</small></li>
+    <li>Where I'll be flying in April (and a seat for you)<small>Most personal</small></li>
+    <li>Bir Billing, April 2027: six places<small>Most direct</small></li>
+   </ul>
+   <p style="margin:10px 0 0;font-size:14px;color:var(--mute)">Preview text: "Two spring departures to Bir Billing, from 15 April. Six places each, one guide for every three pilots."</p>
+  </section>
+ </aside>
+</div>
+<script>
+{
+const f=document.getElementById("mail"),st=document.getElementById("stage"),bd=document.getElementById("bDesk"),bp=document.getElementById("bPhone");
+const fit=()=>{try{const d=f.contentDocument;if(d&&d.body)f.style.height=d.documentElement.scrollHeight+"px"}catch(e){}};
+f.addEventListener("load",()=>{fit();setTimeout(fit,800);setTimeout(fit,2000)});
+const set=p=>{st.classList.toggle("phone",p);bd.setAttribute("aria-pressed",!p);bp.setAttribute("aria-pressed",p);setTimeout(fit,350)};
+bd.addEventListener("click",()=>set(false));bp.addEventListener("click",()=>set(true));
+}
+</script>
+</body>
+</html>

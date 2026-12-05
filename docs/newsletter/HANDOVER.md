@@ -27,6 +27,16 @@ Last updated: 5 Dec 2026 (Newsletter Hub 2).
   The Jean-Baptiste Chandelier issue stays deleted unless the owner asks for a rebuild (owner left it undecided).
 - **Patrons:** the MailerLite Patrons group is empty, so Patron updates go out as **Patreon posts**, not MailerLite.
 
+## Letter No. 1 (in progress, 5 Dec 2026)
+
+- Owner's first newsletter announces the **"Incredible India"** spring tour: India Tour 1, Bir Billing, 15 to 24 Apr 2027
+  (Tour 2: 25 Apr to 4 May), £1,100, 6 places, 1 guide : 3 pilots, IPPI 2. Facts from paraglidingatlas.com/destinations/india.html.
+- Direction agreed in chat: a personal monthly letter (where the flying is good, one trip per issue), broadcast-style numbers,
+  a "my year in the air" departures list, one orange button. Kenya left out (not running).
+- Mock-up: https://claude.ai/artifact/A5poLBoC7j3VB3yK9xheU8 ; source in `docs/newsletter/mockups/letter-01/`
+  (`email.html` is email-safe tables; images are local, swap to hosted URLs when built in MailerLite).
+- Open questions put to the owner: tour name vs site, photo credits, seats left, postal address, subject line.
+
 ## Open flags (from the website, not yet fixed)
 
 - The site's episode library stops at **Ep 80 (8 Sep)**.
