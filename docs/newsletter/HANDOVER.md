@@ -40,6 +40,11 @@ Last updated: 5 Dec 2026 (Newsletter Hub 2).
   About 400 words: each section is a photo or card, a headline, one or two lines, one link.
 - Sections: intro with portrait, 4 numbers, four lesson cards (Brett Janaway x2, JB Chandelier, Luc Armant, each linked
   to the minute), new JB episode, SRS + Coupe Icare cards, library line, India with trip strip and button, P.S.
+- **Two designs on the mock-up page** (switch at the top): A "Cards" (`email-a.html`) and B "Big words"
+  (`email-b.html`): giant TAPALPA / INDIA behind the photo with the wing cut out in front, like the homepage's KENYA hero;
+  centred; lessons as a numbered list; a 2027 month strip (Apr and May lit orange). Owner to pick A, B or a mix.
+- Rebuild the big-word images: `build/compose.html` + `build/compose.js` (Playwright, Poppins from Google Fonts) layer
+  `*-base.jpg`, the giant word and the wing cut-out `*-cut.png` (made with a PIL hue mask), then screenshot to `img/*-big.jpg`.
 - References: Patagonia (one column, short copy, strong photos) and Atlas Obscura (dark, photo-led) emails; the
   emaillove.com gallery blocks automated reading, so they weren't studied in detail.
 - "Since August" facts come from the deleted Cowork issue saved at `docs/emails/2026-12-newsletter-01-jean-baptiste-chandelier.html`.

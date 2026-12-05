@@ -40,30 +40,40 @@ aside{position:sticky;top:16px;display:grid;gap:16px}
 </head>
 <body>
 <header>
- <h1>Letter 01, dark edition</h1>
- <p>Your first newsletter in your website's dark look. About a third of the words, photo-led, each section a few lines and one link. A page only: nothing is in MailerLite yet.</p>
+ <h1>Letter 01: two designs</h1>
+ <p>Same words, two looks, both dark like your website. B borrows the homepage's signature: a giant place name with the wing flying in front of it. Switch between them, and between desktop and phone. A page only: nothing is in MailerLite yet.</p>
 </header>
 <div class="layout">
  <main>
+  <div class="tog" role="group" aria-label="Design">
+   <button type="button" id="vB" aria-pressed="true">B · Big words</button>
+   <button type="button" id="vA" aria-pressed="false">A · Cards</button>
+  </div>
   <div class="tog" role="group" aria-label="Preview width">
    <button type="button" id="bDesk" aria-pressed="true">Desktop</button>
    <button type="button" id="bPhone" aria-pressed="false">Phone</button>
   </div>
-  <div class="stage" id="stage"><iframe id="mail" src="email.html" title="Newsletter mock-up" height="3600"></iframe></div>
+  <div class="stage" id="stage"><iframe id="mail" src="email-b.html" title="Newsletter mock-up" height="3600"></iframe></div>
  </main>
  <aside>
   <section class="note">
-   <h2>What changed</h2>
+   <h2>B · Big words</h2>
    <ol>
-    <li><strong>Your site's look:</strong> background #141519, orange #ff7517, Poppins headings, DM Sans text, square orange button with dark text.</li>
-    <li><strong>About 330 words</strong>, down from about 1,000. Every section is a photo or card, a headline, one or two lines and one link.</li>
-    <li><strong>The four lessons are cards</strong>, each linking to the exact minute in the episode.</li>
-    <li><strong>India uses your website's trip strip:</strong> Dates, Length, Launch, From.</li>
+    <li><strong>TAPALPA and INDIA</strong> set huge behind the photo, the wing cut out in front, like your homepage's KENYA.</li>
+    <li><strong>Centred, cinematic:</strong> no boxes. Lessons are a numbered list with big quiet numerals.</li>
+    <li><strong>A 2027 timeline</strong> like the strip under your homepage hero, with April and May lit orange.</li>
+   </ol>
+  </section>
+  <section class="note">
+   <h2>A · Cards</h2>
+   <ol>
+    <li>Left-aligned, lessons and field reports in grey cards. Calmer, more like a magazine.</li>
    </ol>
   </section>
   <section class="note">
    <h2>What to check</h2>
    <ol>
+    <li>Which design, A or B, or a mix?</li>
     <li>Who took the Himalaya snow photo, for the credit.</li>
     <li>Subject line: "Four months above the clouds", or "What I learned this season"?</li>
    </ol>
@@ -76,7 +86,8 @@ const f=document.getElementById("mail"),st=document.getElementById("stage"),bd=d
 const fit=()=>{try{const d=f.contentDocument;if(d&&d.body)f.style.height=d.documentElement.scrollHeight+"px"}catch(e){}};
 f.addEventListener("load",()=>{fit();setTimeout(fit,800);setTimeout(fit,2000)});
 const set=p=>{st.classList.toggle("phone",p);bd.setAttribute("aria-pressed",!p);bp.setAttribute("aria-pressed",p);setTimeout(fit,350)};
-bd.addEventListener("click",()=>set(false));bp.addEventListener("click",()=>set(true));
+bd.addEventListener("click",()=>set(false));
+const vA=document.getElementById("vA"),vB=document.getElementById("vB");const ver=v=>{f.src=v==='a'?'email-a.html':'email-b.html';vA.setAttribute('aria-pressed',v==='a');vB.setAttribute('aria-pressed',v==='b')};vA.addEventListener('click',()=>ver('a'));vB.addEventListener('click',()=>ver('b'));bp.addEventListener("click",()=>set(true));
 }
 </script>
 </body>
