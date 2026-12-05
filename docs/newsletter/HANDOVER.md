@@ -14,24 +14,17 @@ Last updated: 5 Dec 2026 (Newsletter Hub 2).
   ("Newsletter 01 · Jean-Baptiste Chandelier + everything since August", subject "Jean-Baptiste Chandelier, and
   everything since August", Newsletter group) is gone from MailerLite. Its full HTML is saved at
   `docs/emails/2026-12-newsletter-01-jean-baptiste-chandelier.html`, so it can be rebuilt as a new draft if the owner wants it.
-- **Old drafts stay, unsent.** Never send, schedule or reuse any of them without checking with the owner first:
+- **Draft clean-up (owner, 5 Dec 2026).** The owner reviewed every draft on a review page
+  (https://claude.ai/artifact/Eow6FGRKXYffUiqmJb5WLz) and had 10 deleted: both Kenya drafts, the Tapalpa issue,
+  Bir Billing last call, the four "Patreon C2" design options, "Patreon update · 2,000 subscribers" and the empty
+  untitled draft. **Two drafts remain, unsent.** Never send, schedule or reuse them without checking with the owner first:
 
   | ID | Name | Audience |
   |----|------|----------|
-  | 204637964903384074 | Kenya · Book a call before December | Newsletter |
-  | 203910238840031114 | Newsletter 01 · Tapalpa (draft, chat 22) | all active subscribers |
-  | 201100942820509297 | Kenya 2027 launch · Kerio Valley | Newsletter |
-  | 200388930129889120 | Patreon update · Website edition | Patrons |
-  | 199876925082044097 | Patreon C2 · Daylight | Patrons |
-  | 199876750107214935 | Patreon C2 · Ember | Patrons |
-  | 199876584195229036 | Patreon C2 · Royal HUD | Patrons |
-  | 199876223832163368 | Patreon C2 · Night nav | Patrons |
-  | 199795407480424404 | India last call · Bir Billing 21 Oct and 3 Nov 2026 | Newsletter |
-  | 199529673210725683 | Patreon update · 2,000 subscribers | Patrons |
-  | 195684993204225157 | Untitled campaign - 2026-08-13 (empty) | none |
-  | 195669589924775380 | Untitled campaign - 2026-08-13 ("Kenya from a god's eye view") | none |
+  | 200388930129889120 | Patreon update · Website edition | Patrons (empty group) |
+  | 195669589924775380 | Untitled campaign - 2026-08-13 ("Kenya from a god's eye view") | none set |
 
-  Several are out of date (Kenya isn't running; the Bir Billing dates have passed). The Tapalpa one goes to **all** subscribers.
+  The Jean-Baptiste Chandelier issue stays deleted unless the owner asks for a rebuild (owner left it undecided).
 - **Patrons:** the MailerLite Patrons group is empty, so Patron updates go out as **Patreon posts**, not MailerLite.
 
 ## Open flags (from the website, not yet fixed)
@@ -45,7 +38,7 @@ These are website or YouTube fixes; raise them with the website chats or the own
 ## How the owner works
 
 - **Drafts only.** Never send, schedule or delete anything without the owner's explicit yes.
-- **Never send an old draft** (table above) before checking with the owner.
+- **Never send a remaining old draft** (table above) before checking with the owner.
 - Written as the owner: first person singular, British spelling, **no em-dashes**.
 - Short replies that lead with what changed and what to check.
 - The repo is public: no subscriber lists or personal data in it.
@@ -63,4 +56,4 @@ These are website or YouTube fixes; raise them with the website chats or the own
 | N | Date | What | Link |
 |---|------|------|------|
 | 1 | to 5 Dec 2026 | Cowork chat: built issue 01 (Jean-Baptiste Chandelier) | Cowork |
-| 2 | 5 Dec 2026 | Set-up in this repo; handover, template copy, CLAUDE.md rule; issue 01 draft deleted, restart from scratch | https://claude.ai/code/session_018Da7i64jkVYnPWHYqbtuEi |
+| 2 | 5 Dec 2026 | Set-up in this repo; handover, template copy, CLAUDE.md rule; issue 01 draft deleted, restart from scratch; 10 old drafts deleted on owner's choice | https://claude.ai/code/session_018Da7i64jkVYnPWHYqbtuEi |
