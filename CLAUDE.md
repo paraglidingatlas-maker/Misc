@@ -39,6 +39,21 @@ the new chat keeps the **same title with the next number at the end** ("Paraglid
   **Every episode runs the same drill** (STANDARD.md, "The episode drill"): sections → cuts → CapCut prompt → trailer →
   YouTube kit → two Canva thumbnails (YouTube 16:9 + square cover). Work stays in the chat; save to Drive only when needed (handover, oversized files).
 
+## Newsletter Hub (owner, 5 Dec 2026)
+
+Paragliding Atlas newsletters (MailerLite) live in the **Newsletter Hub** chats ("Newsletter Hub 2", "Newsletter Hub 3", …),
+not in the website chats. Handover note: `docs/newsletter/HANDOVER.md`; email HTML copies: `docs/emails/`.
+
+- Drafts only: never send, schedule or delete a campaign, draft or subscriber without the owner's explicit yes.
+- Write as the owner: first person singular, British spelling, no em-dashes. Short replies that lead with what changed and what to check.
+- Before any push to `main`, message the active website chat (they share `main`), then push.
+- When the chat gets long (same triggers as above), do this without waiting to be asked:
+  1. Update `docs/newsletter/HANDOVER.md` and push everything to `main`.
+  2. Start the next chat with `create_session` (same environment, this repo as source), titled **"Newsletter Hub N"**,
+     one more than this chat's number (`get_session` shows it), tag `newsletter`. First message: read `CLAUDE.md` and
+     `docs/newsletter/HANDOVER.md`, then wait for the owner. Add its row to the chat log in the handover note.
+  3. Give the owner its link in one line and stop working in the old chat.
+
 ## Project conventions (Airtribune redesign concept)
 
 - The owner is **officially hired by Airtribune** for this project (owner, 25 Nov 2026): no "concept / not affiliated" banner or footer wording. Keep factual notes where data is illustrative (feed, thumbnail study).
