@@ -59,6 +59,15 @@ Last updated: 5 Dec 2026 (Newsletter Hub 2).
   rounded thumbnails, gradient episode cards with a border, a glowing quote panel, glowing lesson numbers and "136",
   a soft glow under the solid orange buttons, a warm gradient forward box, slightly brighter body text. Gradients and glows
   are extras: clients that drop them (Gmail, Outlook) fall back to the plain dark colours. Live version `1796514729-1abf`.
+- **Moving wings (owner, 6 Dec 2026):** the heroes are now animated GIFs (`img/tap-big.gif`, `img/ind-big.gif`, ~360 KB each,
+  600 px, 3.6 s seamless loop): wing and pilot sway gently over the word, like the homepage. Plays in Gmail, Apple Mail and
+  phones; Outlook on Windows shows frame one. Still JPGs (`img/*-big.jpg`, 1200 px) kept as a fallback.
+  Rebuild: cut-outs were re-made with rembg (BiRefNet for TAPALPA, ISNet for INDIA; pilots cut separately; edge colours
+  decontaminated), wing-free clean plates `build/img/*-clean.jpg` made with OpenCV inpaint; then `node build/compose.js`
+  (writes `*-big.png` stills and `*-bg.png` wing-free layers) and `python3 build/animate.py` (frames + GIF, palette weighted to
+  the wing and caption so colours hold). Needs `pip install "rembg[cpu]" opencv-python-headless` only to redo the cut-outs.
+- **Panel details (owner, 6 Dec 2026):** India details and the trip strip are now rounded cards with 18 px inner padding;
+  all cards use `border-spacing:0` so divider lines run edge to edge and episode thumbnails sit flush (rounded left corners).
 - Owner still to confirm: B as the final look, the four numbers, the promise "Trip news here first".
 - Rebuild the big-word images: `build/compose.html` + `build/compose.js` (Playwright, Poppins from Google Fonts) layer
   `*-base.jpg`, the giant word and the wing cut-out `*-cut.png` (made with a PIL hue mask), then screenshot to `img/*-big.jpg`.
