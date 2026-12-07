@@ -132,3 +132,4 @@ These are website or YouTube fixes; raise them with the website chats or the own
 | 1 | to 5 Dec 2026 | Cowork chat: built issue 01 (Jean-Baptiste Chandelier) | Cowork |
 | 2 | 5 Dec 2026 | Set-up in this repo; handover, template copy, CLAUDE.md rule; issue 01 draft deleted, restart from scratch; 10 old drafts deleted on owner's choice; Letter 01 mock-ups A and B, B rebuilt with thumbnails and less text | https://claude.ai/code/session_018Da7i64jkVYnPWHYqbtuEi |
 | 3 | 5 to 7 Dec 2026 | Letter 01 polish: solid then AI-cut wings, glows and gradient cards, padded India panels, parallax GIF heroes; "what's missing" advice | https://claude.ai/code/session_018Da7i6GvxwBrVGJbZzaPSL |
+| 4 | from 7 Dec 2026 | Letter 01: remaining sections one at a time (or an editable copy); story, guest quote, photo pause | https://claude.ai/code/session_018Da7i63nww3YPuMUyJnRzC |
