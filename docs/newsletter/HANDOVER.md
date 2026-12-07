@@ -4,7 +4,7 @@ Newsletter work for Paragliding Atlas lives in the **Newsletter Hub** chat line,
 Chat 1 was a Cowork chat ("Newsletter Hub 1"). Chat 2 ("Newsletter Hub 2") is a Claude Code chat in this repo:
 https://claude.ai/code/session_018Da7i64jkVYnPWHYqbtuEi
 
-Last updated: 7 Dec 2026 (Newsletter Hub 3).
+Last updated: 7 Dec 2026 (Newsletter Hub 4).
 
 ## Where things stand
 
@@ -89,6 +89,17 @@ Last updated: 7 Dec 2026 (Newsletter Hub 3).
   email has to stay email-safe HTML, and in-place editing of that HTML in a page is fragile. An editable copy (the artifact
   can save edits made on the page; load the `artifact-capabilities` skill) is the alternative if the owner prefers it.
   Ask which, then start with the top section after the hero.
+
+### Section by section (Newsletter Hub 4, from 7 Dec 2026)
+
+- **Owner chose section by section.** The review page now opens on "Section 1 · Numbers" (`sec-01-numbers.html`:
+  the current numbers, then Option 1 Logbook, Option 2 One sentence, Option 3 Story first, my pick) with a
+  "Whole letter" button for `email-b.html`. Option 3 has placeholders for the owner's own story, title and photo
+  (`img/snowline.jpg` stands in): never write the story for them. Live version `1796658636-98a8`.
+- Waiting on: which option, the story and photo if 3, and the numbers. Then move to the next section (Lessons), same
+  pattern: `sec-02-<name>.html`, buttons on the review page, owner picks, fold the winner into `email-b.html`.
+- **India wing fixed (owner, 7 Dec 2026):** it slid backwards. The India wing faces left, so in `build/animate.py`
+  its drift is now `w=(-26,-6)` and the ground `g=(34,4)`. TAPALPA unchanged. gifsicle needed `apt-get update` first.
 
 ### Next steps (older, from Newsletter Hub 2)
 

@@ -9,7 +9,7 @@ from PIL import Image
 FPS,LOOP,FADE,W=6,6.0,1.5,600
 # per hero: ground drift (px at 1200 wide, negative = left), ground zoom over the run, wing drift (dx,dy)
 CFG={'tap':dict(g=(-34,6),zoom=0.035,w=(26,-8)),
-     'ind':dict(g=(-34,4),zoom=0.035,w=(26,-6))}
+     'ind':dict(g=(34,4),zoom=0.035,w=(-26,-6))}  # the India wing faces left (owner, 7 Dec 2026: it was sliding backwards)
 def ease(t): return t  # linear: a glide, not a swing
 for n,c in CFG.items():
     over=Image.open(f'img/{n}-over.png').convert('RGBA');Wb,Hb=over.size
