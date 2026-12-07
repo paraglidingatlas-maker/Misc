@@ -4,7 +4,7 @@ Newsletter work for Paragliding Atlas lives in the **Newsletter Hub** chat line,
 Chat 1 was a Cowork chat ("Newsletter Hub 1"). Chat 2 ("Newsletter Hub 2") is a Claude Code chat in this repo:
 https://claude.ai/code/session_018Da7i64jkVYnPWHYqbtuEi
 
-Last updated: 5 Dec 2026 (Newsletter Hub 2).
+Last updated: 7 Dec 2026 (Newsletter Hub 3).
 
 ## Where things stand
 
@@ -33,8 +33,7 @@ Last updated: 5 Dec 2026 (Newsletter Hub 2).
   what happened since August and teaches something real; the "Incredible India" spring tour (Bir Billing, 15 to 24 Apr
   and 25 Apr to 4 May 2027, £1,100, 6 places, 1:3) comes last as a soft invitation with one button.
 - Mock-up: https://claude.ai/artifact/A5poLBoC7j3VB3yK9xheU8 (artifact slug `498eae19-cdc4-4719-b5c0-9ea73f104089`,
-  live version `1796514252-7caf` on 5 Dec 2026; republish with `publish_files`, mode `replace`, all files in the folder
-  except `build/`). Source in `docs/newsletter/mockups/letter-01/`: `index.html` (the review page with A/B and
+  live version `1796658119-4bfb` on 7 Dec 2026; republish with the Artifact tool: `url` set to the link, `file_path` index.html, changed files in `files`). Source in `docs/newsletter/mockups/letter-01/`: `index.html` (the review page with A/B and
   desktop/phone switches), `email-b.html` and `email-a.html` (email-safe tables, 600 px, stacks under 620 px).
   Images are local; swap them to hosted URLs when the email is built in MailerLite.
 - **Design (owner, 5 Dec 2026): dark, like the website, and short.** Tokens taken from paraglidingatlas.com: bg #141519,
@@ -59,13 +58,14 @@ Last updated: 5 Dec 2026 (Newsletter Hub 2).
   rounded thumbnails, gradient episode cards with a border, a glowing quote panel, glowing lesson numbers and "136",
   a soft glow under the solid orange buttons, a warm gradient forward box, slightly brighter body text. Gradients and glows
   are extras: clients that drop them (Gmail, Outlook) fall back to the plain dark colours. Live version `1796514729-1abf`.
-- **Moving wings (owner, 6 Dec 2026):** the heroes are now animated GIFs (`img/tap-big.gif`, `img/ind-big.gif`, ~360 KB each,
-  600 px, 3.6 s seamless loop): wing and pilot sway gently over the word, like the homepage. Plays in Gmail, Apple Mail and
-  phones; Outlook on Windows shows frame one. Still JPGs (`img/*-big.jpg`, 1200 px) kept as a fallback.
-  Rebuild: cut-outs were re-made with rembg (BiRefNet for TAPALPA, ISNet for INDIA; pilots cut separately; edge colours
-  decontaminated), wing-free clean plates `build/img/*-clean.jpg` made with OpenCV inpaint; then `node build/compose.js`
-  (writes `*-big.png` stills and `*-bg.png` wing-free layers) and `python3 build/animate.py` (frames + GIF, palette weighted to
-  the wing and caption so colours hold). Needs `pip install "rembg[cpu]" opencv-python-headless` only to redo the cut-outs.
+- **Gliding wings (owner, 7 Dec 2026; replaces the 6 Dec bobbing, which the owner disliked):** heroes are animated GIFs
+  (`img/tap-big.gif`, `img/ind-big.gif`, 600 px, 6 fps, 6 s seamless loop, about 1.3 and 1.5 MB). Parallax in three layers:
+  the ground drifts back with a slow zoom, the word and caption stay still, wing and pilot creep forward; the run's tail
+  dissolves into its start. Plays in Gmail, Apple Mail and phones; Outlook on Windows shows frame one. Sharp 1200 px stills
+  stay in `img/*-big.jpg`. If the GIFs must be smaller: lower FPS or raise gifsicle `--lossy` in `build/animate.py`.
+  Rebuild: `cd build && node compose.js && python3 animate.py` (needs `apt-get install gifsicle`). Layers: `build/img/*-clean.jpg`
+  (wing painted out, OpenCV inpaint), `*-over.png` (shade + word + caption, transparent), `*-cut.png` (wing + pilot, made with
+  rembg: BiRefNet for TAPALPA, ISNet for INDIA; redo needs `pip install "rembg[cpu]" opencv-python-headless`).
 - **Panel details (owner, 6 Dec 2026):** India details and the trip strip are now rounded cards with 18 px inner padding;
   all cards use `border-spacing:0` so divider lines run edge to edge and episode thumbnails sit flush (rounded left corners).
 - Owner still to confirm: B as the final look, the four numbers, the promise "Trip news here first".
@@ -77,7 +77,20 @@ Last updated: 5 Dec 2026 (Newsletter Hub 2).
 - Tom de Dorlodot has no transcript yet (vidIQ credits ran out; they refill 20 Dec 2026).
 - Open: photo credit for the Himalaya snow photo, subject line, numbers refreshed on send day.
 
-### Next steps (for Newsletter Hub 3)
+### What the owner asked last (7 Dec 2026, end of Newsletter Hub 3)
+
+- "Looks good, but something feels missing." My answer: **the owner's own voice**. It reads like an index, not a letter.
+  Suggested, in order: (1) a short first-person story from the season (80 to 120 words) with one of the owner's own photos,
+  right after the numbers; (2) one real quote from a past tour guest or listener (name, country) just before India;
+  (3) one full-width photo as a pause between "The other eight" and "From the field". The owner hasn't chosen yet, and the
+  story and the quote must come from them: never invent either.
+- **Owner: "let's design the other sections section by section, or give me an editable artifact and I'll do the needful there."**
+  Recommended: section by section in the chat (one section at a time on the review page, owner approves, next), because the
+  email has to stay email-safe HTML, and in-place editing of that HTML in a page is fragile. An editable copy (the artifact
+  can save edits made on the page; load the `artifact-capabilities` skill) is the alternative if the owner prefers it.
+  Ask which, then start with the top section after the hero.
+
+### Next steps (older, from Newsletter Hub 2)
 
 1. Wait for the owner's verdict on version B (mock-up link above). Make any changes they ask for, check the email at
    600 and 375 px and the review page at 1440 and 390 px with Playwright, republish the artifact, push the sources.
@@ -118,4 +131,4 @@ These are website or YouTube fixes; raise them with the website chats or the own
 |---|------|------|------|
 | 1 | to 5 Dec 2026 | Cowork chat: built issue 01 (Jean-Baptiste Chandelier) | Cowork |
 | 2 | 5 Dec 2026 | Set-up in this repo; handover, template copy, CLAUDE.md rule; issue 01 draft deleted, restart from scratch; 10 old drafts deleted on owner's choice; Letter 01 mock-ups A and B, B rebuilt with thumbnails and less text | https://claude.ai/code/session_018Da7i64jkVYnPWHYqbtuEi |
-| 3 | from 5 Dec 2026 | Letter 01: owner's verdict on version B, then the MailerLite draft | https://claude.ai/code/session_018Da7i6GvxwBrVGJbZzaPSL |
+| 3 | 5 to 7 Dec 2026 | Letter 01 polish: solid then AI-cut wings, glows and gradient cards, padded India panels, parallax GIF heroes; "what's missing" advice | https://claude.ai/code/session_018Da7i6GvxwBrVGJbZzaPSL |
