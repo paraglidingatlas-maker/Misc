@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garud restyle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=IBM+Plex+Sans+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a modern instrument, calm, confident, not a terminal
+   IDEA: Garud wearing the same Glacier look as the in-flight display
+   PICTURE: three real phone screens (Today, In flight, Debrief), live
+   COLOUR and TYPE: near-black, frosted cards, teal lift, orange action, pink pulse; Barlow Condensed numerals, Plex Condensed text
+   LAYOUT: three phones in a row, swipeable on a phone; what changed underneath */
+:root{--page:#ECEAE5;--ink:#15161A;--sub:#5A5650;--line:#D6D1C7}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--page:#060709;--ink:#EDEDE8;--sub:#A3A29C;--line:#2A2B30}}
+:root[data-theme="dark"]{--page:#060709;--ink:#EDEDE8;--sub:#A3A29C;--line:#2A2B30}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 'IBM Plex Sans Condensed',sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:28px 16px 56px}
+h1{margin:0;font:700 40px/1.05 'Barlow Condensed',sans-serif;text-wrap:balance}
+.lead{margin:8px 0 0;color:var(--sub);font-size:17px;max-width:68ch}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px}
+@media(max-width:900px){.row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:8px}.row>figure{flex:0 0 86%;scroll-snap-align:center}}
+figure{margin:0}
+figcaption{font:600 20px 'Barlow Condensed',sans-serif;margin:0 0 8px}
+.frame{position:relative;width:100%;max-width:390px;aspect-ratio:390/844;border-radius:40px;overflow:hidden;background:#07090C;box-shadow:0 18px 44px rgba(0,0,0,.3)}
+.scr{position:absolute;top:0;left:0;width:390px;height:844px;transform-origin:0 0;overflow:hidden}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;margin-top:40px}
+@media(max-width:800px){.cols{grid-template-columns:minmax(0,1fr)}}
+h2{font:700 28px/1.1 'Barlow Condensed',sans-serif;margin:0 0 10px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td{padding:9px 8px 9px 0;border-top:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--sub);width:42%}
+p{max-width:64ch}
+.sub{color:var(--sub)}
+/* ---- phone screens ---- */
+.S{--bg:#07090C;--card:rgba(255,255,255,.055);--ln:rgba(255,255,255,.09);--tx:#F4F4F0;--mu:#9C9CA8;--ok:#5EF0D8;--mid:#FFE066;--bad:#FF6B3D;--or:#FF5F00;--hr:#FF8FB1;--lift:#B5F56A;
+  background:radial-gradient(120% 60% at 50% 0%,rgba(94,240,216,.10),transparent 60%),var(--bg);color:var(--tx);font-family:'IBM Plex Sans Condensed',sans-serif;height:100%;position:relative}
+.S .num{font-family:'Barlow Condensed',sans-serif;font-weight:800;line-height:1}
+.st{height:50px;display:flex;align-items:center;justify-content:space-between;padding:6px 22px 0;font:600 18px 'Barlow Condensed';color:var(--mu)}
+.st i{display:inline-block;width:22px;height:11px;border:1.5px solid var(--mu);border-radius:3px;position:relative}.st i::after{content:"";position:absolute;inset:1.5px 5px 1.5px 1.5px;background:var(--mu);border-radius:1px}
+.pad{padding:0 20px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:24px;backdrop-filter:blur(16px)}
+.lbl{font-size:13px;color:var(--mu)}
+.chip{display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 13px;border-radius:17px;background:var(--card);border:1px solid var(--ln);font-size:14px;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok)}
+.pulse{animation:pu 1s ease-in-out infinite}
+@keyframes pu{50%{transform:scale(1.5);opacity:.6}}
+.btn{display:flex;align-items:center;justify-content:center;height:60px;border-radius:30px;background:var(--or);color:#fff;font:700 18px 'IBM Plex Sans Condensed';border:0;width:100%;cursor:pointer;position:relative;overflow:hidden;touch-action:none;user-select:none}
+.btn b{position:absolute;inset:0;background:rgba(0,0,0,.25);transform-origin:0 50%;transform:scaleX(0)}
+.btn span{position:relative}
+.nav{position:absolute;left:16px;right:16px;bottom:16px;height:56px;border-radius:28px;background:rgba(20,22,27,.8);border:1px solid var(--ln);backdrop-filter:blur(16px);display:flex;align-items:center;padding:4px}
+.nav span{flex:1;text-align:center;font-weight:600;font-size:15px;color:var(--mu);height:48px;line-height:48px;border-radius:24px}
+.nav .on{background:var(--tx);color:var(--bg)}
+.log{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:12px 0;border-top:1px solid var(--ln)}
+.log:first-of-type{border-top:0}
+.log .t{font-weight:600;font-size:16px}.log .m{font-size:13px;color:var(--mu)}
+.log .v{grid-row:span 2;align-self:center;text-align:right;font-family:'Barlow Condensed';font-weight:700;font-size:24px;color:var(--hr)}
+.log .v small{font-size:12px;color:var(--mu);font-weight:500;margin-left:3px}
+.fd{display:grid;grid-template-columns:30px 1fr;gap:4px 10px;padding:12px 0;border-top:1px solid var(--ln)}
+.fd .n{font:800 26px/1 'Barlow Condensed';color:var(--or)}
+.fd .tm{display:inline-block;margin-top:4px;font-size:12px;color:var(--ok);background:rgba(94,240,216,.1);border-radius:8px;padding:1px 7px}
+.scroll{overflow-y:auto;height:100%;scrollbar-width:none}.scroll::-webkit-scrollbar{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Garud, restyled in the Glacier look</h1>
+<p class="lead">The same three screens Garud has today, with the in-flight display's look: soft dark glass instead of hairline boxes, big condensed numbers instead of monospace, plain-language labels, colour only where it means something. Numbers on the screens are samples. The in-flight screen runs live, and its button is press-and-hold.</p>
+
+<div class="row">
+<figure><figcaption>Today</figcaption><div class="frame"><div class="scr"><div class="S">
+  <div class="st"><span>09:41</span><span style="display:flex;gap:8px;align-items:center"><svg width="56" height="14" viewBox="0 0 56 14"><circle cx="4" cy="7" r="4" fill="#5EF0D8"/><g fill="#9C9CA8"><rect x="14" y="9" width="3" height="4" rx="1"/><rect x="19" y="6" width="3" height="7" rx="1"/><rect x="24" y="3" width="3" height="10" rx="1"/><rect x="29" y="0" width="3" height="13" rx="1"/></g><rect x="37.75" y="1.75" width="17.5" height="10.5" rx="2.5" fill="none" stroke="#9C9CA8" stroke-width="1.5"/><rect x="39.5" y="3.5" width="11" height="7" rx="1.2" fill="#9C9CA8"/></svg></span></div>
+  <div class="pad">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:4px"><span class="num" style="font-size:22px;font-weight:700;letter-spacing:.06em">GARUD</span><span class="chip" style="height:28px;font-size:12px;color:var(--mu)">Sample data</span></div>
+    <div class="lbl" style="margin-top:14px">Tuesday 8 December</div>
+    <div class="num" style="font-size:46px;margin-top:2px">Good to fly</div>
+    <div class="card" style="margin-top:16px;padding:16px;display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center">
+      <svg viewBox="0 0 104 104" width="104" height="104" aria-label="Readiness 78 of 100"><circle cx="52" cy="52" r="44" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="9"/><circle cx="52" cy="52" r="44" fill="none" stroke="#5EF0D8" stroke-width="9" stroke-linecap="round" stroke-dasharray="215.6 276.5" transform="rotate(-90 52 52)" style="filter:drop-shadow(0 0 6px rgba(94,240,216,.6))"/><text x="52" y="60" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="34" fill="#F4F4F0">78</text><text x="52" y="78" text-anchor="middle" font-family="IBM Plex Sans Condensed" font-size="11" fill="#9C9CA8">readiness</text></svg>
+      <div style="display:grid;gap:8px">
+        <div><span class="lbl">Resting pulse</span><div><span class="num" style="font-size:26px">58</span> <span style="font-size:13px;color:var(--ok)">2 under usual</span></div></div>
+        <div><span class="lbl">Variability</span><div><span class="num" style="font-size:26px">54</span><span class="lbl"> ms</span> <span style="font-size:13px;color:var(--ok)">5 above usual</span></div></div>
+        <div><span class="lbl">Sleep</span><div><span class="num" style="font-size:26px">7:20</span> <span style="font-size:13px;color:var(--mu)">as usual</span></div></div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:12px;padding:14px 16px;font-size:15px;line-height:1.4"><span style="color:var(--ok);font-weight:600">Focus today</span><br>Keep your pulse under 130 on launch. Breathe out on the run.</div>
+    <div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap"><span class="chip"><span class="dot pulse" style="background:var(--hr)"></span>Strap <b class="num" id="hp" style="font-size:18px;color:var(--hr)">72</b></span><span class="chip"><span class="dot"></span>GPS</span><span class="chip"><span class="dot"></span>Barometer</span></div>
+    <button class="btn" style="margin-top:14px" type="button"><span>Start flight</span></button>
+    <div style="display:flex;justify-content:space-between;margin-top:18px"><span class="num" style="font-size:22px;font-weight:700">Logbook</span><span class="lbl">See all</span></div>
+    <div class="log"><span class="t">Kerio Valley</span><span class="v">104<small>bpm</small></span><span class="m">6 Dec · 2:14 · 2 950 m</span></div>
+  </div>
+  <div class="nav"><span class="on">Today</span><span>Logbook</span><span>Settings</span></div>
+</div></div></div></figure>
+
+<figure><figcaption>In flight</figcaption><div class="frame"><div class="scr"><div class="S" id="live" style="background:var(--bg)">
+  <div class="st"><span>11:52</span><span style="display:flex;gap:8px;align-items:center"><svg width="56" height="14" viewBox="0 0 56 14"><circle cx="4" cy="7" r="4" fill="#5EF0D8"/><g fill="#9C9CA8"><rect x="14" y="9" width="3" height="4" rx="1"/><rect x="19" y="6" width="3" height="7" rx="1"/><rect x="24" y="3" width="3" height="10" rx="1"/><rect x="29" y="0" width="3" height="13" rx="1"/></g><rect x="37.75" y="1.75" width="17.5" height="10.5" rx="2.5" fill="none" stroke="#9C9CA8" stroke-width="1.5"/><rect x="39.5" y="3.5" width="11" height="7" rx="1.2" fill="#9C9CA8"/></svg></span></div>
+  <div class="pad" style="display:flex;justify-content:space-between;align-items:center"><span class="chip"><span class="dot pulse" style="background:#FF3B30"></span>REC <b class="num" id="rec" style="font-size:18px">1:12:40</b></span><span class="chip" style="color:var(--mu);font-size:13px">Simulated</span></div>
+  <svg id="ring" viewBox="0 0 390 330" width="390" height="330" style="display:block;margin-top:6px" aria-label="Climb rate"></svg>
+  <div class="pad" style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:-6px">
+    <div><div class="lbl">Altitude</div><div class="num" style="font-size:58px"><span id="alt">1 842</span><span class="lbl" style="font-size:16px;font-weight:500"> m</span></div></div>
+    <div style="text-align:right"><div class="lbl">Gaining</div><div class="num" style="font-size:30px;color:var(--ok)" id="gain">+156</div><div class="lbl">m/min</div></div>
+  </div>
+  <div class="pad" style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px">
+    <div class="card" style="padding:14px 16px"><div class="lbl">Speed</div><div class="num" style="font-size:46px"><span id="spd">38</span><span class="lbl" style="font-size:14px;font-weight:500"> km/h</span></div></div>
+    <div class="card" style="padding:14px 16px"><div class="lbl" style="display:flex;justify-content:space-between">Pulse <span id="zone" style="color:var(--ok)">calm</span></div><div class="num" style="font-size:46px;color:var(--hr)"><span id="bpm">112</span><span class="lbl" style="font-size:14px;font-weight:500"> bpm</span></div></div>
+  </div>
+  <div class="pad" style="margin-top:12px"><div class="card" style="padding:12px 16px;display:grid;grid-template-columns:1fr 1fr;gap:16px"><div><div class="lbl">Climb, 2 min</div><svg id="spk2" width="140" height="40" viewBox="0 0 140 40"></svg></div><div><div class="lbl">Pulse, 2 min</div><svg id="spk3" width="140" height="40" viewBox="0 0 140 40"></svg></div></div></div>
+  <div class="pad" style="position:absolute;left:0;right:0;bottom:24px"><button class="btn" id="land" type="button"><b></b><span id="landT">Hold to land</span></button></div>
+</div></div></div></figure>
+
+<figure><figcaption>Debrief</figcaption><div class="frame"><div class="scr"><div class="S scroll">
+  <div class="st"><span>14:20</span><span style="display:flex;gap:8px;align-items:center"><svg width="56" height="14" viewBox="0 0 56 14"><circle cx="4" cy="7" r="4" fill="#5EF0D8"/><g fill="#9C9CA8"><rect x="14" y="9" width="3" height="4" rx="1"/><rect x="19" y="6" width="3" height="7" rx="1"/><rect x="24" y="3" width="3" height="10" rx="1"/><rect x="29" y="0" width="3" height="13" rx="1"/></g><rect x="37.75" y="1.75" width="17.5" height="10.5" rx="2.5" fill="none" stroke="#9C9CA8" stroke-width="1.5"/><rect x="39.5" y="3.5" width="11" height="7" rx="1.2" fill="#9C9CA8"/></svg></span></div>
+  <div class="pad" style="padding-bottom:30px">
+    <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:26px;color:var(--mu)">‹</span><span class="chip" style="font-size:13px">Share</span></div>
+    <div class="lbl" style="margin-top:6px">Saturday 6 December · sample flight</div>
+    <div class="num" style="font-size:40px;margin-top:2px">Kerio Valley</div>
+    <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:14px">
+      <div><div class="lbl">Time</div><div class="num" style="font-size:32px">2:14</div></div>
+      <div><div class="lbl">Max alt</div><div class="num" style="font-size:32px">2 950</div></div>
+      <div><div class="lbl">Best climb</div><div class="num" style="font-size:32px;color:var(--ok)">+4.8</div></div>
+      <div><div class="lbl">Avg pulse</div><div class="num" style="font-size:32px;color:var(--hr)">104</div></div>
+    </div>
+    <div class="card" style="margin-top:16px;padding:14px 14px 10px">
+      <div style="display:flex;gap:14px;font-size:13px;color:var(--mu)"><span><span style="color:var(--ok)">■</span> altitude</span><span><span style="color:var(--hr)">━</span> pulse</span></div>
+      <svg id="chart" viewBox="0 0 320 150" width="100%" style="display:block;margin-top:6px" aria-label="Altitude and pulse over the flight"></svg>
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--mu)"><span>Take-off 11:02</span><span>Landing 13:16</span></div>
+    </div>
+    <div class="num" style="font-size:22px;font-weight:700;margin-top:18px">What stood out</div>
+    <div class="fd"><span class="n">1</span><div>Pulse peaked at 148 on launch, then settled in 4 minutes.<br><span class="tm">0:00:40</span></div></div>
+    <div class="fd"><span class="n">2</span><div>Calmest in strong lift: 96 bpm while climbing at +3 m/s.<br><span class="tm">0:52:10</span></div></div>
+    <div class="fd"><span class="n">3</span><div>Pulse rose 20 bpm on the final glide. Plan the landing earlier.<br><span class="tm">2:06:30</span></div></div>
+    <div class="card" style="margin-top:14px;padding:14px 16px">
+      <div class="lbl">Heart rate variability</div>
+      <div style="display:flex;align-items:baseline;gap:10px"><span class="num" style="font-size:40px">41</span><span class="lbl">ms · usual 49</span></div>
+      <div style="height:8px;border-radius:4px;background:rgba(255,255,255,.1);margin-top:8px;position:relative"><div style="width:58%;height:100%;border-radius:4px;background:var(--mid)"></div><div style="position:absolute;left:70%;top:-6px;width:3px;height:20px;border-radius:2px;background:var(--tx)"></div></div>
+      <div style="font-size:13px;color:var(--mu);margin-top:8px">A bit more stressed than usual. Normal after a long cross-country.</div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr auto;gap:10px;margin-top:16px;align-items:center"><button class="btn" type="button"><span>Share IGC track</span></button><span class="lbl" style="padding:0 8px">CSV</span></div>
+  </div>
+</div></div></div></figure>
+</div>
+
+<div class="cols">
+<div>
+<h2>What changes</h2>
+<table>
+<tr><td>Labels</td><td>Spaced capitals in monospace become plain sentence-case words.</td></tr>
+<tr><td>Numbers</td><td>Default font becomes Barlow Condensed: bigger, tighter, readable at arm's length.</td></tr>
+<tr><td>Panels</td><td>Square hairline boxes with orange corner brackets become soft frosted cards with 24 px corners.</td></tr>
+<tr><td>Buttons</td><td>Outlined capitals become one solid orange pill per screen. Ending a flight is press-and-hold, so it can't happen by accident.</td></tr>
+<tr><td>Colour</td><td>Orange is used for actions only. Teal means lift or good, pink means pulse, yellow means watch it.</td></tr>
+<tr><td>Structure</td><td>Today, Logbook and Settings tabs; the debrief tells you what stood out before it shows charts.</td></tr>
+<tr><td>Feel</td><td>Edge to edge under the status bar, smooth number roll, haptic tick on land and on findings.</td></tr>
+</table>
+</div>
+<div>
+<h2>Why this look</h2>
+<p>It matches what you asked for in the Garud brief: futuristic and modern, but not the "AI app" style of neon outlines on black. And it is the same look as the in-flight display, so Garud and the flight screens become one app. For bright sun, the Alpine Day light skin switches in automatically.</p>
+<p class="sub">How it's done in the app: almost all of it is one theme file in Garud (colours, the two fonts, card and button shapes), then a pass over the three screens. The data and recording code don't change.</p>
+</div>
+</div>
+</div>
+<script>
+{
+const fit=()=>document.querySelectorAll('.frame').forEach(f=>{f.querySelector('.scr').style.transform=`scale(${f.clientWidth/390})`;});
+fit();new ResizeObserver(fit).observe(document.querySelector('.row'));
+// debrief chart: altitude area + pulse line
+const N=80,alt=[],hr=[];for(let i=0;i<N;i++){const x=i/(N-1);alt.push(1300+1500*Math.sin(Math.PI*Math.min(1,x*1.15))*(0.75+0.25*Math.sin(x*19))*(x>.9?(1-x)*10:1));hr.push(100+48*Math.exp(-x*40)+10*Math.sin(x*23)-6*Math.sin(x*7)+(x>.88?22*(x-.88)/.12:0));}
+const X=i=>i/(N-1)*320,YA=v=>145-(v-1000)/2200*130,YH=v=>145-(v-70)/90*130;
+const ap=alt.map((v,i)=>`${X(i).toFixed(1)},${YA(Math.max(1000,v)).toFixed(1)}`).join(' ');
+const hp=hr.map((v,i)=>`${X(i).toFixed(1)},${YH(v).toFixed(1)}`).join(' ');
+const mk=[[0.005,'1'],[0.39,'2'],[0.94,'3']].map(([f,n])=>`<g transform="translate(${Math.max(9,Math.min(311,f*320)).toFixed(1)} 10)"><circle r="8" fill="#FF5F00"/><text y="3.5" text-anchor="middle" font-size="10" font-weight="800" fill="#fff" font-family="Barlow Condensed">${n}</text></g>`).join('');
+document.getElementById('chart').innerHTML=`<defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5EF0D8" stop-opacity=".35"/><stop offset="1" stop-color="#5EF0D8" stop-opacity=".02"/></linearGradient></defs><polygon points="0,145 ${ap} 320,145" fill="url(#ag)"/><polyline points="${ap}" fill="none" stroke="#5EF0D8" stroke-width="1.5"/><polyline points="${hp}" fill="none" stroke="#FF8FB1" stroke-width="2" stroke-linejoin="round"/>${mk}`;
+// live screen
+const ring=document.getElementById('ring');
+const CX=195,CY=170,R=128,A0=-135,SW=270;
+const pol=(a,r)=>{const t=(a-90)*Math.PI/180;return[CX+r*Math.cos(t),CY+r*Math.sin(t)];};
+const arc=(a1,a2,r)=>{const[x1,y1]=pol(a1,r),[x2,y2]=pol(a2,r);return `M${x1.toFixed(1)} ${y1.toFixed(1)}A${r} ${r} 0 ${Math.abs(a2-a1)>180?1:0} ${a2>a1?1:0} ${x2.toFixed(1)} ${y2.toFixed(1)}`;};
+let t=0,vz=1.8,vs=1.8,alt0=1842,altS=1842,sp=38,bpm=112,bpS=112,sec=4360,hist=Array.from({length:60},(_,i)=>1.5*Math.sin(i/6)+0.8),ph=Array.from({length:60},(_,i)=>108+6*Math.sin(i/7));let last=performance.now(),acc=0;
+const fmt=n=>Math.round(n).toLocaleString('en-GB').replace(/,/g,' ');
+function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;t+=dt;sec+=dt;
+  const target=2.2*Math.sin(t/4)+1.2*Math.sin(t/1.7+1)+0.6;vz+=(target-vz)*(1-Math.exp(-dt/0.4));vs+=(vz-vs)*(1-Math.exp(-dt/0.5));
+  altS+=vs*dt*6;bpm=104+vs*4+6*Math.sin(t/3);bpS+=(bpm-bpS)*(1-Math.exp(-dt/1.2));sp=38+3*Math.sin(t/5);
+  acc+=dt;if(acc>.25){acc=0;hist.push(vs);if(hist.length>60)hist.shift();
+    document.getElementById('alt').textContent=fmt(Math.round(altS/5)*5);document.getElementById('spd').textContent=Math.round(sp);
+    document.getElementById('bpm').textContent=Math.round(bpS);const z=document.getElementById('zone');z.textContent=bpS>125?'high':bpS>110?'working':'calm';z.style.color=bpS>125?'#FF6B3D':bpS>110?'#FFE066':'#5EF0D8';
+    const s=Math.floor(sec);document.getElementById('rec').textContent=`${Math.floor(s/3600)}:${String(Math.floor(s/60)%60).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;
+    document.getElementById('hp').textContent=Math.round(70+3*Math.sin(t));
+    ph.push(bpS);if(ph.length>60)ph.shift();
+    const g=document.getElementById('gain');const gm=Math.round(vs*60/2)*2;g.textContent=(gm>=0?'+':'−')+Math.abs(gm);g.style.color=gm>=0?'#5EF0D8':'#FF6B3D';
+    document.getElementById('spk2').innerHTML=`<path d="M0 20H140" stroke="rgba(255,255,255,.12)"/><polyline points="${hist.map((v,i)=>`${(i/59*140).toFixed(1)},${(20-v*4).toFixed(1)}`).join(' ')}" fill="none" stroke="#5EF0D8" stroke-width="2" stroke-linejoin="round"/>`;
+    const lo=Math.min(...ph)-2,hi=Math.max(...ph)+2;document.getElementById('spk3').innerHTML=`<polyline points="${ph.map((v,i)=>`${(i/59*140).toFixed(1)},${(38-(v-lo)/(hi-lo)*36).toFixed(1)}`).join(' ')}" fill="none" stroke="#FF8FB1" stroke-width="2" stroke-linejoin="round"/>`;}
+  const v=Math.round(vs*10)/10,up=v>=0,col=v>=0.2?'#5EF0D8':v<=-1.5?'#FF6B3D':'#F4F4F0';
+  const mid=A0+SW/2,f=Math.max(-4,Math.min(4,vs))/4,end=mid+f*SW/2;
+  let h=`<defs><filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><radialGradient id="rg" cx="${CX}" cy="${CY}" r="170" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${col}" stop-opacity=".16"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></radialGradient></defs><circle cx="${CX}" cy="${CY}" r="170" fill="url(#rg)"/>`;
+  h+=`<path d="${arc(A0,A0+SW,R)}" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="16" stroke-linecap="round"/>`;
+  for(let k=-4;k<=4;k++){const a=mid+k*SW/8,[x1,y1]=pol(a,R-16),[x2,y2]=pol(a,R-24);h+=`<path d="M${x1.toFixed(1)} ${y1.toFixed(1)}L${x2.toFixed(1)} ${y2.toFixed(1)}" stroke="rgba(255,255,255,${k?0.25:0.6})" stroke-width="2"/>`;}
+  if(Math.abs(end-mid)>0.5)h+=`<path d="${arc(mid,end,R)}" fill="none" stroke="${col}" stroke-width="16" stroke-linecap="round" filter="url(#g)"/>`;
+  h+=`<text x="${CX}" y="${CY+30}" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="104" fill="${col}" filter="url(#g)">${up?'+':'−'}${Math.abs(v).toFixed(1)}</text><text x="${CX}" y="${CY+62}" text-anchor="middle" font-family="IBM Plex Sans Condensed" font-size="15" fill="#9C9CA8">${up?'climb':'sink'} m/s</text>`;
+  const [lx,ly]=pol(A0,R+4),[hx,hy]=pol(A0+SW,R+4);
+  h+=`<text x="${lx+4}" y="${ly+22}" font-family="Barlow Condensed" font-size="16" fill="#9C9CA8">−4</text><text x="${hx-4}" y="${hy+22}" text-anchor="end" font-family="Barlow Condensed" font-size="16" fill="#9C9CA8">+4</text>`;
+  ring.innerHTML=h;requestAnimationFrame(frame);}
+requestAnimationFrame(frame);
+// press and hold to land
+const land=document.getElementById('land'),bar=land.querySelector('b'),lt=document.getElementById('landT');let hold=null;
+const stop=()=>{if(hold){cancelAnimationFrame(hold.r);hold=null;}bar.style.transition='transform .25s';bar.style.transform='scaleX(0)';};
+land.addEventListener('pointerdown',e=>{e.preventDefault();bar.style.transition='none';const t0=performance.now();const go=n=>{const k=Math.min(1,(n-t0)/1200);bar.style.transform=`scaleX(${k})`;if(k>=1){lt.textContent='Saved to logbook';navigator.vibrate?.(30);hold=null;setTimeout(()=>{lt.textContent='Hold to land';stop();},1800);return;}hold.r=requestAnimationFrame(go);};hold={r:requestAnimationFrame(go)};});
+['pointerup','pointerleave','pointercancel'].forEach(ev=>land.addEventListener(ev,()=>{if(hold)stop();}));
+}
+</script>
+</body>
+</html>

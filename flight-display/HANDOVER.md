@@ -6,4 +6,6 @@ Live prototypes are claude.ai artifacts (see the owner's brief for the full list
   (publish the file as `index.html`). Uses sample record/PB speeds, climb, times and cylinder until the owner sends real ones.
 - Glide page, goal horizon: https://claude.ai/artifact/53unaFj17D5Ky3KxsCNasL (source only in the artifact).
 
+- Garud restyle mockup (8 Dec 2026): https://claude.ai/artifact/D9hN9d8TrpvCok3N25B16T — source `flight-display/garud-restyle.html`. Garud screens (Today, In flight, Debrief) in the Glacier look; not yet built into the Garud app.
+
 Open: owner's real record numbers; rows vs free placement for layouts (recommended: rows); landscape versions.
