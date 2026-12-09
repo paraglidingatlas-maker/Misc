@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garud: seven looks</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Barlow+Condensed:ital,wght@0,500;0,700;0,800;1,700;1,800;1,900&family=DM+Sans:opsz,wght@9..40,300..700&family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600;700;800&family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,300..900&family=Titillium+Web:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a design review, honest and visual
+   IDEA: one screen, seven outfits, like a fitting room
+   PICTURE: seven live phones showing the same Garud Today screen
+   COLOUR and TYPE: page neutral so each look speaks for itself; Barlow Condensed titles
+   LAYOUT: shortlist first, then the phones in a grid (swipe on a phone), then the verdict table */
+:root{color-scheme:light dark;--bg:light-dark(#ECEAE5,#060709);--ink:light-dark(#15161A,#EDEDE8);--sub:light-dark(#5A5650,#A3A29C);--line:light-dark(#D6D1C7,#2A2B30);--card:light-dark(#fff,#121317)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'IBM Plex Sans Condensed',sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:28px 16px 56px}
+h1{margin:0;font:700 42px/1.05 'Barlow Condensed',sans-serif;text-wrap:balance}
+h2{margin:0 0 10px;font:700 30px/1.1 'Barlow Condensed',sans-serif}
+.lead{margin:10px 0 0;color:var(--sub);font-size:17px;max-width:70ch}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0 8px}
+.pick div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.pick b{display:block;font:700 22px 'Barlow Condensed'}
+.pick span{color:var(--sub);font-size:15px}
+@media(max-width:760px){.pick{grid-template-columns:minmax(0,1fr)}}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 22px;margin-top:28px}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:820px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:10px}.grid>figure{flex:0 0 84%;scroll-snap-align:center}}
+figure{margin:0}
+.frame{position:relative;width:100%;aspect-ratio:390/844;border-radius:34px;overflow:hidden;box-shadow:0 14px 36px rgba(0,0,0,.28);background:#000}
+.scr{position:absolute;top:0;left:0;width:390px;height:844px;transform-origin:0 0;overflow:hidden}
+figcaption{margin-top:12px}
+figcaption b{font:700 24px/1.1 'Barlow Condensed'}
+figcaption .seen{font-size:14px;color:var(--sub);margin:2px 0 6px}
+figcaption p{margin:0 0 8px;font-size:15px;line-height:1.4}
+.meters{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:13px;color:var(--sub)}
+.dots{letter-spacing:2px;color:var(--ink)}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:10px;background:#FF5F00;color:#fff;margin-left:6px;vertical-align:3px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+th,td{text-align:left;padding:9px 10px 9px 0;border-top:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--sub);font-size:14px}
+.verdict{margin-top:44px}
+.src{margin-top:28px;font-size:14px;color:var(--sub)}
+.src a{color:inherit}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--sub)}}
+
+/* shared phone bits */
+.sb{height:50px;display:flex;justify-content:space-between;align-items:center;padding:6px 24px 0;font-weight:600;font-size:16px}
+.ph{position:relative;height:100%}
+.pd{padding:0 20px}
+@keyframes pu{50%{transform:scale(1.6);opacity:.5}}
+.beat{display:inline-block;width:8px;height:8px;border-radius:50%;animation:pu 1s ease-in-out infinite}
+
+/* 1 Glacier */
+.gl{background:radial-gradient(120% 60% at 50% 0%,rgba(94,240,216,.12),transparent 60%),#07090C;color:#F4F4F0;font-family:'IBM Plex Sans Condensed'}
+.gl .sb{color:#9C9CA8;font-family:'Barlow Condensed';font-size:18px}
+.gl .n{font-family:'Barlow Condensed';font-weight:800;line-height:1}
+.gl .c{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.09);border-radius:24px}
+.gl .l{font-size:13px;color:#9C9CA8}
+.gl .btn{height:60px;border-radius:30px;background:#FF5F00;display:grid;place-items:center;font-weight:700;font-size:18px}
+/* 2 Material 3 Expressive */
+.m3{background:#131316;color:#E4E2E6;font-family:'Roboto Flex'}
+.m3 .sb{color:#C6C6D0}
+.m3 .hd{font-size:46px;font-weight:700;font-variation-settings:'wdth' 118;letter-spacing:-.5px;line-height:1.05}
+.m3 .c{background:#1F1F24;border-radius:28px}
+.m3 .grp{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.m3 .grp div{background:#2A2A30;padding:14px 12px;border-radius:8px}
+.m3 .grp div:first-child{border-radius:24px 8px 8px 24px}.m3 .grp div:last-child{border-radius:8px 24px 24px 8px}
+.m3 .chip{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 14px;border-radius:10px;border:1px solid #45464F;font-size:14px;font-weight:500}
+.m3 .fab{position:absolute;right:20px;bottom:104px;height:72px;padding:0 28px 0 22px;border-radius:24px;background:#FFB59E;color:#5C1A00;display:flex;align-items:center;gap:12px;font-size:19px;font-weight:600;font-variation-settings:'wdth' 110;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.m3 .nav{position:absolute;left:0;right:0;bottom:0;height:84px;background:#1B1B20;display:flex;justify-content:space-around;align-items:center;padding-bottom:6px}
+.m3 .nav div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;font-weight:600;color:#C6C6D0}
+.m3 .nav i{width:56px;height:30px;border-radius:15px;display:grid;place-items:center;font-style:normal;font-size:16px}
+.m3 .nav .on i{background:#3E4759;color:#D8E2FF}
+/* 3 Liquid Glass */
+.lg{color:#fff;font-family:Inter;background:#5E8FC4}
+.lg .bgimg{position:absolute;inset:0}
+.lg .sb{position:relative;color:#fff}
+.lg .gls{background:rgba(255,255,255,.16);backdrop-filter:blur(22px) saturate(170%);-webkit-backdrop-filter:blur(22px) saturate(170%);border:1px solid rgba(255,255,255,.38);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 8px 24px rgba(10,20,40,.18);border-radius:30px}
+.lg .ts{text-shadow:0 1px 10px rgba(0,0,0,.25)}
+/* 4 Health coach */
+.hc{background:linear-gradient(180deg,#151A3D 0%,#0D1029 55%,#0A0B1C 100%);color:#EEF0FF;font-family:'DM Sans'}
+.hc .sb{color:#AEB3D6}
+.hc .c{background:rgba(255,255,255,.06);border-radius:22px}
+.hc .row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 10px;padding:11px 0;border-top:1px solid rgba(255,255,255,.07)}
+.hc .bar{grid-column:1/-1;height:4px;border-radius:2px;background:rgba(255,255,255,.1)}
+.hc .bar i{display:block;height:100%;border-radius:2px;background:linear-gradient(90deg,#7DE3D3,#A99BFF)}
+/* 5 Bento */
+.bn{background:#ECEEF1;color:#121418;font-family:'Inter Tight'}
+.bn .sb{color:#121418}
+.bn .t{background:#fff;border-radius:22px;padding:14px;position:relative;overflow:hidden}
+.bn .k{font-size:12px;font-weight:600;color:#6B7280;text-transform:none}
+.bn .v{font-weight:800;line-height:1;letter-spacing:-.5px}
+.bn .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+/* 6 Broadcast */
+.bc{background:#050505;color:#fff;font-family:'Titillium Web'}
+.bc .sb{color:#9a9a9a}
+.bc .it{font-family:'Barlow Condensed';font-style:italic;font-weight:900;text-transform:uppercase;line-height:.9}
+.bc .sk{transform:skewX(-14deg)}.bc .sk>*{display:inline-block;transform:skewX(14deg)}
+.bc .tw{display:grid;grid-template-columns:8px 1fr auto auto;align-items:center;gap:0 12px;height:50px;border-bottom:1px solid #1d1d1d;font-size:15px;font-weight:600}
+.bc .tw i{height:30px;transform:skewX(-14deg)}
+.bc .tw .val{font-family:'Barlow Condensed';font-weight:800;font-size:26px;font-style:italic;text-align:right}
+.bc .tw .d{font-size:13px;font-weight:700;width:52px;text-align:right}
+/* 7 Alpine topo */
+.al{background:#F6F8F9;color:#0E2433;font-family:Archivo}
+.al .sb{color:#0E2433}
+.al .hd{font-weight:800;font-stretch:115%;letter-spacing:-.5px}
+.al .c{background:rgba(255,255,255,.88);border:1px solid #D3DDE4;border-radius:16px}
+.al .k{font-size:12px;font-weight:600;letter-spacing:.02em;color:#557083}
+.al .n{font-weight:700;font-stretch:80%;line-height:1}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Seven looks for Garud, on the same screen</h1>
+<p class="lead">Each phone is Garud's Today screen with identical sample data, dressed in a different design language that is current in 2025–26. Under each: where you've seen it, what it does well and badly, and how hard it is to build in the Android app. The in-flight screens keep the high-contrast instrument look whichever you pick; this choice is about everything on the ground.</p>
+<div class="pick">
+<div><b>1 · Broadcast</b><span>Most distinctive. Sports-TV graphics like the SailGP look you liked; futuristic without the "AI app" neon; reads well in sun.</span></div>
+<div><b>2 · Glacier</b><span>The safe choice. It already matches the flight screens, so the whole app feels like one product.</span></div>
+<div><b>3 · Bento</b><span>Best for a customisable Today screen. Tiles you rearrange, the same idea as the layout editor.</span></div>
+</div>
+
+<div class="grid">
+
+<!-- 1 Broadcast -->
+<figure><div class="frame"><div class="scr"><div class="ph bc">
+ <div class="sb"><span>09:41</span><span class="ic"></span></div>
+ <div class="pd" style="display:flex;align-items:center;gap:10px;margin-top:4px"><span class="sk" style="background:#fff;color:#000;padding:2px 12px"><span class="it" style="font-size:20px;line-height:1.2">Garud</span></span><span style="font-size:13px;font-weight:700;letter-spacing:.06em;color:#bbb"><span class="beat" style="background:#FF2D2D;margin-right:6px"></span>SENSORS LIVE</span></div>
+ <div class="pd" style="margin-top:22px"><div style="font-size:13px;font-weight:700;color:#888;letter-spacing:.08em">TUE 8 DEC · PRE-FLIGHT</div>
+  <div class="it" style="font-size:104px">Ready</div><div class="it" style="font-size:104px;color:#FF5F00;margin-top:-6px">to fly</div></div>
+ <div class="pd" style="display:flex;align-items:stretch;gap:0;margin-top:14px">
+  <div class="sk" style="background:#FF5F00;padding:6px 18px"><span class="it" style="font-size:64px;line-height:1">78</span></div>
+  <div style="padding:8px 0 0 16px;font-size:14px;font-weight:600;color:#aaa;line-height:1.3">READINESS<br><span style="color:#5BFF9A">▲ 6 vs 7-day avg</span></div></div>
+ <div class="pd" style="margin-top:18px;border-top:2px solid #fff">
+  <div class="tw"><i style="background:#FF8FB1"></i><span>Resting pulse</span><span class="val">58</span><span class="d" style="color:#5BFF9A">▼ 2</span></div>
+  <div class="tw"><i style="background:#5EF0D8"></i><span>Variability</span><span class="val">54<small style="font-size:13px"> ms</small></span><span class="d" style="color:#5BFF9A">▲ 5</span></div>
+  <div class="tw"><i style="background:#FFE066"></i><span>Sleep</span><span class="val">7:20</span><span class="d" style="color:#888">=</span></div>
+  <div class="tw"><i style="background:#FF8FB1"></i><span>Strap, live</span><span class="val bpm" style="color:#FF8FB1">72</span><span class="d" style="color:#888">bpm</span></div>
+ </div>
+ <div class="pd" style="margin-top:16px;display:flex"><span style="background:#FF5F00;color:#000;font-weight:900;font-size:13px;padding:8px 10px;letter-spacing:.06em">FOCUS</span><span style="background:#fff;color:#000;font-weight:700;font-size:14px;padding:8px 12px;flex:1">Pulse under 130 on launch</span></div>
+ <div class="pd" style="position:absolute;left:0;right:0;bottom:30px"><div class="sk" style="background:#FF5F00;height:64px;display:flex;align-items:center;justify-content:center"><span class="it" style="font-size:32px">Start flight ▸</span></div>
+  <div style="display:flex;justify-content:space-around;margin-top:16px;font-size:14px;font-weight:700;letter-spacing:.06em;color:#777"><span style="color:#fff;border-bottom:3px solid #FF5F00;padding-bottom:4px">TODAY</span><span>LOGBOOK</span><span>SETTINGS</span></div></div>
+</div></div></div>
+<figcaption><b>Broadcast</b><span class="tag">my pick</span><div class="seen">Seen in: SailGP and F1 TV graphics, Whoop's strain colours</div>
+<p>Slanted condensed type, timing-tower rows, colour tags, lower-third banners. Feels like race telemetry, which suits a sport-science app.</p>
+<p><b style="font:inherit;font-weight:600">Watch out:</b> shouty if overdone; keep the italics for headlines and numbers only.</p>
+<div class="meters"><span>Sun readability</span><span class="dots">●●●●○</span><span>Futuristic</span><span class="dots">●●●●○</span><span>Work to build</span><span>medium</span></div></figcaption></figure>
+
+<!-- 2 Glacier -->
+<figure><div class="frame"><div class="scr"><div class="ph gl">
+ <div class="sb"><span>09:41</span><span class="ic"></span></div>
+ <div class="pd"><div style="display:flex;justify-content:space-between;align-items:center;margin-top:4px"><span class="n" style="font-size:22px;font-weight:700;letter-spacing:.06em">GARUD</span></div>
+  <div class="l" style="margin-top:14px">Tuesday 8 December</div><div class="n" style="font-size:48px;margin-top:2px">Good to fly</div>
+  <div class="c" style="margin-top:16px;padding:16px;display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center">
+   <svg viewBox="0 0 104 104" width="104" height="104"><circle cx="52" cy="52" r="44" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="9"/><circle cx="52" cy="52" r="44" fill="none" stroke="#5EF0D8" stroke-width="9" stroke-linecap="round" stroke-dasharray="215.6 276.5" transform="rotate(-90 52 52)" style="filter:drop-shadow(0 0 6px rgba(94,240,216,.6))"/><text x="52" y="61" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="36" fill="#F4F4F0">78</text></svg>
+   <div style="display:grid;gap:8px"><div><span class="l">Resting pulse</span><div><span class="n" style="font-size:26px">58</span> <span style="font-size:13px;color:#5EF0D8">2 under usual</span></div></div><div><span class="l">Variability</span><div><span class="n" style="font-size:26px">54</span><span class="l"> ms</span> <span style="font-size:13px;color:#5EF0D8">5 above</span></div></div><div><span class="l">Sleep</span><div><span class="n" style="font-size:26px">7:20</span> <span class="l">as usual</span></div></div></div></div>
+  <div class="c" style="margin-top:12px;padding:14px 16px;font-size:15px"><span style="color:#5EF0D8;font-weight:600">Focus today</span><br>Keep your pulse under 130 on launch.</div>
+  <div style="margin-top:14px;display:flex;gap:8px"><span class="c" style="padding:6px 12px;font-size:14px;border-radius:17px"><span class="beat" style="background:#FF8FB1"></span> Strap <b class="n bpm" style="font-size:18px;color:#FF8FB1">72</b></span><span class="c" style="padding:6px 12px;font-size:14px;border-radius:17px">GPS ✓</span></div>
+  <div class="btn" style="margin-top:16px">Start flight</div>
+  <div style="display:flex;justify-content:space-between;margin-top:18px;padding-top:12px;border-top:1px solid rgba(255,255,255,.09)"><div><div style="font-weight:600">Kerio Valley</div><div class="l">6 Dec · 2:14 · 2 950 m</div></div><span class="n" style="font-size:26px;color:#FF8FB1">104</span></div></div>
+ <div style="position:absolute;left:16px;right:16px;bottom:16px;height:56px;border-radius:28px;background:rgba(20,22,27,.85);border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;padding:4px;font-weight:600;font-size:15px;color:#9C9CA8;text-align:center"><span style="flex:1;background:#F4F4F0;color:#07090C;border-radius:24px;line-height:48px">Today</span><span style="flex:1">Logbook</span><span style="flex:1">Settings</span></div>
+</div></div></div>
+<figcaption><b>Glacier</b><div class="seen">Seen in: your in-flight display; Apple Fitness, Strava dark mode</div>
+<p>Near-black, frosted cards, big condensed numbers, colour only for meaning. Calm and premium.</p>
+<p><b style="font:inherit;font-weight:600">Watch out:</b> less memorable than Broadcast; dark-only needs the Alpine Day skin for strong sun.</p>
+<div class="meters"><span>Sun readability</span><span class="dots">●●●○○</span><span>Futuristic</span><span class="dots">●●●●○</span><span>Work to build</span><span>low</span></div></figcaption></figure>
+
+<!-- 3 Bento -->
+<figure><div class="frame"><div class="scr"><div class="ph bn">
+ <div class="sb"><span>09:41</span><span class="ic"></span></div>
+ <div class="pd"><div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:6px"><div><div class="k">Tuesday 8 December</div><div class="v" style="font-size:36px;margin-top:4px">Good to fly</div></div><span style="font-size:13px;font-weight:600;background:#fff;border-radius:14px;padding:6px 12px">Edit tiles</span></div>
+ <div class="grid2" style="margin-top:16px">
+  <div class="t" style="grid-row:span 2;background:#111418;color:#fff"><div class="k" style="color:#9BA3AF">Readiness</div>
+   <svg viewBox="0 0 140 140" width="100%" style="margin-top:10px"><circle cx="70" cy="70" r="56" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="14"/><circle cx="70" cy="70" r="56" fill="none" stroke="#C6F432" stroke-width="14" stroke-linecap="round" stroke-dasharray="274.4 352" transform="rotate(-90 70 70)"/><text x="70" y="82" text-anchor="middle" font-family="Inter Tight" font-weight="800" font-size="40" fill="#fff">78</text></svg>
+   <div style="font-size:13px;color:#C6F432;font-weight:600;margin-top:8px">6 above your week</div></div>
+  <div class="t"><div class="k">Pulse, live</div><div class="v" style="font-size:40px;color:#E8336B;margin-top:6px"><span class="bpm">72</span><span style="font-size:13px;color:#6B7280;font-weight:600"> bpm</span></div><svg width="100%" height="22" viewBox="0 0 140 22"><polyline points="0,14 12,14 18,4 24,20 30,12 44,13 56,13 62,5 68,19 74,12 90,13 102,13 108,4 114,20 120,12 140,13" fill="none" stroke="#E8336B" stroke-width="2"/></svg></div>
+  <div class="t"><div class="k">Variability</div><div class="v" style="font-size:40px;margin-top:6px">54<span style="font-size:13px;color:#6B7280;font-weight:600"> ms</span></div><div style="font-size:13px;color:#16A34A;font-weight:600">▲ 5 vs usual</div></div>
+  <div class="t" style="grid-column:span 2;background:#DDF3EE"><div class="k" style="color:#0F766E">Focus today</div><div style="font-size:17px;font-weight:600;margin-top:4px">Keep your pulse under 130 on launch.</div></div>
+  <div class="t"><div class="k">Sleep</div><div class="v" style="font-size:40px;margin-top:6px">7:20</div><div class="k" style="margin-top:2px">as usual</div></div>
+  <div class="t" style="background:#FF5F00;color:#fff;display:flex;flex-direction:column;justify-content:space-between"><div class="k" style="color:#FFE1CC">GPS and strap ready</div><div style="display:flex;justify-content:space-between;align-items:flex-end"><span class="v" style="font-size:24px">Start<br>flight</span><span style="font-size:30px;font-weight:800">→</span></div></div>
+  <div class="t" style="grid-column:span 2;display:grid;grid-template-columns:1fr 120px;align-items:center"><div><div class="k">Last flight</div><div style="font-weight:700;font-size:17px">Kerio Valley</div><div class="k">2:14 · 2 950 m · 104 bpm</div></div><svg viewBox="0 0 120 44" width="120" height="44"><path d="M0 40 C15 36 20 10 35 14 S55 30 65 12 S90 6 100 20 S112 38 120 40" fill="none" stroke="#111418" stroke-width="2"/></svg></div>
+ </div></div>
+ <div style="position:absolute;left:0;right:0;bottom:0;height:78px;background:#fff;display:flex;justify-content:space-around;align-items:center;font-size:12px;font-weight:600;color:#9CA3AF;padding-bottom:8px"><span style="color:#111418">● Today</span><span>Logbook</span><span>Settings</span></div>
+</div></div></div>
+<figcaption><b>Bento</b><div class="seen">Seen in: Garmin Connect's customisable home, iOS widgets, Apple and Linear product pages</div>
+<p>Tiles of different sizes in a grid; you choose which tiles appear and where. The light version is easy to read outdoors.</p>
+<p><b style="font:inherit;font-weight:600">Watch out:</b> a widget page, not a story; needs a strong hero tile so the day's answer stands out.</p>
+<div class="meters"><span>Sun readability</span><span class="dots">●●●●○</span><span>Futuristic</span><span class="dots">●●●○○</span><span>Work to build</span><span>medium</span></div></figcaption></figure>
+
+<!-- 4 Material 3 Expressive -->
+<figure><div class="frame"><div class="scr"><div class="ph m3">
+ <div class="sb"><span>9:41</span><span class="ic"></span></div>
+ <div class="pd"><div style="display:flex;justify-content:space-between;align-items:center;height:56px"><span style="font-size:22px;font-weight:500">Garud</span><span style="width:36px;height:36px;border-radius:50%;background:#3E4759;display:grid;place-items:center;font-weight:600;color:#D8E2FF">A</span></div>
+ <div class="hd" style="margin-top:8px">Good to fly</div>
+ <div class="c" style="margin-top:18px;padding:18px;display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:center">
+  <svg viewBox="0 0 112 112" width="112" height="112"><path id="cookie" fill="#A8C7FA"/><text x="56" y="66" text-anchor="middle" font-family="Roboto Flex" font-weight="800" font-size="34" fill="#062E6F">78</text></svg>
+  <div><div style="font-size:14px;color:#C6C6D0">Readiness</div><div style="font-size:20px;font-weight:600;margin:2px 0 10px">Better than usual</div><svg viewBox="0 0 170 16" width="100%" height="16"><path id="wavy" fill="none" stroke="#A8C7FA" stroke-width="4" stroke-linecap="round"/><path d="M138 8H170" stroke="#3E4759" stroke-width="4" stroke-linecap="round"/></svg></div></div>
+ <div class="grp" style="margin-top:12px"><div><div style="font-size:12px;color:#C6C6D0">Rest pulse</div><div style="font-size:28px;font-weight:700;font-variation-settings:'wdth' 110">58</div></div><div><div style="font-size:12px;color:#C6C6D0">Variability</div><div style="font-size:28px;font-weight:700;font-variation-settings:'wdth' 110">54</div></div><div><div style="font-size:12px;color:#C6C6D0">Sleep</div><div style="font-size:28px;font-weight:700;font-variation-settings:'wdth' 110">7:20</div></div></div>
+ <div style="margin-top:12px;background:#723520;color:#FFDBD0;border-radius:28px;padding:16px 18px;font-size:15px"><b style="font-weight:600">Focus today</b><br>Keep your pulse under 130 on launch.</div>
+ <div style="display:flex;gap:8px;margin-top:14px"><span class="chip"><span class="beat" style="background:#FFB4AB"></span><span class="bpm">72</span> bpm</span><span class="chip">✓ GPS</span><span class="chip">✓ Barometer</span></div>
+</div>
+ <div class="fab">▶ Start flight</div>
+ <div class="nav"><div class="on"><i>◉</i>Today</div><div><i>▤</i>Logbook</div><div><i>⚙</i>Settings</div></div>
+</div></div></div>
+<figcaption><b>Material 3 Expressive</b><div class="seen">Seen in: Android 16 on Pixel, Gmail, Google Photos; Samsung follows in One UI</div>
+<p>Google's own 2025 language: playful shapes, springy motion, wide bold type, colour taken from your wallpaper. Feels native on your Galaxy.</p>
+<p><b style="font:inherit;font-weight:600">Watch out:</b> looks like every new Google app; friendly rather than sci-fi.</p>
+<div class="meters"><span>Sun readability</span><span class="dots">●●●○○</span><span>Futuristic</span><span class="dots">●●○○○</span><span>Work to build</span><span>lowest (built into Android)</span></div></figcaption></figure>
+
+<!-- 5 Health coach -->
+<figure><div class="frame"><div class="scr"><div class="ph hc">
+ <div class="sb"><span>9:41</span><span class="ic"></span></div>
+ <div class="pd" style="text-align:center"><div style="font-size:14px;color:#AEB3D6;margin-top:8px">Today · Tuesday 8 December</div>
+  <svg viewBox="0 0 240 240" width="230" height="230" style="margin-top:10px"><defs><linearGradient id="hcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7DE3D3"/><stop offset="1" stop-color="#A99BFF"/></linearGradient></defs><circle cx="120" cy="120" r="100" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="10"/><circle cx="120" cy="120" r="100" fill="none" stroke="url(#hcg)" stroke-width="10" stroke-linecap="round" stroke-dasharray="490 628" transform="rotate(-90 120 120)"/><text x="120" y="128" text-anchor="middle" font-family="DM Sans" font-weight="300" font-size="76" fill="#EEF0FF">78</text><text x="120" y="160" text-anchor="middle" font-family="DM Sans" font-size="15" fill="#AEB3D6">Readiness</text></svg>
+  <div style="font-size:26px;font-weight:600;margin-top:4px">Good to fly</div></div>
+ <div class="pd" style="margin-top:16px"><div class="c" style="padding:16px 18px"><div style="font-size:12px;letter-spacing:.08em;color:#A99BFF;font-weight:600">ONE THING TODAY</div><div style="font-size:16px;margin-top:6px;line-height:1.4">Keep your pulse under 130 on launch. Breathe out on the run.</div></div>
+  <div style="margin-top:10px">
+   <div class="row"><span>Resting pulse</span><span style="color:#7DE3D3">Optimal · 58</span><div class="bar"><i style="width:84%"></i></div></div>
+   <div class="row"><span>Variability</span><span style="color:#7DE3D3">Good · 54 ms</span><div class="bar"><i style="width:76%"></i></div></div>
+   <div class="row"><span>Sleep</span><span style="color:#AEB3D6">Fair · 7:20</span><div class="bar"><i style="width:62%"></i></div></div></div>
+  <div style="margin-top:18px;height:56px;border-radius:28px;background:#EEF0FF;color:#0D1029;display:grid;place-items:center;font-weight:600;font-size:17px">Start flight</div></div>
+ <div style="position:absolute;left:0;right:0;bottom:0;height:76px;display:flex;justify-content:space-around;align-items:center;font-size:13px;color:#7E84AE;border-top:1px solid rgba(255,255,255,.06)"><span style="color:#EEF0FF">Today</span><span>Flights</span><span>Trends</span></div>
+</div></div></div>
+<figcaption><b>Health coach</b><div class="seen">Seen in: Oura's 2025 app ("One Big Thing"), Whoop, Apple Health</div>
+<p>One big score, one piece of advice, then the reasons. Soft gradients and gentle type; speaks to the body-and-mind side of Garud.</p>
+<p><b style="font:inherit;font-weight:600">Watch out:</b> wellness-app softness, far from "sci-fi"; may feel like a sleep app, not a flying app.</p>
+<div class="meters"><span>Sun readability</span><span class="dots">●●●○○</span><span>Futuristic</span><span class="dots">●●○○○</span><span>Work to build</span><span>low</span></div></figcaption></figure>
+
+<!-- 6 Alpine topo -->
+<figure><div class="frame"><div class="scr"><div class="ph al">
+ <svg id="topo" viewBox="0 0 390 844" width="390" height="844" style="position:absolute;inset:0"></svg>
+ <div style="position:relative">
+ <div class="sb"><span>09:41</span><span class="ic"></span></div>
+ <div class="pd"><div style="display:flex;justify-content:space-between;margin-top:6px"><span class="hd" style="font-size:17px;letter-spacing:.08em">GARUD</span><span class="k">Kerio Valley · 2 040 m</span></div>
+  <div class="hd" style="font-size:50px;margin-top:20px;line-height:1">Good to fly</div><div class="k" style="margin-top:6px;font-size:14px">Tuesday 8 December</div>
+  <div class="c" style="margin-top:18px;padding:16px">
+   <div style="display:flex;justify-content:space-between;align-items:baseline"><span class="k">Readiness</span><span class="n" style="font-size:44px;color:#1F7FC2">78<span style="font-size:16px;color:#557083"> / 100</span></span></div>
+   <svg viewBox="0 0 316 30" width="100%" height="30"><g stroke="#0E2433"><path d="M0 18H316" stroke-width="2"/><path d="M0 12V24M79 14V22M158 12V24M237 14V22M316 12V24" stroke-width="1.5"/></g><path d="M0 18H246" stroke="#1F7FC2" stroke-width="6"/><path d="M246 4l7 10h-14z" fill="#FF5F00" transform="translate(0 0)"/></svg>
+   <div style="display:grid;grid-template-columns:repeat(3,1fr);margin-top:12px;border-top:1px solid #D3DDE4">
+    <div style="padding:10px 0"><div class="k">Rest pulse</div><div class="n" style="font-size:30px">58</div></div>
+    <div style="padding:10px 0 10px 12px;border-left:1px solid #D3DDE4"><div class="k">Variability</div><div class="n" style="font-size:30px">54<span style="font-size:14px"> ms</span></div></div>
+    <div style="padding:10px 0 10px 12px;border-left:1px solid #D3DDE4"><div class="k">Sleep</div><div class="n" style="font-size:30px">7:20</div></div></div></div>
+  <div class="c" style="margin-top:12px;padding:14px 16px;font-size:15px"><span style="font-weight:700;color:#1F7FC2">Focus today</span><br>Keep your pulse under 130 on launch.</div>
+  <div style="margin-top:14px;height:58px;border-radius:14px;background:#FF5F00;color:#fff;display:grid;place-items:center;font-weight:700;font-size:18px">Start flight</div>
+  <div class="c" style="margin-top:12px;padding:12px 16px;display:grid;grid-template-columns:1fr 110px;align-items:center"><div><div style="font-weight:700">Kerio Valley</div><div class="k">6 Dec · 2:14 · <span class="bpm">104</span> bpm</div></div><svg viewBox="0 0 110 40" width="110" height="40"><path d="M0 38 L10 30 L22 34 L34 12 L46 20 L58 6 L70 16 L84 10 L96 26 L110 38 Z" fill="#DCEAF4" stroke="#1F7FC2" stroke-width="1.5"/></svg></div></div>
+ </div>
+ <div style="position:absolute;left:0;right:0;bottom:0;height:74px;background:#fff;border-top:1px solid #D3DDE4;display:flex;justify-content:space-around;align-items:center;font-weight:600;font-size:14px;color:#8AA0B0"><span style="color:#0E2433">Today</span><span>Logbook</span><span>Settings</span></div>
+</div></div></div>
+<figcaption><b>Alpine map</b><div class="seen">Seen in: FATMAP, Komoot, outdoor brands; Swiss topographic maps</div>
+<p>Light, map-like and outdoorsy: contour lines, a scale-bar for readiness, ruled tables. Best of all in bright sun.</p>
+<p><b style="font:inherit;font-weight:600">Watch out:</b> the least futuristic; better as the automatic sun skin than as the main look.</p>
+<div class="meters"><span>Sun readability</span><span class="dots">●●●●●</span><span>Futuristic</span><span class="dots">●●○○○</span><span>Work to build</span><span>low</span></div></figcaption></figure>
+
+<!-- 7 Liquid Glass -->
+<figure><div class="frame"><div class="scr"><div class="ph lg">
+ <svg class="bgimg" viewBox="0 0 390 844" width="390" height="844" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3D6FB0"/><stop offset=".45" stop-color="#8FB3DA"/><stop offset=".75" stop-color="#F2B98A"/><stop offset="1" stop-color="#E58F6A"/></linearGradient></defs><rect width="390" height="844" fill="url(#sky)"/><circle cx="300" cy="560" r="60" fill="#FFE2B8" opacity=".7"/><path d="M0 620 L60 560 L110 600 L180 520 L250 590 L310 540 L390 600 V844 H0Z" fill="#40507A"/><path d="M0 690 L80 640 L150 680 L230 620 L300 670 L390 640 V844 H0Z" fill="#2B3458"/><path d="M0 760 L90 720 L200 760 L290 730 L390 760 V844 H0Z" fill="#1B2140"/><path d="M120 210 q30 -14 60 0" fill="none" stroke="#1B2140" stroke-width="4" stroke-linecap="round"/><path d="M150 206 v12" stroke="#1B2140" stroke-width="1.5"/></svg>
+ <div class="sb"><span>9:41</span><span class="ic"></span></div>
+ <div class="pd" style="position:relative"><div class="ts" style="font-size:15px;font-weight:600;opacity:.9;margin-top:6px">Tuesday 8 December</div><div class="ts" style="font-size:42px;font-weight:700;letter-spacing:-.8px;margin-top:2px">Good to fly</div>
+  <div class="gls" style="margin-top:110px;padding:18px;display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center">
+   <svg viewBox="0 0 96 96" width="96" height="96"><circle cx="48" cy="48" r="40" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="8"/><circle cx="48" cy="48" r="40" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-dasharray="196 251" transform="rotate(-90 48 48)"/><text x="48" y="58" text-anchor="middle" font-family="Inter" font-weight="700" font-size="28" fill="#fff">78</text></svg>
+   <div style="font-size:15px;line-height:1.6"><div>Resting pulse <b>58</b></div><div>Variability <b>54 ms</b></div><div>Sleep <b>7:20</b></div></div></div>
+  <div class="gls" style="margin-top:12px;padding:14px 18px;font-size:15px;border-radius:24px"><b>Focus today</b> · Pulse under 130 on launch.</div>
+  <div style="display:flex;gap:10px;margin-top:12px"><div class="gls" style="flex:1;height:56px;border-radius:28px;display:grid;place-items:center;font-weight:600;background:rgba(255,95,0,.45)">Start flight</div><div class="gls" style="width:56px;height:56px;border-radius:28px;display:grid;place-items:center"><span class="bpm" style="font-weight:700">72</span></div></div></div>
+ <div class="gls" style="position:absolute;left:40px;right:40px;bottom:22px;height:60px;display:flex;align-items:center;padding:5px;font-size:13px;font-weight:600;text-align:center"><span style="flex:1;line-height:50px;border-radius:26px;background:rgba(255,255,255,.35)">Today</span><span style="flex:1">Logbook</span><span style="flex:1">Settings</span></div>
+</div></div></div>
+<figcaption><b>Liquid Glass</b><div class="seen">Seen in: iOS 26 and every Apple platform since 2025</div>
+<p>Translucent glass layers floating over a full-screen picture. The most "wow" on first sight.</p>
+<p><b style="font:inherit;font-weight:600">Watch out:</b> it is Apple's look, so on Android it reads as a copy; glass buttons (which you rejected before) and weak contrast in sun; heavy to run on Android.</p>
+<div class="meters"><span>Sun readability</span><span class="dots">●○○○○</span><span>Futuristic</span><span class="dots">●●●●●</span><span>Work to build</span><span>high</span></div></figcaption></figure>
+
+</div>
+
+<div class="verdict">
+<h2>Side by side</h2>
+<table class="stack">
+<thead><tr><th>Look</th><th>Fits "futuristic, not AI-looking"</th><th>Matches the flight screens</th><th>Bright sun</th><th>Verdict</th></tr></thead>
+<tbody>
+<tr><td data-l="Look"><b>Broadcast</b></td><td data-l="Futuristic">Yes, race telemetry</td><td data-l="Flight screens">Yes, same condensed numbers</td><td data-l="Sun">Good (black and white, big type)</td><td data-l="Verdict">Main look</td></tr>
+<tr><td data-l="Look"><b>Glacier</b></td><td data-l="Futuristic">Yes, quietly</td><td data-l="Flight screens">Exactly</td><td data-l="Sun">Fair</td><td data-l="Verdict">Safe main look</td></tr>
+<tr><td data-l="Look"><b>Bento</b></td><td data-l="Futuristic">Partly</td><td data-l="Flight screens">Layout idea, not colours</td><td data-l="Sun">Good</td><td data-l="Verdict">Use for the Today screen layout</td></tr>
+<tr><td data-l="Look"><b>Material 3 Expressive</b></td><td data-l="Futuristic">No, friendly</td><td data-l="Flight screens">No</td><td data-l="Sun">Fair</td><td data-l="Verdict">Borrow its springy motion and haptics only</td></tr>
+<tr><td data-l="Look"><b>Health coach</b></td><td data-l="Futuristic">No, soft</td><td data-l="Flight screens">No</td><td data-l="Sun">Fair</td><td data-l="Verdict">Borrow "one thing today" and the contributor bars</td></tr>
+<tr><td data-l="Look"><b>Alpine map</b></td><td data-l="Futuristic">No, outdoorsy</td><td data-l="Flight screens">As a light skin</td><td data-l="Sun">Best</td><td data-l="Verdict">Automatic sun skin</td></tr>
+<tr><td data-l="Look"><b>Liquid Glass</b></td><td data-l="Futuristic">Yes</td><td data-l="Flight screens">No</td><td data-l="Sun">Poor</td><td data-l="Verdict">Skip on Android</td></tr>
+</tbody></table>
+<p class="sub" style="margin-top:14px">Left out on purpose: neo-brutalism (thick black borders, flat loud colours). It is cooling as a trend and reads as playful, which is wrong for a safety instrument.</p>
+<p class="src">Research: <a href="https://muz.li/blog/whats-changing-in-mobile-app-design-ui-patterns-that-matter-in-2026/">Muzli, mobile UI patterns 2026</a> · <a href="https://9to5google.com/2025/05/13/android-16-material-3-expressive-redesign/">9to5Google, Material 3 Expressive</a> · <a href="https://www.androidauthority.com/google-material-3-expressive-features-changes-availability-devices-3556392">Android Authority, M3 Expressive rollout</a> · <a href="https://techcrunch.com/2025/06/09/apple-redesigns-its-operating-systems-with-liquid-glass/">TechCrunch, Liquid Glass</a> · <a href="https://9to5google.com/2025/10/20/oura-app-redesign/">9to5Google, Oura redesign</a> · <a href="https://instrument.com/work/oura-app">Instrument, Oura app case study</a> · <a href="https://the5krunner.com/2025/10/15/whoop-homescreen-gets-a-revamp/">the5krunner, Whoop home</a> · <a href="https://www.notebookcheck.net/Garmin-Connect-app-home-screen-refresh-now-available-for-all-users.830682.0.html">Notebookcheck, Garmin Connect home</a> · <a href="https://www.saasframe.io/blog/designing-bento-grids-that-actually-work-a-2026-practical-guide">SaaSFrame, bento grids</a> · <a href="https://www.nngroup.com/articles/neobrutalism/">NN/g, neobrutalism</a></p>
+</div>
+</div>
+<script>
+{
+const ic='<svg width="48" height="13" viewBox="0 0 48 13" fill="currentColor" aria-hidden="true"><rect x="0" y="8" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="8" rx="1"/><rect x="10" y="2" width="3" height="11" rx="1"/><rect x="15" y="0" width="3" height="13" rx="1" opacity=".4"/><rect x="24.7" y="1.7" width="20" height="9.6" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="26.5" y="3.5" width="13" height="6" rx="1.4"/></svg>';
+document.querySelectorAll('.sb .ic').forEach(e=>e.innerHTML=ic);
+// M3 cookie shape and wavy progress
+let d='';for(let i=0;i<=180;i++){const a=i/180*Math.PI*2,r=48+4*Math.cos(9*a);d+=(i?'L':'M')+(56+r*Math.cos(a)).toFixed(2)+' '+(56+r*Math.sin(a)).toFixed(2);}
+document.getElementById('cookie').setAttribute('d',d+'Z');
+let w='';for(let x=2;x<=128;x+=2)w+=(x===2?'M':'L')+x+' '+(8+3.5*Math.sin(x/5)).toFixed(2);
+document.getElementById('wavy').setAttribute('d',w);
+// topo contours
+let t='';for(let k=0;k<14;k++){let p='';for(let i=0;i<=120;i++){const a=i/120*Math.PI*2,r=(30+k*34)*(1+0.13*Math.sin(3*a+k*0.6)+0.07*Math.sin(5*a-k));p+=(i?'L':'M')+(300+r*Math.cos(a)).toFixed(1)+' '+(250+r*0.8*Math.sin(a)).toFixed(1);}t+=`<path d="${p}Z" fill="none" stroke="${k%5===4?'#B9CCD9':'#DCE6EC'}" stroke-width="${k%5===4?1.4:1}"/>`;}
+document.getElementById('topo').innerHTML=t;
+// fit phones
+const fit=()=>document.querySelectorAll('.frame').forEach(f=>{f.querySelector('.scr').style.transform=`scale(${f.clientWidth/390})`;});
+fit();const ro=new ResizeObserver(fit);ro.observe(document.querySelector('.grid'));
+// live pulse
+let tt=0;setInterval(()=>{tt+=1;document.querySelectorAll('.bpm').forEach(e=>{const base=e.closest('.al')?104:72;if(base===104)return;e.textContent=Math.round(72+3*Math.sin(tt/2)+Math.random());});},1000);
+}
+</script>
+</body>
+</html>

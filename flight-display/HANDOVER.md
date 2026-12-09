@@ -8,4 +8,6 @@ Live prototypes are claude.ai artifacts (see the owner's brief for the full list
 
 - Garud restyle mockup (8 Dec 2026): https://claude.ai/artifact/D9hN9d8TrpvCok3N25B16T — source `flight-display/garud-restyle.html`. Garud screens (Today, In flight, Debrief) in the Glacier look; not yet built into the Garud app.
 
+- Garud look options (9 Dec 2026): https://claude.ai/artifact/JzTg8ZL65Lva8ofe21cvki — source `flight-display/garud-looks.html`. Same Today screen in 7 design languages; recommended Broadcast, then Glacier, then Bento.
+
 Open: owner's real record numbers; rows vs free placement for layouts (recommended: rows); landscape versions.
