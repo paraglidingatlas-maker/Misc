@@ -1,7 +1,7 @@
 # Atlas Cam: handover
 
 Product concept by Aninder Singh / Paragliding Atlas: a paragliding "dash cam", the black box for paragliding.
-Chat series: **Paragliding dash cam** (chat 1, 29–30 Nov 2026), **Paragliding dash cam 2**, and so on.
+Chat series: **Paragliding dash cam** (chat 1, 29–30 Nov 2026), **Paragliding dash cam 2** (30 Nov–9 Dec: contact on deck, credits removed, mockup v3, wordmark, deck audit), **Paragliding dash cam 3**, and so on.
 
 ## Live links (private claude.ai artifacts; owner shares from each page's Share menu)
 
@@ -49,3 +49,11 @@ Chat series: **Paragliding dash cam** (chat 1, 29–30 Nov 2026), **Paragliding 
 - Estimates marked "≈ … *" (raise ≈ €250k for ≈ 15 %, use of funds, prices, milestone) wait for market research and supplier quotes (owner: leave pending).
 - Possible next: HUD lens-flare streak on photo slides; thinner logo side bars.
 - Slide 9 labels (heat plate, tether loop, connector, clip) are not visible in the mockup; owner may want them trimmed or a mockup that shows them.
+
+## Next job (owner asked 9 Dec, chat 2 → 3)
+
+Owner wants a short brief for a person doing market research, who will show it to camera makers and manufacturers so they can propose solutions.
+Proposed in chat 2 (owner to confirm before building):
+- **Manufacturer brief** (external, 2–3 pages, shared after an NNN agreement): what Atlas Cam is, mockup v3 and wordmark, V0 ask (white-label an existing camera: which models could work), V1 target spec as must-have / nice-to-have, operating conditions (cold, wind, vibration, sun, 6 h), quantities (≈150 / 500 / 2,000 a year), firmware asks (start on magnet, loop recording, G-sensor lock, signed files, step-down when hot), and the questions they must answer (unit price at MOQ, tooling, lead time, firmware access, certifications, samples). No investor figures or raise.
+- **Researcher guide** (internal): who to contact (action-camera ODMs, dashcam makers, body-cam makers, mostly Shenzhen), what not to disclose, the NNN step, and a quote comparison sheet to fill in.
+- Format: Claude Doc (exports to PDF/Word). Build it from the concept doc's existing **Supplier brief** tab (https://claude.ai/artifact/H96GgzMsnGynTwXKDDAJ5e) rather than from scratch.
