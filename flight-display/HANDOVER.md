@@ -10,4 +10,6 @@ Live prototypes are claude.ai artifacts (see the owner's brief for the full list
 
 - Garud look options (9 Dec 2026): https://claude.ai/artifact/JzTg8ZL65Lva8ofe21cvki — source `flight-display/garud-looks.html`. Same Today screen in 7 design languages; recommended Broadcast, then Glacier, then Bento.
 
+- Garud Bento v2 (9 Dec 2026, owner chose Bento): https://claude.ai/artifact/2JzxbXxQcPr4KAU4RtBsM7 — source `flight-display/garud-bento.html`. Moments (morning, launch, landed), live tiles, drag/resize/add edit mode, tap-to-open, light and dark.
+
 Open: owner's real record numbers; rows vs free placement for layouts (recommended: rows); landscape versions.
