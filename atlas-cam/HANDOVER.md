@@ -7,6 +7,8 @@ Chat series: **Paragliding dash cam** (chat 1, 29–30 Nov 2026), **Paragliding 
 
 - Concept doc: https://claude.ai/artifact/H96GgzMsnGynTwXKDDAJ5e
   Tabs: Pitch · Versions · Appendix · Practicalities · Supplier brief.
+- Camera brief for the market researcher (first draft, 9 Dec, chat 3): https://claude.ai/artifact/4fSqyyozcWyyitNqGvHq5o
+  Off-the-shelf search only: what we want, V0 spec, V1 target spec, reply table. No researcher guide (owner: keep it simple).
 - Investor and partner deck (28 slides): https://claude.ai/artifact/RQ3QDQHCL6917eU4CbxQbe
 - Canva product mockups: https://www.canva.com/M/MAHcUkXKbq8 (first) and https://www.canva.com/M/MAHcUsxKZVY (flat magnetic back, straighter plastics).
   Third try (30 Nov, from the logo alone, front + magnetic back): https://www.canva.com/M/MAHcW4ufGIw
