@@ -30,7 +30,7 @@ the new chat keeps the **same title with the next number at the end** ("Paraglid
 "Paragliding dash cam 3"), and the handover note lives with that project instead of `docs/handover.md`.
 
 - **Atlas Cam** (the "Paragliding dash cam" chats): handover note `atlas-cam/HANDOVER.md`; sources in `atlas-cam/`.
-- **Episode Overlay Packs** (podcast episode kits, trailers and overlays; chats are titled "Episode Overlay Packs" → "Episode Overlay Packs 2" → …, renamed from "Episode Pack" by the owner on 4 Dec 2026; the next new chat is "Episode Overlay Packs 5"; tag `episode-pack`): hand over as soon as
+- **Episode Overlay Packs** (podcast episode kits, trailers and overlays; chats are titled "Episode Overlay Packs" → "Episode Overlay Packs 2" → …, renamed from "Episode Pack" by the owner on 4 Dec 2026; the next new chat is "Episode Overlay Packs 7"; tag `episode-pack`): hand over as soon as
   the chat gets long. This repo is public, so unreleased episode material (transcripts, quotes, clip lists) never goes in it:
   the handover note is `HANDOVER.md` in the episode's Google Drive folder `Paragliding Atlas Episodes/<slug>/`, read with the
   Google Drive connector. Give the new chat the Drive folder link in its first message.
