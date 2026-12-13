@@ -54,6 +54,11 @@ Only stop where it says **owner checks**.
    - **Newsletter L-bar placement (owner, 13 Dec 2026):** only during **one uninterrupted full-screen shot of a
      single speaker** (normally the guest) lasting the whole 15 s plus margin, so a cut never happens while the
      video is shrunk. Find candidates with `layout.py`, then confirm no cut with ffmpeg's scene score and a frame check.
+   - **Overlays with a QR code stay longer and move slower (owner, 13 Dec 2026):** Patreon (now with its own QR to
+     https://www.patreon.com/ParaglidingAtlas, arrows, scan line and a Pro-style phone; wording "Like the show? / You can
+     support it here") shows for **15 s**; the newsletter L-bar for **20 s**. Their entrances take about 1.2 s and exits
+     about 0.8 s, never rushed. The scan line sweeps 3 times and then disappears, so the code reads cleanly; test every
+     QR with OpenCV on rendered frames before delivery.
    - (Superseded 13 Dec) A **permanent thin red→orange divider** (one plain straight 4 px line at x 958) runs down the middle of the split.
      No wavy contour lines: over real footage they looked like a glitch (owner, 4 Dec). The line fades out behind the
      bottom-centre text (Patreon, subscribe) so it doesn't cut through the words.
@@ -85,7 +90,7 @@ Only stop where it says **owner checks**.
    - **Subscribe** (owner's animation, bottom centre, 7 s): first at ~1:20. Each following gap is ~1.4× the previous
      one, ±15 % random, starting from a ~3½ min gap (e.g. 1:20, 5, 9½, 17, 26, 40, 59, 83 min). At least 20 s clear of
      any other overlay. None in the last 2 min.
-   - **Patreon line** (bottom centre, ~6 s): **twice in the first 10 min**, plus once in each half of the rest of
+   - **Patreon line** (bottom centre, 15 s with QR, see above): **twice in the first 10 min**, plus once in each half of the rest of
      the episode (4 in all), always during a long guest answer. No place tags, fact chips or route line.
    - **Newsletter L-bar:** twice in the first 10 min (see below).
    - **Logo** (top right, ~8 s) about every 2–3 min, at least 25 s clear of any other overlay.
@@ -94,7 +99,7 @@ Only stop where it says **owner checks**.
    **Newsletter L-bar** (owner, 4 Dec): a cricket-style squeeze-back. A red-orange L fills the left and bottom: on the
    left "FREE NEWSLETTER", the QR code and "Link in the description"; along the bottom "SCAN TO JOIN MY NEWSLETTER". It is a
    transparent MOV with the top-right 77.5 % left empty. The **owner shrinks the video himself** in CapCut to fit the hole.
-   It shows **twice in the first 10 minutes**, about 15 s each. The owner does **not** mention the newsletter
+   It shows **twice in the first 10 minutes**, 20 s each (owner, 13 Dec 2026). The owner does **not** mention the newsletter
    on air, so pick the two slots yourself: one around 3–4 min and one around 7–9 min, both during a long guest answer
    (a calm stretch, not a section start, punchline or emotional peak), clear of every other overlay. Give the owner both
    timestamps, so he knows where to place the clip and shrink the video. Sign-up form (in the QR): https://docs.google.com/forms/d/e/1FAIpQLSco1Z6NKAtOLNK9s7k2UyuzKRbvr5cpMfDEGQ2rvhfMrFa5XA/viewform
