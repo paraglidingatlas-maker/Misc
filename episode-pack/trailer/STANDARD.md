@@ -37,6 +37,23 @@ Only stop where it says **owner checks**.
      **Every overlay is checked against the frames it covers** before delivery: an automatic per-frame face check
      over its whole duration (move or re-time anything that touches a face), then contact sheets of each overlay's
      start, middle and end frames that Claude looks at.
+   - **Update (owner, 13 Dec 2026): sporty look and motion.** Style "3 with the fonts of 4": names and headlines in
+     skewed (-8°) solid blocks (first word on the red→orange gradient, second on white with dark text), Michroma for
+     names/headlines, Barlow Condensed 600 letter-spaced capitals for labels; section marker = a big outlined
+     orange number plus "CHAPTER 02 / 06" and the topic. Every overlay **animates in element by element** (blocks wipe
+     in, text slides in behind them, labels rise last, about 0.7 s) and **slides left and fades out** (0.4 s).
+     Build it as HTML, capture transparent frames with Playwright (pause all CSS animations and set `currentTime`
+     per frame), then encode. A wrapper that animates `transform` must be `position:absolute; inset:0`, or
+     bottom-anchored children vanish.
+   - **Sound effects (owner, 13 Dec 2026, rule for every overlay workflow):** whooshes/swishes from the owner's Drive
+     on overlay entrances (and a soft one on exits), well under the voices (entrances about 3–8 dB, exits about 10 dB
+     below speech), on their **own audio track** in the overlay file so the owner can change them in CapCut.
+     **Sound effects only in the first 10 minutes; after 10:00 every overlay is silent.** **All the important
+     calls to action (subscribe, newsletter, Patreon) must appear at least once in the first 10 minutes**, with sound;
+     later repeats follow the timing rules below, silently.
+   - **Newsletter L-bar placement (owner, 13 Dec 2026):** only during **one uninterrupted full-screen shot of a
+     single speaker** (normally the guest) lasting the whole 15 s plus margin, so a cut never happens while the
+     video is shrunk. Find candidates with `layout.py`, then confirm no cut with ffmpeg's scene score and a frame check.
    - (Superseded 13 Dec) A **permanent thin red→orange divider** (one plain straight 4 px line at x 958) runs down the middle of the split.
      No wavy contour lines: over real footage they looked like a glitch (owner, 4 Dec). The line fades out behind the
      bottom-centre text (Patreon, subscribe) so it doesn't cut through the words.
