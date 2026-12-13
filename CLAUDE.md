@@ -20,6 +20,10 @@ How to hand over (do all of it, in this order):
    Give it the tag `airtribune` (`tags` on `create_session`); all chats 1–18 carry it.
    Add its row to `docs/airtribune-code-chats.md` (index the owner keeps in the claude.ai Airtribune project).
 4. Give the owner the new chat's link in one line, then stop doing work in the old chat.
+   **Chain limit (13 Dec 2026):** a chat started by another chat can itself start new chats only up to 8 in a row
+   (`create_session` then refuses with "lineage depth 8"; no setting changes this). When `get_session` or a refusal shows
+   the chain is at depth 7, tell the owner early that the next handover must be started by hand, with the link
+   https://claude.ai/code and the exact first message ready to paste. A chat the owner starts by hand resets the chain.
 
 Do not wait to be asked. Say in one line that you are switching and why.
 
