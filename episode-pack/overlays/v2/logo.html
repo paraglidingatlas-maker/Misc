@@ -1,0 +1,41 @@
+<html><body style="margin:0;width:1920px;height:1080px;background:transparent;overflow:hidden">
+<!-- Atlas logo with tesseract entrance (owner-approved 13 Dec 2026). Needs logo.png next to it.
+     render(t) draws time t (s); DUR = total on-screen time, OUT = fade-out length. Capture with caplogo.js. -->
+<canvas id="c" width="1920" height="1080"></canvas><img id="lg" src="logo.png" style="display:none">
+<script>
+const C=document.getElementById('c'),X=C.getContext('2d'),LG=document.getElementById('lg');
+const W=260,H=W*100/480, RX=1920-56-W, RY=44, CX=RX+W/2, CY=RY+H/2;
+const V=[];for(let i=0;i<16;i++)V.push([i&1?1:-1,i&2?1:-1,i&4?1:-1,i&8?1:-1]);
+const E=[];for(let i=0;i<16;i++)for(let b=0;b<4;b++){const j=i^(1<<b);if(j>i)E.push([i,j])}
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+window.DUR=90; window.OUT=0.6;
+window.render=function(t){
+ X.clearRect(0,0,1920,1080);
+ const fadeOut=t>DUR-OUT?Math.max(0,(DUR-t)/OUT):1;
+ // fast: cube snaps in 0-0.22 s spinning hard, collapses 0.32-0.52, logo pops 0.45-0.68 with flash at 0.55
+ const tin=ease(t/0.22), tcol=ease((t-0.32)/0.2);
+ if(t<0.62){
+  const a=t*9+0.6,b=t*6.5, s=60*tin*(1-tcol)+6;
+  const P=V.map(v=>{let [x,y,z,w]=v;
+    let x1=x*Math.cos(a)-w*Math.sin(a), w1=x*Math.sin(a)+w*Math.cos(a);
+    let y1=y*Math.cos(b)-z*Math.sin(b), z1=y*Math.sin(b)+z*Math.cos(b);
+    const k=1/(2.6-w1); let px=x1*k,py=y1*k,pz=z1*k;
+    const c=Math.cos(0.5),sn=Math.sin(0.5); const px2=px*c-pz*sn, pz2=px*sn+pz*c;
+    const k2=1/(2.4-pz2); return [CX+px2*k2*s*2.4*(1+tcol*2.4), CY+py*k2*s*2.4*(1-tcol*0.7)];});
+  const al=Math.min(1,t/0.08)*(1-ease((t-0.45)/0.15));
+  const g=X.createLinearGradient(CX-W/2,0,CX+W/2,0);g.addColorStop(0,'#E3120B');g.addColorStop(1,'#FF6A00');
+  X.save();X.globalAlpha=al;X.strokeStyle=g;X.lineWidth=2.6;X.shadowColor='rgba(255,106,0,.9)';X.shadowBlur=12;
+  X.beginPath();E.forEach(([i,j])=>{X.moveTo(...P[i]);X.lineTo(...P[j])});X.stroke();
+  X.fillStyle='#fff';P.forEach(p=>{X.beginPath();X.arc(p[0],p[1],2.3,0,7);X.fill()});X.restore();
+ }
+ const r=ease((t-0.45)/0.18);
+ if(r>0){const sc=1+0.12*Math.sin(Math.min(1,(t-0.45)/0.35)*Math.PI)*(t<0.8?1:0);
+  X.save();X.globalAlpha=fadeOut;X.translate(CX,CY);X.scale(sc,sc);X.translate(-CX,-CY);
+  X.beginPath();X.rect(CX-W/2*r-2,RY-12,W*r+4,H+24);X.clip();
+  X.drawImage(LG,RX,RY,W,H);X.restore();
+  const fl=Math.max(0,1-Math.abs(t-0.56)/0.14);
+  if(fl>0){X.save();X.globalAlpha=fl*0.6*fadeOut;const rg=X.createRadialGradient(CX,CY,0,CX,CY,W*0.7);
+   rg.addColorStop(0,'rgba(255,190,120,1)');rg.addColorStop(1,'rgba(255,106,0,0)');X.fillStyle=rg;X.fillRect(CX-W,CY-W,W*2,W*2);X.restore();}
+ }
+};
+</script></body></html>

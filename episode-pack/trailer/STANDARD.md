@@ -66,6 +66,13 @@ Only stop where it says **owner checks**.
      Subscribe and chapter markers, but stays at least 10 s clear of Patreon, the newsletter L-bar and the end card.
      **Chapter markers move to the top left.** The first Subscribe may sit 3 s after the guest's first name bar
      (instead of 20 s) to keep it near 1:20; the chapter-02 marker then moves later within the host's question.
+   - **Lessons from the first full overlay file (13 Dec 2026).** Tools: `episode-pack/overlays/v2/` (README there).
+     Sounds the owner picked: name bars = Epidemic "Swooshes, Whoosh, Low, Short 01" in and out; Subscribe = only a
+     click on each cursor click; logo in = cinematic whoosh + hit + low boom, out = short swish; every sound at about
+     65 % of the first level tried (owner: "too distracting"). Long whooshes must be cut short (a 7 s tail screeched).
+     Keep the sound-effect files in the Drive "Overlay Kit", not in an episode folder. Chapter markers top left
+     touched the guest's head on split-screen shots: next time check that before rendering and propose a fix.
+     Delivery: private repo + Git LFS (releases are blocked), then the owner deletes the repo.
    - (Superseded 13 Dec) A **permanent thin red→orange divider** (one plain straight 4 px line at x 958) runs down the middle of the split.
      No wavy contour lines: over real footage they looked like a glitch (owner, 4 Dec). The line fades out behind the
      bottom-centre text (Patreon, subscribe) so it doesn't cut through the words.
