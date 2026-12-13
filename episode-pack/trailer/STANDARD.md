@@ -9,6 +9,18 @@ edit lists. Episode work stays in the chat; when something must be saved (a hand
 in the episode's private Drive folder `Paragliding Atlas Episodes/<slug>/`.
 
 ## The episode drill (owner, 3 Dec 2026: the template for every episode)
+
+**Deliverables per episode (owner, 13 Dec 2026).** "You check" = the only approvals needed.
+1. Before the edit (raw recording): sections list, cut list, CapCut prompt.
+2. Trailer kit (~90 s unless agreed): paper script with lines, timings and length (you check) → voice cut,
+   transparent text/graphics/end-card MOV, SFX track, suggested music bed (all at 0:00 in CapCut).
+3. YouTube kit: titles, description, chapters, tags, pinned comment, corrected .srt.
+4. Two Canva thumbnails: 3 headline options (you check) → YouTube 16:9 + square cover, watermark-checked.
+5. Overlay file (after the final edit): timetable (you check) → preview reel with sounds (you check) → one
+   transparent file of the exact media length with SFX on its own track, the two newsletter timestamps, and a
+   private download link (owner deletes the repo after downloading).
+Needed from the owner: raw recording or transcript; final edit file + exact length (h:mm:ss:ff); a good guest photo;
+music and SFX in the Drive "Overlay Kit". Any single item can be ordered on its own.
 The owner hands over an episode (raw video or a link) and nothing else. Run these steps in order without being asked.
 Only stop where it says **owner checks**.
 1. **Transcribe** with word timings (`trailer.py words`).
