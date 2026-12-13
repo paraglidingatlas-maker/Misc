@@ -151,6 +151,27 @@ the chat and carried forward from there. Nothing is saved to Drive or anywhere e
   blurred copy of itself. Slow push-ins (1.0→1.08) on emotional lines, static punch-ins (1.13–1.2) on punchlines
   and to hide jump cuts.
 
+## Lessons from the owner's own final cut (13 Dec 2026): these override the six acts below where they differ
+The owner re-cut a 3:45 trailer of Claude's down to 92 s. He kept Claude's first 13 shots in Claude's order and
+dropped the whole second half. What he wants from now on:
+- **Length: one tight cut of about 90 s first.** Length is set per episode at the paper-script stage (Claude proposes
+  a number, the owner confirms); a longer version is only an optional extra. Never deliver over 2 min unasked.
+- **Four beats, not six acts:** hook (cold open, then the name card) → who the guest is / why he does it → the big
+  debate (the episode's main argument, 2–4 lines) → drama plus a **tease line as the ending** ("I'll tell you
+  something…") followed by a big hit and an animated **SUBSCRIBE** end card (in the Atlas orange and fonts). No
+  mid-sentence hard cut to black.
+- **Emphasis text, not subtitles:** bold on-screen text on the 4–6 strongest lines only (one style per trailer;
+  the owner used bold capitals, typewriter and word-by-word red highlight).
+- **One graphic beat** under the biggest question (glitch text of the key words, question marks on black, 4–5 s).
+- **Host on camera for his questions** (full screen), not only over the guest's face.
+- **One steady music bed**, no dead stop; whooshes on the transitions and the graphic beat; one big hit at the end
+  (keep its peak under −1 dB).
+- **Fast workflow (owner, 13 Dec):** paper script with timings and the proposed length (owner OKs in one message)
+  → Claude delivers a **trailer kit** for CapCut, not a finished film: (1) the voices-only cut at the agreed length,
+  (2) one transparent MOV with the emphasis text, the graphic beat and the end card, timed to the cut, (3) a
+  sound-effects track (whooshes, hits) on its own, (4) a suggested music bed. The owner stacks the four at 0:00,
+  swaps music or sounds by taste, and exports. Target: under an hour of his time per episode.
+
 ## Structure (six acts, about 88 s)
 1. **Hook (0–11 s), no music.** The guest's strongest "big idea" line from a fade-up, a 1 s silent hold on his
    face, then the payoff line. Then a **boom** and the name card on black, and the music starts.
