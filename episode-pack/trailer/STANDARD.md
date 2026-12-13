@@ -59,6 +59,13 @@ Only stop where it says **owner checks**.
      support it here") shows for **15 s**; the newsletter L-bar for **20 s**. Their entrances take about 1.2 s and exits
      about 0.8 s, never rushed. The scan line sweeps 3 times and then disappears, so the code reads cleanly; test every
      QR with OpenCV on rendered frames before delivery.
+   - **Update (owner, 13 Dec 2026, Sebastian Ospina episode): logo and chapter markers.** The **logo** (top right)
+     enters with a **tesseract**: an orange wireframe 4D cube spins in, collapses and the logo opens out from its
+     centre with a soft flash (about 1.4 s); it **fades out** (0.8 s) instead of sliding. It stays **about 90 s**, then
+     is off for about 75 s, all episode long, starting at about 0:30. It may share the screen with name bars,
+     Subscribe and chapter markers, but stays at least 10 s clear of Patreon, the newsletter L-bar and the end card.
+     **Chapter markers move to the top left.** The first Subscribe may sit 3 s after the guest's first name bar
+     (instead of 20 s) to keep it near 1:20; the chapter-02 marker then moves later within the host's question.
    - (Superseded 13 Dec) A **permanent thin red→orange divider** (one plain straight 4 px line at x 958) runs down the middle of the split.
      No wavy contour lines: over real footage they looked like a glitch (owner, 4 Dec). The line fades out behind the
      bottom-centre text (Patreon, subscribe) so it doesn't cut through the words.
