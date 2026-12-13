@@ -31,7 +31,13 @@ Only stop where it says **owner checks**.
      the bottom edge → 0.55 at 45 % → 0 over **250 px**; section marker the same from the top over 200 px; Patreon the same
      over 250 px, only across the centre (x 560–1360, soft sides). No extra radial tint. Never a solid box.
      Names must fit inside their own half; shrink the font for long names.
-   - A **permanent thin red→orange divider** (one plain straight 4 px line at x 958) runs down the middle of the split.
+   - **Update (owner, 13 Dec 2026): no centre divider at all.** Edits now cut between split screen and full-screen
+     shots, and the line ran through faces. Name bars are layout-aware: under their own person on split screen,
+     bottom left on a full-screen shot of that person (`layout.py` finds the layout per frame).
+     **Every overlay is checked against the frames it covers** before delivery: an automatic per-frame face check
+     over its whole duration (move or re-time anything that touches a face), then contact sheets of each overlay's
+     start, middle and end frames that Claude looks at.
+   - (Superseded 13 Dec) A **permanent thin red→orange divider** (one plain straight 4 px line at x 958) runs down the middle of the split.
      No wavy contour lines: over real footage they looked like a glitch (owner, 4 Dec). The line fades out behind the
      bottom-centre text (Patreon, subscribe) so it doesn't cut through the words.
    - The **section marker** goes **top right** ("02 / 06" plus the topic). It shares the corner with the logo, which
@@ -158,6 +164,11 @@ the chat and carried forward from there. Nothing is saved to Drive or anywhere e
    and the per-second music level (silent where it must be silent). Then send the MP4 to the owner in chat. The
    Drive connector cannot upload a video that size.
 7. **One feedback round,** batched in one message. Post the final EDL in the chat; save it to Drive only if a handover needs it.
+
+**Layout-aware trailers (13 Dec 2026, Sebastian Ospina episode):** when the edit mixes split and full-screen shots,
+use `render_layout.py` + `layout.py`: one person per shot, 2.39:1 bars, warm grade, light grain. The owner may take
+a **voices-only** version and add music and SFX himself in CapCut; the end can be a plain black screen with no card.
+The chat only accepts files up to 400 MB: send a 12 Mbps copy (`-crf 19 -maxrate 12M -bufsize 24M -tune grain`).
 
 ## Tools: `trailer.py`
 ```
