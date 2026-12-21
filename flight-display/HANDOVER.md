@@ -13,3 +13,10 @@ Live prototypes are claude.ai artifacts (see the owner's brief for the full list
 - Garud Bento v2 (9 Dec 2026, owner chose Bento): https://claude.ai/artifact/2JzxbXxQcPr4KAU4RtBsM7 — source `flight-display/garud-bento.html`. Moments (morning, launch, landed), live tiles, drag/resize/add edit mode, tap-to-open, light and dark.
 
 Open: owner's real record numbers; rows vs free placement for layouts (recommended: rows); landscape versions.
+
+## Garud app: Bento shipped (21 Dec 2026)
+
+- Bento home screen built into the real Garud Android app (repo paraglidingatlas-maker/Garud, commits 2657aad and 5b984a4 on `main`).
+  Installable builds appear under https://github.com/paraglidingatlas-maker/Garud/releases (newest "Test build 0.1.N").
+- App icon options: `flight-display/garud-logos.html` (ten variations). Owner picked **3, Night flight**: orange eagle on deep navy with a soft blue glow.
+- Live and debrief screens in Garud still have the old dark look; restyling them in Bento is the natural next step.

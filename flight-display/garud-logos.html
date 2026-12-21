@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Garud app icon: options</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ECEEF1;--ink:#121418;--mu:#6B7280}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter Tight',system-ui,sans-serif}
+header{max-width:1180px;margin:0 auto;padding:40px 20px 8px}h1{font-size:clamp(30px,5vw,46px);margin:0;letter-spacing:-1px;font-weight:800}
+header p{color:var(--mu);font-size:17px;max-width:640px;margin:8px 0 0}
+.grid{max-width:1180px;margin:0 auto;padding:24px 20px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:#fff;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.row{display:flex;align-items:flex-end;gap:14px}
+.big svg{width:132px;height:132px;border-radius:30%;display:block;box-shadow:0 8px 24px rgba(0,0,0,.14)}
+.sm svg{width:56px;height:56px;border-radius:50%;display:block}.xs svg{width:34px;height:34px;border-radius:28%;display:block}
+.n{font-size:13px;font-weight:800;color:#FF5F00}.t{font-size:20px;font-weight:800;margin:0}.d{font-size:15px;color:var(--mu);margin:0;line-height:1.4}
+.pick{font-size:12px;font-weight:700;background:#121418;color:#fff;border-radius:10px;padding:3px 8px;margin-left:6px;vertical-align:middle}
+.wall{max-width:1180px;margin:0 auto 60px;padding:0 20px}.wall h2{font-size:24px;margin:0 0 12px}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.phone{border-radius:28px;padding:22px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px 10px}
+.phone.a{background:linear-gradient(160deg,#5c7fa8,#c99b78)}.phone.b{background:#101216}
+.app{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;color:#fff;font-weight:600}
+.app svg{width:58px;height:58px;border-radius:50%}.app i{width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.22);display:block}
+</style></head><body>
+<header><div class="n">Garud · app icon</div><h1>Ten ways to draw Garud</h1>
+<p>Each one shown big, as a round icon and tiny. Below, the same icons among other apps on a light and a dark home screen. Tell me a number, or two to mix.</p></header>
+<div class="grid" id="g"></div>
+<div class="wall"><h2>On a home screen</h2><div class="phones"><div class="phone a" id="pa"></div><div class="phone b" id="pb"></div></div></div>
+<script>
+const EAGLE="M54,30 C55.6,32.5 56.6,35.5 56.8,39 C60,40.5 63,41 67,40 C73,38.5 79,36 85,32 C83,38 79,43.5 73,47.5 C68,51 62,53.5 58.5,57 L62,67 L58,65 L54,69 L50,65 L46,67 L49.5,57 C46,53.5 40,51 35,47.5 C29,43.5 25,38 23,32 C29,36 35,38.5 41,40 C45,41 48,40.5 51.2,39 C51.4,35.5 52.4,32.5 54,30 Z";
+const eg=(fill,s=.8,dx=0,dy=4.5,extra='')=>`<g transform="translate(${54+dx} ${49.5+dy}) scale(${s}) translate(-54 -49.5)"><path fill="${fill}" d="${EAGLE}" ${extra}/></g>`;
+// thermal spiral
+let sp='';for(let i=0;i<=260;i++){const a=i/260*Math.PI*5.2,r=3+i/260*21;sp+=(i?'L':'M')+(54+r*Math.cos(a)).toFixed(2)+','+(62+r*Math.sin(a)*.38-i/260*6).toFixed(2)}
+const defs=`<defs>
+<linearGradient id="or" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8A2B"/><stop offset="1" stop-color="#E64A00"/></linearGradient>
+<linearGradient id="belly" x1="0" y1="30" x2="0" y2="69" gradientUnits="userSpaceOnUse"><stop offset=".32" stop-color="#fff"/><stop offset="1" stop-color="#8FCFFF"/></linearGradient>
+<linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7A1A"/><stop offset=".55" stop-color="#E8531A"/><stop offset="1" stop-color="#173C7A"/></linearGradient>
+<linearGradient id="navy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16325F"/><stop offset="1" stop-color="#0A1630"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B8FD6"/><stop offset="1" stop-color="#7CC6FF"/></linearGradient>
+<linearGradient id="ob" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7A1A"/><stop offset="1" stop-color="#2B8FD6"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".42" r=".55"><stop offset="0" stop-color="#7CC6FF" stop-opacity=".55"/><stop offset="1" stop-color="#7CC6FF" stop-opacity="0"/></radialGradient>
+</defs>`;
+const box=b=>`<svg viewBox="21 21 66 66" xmlns="http://www.w3.org/2000/svg">${defs}${b}</svg>`;
+const I=[
+ ['Sky belly','The one you liked. Underside of the wings catches the blue sky beneath.',1,
+  '<rect width="108" height="108" fill="url(#or)"/>'+eg('url(#belly)')],
+ ['Dusk','Orange sky melting into deep blue at the bottom, like the last glide of the day.',0,
+  '<rect width="108" height="108" fill="url(#dusk)"/>'+eg('#fff')],
+ ['Night flight','Deep navy, orange eagle, a soft blue glow behind it. Calm and premium.',0,
+  '<rect width="108" height="108" fill="url(#navy)"/><circle cx="54" cy="50" r="30" fill="url(#glow)"/>'+eg('#FF6A10')],
+ ['Thermal','The eagle riding a blue spiral thermal. Says “climb” without words.',0,
+  '<rect width="108" height="108" fill="url(#or)"/><path d="'+sp+'" fill="none" stroke="#1F5FB8" stroke-width="2.2" stroke-linecap="round" opacity=".85"/>'+eg('#fff',.62,0,-4)],
+ ['Sun disc','A big white sun with the eagle cut out in blue across it.',0,
+  '<rect width="108" height="108" fill="url(#or)"/><circle cx="54" cy="54" r="25" fill="#fff"/>'+eg('#1F5FB8',.74,0,2)],
+ ['Horizon','Blue sky above, orange earth below; the eagle crosses the line.',0,
+  '<rect width="108" height="108" fill="url(#sky)"/><rect y="60" width="108" height="48" fill="url(#or)"/>'+eg('#fff',.8,0,1)],
+ ['Garuda head','The mythical bird in profile: hooked beak, blue eye. More character, less “bird app”.',0,
+  '<rect width="108" height="108" fill="url(#or)"/><g transform="translate(54 56) scale(.78) translate(-60 -56)"><path fill="#fff" d="M36,80 C34,62 39,46 52,39 C60,35 70,35 76,39 C80,41.5 83,44 86,47.5 C87.5,49.2 86.6,51 84.6,51 L79.5,51 C81,53.5 80.5,56.5 78,58 C77,55.6 75.2,54 72.5,53.4 C68,60 64.5,68 65,80 Z"/><path fill="#fff" d="M52,39 C47,33 40,31 33,32 C38,34 42,37 44,41 Z"/><circle cx="72" cy="44.5" r="3.2" fill="#1F5FB8"/><path d="M44,56 C50,54 56,55 60,58 M42,64 C48,62 55,63 60,66" stroke="#FF8A2B" stroke-width="2" fill="none" stroke-linecap="round"/></g>'],
+ ['Blue wing','White eagle, but the right wing is dipped in blue, as if banking into a turn.',0,
+  '<rect width="108" height="108" fill="url(#or)"/><clipPath id="L"><rect x="0" y="0" width="54" height="108"/></clipPath><clipPath id="R"><rect x="54" y="0" width="54" height="108"/></clipPath><g transform="rotate(-8 54 54)"><g clip-path="url(#L)">'+eg('#fff')+'</g><g clip-path="url(#R)">'+eg('#BFE4FF')+'</g></g>'],
+ ['Outline','One clean white line on navy, orange-to-blue. Quiet and modern.',0,
+  '<rect width="108" height="108" fill="#0E1116"/>'+eg('none',.8,0,4.5,'stroke="url(#ob)" stroke-width="2.6" stroke-linejoin="round"')],
+ ['Ring','The eagle inside a ring that is half orange, half blue: readiness and lift in one.',0,
+  '<rect width="108" height="108" fill="#fff"/><circle cx="54" cy="54" r="27" fill="none" stroke="#E9ECF0" stroke-width="5"/><path d="M54,27 A27,27 0 0 1 54,81" fill="none" stroke="#FF5F00" stroke-width="5" stroke-linecap="round"/><path d="M54,81 A27,27 0 0 1 32,38" fill="none" stroke="#2B8FD6" stroke-width="5" stroke-linecap="round"/>'+eg('#121418',.56,0,-1)]
+];
+document.getElementById('g').innerHTML=I.map((x,i)=>`<div class="card"><div class="row"><div class="big">${box(x[3])}</div><div class="sm">${box(x[3])}</div><div class="xs">${box(x[3])}</div></div><div><div class="n">${i+1}</div><p class="t">${x[0]}${x[2]?'<span class="pick">current</span>':''}</p></div><p class="d">${x[1]}</p></div>`).join('');
+const ph=I.map((x,i)=>`<div class="app">${box(x[3])}<span>${i+1} Garud</span></div>`).join('')+'<div class="app"><i></i><span>Maps</span></div><div class="app"><i></i><span>Photos</span></div>';
+document.getElementById('pa').innerHTML=ph;document.getElementById('pb').innerHTML=ph;
+</script></body></html>
