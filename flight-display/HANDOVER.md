@@ -18,5 +18,5 @@ Open: owner's real record numbers; rows vs free placement for layouts (recommend
 
 - Bento home screen built into the real Garud Android app (repo paraglidingatlas-maker/Garud, commits 2657aad and 5b984a4 on `main`).
   Installable builds appear under https://github.com/paraglidingatlas-maker/Garud/releases (newest "Test build 0.1.N").
-- App icon options: `flight-display/garud-logos.html` (ten variations). Owner picked **3, Night flight**: orange eagle on deep navy with a soft blue glow.
+- App icon options: `flight-display/garud-logos.html` (ten variations). Owner first picked Night flight, then settled on **Sky belly with a solid blue tail** (22 Dec; rounds 2 and 3 in `garud-logos-2.html` and `garud-logos-3.html`).
 - Live and debrief screens in Garud still have the old dark look; restyling them in Bento is the natural next step.
