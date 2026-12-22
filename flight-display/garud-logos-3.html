@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Garud icon: Sky belly, worked up</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ECEEF1;--ink:#121418;--mu:#6B7280}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter Tight',system-ui,sans-serif}
+header,section{max-width:1180px;margin:0 auto;padding:0 20px}header{padding-top:40px}
+h1{font-size:clamp(30px,5vw,46px);margin:0;letter-spacing:-1px;font-weight:800}h2{font-size:26px;margin:40px 0 4px;letter-spacing:-.5px}
+header p,section>p{color:var(--mu);font-size:17px;max-width:700px;margin:8px 0 0;line-height:1.45}
+.k{font-size:13px;font-weight:800;color:#FF5F00}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.vs .card{align-items:center;text-align:center}.vs svg{width:min(260px,30vw);height:min(260px,30vw);border-radius:30%;box-shadow:0 12px 32px rgba(0,0,0,.16)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:16px}
+.card{background:#fff;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.row{display:flex;align-items:flex-end;gap:14px}
+.big svg{width:132px;height:132px;border-radius:30%;display:block;box-shadow:0 8px 24px rgba(0,0,0,.14)}
+.sm svg{width:56px;height:56px;border-radius:50%;display:block}.xs svg{width:34px;height:34px;border-radius:28%;display:block}
+.n{font-size:13px;font-weight:800;color:#FF5F00}.t{font-size:20px;font-weight:800;margin:0}.d{font-size:15px;color:var(--mu);margin:0;line-height:1.4}
+.tag{font-size:12px;font-weight:700;background:#121418;color:#fff;border-radius:10px;padding:3px 8px;margin-left:6px;vertical-align:middle}.tag.me{background:#FF5F00}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin:16px 0 60px}
+.phone{border-radius:28px;padding:22px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px 10px}
+.phone.a{background:linear-gradient(160deg,#5c7fa8,#c99b78)}.phone.b{background:#101216}.phone.c{background:#F4F1EC}.phone.c .app{color:#333}
+.app{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;color:#fff;font-weight:600}
+.app svg{width:58px;height:58px;border-radius:50%}
+</style></head><body>
+<header><div class="k">Garud · app icon, round 3</div><h1>Sky belly, worked up</h1>
+<p>Same eagle, same size, same place in every version. Only light and colour change. Steps W2 to W6 each add one thing to the step before; W6 has them all. W7 and W8 are two finishes of it. Pick a number, or tell me which steps to keep.</p></header>
+<section><h2>Before and after</h2><div class="vs"><div class="card"><div id="before"></div><p class="t">Before · S1</p></div><div class="card"><div id="after"></div><p class="t">After · W7</p></div></div></section>
+<section><h2>Step by step</h2><div class="grid" id="G"></div></section>
+<section><h2>On a home screen</h2><div class="phones"><div class="phone a" id="pa"></div><div class="phone b" id="pb"></div><div class="phone c" id="pc"></div></div></section>
+<script>
+const E="M54,30 C55.6,32.5 56.6,35.5 56.8,39 C60,40.5 63,41 67,40 C73,38.5 79,36 85,32 C83,38 79,43.5 73,47.5 C68,51 62,53.5 58.5,57 L62,67 L58,65 L54,69 L50,65 L46,67 L49.5,57 C46,53.5 40,51 35,47.5 C29,43.5 25,38 23,32 C29,36 35,38.5 41,40 C45,41 48,40.5 51.2,39 C51.4,35.5 52.4,32.5 54,30 Z";
+const T='translate(54 54) scale(0.8) translate(-54 -49.5)';
+let u=0;const id=()=>'x'+(u++);
+function icon(o){
+ const d=[],b=[];
+ const g1=id();
+ if(o.rich) d.push(`<linearGradient id="${g1}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFA24A"/><stop offset=".48" stop-color="#FF6A12"/><stop offset="1" stop-color="#D94100"/></linearGradient>`);
+ else d.push(`<linearGradient id="${g1}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8A2B"/><stop offset="1" stop-color="#E64A00"/></linearGradient>`);
+ b.push(`<rect width="108" height="108" fill="url(#${g1})"/>`);
+ if(o.light){const g=id();d.push(`<radialGradient id="${g}" cx=".3" cy=".18" r=".7"><stop offset="0" stop-color="#FFE2B8" stop-opacity=".55"/><stop offset="1" stop-color="#FFE2B8" stop-opacity="0"/></radialGradient>`);b.push(`<rect width="108" height="108" fill="url(#${g})"/>`)}
+ if(o.bounce){const g=id();d.push(`<radialGradient id="${g}" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8FD3FF" stop-opacity=".26"/><stop offset="1" stop-color="#7CC6FF" stop-opacity="0"/></radialGradient>`);b.push(`<ellipse cx="54" cy="68" rx="30" ry="16" fill="url(#${g})"/>`)}
+ if(o.shadow){const f=id();d.push(`<filter id="${f}" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="${o.shadow}"/></filter>`);b.push(`<g transform="translate(0 2.2)" filter="url(#${f})" opacity=".38"><g transform="${T}"><path d="${E}" fill="#7A2200"/></g></g>`)}
+ const gb=id();
+ if(o.belly) d.push(`<linearGradient id="${gb}" x1="0" y1="30" x2="0" y2="69" gradientUnits="userSpaceOnUse"><stop offset=".3" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#EAF6FF"/><stop offset=".8" stop-color="#A9DBFF"/><stop offset="1" stop-color="#6CB9F5"/></linearGradient>`);
+ else d.push(`<linearGradient id="${gb}" x1="0" y1="30" x2="0" y2="69" gradientUnits="userSpaceOnUse"><stop offset=".32" stop-color="#FFFFFF"/><stop offset="1" stop-color="#8FCFFF"/></linearGradient>`);
+ let eg=`<path d="${E}" fill="url(#${gb})"/>`;
+ if(o.sheen){const g=id(),c=id();d.push(`<linearGradient id="${g}" x1="0" y1="30" x2="0" y2="50" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".6" stop-color="#FFF4E6" stop-opacity=".0"/><stop offset="1" stop-color="#FFC27A" stop-opacity=".85"/></linearGradient><clipPath id="${c}"><path d="${E}"/></clipPath>`);
+   eg+=`<g clip-path="url(#${c})"><path d="M20,44 C36,38 46,44 54,41 C62,44 72,38 88,44 L88,30 L20,30 Z" fill="url(#${g})"/></g>`}
+ b.push(`<g transform="${T}">${eg}</g>`);
+ if(o.rim){b.push(`<rect x="21.6" y="21.6" width="64.8" height="64.8" rx="0" fill="none" stroke="#fff" stroke-opacity=".0"/>`)}
+ return `<svg viewBox="21 21 66 66" xmlns="http://www.w3.org/2000/svg"><defs>${d.join('')}</defs>${b.join('')}</svg>`;
+}
+const steps=[
+ ['S1 as it is','The starting point.',{}],
+ ['Richer orange','Three tones instead of two: a warm amber top, the Garud orange in the middle, a deeper ember at the corner.',{rich:1}],
+ ['Sunlight','A soft warm highlight from the top left, like the sun on the icon. Adds depth without a visible edge.',{rich:1,light:1}],
+ ['Smoother belly','The white fades through ice blue into sky blue in four steps instead of one jump, so the blue reads cleaner.',{rich:1,light:1,belly:1}],
+ ['Blue bounce','A faint blue glow on the orange under the eagle, as if the sky below lights the scene.',{rich:1,light:1,belly:1,bounce:1}],
+ ['Lifted','A soft shadow under the eagle, so it floats above the orange instead of being printed on it.',{rich:1,light:1,belly:1,bounce:1,shadow:2.2}],
+ ['Lighter touch','W6 with a smaller shadow and no blue bounce: cleaner, closer to the original.',{rich:1,light:1,belly:1,shadow:1.4}],
+ ['Warm sheen','W6 plus a warm glow along the top of the wings, picking up the sunlight.',{rich:1,light:1,belly:1,bounce:1,shadow:2.2,sheen:1}]
+];
+const html=(x,i)=>{const s=icon(x[2]);return [s,`<div class="card"><div class="row"><div class="big">${s}</div><div class="sm">${s}</div><div class="xs">${s}</div></div><div><div class="n">W${i+1}</div><p class="t">${x[0]}${i==0?'<span class="tag">original</span>':''}${i==6?'<span class="tag me">my pick</span>':''}</p></div><p class="d">${x[1]}</p></div>`]};
+const out=steps.map(html);
+document.getElementById('G').innerHTML=out.map(o=>o[1]).join('');
+document.getElementById('before').innerHTML=icon(steps[0][2]);document.getElementById('after').innerHTML=icon(steps[6][2]);
+const ph=out.map((o,i)=>`<div class="app">${o[0]}<span>W${i+1}</span></div>`).join('');
+['pa','pb','pc'].forEach(p=>document.getElementById(p).innerHTML=ph);
+</script></body></html>
