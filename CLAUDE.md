@@ -20,6 +20,10 @@ How to hand over (do all of it, in this order):
    Give it the tag `airtribune` (`tags` on `create_session`); all chats 1–18 carry it.
    Add its row to `docs/airtribune-code-chats.md` (index the owner keeps in the claude.ai Airtribune project).
 4. Give the owner the new chat's link in one line, then stop doing work in the old chat.
+   **Chain limit (13 Dec 2026):** a chat started by another chat can itself start new chats only up to 8 in a row
+   (`create_session` then refuses with "lineage depth 8"; no setting changes this). When `get_session` or a refusal shows
+   the chain is at depth 7, tell the owner early that the next handover must be started by hand, with the link
+   https://claude.ai/code and the exact first message ready to paste. A chat the owner starts by hand resets the chain.
 
 Do not wait to be asked. Say in one line that you are switching and why.
 
@@ -33,6 +37,31 @@ the new chat keeps the **same title with the next number at the end** ("Paraglid
 - **Flight display app** (the "Paragliding App UI" chats; owner, 2 Dec 2026): next chats are "Paragliding App UI 2", "3" and so on.
   Handover note `flight-display/HANDOVER.md`; sources in `flight-display/`.
   Closed on 22 Dec 2026: app work, design included, moved to the Garud repo's chat "Garud Flight Companion 2".
+- **Episode Overlay Packs** (podcast episode kits, trailers and overlays; chats are titled "Episode Overlay Packs" → "Episode Overlay Packs 2" → …, renamed from "Episode Pack" by the owner on 4 Dec 2026; the next new chat is "Episode Overlay Packs 10"; tag `episode-pack`): hand over as soon as
+  the chat gets long. This repo is public, so unreleased episode material (transcripts, quotes, clip lists) never goes in it:
+  the handover note is `HANDOVER.md` in the episode's Google Drive folder `Paragliding Atlas Episodes/<slug>/`, read with the
+  Google Drive connector. Give the new chat the Drive folder link in its first message.
+  **Trailers:** follow `episode-pack/trailer/STANDARD.md` (owner's agreed Diary-of-a-CEO-style recipe, 3 Dec 2026) and
+  build them with `episode-pack/trailer/trailer.py`. Paper script approved before any render; no subtitles; music well under voices.
+  **Every episode runs the same drill** (STANDARD.md, "The episode drill"): sections → cuts → CapCut prompt → trailer →
+  YouTube kit → two Canva thumbnails (YouTube 16:9 + square cover). Work stays in the chat; save to Drive only when needed (handover, oversized files).
+
+## Newsletter Hub (owner, 5 Dec 2026)
+
+Paragliding Atlas newsletters (MailerLite) live in the **Newsletter Hub** chats ("Newsletter Hub 2", "Newsletter Hub 3", …),
+not in the website chats. Handover note: `docs/newsletter/HANDOVER.md`; email HTML copies: `docs/emails/`.
+
+- Drafts only: never send, schedule or delete a campaign, draft or subscriber without the owner's explicit yes.
+- The old MailerLite drafts stay in the account, unsent (owner, 5 Dec 2026). Never send or schedule any of them, or reuse one,
+  without checking with the owner first. New issues start from scratch.
+- Write as the owner: first person singular, British spelling, no em-dashes. Short replies that lead with what changed and what to check.
+- Before any push to `main`, message the active website chat (they share `main`), then push.
+- When the chat gets long (same triggers as above), do this without waiting to be asked:
+  1. Update `docs/newsletter/HANDOVER.md` and push everything to `main`.
+  2. Start the next chat with `create_session` (same environment, this repo as source), titled **"Newsletter Hub N"**,
+     one more than this chat's number (`get_session` shows it), tag `newsletter`. First message: read `CLAUDE.md` and
+     `docs/newsletter/HANDOVER.md`, then wait for the owner. Add its row to the chat log in the handover note.
+  3. Give the owner its link in one line and stop working in the old chat.
 
 ## Project conventions (Airtribune redesign concept)
 
