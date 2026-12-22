@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Garud icon: Sky belly and Night flight, refined</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ECEEF1;--ink:#121418;--mu:#6B7280}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter Tight',system-ui,sans-serif}
+header,section{max-width:1180px;margin:0 auto;padding:0 20px}header{padding-top:40px}
+h1{font-size:clamp(30px,5vw,46px);margin:0;letter-spacing:-1px;font-weight:800}h2{font-size:26px;margin:36px 0 4px;letter-spacing:-.5px}
+header p,section>p{color:var(--mu);font-size:17px;max-width:680px;margin:8px 0 0}
+.k{font-size:13px;font-weight:800;color:#FF5F00}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:16px}
+.card{background:#fff;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.row{display:flex;align-items:flex-end;gap:14px}
+.big svg{width:132px;height:132px;border-radius:30%;display:block;box-shadow:0 8px 24px rgba(0,0,0,.14)}
+.sm svg{width:56px;height:56px;border-radius:50%;display:block}.xs svg{width:34px;height:34px;border-radius:28%;display:block}
+.n{font-size:13px;font-weight:800;color:#FF5F00}.t{font-size:20px;font-weight:800;margin:0}.d{font-size:15px;color:var(--mu);margin:0;line-height:1.4}
+.tag{font-size:12px;font-weight:700;background:#121418;color:#fff;border-radius:10px;padding:3px 8px;margin-left:6px;vertical-align:middle}
+.tag.me{background:#FF5F00}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin:16px 0 60px}
+.phone{border-radius:28px;padding:22px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px 10px}
+.phone.a{background:linear-gradient(160deg,#5c7fa8,#c99b78)}.phone.b{background:#101216}
+.app{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;color:#fff;font-weight:600;text-align:center}
+.app svg{width:58px;height:58px;border-radius:50%}
+</style></head><body>
+<header><div class="k">Garud · app icon, round 2</div><h1>Sky belly and Night flight, pushed further</h1>
+<p>Number 1 in each set is the original. The rest change one thing at a time: colour, light, eagle shape or background. Tell me a letter and number, like N4, or two to mix.</p></header>
+<section><h2>Night flight</h2><p>Navy, orange eagle, blue light.</p><div class="grid" id="N"></div></section>
+<section><h2>Sky belly</h2><p>Orange, white eagle, blue underside.</p><div class="grid" id="S"></div></section>
+<section><h2>Both together</h2><p>Mixing the two.</p><div class="grid" id="H"></div></section>
+<section><h2>On a home screen</h2><div class="phones"><div class="phone a" id="pa"></div><div class="phone b" id="pb"></div></div></section>
+<script>
+const E1="M54,30 C55.6,32.5 56.6,35.5 56.8,39 C60,40.5 63,41 67,40 C73,38.5 79,36 85,32 C83,38 79,43.5 73,47.5 C68,51 62,53.5 58.5,57 L62,67 L58,65 L54,69 L50,65 L46,67 L49.5,57 C46,53.5 40,51 35,47.5 C29,43.5 25,38 23,32 C29,36 35,38.5 41,40 C45,41 48,40.5 51.2,39 C51.4,35.5 52.4,32.5 54,30 Z";
+const E2="M54,30 C55.6,32.5 56.6,35.5 56.8,39 C60,40.5 63,41 67,40 C73,38.5 79,36 85,32 L82.6,36.8 L85.6,37.3 L80.8,41.6 L83.2,42.6 L76.8,46.4 C70.8,50.4 62,53.5 58.5,57 L62,67 L58,65 L54,69 L50,65 L46,67 L49.5,57 C46,53.5 37.2,50.4 31.2,46.4 L24.8,42.6 L27.2,41.6 L22.4,37.3 L25.4,36.8 L23,32 C29,36 35,38.5 41,40 C45,41 48,40.5 51.2,39 C51.4,35.5 52.4,32.5 54,30 Z";
+const eg=(fill,o={})=>{const s=o.s||.8,dy=o.dy??4.5,d=o.e||E1;return `<g transform="translate(54 ${49.5+dy}) scale(${s}) translate(-54 -49.5)">${o.under||''}<path fill="${fill}" d="${d}" ${o.x||''}/></g>`};
+let uid=0;
+const lin=(stops,x2=1,y2=1,user)=>{const id='g'+(uid++);return [id,`<linearGradient id="${id}" x1="0" y1="${user?30:0}" x2="${user?0:x2}" y2="${user?69:y2}" ${user?'gradientUnits="userSpaceOnUse"':''}>${stops.map(([o,c,a])=>`<stop offset="${o}" stop-color="${c}" stop-opacity="${a??1}"/>`).join('')}</linearGradient>`]};
+const rad=(c,a,cx=.5,cy=.45,r=.5)=>{const id='g'+(uid++);return [id,`<radialGradient id="${id}" cx="${cx}" cy="${cy}" r="${r}"><stop offset="0" stop-color="${c}" stop-opacity="${a}"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient>`]};
+const icon=(defs,body)=>`<svg viewBox="21 21 66 66" xmlns="http://www.w3.org/2000/svg"><defs>${defs}</defs>${body}</svg>`;
+const NAVY=[[0,'#16325F'],[1,'#0A1630']], ORANGE=[[0,'#FF8A2B'],[1,'#E64A00']];
+function mk(f){const parts=[];const L=(...a)=>{const [id,d]=lin(...a);parts.push(d);return 'url(#'+id+')'};const R=(...a)=>{const [id,d]=rad(...a);parts.push(d);return 'url(#'+id+')'};const b=f(L,R);return icon(parts.join(''),b)}
+const rect=f=>`<rect width="108" height="108" fill="${f}"/>`;
+let rings='';for(let r=12;r<=36;r+=6)rings+=`<ellipse cx="54" cy="66" rx="${r}" ry="${r*.34}" fill="none" stroke="#7CC6FF" stroke-width="1" opacity="${(.5-r/90).toFixed(2)}"/>`;
+let stars='';[[33,32,.7],[71,29,.5],[80,40,.6],[30,47,.45],[62,26,.4],[44,27,.35]].forEach(([x,y,r])=>stars+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" opacity=".8"/>`);
+const SETS={
+N:[
+ ['Night flight','The original you picked.',1,(L,R)=>rect(L(NAVY))+`<circle cx="54" cy="50" r="30" fill="${R('#7CC6FF',.55)}"/>`+eg('#FF6A10')],
+ ['Warm metal','Eagle gets its own light: bright orange on top, deeper below. More depth, same idea.',0,(L,R)=>rect(L(NAVY))+`<circle cx="54" cy="50" r="30" fill="${R('#7CC6FF',.55)}"/>`+eg(L([[.2,'#FFA04A'],[1,'#E84E00']],0,1,true))],
+ ['Night belly','Night flight with Sky belly inside it: the orange eagle\'s underside catches the blue glow.',0,(L,R)=>rect(L(NAVY))+`<circle cx="54" cy="50" r="30" fill="${R('#7CC6FF',.5)}"/>`+eg(L([[.35,'#FF6A10'],[1,'#7CC6FF']],0,1,true))],
+ ['Thermal','Faint blue rings under the eagle, like a thermal it is climbing in.',0,(L,R)=>rect(L(NAVY))+`<circle cx="54" cy="46" r="26" fill="${R('#7CC6FF',.35)}"/>`+rings+eg('#FF6A10',{dy:1})],
+ ['Feathered','Same as the original, but the wingtips split into feathers. Reads more like a real eagle.',0,(L,R)=>rect(L(NAVY))+`<circle cx="54" cy="50" r="30" fill="${R('#7CC6FF',.55)}"/>`+eg('#FF6A10',{e:E2})],
+ ['First light','A thin orange dawn along the bottom edge, blue night above. The eagle sits between them.',0,(L,R)=>rect(L([[0,'#0E2550'],[.62,'#173C7A'],[.86,'#C2541E'],[1,'#FF7A1A']],0,1))+`<circle cx="54" cy="46" r="24" fill="${R('#7CC6FF',.35)}"/>`+eg('#FF6A10',{dy:-1})],
+ ['Starry','A few small stars around the eagle. Quiet night sky.',0,(L,R)=>rect(L(NAVY))+`<circle cx="54" cy="52" r="26" fill="${R('#7CC6FF',.45)}"/>`+stars+eg('#FF6A10',{dy:2})],
+ ['Bigger','The eagle fills more of the icon, so it holds up at small sizes.',0,(L,R)=>rect(L(NAVY))+`<circle cx="54" cy="50" r="32" fill="${R('#7CC6FF',.55)}"/>`+eg(L([[.2,'#FF8F3A'],[1,'#F05800']],0,1,true),{s:.88,e:E2,dy:5})]
+],
+S:[
+ ['Sky belly','The original.',1,(L,R)=>rect(L(ORANGE))+eg(L([[.32,'#fff'],[1,'#8FCFFF']],0,1,true))],
+ ['Deeper sky','A stronger blue on the underside, so it shows at small sizes.',0,(L,R)=>rect(L(ORANGE))+eg(L([[.25,'#fff'],[1,'#4DA8F0']],0,1,true))],
+ ['Sky below','The blue also fills the bottom of the background, as if the eagle is lit from the sky below.',0,(L,R)=>rect(L(ORANGE))+`<rect width="108" height="108" fill="${L([[.55,'#2B8FD6',0],[1,'#2B8FD6',.55]],0,1)}"/>`+eg(L([[.3,'#fff'],[1,'#9FD8FF']],0,1,true))],
+ ['Sunset','Orange shading to coral-pink, white eagle with a blue belly. Softer and warmer.',0,(L,R)=>rect(L([[0,'#FF9A3C'],[1,'#E8436A']]))+eg(L([[.32,'#fff'],[1,'#8FCFFF']],0,1,true))],
+ ['Feathered','Feathered wingtips with the blue belly.',0,(L,R)=>rect(L(ORANGE))+eg(L([[.3,'#fff'],[1,'#7CC6FF']],0,1,true),{e:E2})],
+ ['Halo','A soft white halo behind the eagle lifts it off the orange.',0,(L,R)=>rect(L(ORANGE))+`<circle cx="54" cy="50" r="28" fill="${R('#FFFFFF',.35)}"/>`+eg(L([[.32,'#fff'],[1,'#6FBDF7']],0,1,true),{e:E2})]
+],
+H:[
+ ['Moonlit','Navy and blue glow from Night flight, white eagle with blue belly from Sky belly.',0,(L,R)=>rect(L(NAVY))+`<circle cx="54" cy="50" r="30" fill="${R('#7CC6FF',.45)}"/>`+eg(L([[.35,'#fff'],[1,'#8FCFFF']],0,1,true),{e:E2})],
+ ['Dusk','Orange sky turning navy at the bottom; white eagle with a blue belly.',0,(L,R)=>rect(L([[0,'#FF8A2B'],[.5,'#E8531A'],[1,'#16325F']],0,1))+eg(L([[.32,'#fff'],[1,'#9FD8FF']],0,1,true),{e:E2})],
+ ['Sun behind','Navy, with an orange sun behind a white eagle. The strongest contrast here.',0,(L,R)=>rect(L(NAVY))+`<circle cx="54" cy="46" r="17" fill="${L([[0,'#FF9A3C'],[1,'#E64A00']],0,1)}"/><circle cx="54" cy="46" r="30" fill="${R('#FF7A1A',.25)}"/>`+eg(L([[.35,'#fff'],[1,'#BFE4FF']],0,1,true),{e:E2})],
+ ['Split light','Navy, with an eagle shading from orange at the head to blue at the tail.',0,(L,R)=>rect(L(NAVY))+`<circle cx="54" cy="50" r="30" fill="${R('#7CC6FF',.3)}"/>`+eg(L([[.25,'#FF7A1A'],[1,'#5AB4F2']],0,1,true),{e:E2})]
+]};
+const card=(x,id)=>{const svg=mk(x[3]);return {svg,html:`<div class="card"><div class="row"><div class="big">${svg}</div><div class="sm">${svg}</div><div class="xs">${svg}</div></div><div><div class="n">${id}</div><p class="t">${x[0]}${x[2]?'<span class="tag">original</span>':''}${x[4]?'<span class="tag me">my pick</span>':''}</p></div><p class="d">${x[1]}</p></div>`}};
+SETS.N[4][4]=1;SETS.H[0][4]=1;
+const all=[];for(const k in SETS){document.getElementById(k).innerHTML=SETS[k].map((x,i)=>{const c=card(x,k+(i+1));all.push([k+(i+1),c.svg]);return c.html}).join('')}
+const ph=all.map(([id,s])=>`<div class="app">${s}<span>${id}</span></div>`).join('');
+document.getElementById('pa').innerHTML=ph;document.getElementById('pb').innerHTML=ph;
+</script></body></html>
