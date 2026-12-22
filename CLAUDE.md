@@ -32,6 +32,7 @@ the new chat keeps the **same title with the next number at the end** ("Paraglid
 - **Atlas Cam** (the "Paragliding dash cam" chats): handover note `atlas-cam/HANDOVER.md`; sources in `atlas-cam/`.
 - **Flight display app** (the "Paragliding App UI" chats; owner, 2 Dec 2026): next chats are "Paragliding App UI 2", "3" and so on.
   Handover note `flight-display/HANDOVER.md`; sources in `flight-display/`.
+  Closed on 22 Dec 2026: app work, design included, moved to the Garud repo's chat "Garud Flight Companion 2".
 
 ## Project conventions (Airtribune redesign concept)
 

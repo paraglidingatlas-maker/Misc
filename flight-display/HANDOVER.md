@@ -20,3 +20,10 @@ Open: owner's real record numbers; rows vs free placement for layouts (recommend
   Installable builds appear under https://github.com/paraglidingatlas-maker/Garud/releases (newest "Test build 0.1.N").
 - App icon options: `flight-display/garud-logos.html` (ten variations). Owner first picked Night flight, then settled on **Sky belly with a solid blue tail** (22 Dec; rounds 2 and 3 in `garud-logos-2.html` and `garud-logos-3.html`).
 - Live and debrief screens in Garud still have the old dark look; restyling them in Bento is the natural next step.
+
+## Retired for app work (22 Dec 2026)
+
+The owner chose one chat for the Garud app: **Garud Flight Companion 2** (Garud repo, tag `garud`). Work on the app,
+its design included, happens there; its notes are `docs/PROJECT_BRIEF.md` in the Garud repo. This chat series
+("Paragliding App UI") is closed. Latest Garud build when it closed: 0.1.9 (Bento home, bold font fix, white eagle
+icon with a solid blue tail).
