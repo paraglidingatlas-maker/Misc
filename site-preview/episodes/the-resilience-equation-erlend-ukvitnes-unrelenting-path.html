@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<!--v4ld--><style>.v4ld{position:fixed;inset:0;z-index:2147483000;color:#f6f4f4;opacity:0;transition:opacity .3s cubic-bezier(.16,1,.3,1)}.v4ld.on{opacity:1}.v4ld svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.v4ld-a,.v4ld-b{position:absolute;left:0;right:0;background:#141519;transition:transform .75s cubic-bezier(.16,1,.3,1)}.v4ld-a{top:0}.v4ld-b{bottom:0}.v4ld.open .v4ld-a{transform:translateY(-101%)}.v4ld.open .v4ld-b{transform:translateY(101%)}.v4ld svg,.v4ld-n,.v4ld-p,.v4ld-w{transition:opacity .35s}.v4ld.open svg,.v4ld.open .v4ld-n,.v4ld.open .v4ld-p,.v4ld.open .v4ld-w{opacity:0}.v4ld-n{position:absolute;left:0;right:0;top:27%;text-align:center;padding:0 16px;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.5em;text-indent:.5em;text-transform:uppercase}.v4ld-n small{display:block;margin-top:1.1em;font-size:10px;letter-spacing:.32em;text-indent:.32em;color:#8d8c92}.v4ld-p{position:absolute;font:11px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;color:#c9c7cc;transform:translate(10px,-170%);font-variant-numeric:tabular-nums;white-space:nowrap}.v4ld-p i{font-style:normal;color:#8d8c92}.v4ld-w{position:absolute;left:0;right:0;top:12%;text-align:center;font:800 min(25vw,23rem)/1 Poppins,system-ui,sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(246,244,244,.32);white-space:nowrap}.v4ld-n{text-wrap:balance}@media (max-width:700px){.v4ld-w{top:18%}.v4ld-n{letter-spacing:.3em;text-indent:.3em}.v4ld-n small{letter-spacing:.2em;text-indent:.2em}}</style><script type="application/json" id="v4ld-c">{"k":"listen","n":"The Paragliding Atlas Podcast","f":"92 conversations","c":[[0.0,0.012],[0.0044,0.422],[0.0098,0.301],[0.0151,0.208],[0.0222,0.387],[0.0285,0.624],[0.0347,0.474],[0.0436,0.087],[0.0472,0.312],[0.0792,0.301],[0.0907,0.561],[0.0996,0.416],[0.1032,0.497],[0.1753,0.474],[0.2438,0.474],[0.25,0.341],[0.2562,0.376],[0.2633,0.324],[0.2705,0.341],[0.2802,0.283],[0.2856,0.283],[0.29,0.098],[0.2963,0.364],[0.3185,0.329],[0.3256,0.272],[0.3319,0.584],[0.3452,0.364],[0.3514,0.439],[0.3585,0.474],[0.3648,0.324],[0.371,0.046],[0.3754,0.462],[0.3817,0.584],[0.3879,0.37],[0.3932,0.37],[0.4155,0.295],[0.4279,0.555],[0.452,0.249],[0.4564,0.543],[0.4617,0.306],[0.468,0.96],[0.4742,0.41],[0.5116,0.59],[0.5196,0.451],[0.5249,0.364],[0.5338,0.116],[0.5365,0.231],[0.54,0.092],[0.5427,0.416],[0.5552,0.595],[0.5614,0.329],[0.5756,0.329],[0.5819,0.364],[0.6059,0.168],[0.613,0.393],[0.6183,0.52],[0.6263,0.231],[0.6299,0.162],[0.6352,0.439],[0.6468,0.497],[0.6548,0.434],[0.6673,0.387],[0.6735,0.029],[0.6779,0.428],[0.6868,0.376],[0.6975,0.532],[0.7171,0.445],[0.7482,0.422],[0.7571,0.283],[0.7616,0.289],[0.7678,0.393],[0.7802,0.052],[0.7874,0.052],[0.7954,0.48],[0.8514,0.763],[0.8879,0.63],[0.8968,0.653],[0.9021,0.514],[0.9084,0.121],[0.9146,0.422],[0.9217,0.497],[0.927,1.0],[0.9706,0.306],[0.9742,0.208],[0.9929,0.653],[1.0,0.514]]}</script><script>(function(){var d=document,w=window,C=JSON.parse(d.getElementById("v4ld-c").textContent);
+try{if(sessionStorage.getItem("v4ld"))return}catch(e){}
+var ready=false,tR=0,fi=null,el,t0,tl,raf=0,P=0,Pr=-1,reduce=w.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function go(){if(!ready){ready=true;tR=performance.now()}}
+function first(){var a=d.body?d.body.querySelectorAll("img,video[poster]"):[];for(var i=0;i<a.length;i++){var x=a[i];if(x.closest("nav")||(x.tagName=="IMG"&&x.loading=="lazy"))continue;return x}return null}
+function watch(){if(watch.on||d.readyState=="loading")return;watch.on=1;var x=first();if(!x){go();return}
+ if(x.tagName=="VIDEO"){fi=new Image();fi.src=x.poster}else fi=x;
+ if(fi.decode)fi.decode().then(go,go);else if(fi.complete)go();else{fi.addEventListener("load",go);fi.addEventListener("error",go)}}
+d.addEventListener("readystatechange",watch);w.addEventListener("load",go);watch();
+function share(){var im=d.images,n=0,k=0;for(var i=0;i<im.length;i++){if(im[i].loading=="lazy")continue;n++;if(im[i].complete)k++}
+ var f=d.fonts&&d.fonts.status=="loaded"?1:0;return Math.min(.9,(k+f+(d.readyState!="loading"?1:0))/(n+2))}
+function ns(t,a){var e=d.createElementNS("http://www.w3.org/2000/svg",t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function show(){if(ready)return;try{sessionStorage.setItem("v4ld","1")}catch(e){}
+ el=d.createElement("div");el.className="v4ld";el.setAttribute("role","status");el.setAttribute("aria-label","Loading");
+ var W=1000,H=600,s=ns("svg",{viewBox:"0 0 1000 600",preserveAspectRatio:"none","aria-hidden":"true"}),line,len=0,cols=[],tipY=360,x0=0,x1=1000;
+ if(C.k=="trip"){var pts=C.r||[],dd="";if(pts.length){for(var i=0;i<pts.length;i++)dd+=(i?"L":"M")+(i/(pts.length-1)*1000).toFixed(1)+" "+(400-pts[i]*150).toFixed(1)}else dd="M0 360L1000 360";
+  line=ns("path",{d:dd,fill:"none",stroke:"#ff7517","stroke-width":"1.2","stroke-linejoin":"round"});s.appendChild(line)}
+ else if(C.k=="home"){tipY=560;x0=50;x1=950;s.appendChild(ns("line",{x1:50,y1:560,x2:950,y2:560,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  line=ns("line",{x1:50,y1:560,x2:50,y2:560,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ else if(C.k=="listen"){tipY=520;x0=60;x1=940;s.appendChild(ns("line",{x1:60,y1:520,x2:940,y2:520,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  (C.c||[]).forEach(function(c){var l=ns("line",{x1:60+c[0]*880,x2:60+c[0]*880,y1:520,y2:520,stroke:"#ff7517","stroke-width":"1.2","vector-effect":"non-scaling-stroke"});l._h=c[1];l._x=60+c[0]*880;s.appendChild(l);cols.push(l)})}
+ else{tipY=360;x0=300;x1=700;line=ns("line",{x1:300,y1:360,x2:300,y2:360,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ var cut=(C.k=="trip"?400:tipY)/6,A=d.createElement("div"),B=d.createElement("div");A.className="v4ld-a";B.className="v4ld-b";A.style.height=cut+"%";B.style.height=(100-cut)+"%";el.appendChild(A);el.appendChild(B);
+ el.appendChild(s);
+ if(C.k=="home"&&C.w){var wd=d.createElement("div");wd.className="v4ld-w";wd.setAttribute("aria-hidden","true");wd.textContent=C.w;el.appendChild(wd)}
+ var nm=d.createElement("div");nm.className="v4ld-n";nm.textContent=C.n;if(C.f){var sm=d.createElement("small");sm.textContent=C.f;nm.appendChild(sm)}if(C.k!="home")el.appendChild(nm);
+ var pc=d.createElement("div");pc.className="v4ld-p";pc.setAttribute("aria-hidden","true");el.appendChild(pc);
+ (d.body||d.documentElement).appendChild(el);if(line&&line.getTotalLength&&C.k=="trip"){len=line.getTotalLength();line.style.strokeDasharray=len;line.style.strokeDashoffset=len}
+ el.addEventListener("click",out);requestAnimationFrame(function(){el.classList.add("on")});t0=tl=performance.now();
+ function frame(now){var t=now-t0,k=0,x;
+  if(!ready&&fi&&fi.complete&&fi.naturalWidth)go();
+  if(!ready){var a=Math.max(share(),.9*(1-Math.exp(-t/700)));P=reduce?a:P+(a-P)*(1-Math.exp(-Math.max(0,now-tl)/120))}
+  else{if(Pr<0)Pr=P;k=Math.min(1,Math.max(0,(now-tR)/300));P=reduce||k>=1?1:Pr+(1-Pr)*(1-Math.pow(1-k,3))}
+  tl=now;
+  if(C.k=="trip"){line.style.strokeDashoffset=(len*(1-P)).toFixed(1);var pt=line.getPointAtLength(len*P);x=pt.x;tipY=pt.y}
+  else if(C.k=="listen"){x=x0+(x1-x0)*P;cols.forEach(function(l){var k=Math.max(0,Math.min(1,(x-l._x)/80));l.setAttribute("y2",(520-l._h*170*(1-Math.pow(1-k,3))).toFixed(1))})}
+  else{x=x0+(x1-x0)*P;line.setAttribute("x2",x.toFixed(1))}
+  pc.style.left="min("+(x/10)+"%,calc(100% - 3.5rem))";pc.style.top=(tipY/6)+"%";pc.innerHTML=Math.round(P*100)+"<i>%</i>";
+  if((ready&&k>=1)||t>1500){out();return}raf=requestAnimationFrame(frame)}
+ raf=requestAnimationFrame(frame)}
+function out(){if(!el||el._out)return;el._out=1;cancelAnimationFrame(raf);
+ if(reduce)el.classList.remove("on");else el.classList.add("open");setTimeout(function(){if(el&&el.parentNode)el.parentNode.removeChild(el)},reduce?350:850)}
+setTimeout(show,500)})();</script><!--/v4ld-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Resilience Equation: Erlend Ukvitne’s | Paragliding Atlas</title>
+<meta name="description" content="Erlend Ukvitne talks through the route from wanting a place at the X-Alps to actually earning one, and the mindset behind his attempt at a world record.…">
+<link rel="canonical" href="https://paraglidingatlas.com/episodes/the-resilience-equation-erlend-ukvitnes-unrelenting-path.html">
+<link rel="icon" type="image/png" href="../assets/v4/img/favicon-96.png">
+<link rel="apple-touch-icon" href="../assets/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#141519">
+<link rel="alternate" type="application/rss+xml" title="Paragliding Atlas Podcast" href="https://anchor.fm/s/ed1344d8/podcast/rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Resilience Equation: Erlend Ukvitne’s Unrelenting Path to X-Alps and the Brink of a World Record">
+<meta property="og:description" content="Erlend Ukvitne talks through the route from wanting a place at the X-Alps to actually earning one, and the mindset behind his attempt at a world record.…">
+<meta property="og:image" content="https://i.ytimg.com/vi/rFC56EjtXCY/maxresdefault.jpg">
+<meta property="og:url" content="https://paraglidingatlas.com/episodes/the-resilience-equation-erlend-ukvitnes-unrelenting-path.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts.css?v=1f73ef11">
+<link rel="stylesheet" href="../styles.css?v=0f20df0d">
+<link rel="stylesheet" href="../assets/v4/v2.css?v=bc2f01e8"><!--v4u-css--><style>@media (max-width:820px){html .cd-v2 .cd-line{display:block}html .cd-v2 .cd-line .cd-ts{display:inline-block;padding:0;margin:0 0 .2rem}html .cd-v2 .cd-line::before{left:-.7rem}}@media (max-width:820px){html .cd-v2 .cd-rail{display:block;overflow:visible;margin:0;padding:0;-webkit-mask-image:none;mask-image:none}html .cd-v2 .cd-rail-title{margin:0 0 var(--sp-2)}html .cd-v2 .cd-rail .cd-chap{width:auto;display:flex;justify-content:space-between;align-items:baseline;gap:var(--sp-3);background:none;border:0;border-left:2px solid var(--line);padding:.7rem 0 .7rem .9rem;min-height:44px}html .cd-v2 .cd-rail .cd-chap.active{border-left-color:var(--orange)}html .cd-v2 .cd-rail .cd-chap time{flex:none;margin:0}}.ep2-share{margin:.6rem 0 0}@media (max-width:820px){.ep2-share{order:3;grid-column:1 / -1;margin:0}}@media (max-width:760px){html body :is(.cd-ts,.cd-block-time,.cd-chap time,.band .chips .lab){font-size:var(--fs-micro)}}</style><!--/v4u-css-->
+<link rel="stylesheet" href="../tags.css?v=71f8244d">
+<link rel="stylesheet" href="episode.css?v=97846b63">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PodcastEpisode",
+  "name": "The Resilience Equation: Erlend Ukvitne’s Unrelenting Path to X-Alps and the Brink of a World Record",
+  "datePublished": "2025-07-10",
+  "description": "Erlend Ukvitne talks through the route from wanting a place at the X-Alps to actually earning one, and the mindset behind his attempt at a world record. Much of it is practical advice for pilots trying to build towards hike and fly racing without a professional's resources behind them.",
+  "partOfSeries": {
+    "@type": "PodcastSeries",
+    "name": "Paragliding Atlas"
+  },
+  "url": "https://paraglidingatlas.com/episodes/the-resilience-equation-erlend-ukvitnes-unrelenting-path.html",
+  "duration": "PT40M",
+  "video": {
+    "@type": "VideoObject",
+    "name": "The Resilience Equation: Erlend Ukvitne’s Unrelenting Path to X-Alps and the Brink of a World Record",
+    "description": "Erlend Ukvitne talks through the route from wanting a place at the X-Alps to actually earning one, and the mindset behind his attempt at a world record. Much of it is practical advice for pilots trying to build towards hike and fly racing without a professional's resources behind them.",
+    "thumbnailUrl": "https://i.ytimg.com/vi/rFC56EjtXCY/maxresdefault.jpg",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/rFC56EjtXCY",
+    "url": "https://www.youtube.com/watch?v=rFC56EjtXCY"
+  },
+  "actor": {
+    "@type": "Person",
+    "name": "Erlend Ukvitne"
+  },
+  "abstract": "Just keep the joy of flying. Just keep that spark up, you know, don't force it and make it work",
+  "keywords": "Hike and Fly, World Record, X-Alps, Physical Form, Mental Game, Safety, SIV, Acro"
+}
+</script>
+<!-- site-schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://paraglidingatlas.com/#organization",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "email": "aninder@paraglidingatlas.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://paraglidingatlas.com/assets/logo/atlas-logo-white.png"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Aninder Singh"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Olav Troviks Vei M 68",
+    "postalCode": "0864",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+   },
+   "identifier": "937116934",
+   "sameAs": [
+    "https://www.youtube.com/@ParaglidingAtlas",
+    "https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803",
+    "https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec",
+    "https://www.patreon.com/cw/ParaglidingAtlas",
+    "https://www.instagram.com/anindersingh13",
+    "https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445",
+    "https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://paraglidingatlas.com/#website",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://paraglidingatlas.com/episodes/the-resilience-equation-erlend-ukvitnes-unrelenting-path.html#webpage",
+   "url": "https://paraglidingatlas.com/episodes/the-resilience-equation-erlend-ukvitnes-unrelenting-path.html",
+   "isPartOf": {
+    "@id": "https://paraglidingatlas.com/#website"
+   },
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   },
+   "inLanguage": "en",
+   "dateModified": "2026-09-25",
+   "name": "The Resilience Equation: Erlend Ukvitne’s | Paragliding Atlas"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://paraglidingatlas.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Library",
+     "item": "https://paraglidingatlas.com/library.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "World Cups",
+     "item": "https://paraglidingatlas.com/library.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- /site-schema --><script src="../assets/v4/v2.js?v=65d2113c"></script>
+<script src="../assets/v4/v2-immersive.js?v=edb42602"></script>
+<!--v4u-share--><link rel="stylesheet" href="../assets/v4/v4-share.css?v=ab503a6a"><script defer src="../assets/v4/v4-share.js?v=16cf5afc"></script><!--/v4u-share-->
+<!-- app --><link rel="manifest" href="../assets/v4/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/v4/img/app-180.png">
+<script defer src="../assets/v4/pwa.js?v=7c836a4a"></script><!-- /app -->
+</head>
+<body data-v2="ep">
+
+<div class="page-wrap">
+
+<nav>
+  <span class="nav-corner-l"></span>
+  <span class="nav-corner-r"></span>
+  <span class="nav-coords">59.9139&deg;N &middot; 10.7522&deg;E</span>
+  <a href="../index.html" class="wordmark"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100"></a>
+  <div class="nav-links v4-nav">
+    <a href="../expeditions.html">Expeditions</a>
+    <span class="nav-sep">|</span>
+    <a href="../podcast.html" aria-current="page" class="is-here">Podcast</a>
+    <span class="nav-sep">|</span>
+    <a href="../knowledge-base.html">Knowledge Base</a>
+    <span class="nav-sep">|</span>
+    <a href="../about.html">About</a>
+    <span class="nav-sep">|</span>
+    <a class="v4-wr" href="../record-attempt.html" title="Speed Record"><svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M6 1.5h9"/><path d="M2 5h13"/><path d="M8 8.5h7"/></svg>Speed Record</a>
+    <!-- v4:live --><span class="nav-sep">|</span>
+    <a class="v4-live v4-cal" href="../srs-2027-calendar.html" title="SRS 2027 Calendar"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">SRS 2027 Calendar</span><span class="v4-live-s" aria-hidden="true">Calendar</span></a><!-- /v4:live -->
+  </div>
+  <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Search</span></button><!-- /v4:search -->
+  <a href="../enquire.html" class="nav-cta" data-hover><span>Enquire Now</span></a>
+</nav>
+<div class="nav-chevron"></div>
+
+<main id="v4-main" class="cd-wrap cd-v2 ep2" style="--cd-art:url('https://i.ytimg.com/vi/rFC56EjtXCY/hqdefault.jpg')">
+
+  <header class="cd-head v4-has-globe">
+  <div class="v4-globe-wrap"><svg class="v4-globe gl-the-resilience-equation-" viewBox="0 0 420 420" role="img" aria-labelledby="gl-the-resilience-equation--t gl-the-resilience-equation--d" xmlns="http://www.w3.org/2000/svg"><title id="gl-the-resilience-equation--t">A globe turned to 60.50°N 8.50°E, where this episode is from</title><desc id="gl-the-resilience-equation--d">The episode&#x27;s pin on the podcast globe, 60.50°N 8.50°E, 140 km WNW of Oslo.</desc><defs><radialGradient id="gl-the-resilience-equation--sea" cx="42%" cy="36%" r="70%"><stop offset="0" stop-color="#23252d"/><stop offset="1" stop-color="#15161b"/></radialGradient><radialGradient id="gl-the-resilience-equation--glow"><stop offset="0" stop-color="#ff7517" stop-opacity=".35"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="210" cy="210" r="176" fill="url(#gl-the-resilience-equation--sea)"/><path class="gl-land" d="M324 332l-1 3-1 1-2 3-2 3-2 2-2 4-2 2-2 2-2 1-2 2-3 1 0-3 2-2 2-2 1-3 1-3 3-1 2-2 2-1 2-2 2-3 1-2 1-2zM386 207l-1-1 1-5zM377 235l0 2-2-3 0-5 2 2 1 2zM47 233l-1-2 1 2zM49 205l-2-2 2 2zM43 183l0-4 0 2 0 3zM46 187l1 4 0 3 0 3-2-2 0-2-1-3 0-3 1 3 1-2zM374 146l1 3-2-2-1-3 2 2zM47 167l0 3 0 4-1 3 0 4 0 2-1-2-1-4 1-3 1-3 0-3 1-5 0-2 0-3 1 2 0 4-1 3zM49 169l1-3-1 3zM360 117l1 3-2-4-2-3 3 4zM53 163l0-3 0 3zM53 165l0-3 0 3zM328 79l2 2 2 2-1-1-2-2zM273 233l-1 1-2 3-2-1 3-2 2-1zM248 239l3 1 3-1-4 2-3 0zM227 235l-1 2-2 2-4-2 3-1 2-1zM212 226l1 2 0 4-2 1-1-4 2-3zM314 68l1 1 3 1 2 3 3 2 4 3 2 3 3 2 2 2 2 2 2 2-3-2-2-2-2-2-2-2-3-3-6-5-4-3-4-3-3-1-2-2 2 1 3 2zM212 223l0 3-2-3 2-2 0 2zM299 60l-3-2 4 2 3 2 2 1 2 2 2 1-3-1-2-2-3-1-1-1zM95 149l0 2-1-3zM101 146l0-3 1 3zM123 62l4-2 3-1 2-2-3 3-2 1-2 1zM109 151l-2 1 1 1-1 2 1 2-1 1-1 4-2 2 1-4-3 0 0-3-2-4 2-2 6-2 3 0-2 2zM145 53l-2 1-3 0 2-1 3 0zM289 59l3 0 3 1 4 1-3 0-3-1-4 1-4-2 3 0zM182 190l-4 1-3-1 3-3 0-3 2-2 4-1 1 2-1 2-2 5zM217 182l-1 2-2-1 3-3zM180 42l2 0-2 1zM192 172l-3 3 4 0-1 2-2 2 3 5 2 4 2 2-1 3-1 3-3 0-3 0-3 1-3 0 2-3-1-3 2-3 3-1 0-4-2 0 0-3-1-4 1-3 2-2 3 1zM201 41l3 0-3 0zM129 102l-1-2 2 2zM210 45l-3-1 3 0zM137 96l-1 2-2 2-2 2 1-3-3-1 2-2 3 0 3-1zM182 146l0 4-2 1-5 1-2-1-3-2 0-3 2-1-1-1 1-2 3 3 2-1 4 1zM142 103l3-2-2 2zM214 48l-4 0-2-1 3-1 2-1 3 1 3 1 0 4-2-1-3-1zM149 85l2-3-1 3zM149 89l-3 1-2 2-2 1 4 1 3-1 0 2-2 2-3 0-3 1-2-1 1-2-4 0-2-1-3-2-2-1-3-1-5 1-3 3-2 1-2 4-2 3-2 4-1 3-2 1-2 2-3 2-2 4 3 0 4-3 1-2 3 2 4-1 2-2 2-2 3 0 2-2 4-2 0 4-1 4-1 3-2 1-3 2-1 3 5 0-3 6-2 3-3 3 0 3 0 2-2 3-2 5-3 0-2-1-5-2 0-4-1-2-3-1-5-1 4 3 2 2-3 2-2 2-2 2 0 3 2 2 3-1-2 2-2 1-3-2-4-1 2-3 2 1-1-2-3-2-2-2-3 2-1 2-2-2-1-2 1 2-2-2-2 1-2 1-3 0 2-2 2-2-2 2-2 2-3 4-2-1-2-1-3-1-2 1-2 4-1 2-2 4-2 2 0-3 1-3 2-2 1-2 2-5 1-4 1-4 0-3-1 2 0-3 1-3 1-3 0-3-2 1-2 2-2 3-1 2-2 3-1 2-2 4-1 2-1 3 0 3 1 2 0 3-2 2-1 2-1 1-2 3 0 3 0 3-1 4 0 3-1 2-1 3-1 2-1 4 0 3 0 4 0 2 0 4 1 3 2 2 1 2-1 2-1 4 2-3 1 3 0 4 1 3 1 2 1 4 2 2 1 3 0 5 1 3 0 3 1 3 1 4 2 5 2 4 2 3 1 3 1 4 1 5 1 3 2 5 1 2 2 3 3 5 1 2 2 2 4 4 3 3 3 4 3 4 2 2 2 1 2 5 0 3-4 1-2 2 1 3 1 3 0 4-3-2-3-2-2-2-7-9-8-10-6-11-6-11-5-11-4-12-4-12-2-12-2-13 0-12 0-3 1-4 0-4 1-3 0-4-1-2 0-3 1-3 0-3 1-3 0-3 1-3 0-3 1-4 1-3 0-2 1-3 1-3 2-6 1-4 1-3 2-4 1-2 1-4 9-17 2-2 1-2 2-3 2-3 2-2 1-2 2-3 2-1 2-3 1-2 2-1 2-2 1-2 2-2 2-2-3 2-3 4-1 1-2 3-2 2-2 2-2 2 4-4 2-3 4-4 2-2 2-3 3-3 2-1 3-3 2-2 3-2 4-3 4-3 3-2 3-2 3-1 2-1 3 0 2-1 3-1-2 2-3 1 4-1 5-3 5-2 2-1 3-1 4-1 4-1 5-1 4 0 2-2 6-1 4-1 5-2 4 0 2-2 2 0 3-2 2-2 2-1 2-1 3 0 3-1 3-1-3 1-4 1-2 1-2 2 3-1 4 0 2 1 4 0 2 1-2 1-3 1-1 2 2-1 3 0 3 0-3 2-3 0 3 1 2 1-2 2-2 1-2 1-3 1-3 1-3 0-4 1-4 1-3 0-3 1-3 2-1 2-4 2-2 2-3 1-2 2-2 1-4 1-1 2-2 1 3 1-2 2-2 2-2 1-1 2-2 3 5 1 2-1 4-2 0 3-4 1-2 1zM167 74l-3 1-4 2 4 0-2 2-3 0-4 1-2 1-2 0 2-3 2-5 2-1 1-1 3-1-2 3 3-2 2-1 3 1 1 2zM159 97l-1-2 1-1 0 3zM159 91l2 2-3 2-2 3-2 2-1 3 0 2-4 3-3 2-2 4-1 2-4 0 3-4-4 1-1 3-3 2 0-4-2 2-1 2-1-3 1-3 1-1 2-2 1-2-2-3 3-1 1 4 3-1 3 0 2-2 1-2 1-1 2-2 0-3 1-3 1-3 3-1 3-1 3 1zM164 82l-2 2-3 0-3-1 2-1 3-2 3 2zM246 68l2 1-2 0zM159 86l-2-1 3-1 3 1-1 3-3-1zM166 69l2-2 3 0 2 1 2 1-1 2-3 2-3 0 0-2-2-2zM238 67l2 0-2 0zM165 86l2-2-2 2zM240 69l4 1 1 2-3 0-2-3zM171 83l-3 1-2-2 3 0 2-1zM172 78l-2 1-1-4 4-1 2 1-1 1-3 2 3-1zM254 123l-3 2-3 0-1-3-1-3-2-3-1-3 1-4 2-2 0 3 1 5 1 3 1 3 2 1 3 1zM172 85l-2 2-3 1-1 2 0 3-2 1-1-2 0-3 2-3 3 0 2-2zM179 76l-2-1 0-3 2 1zM249 87l2-3 2 0 3 2 3-2-2-1 1-2-1-3-2-1 1-2 3-1-3-2-2-2-1-1-4 0-3-3-2-2 0-3-4-1-2-2-1-2-3-1-3-2-2 1-3-1-5-1 0-6 4 0-2-1 3-1 4 0 4 0 4 0 6 1 3 2 4-1 3-1 4 1 5 0 5 1-3 2-3 0-3 0-2-1-4 0-4 0-3 0-3 0 4 0 4 1 3 2 6 1 3 0 2 1 3 2 3 3 5 2 7 3 9 4-2-2-1-2-1-2 4 1 6 1 4 2 6 3 3 2 2 1 3 3 4 3 2 2 2 1 2 2 2 2 1 1 4 1 3 3 1 1-3-2-2 0 2 4 1 2 2 2-2-2-2-2 1 2 2 3 2 1 2 3-1-4 2 1 3 4 1 2 3-1 2 2 3 3 3 4 2 4 3 3 2 5 2 4 1 2 1 2 1 2 2 4 0 2 2 3 1 7 2 3 1 3 3 2 1 4 1 3 1 4 0 4 1 4 0-2-1 3 1 7 1 3 1 2 1 8 0-3-1-3-1-3-1-4-1-3-1-2-2-2 1 6-2-2-2-2-3-1-2-1 1 4-1 2 0 5 1 4 0 5 0 4 0 3 0 4 0 5 0 3 1 3 0 5 1 3 0 4 0 3-1 4-3-3-1-2-2-3-3-3-2-3-2-3-1-2-1-2-1 4-5 0-3-2-2 0-5 3-2 3-2 2-4 3-2 1-2 1-2-2-3 1-1 3-3 1-2-1-5-1-3-2-2 1-2 2 2 3 2 2 4 1 1 3 2 1-1-3 2 1 1 2 2-1 3-2 1-3 0-2 1-3 2 3 3 1 2-2 2 2 1 2 0 2-1 3 0 4-2 3-1 4-1 3-2 3-3 2-2 5-3 3-2 3-2 3-4 3-1 2-2 1-2 2-1-3-2-2-1-2 0-3-3-1-2-2-1-2-2-1-3-2-1-3-2-2-3-1-1-2-2-1-2-2-2-2-1-1-2-2 0 3-3 0-3-4 2 3 2 2 2 4 3 3 3 2 3 4 2 2 0 4 2 2 3 1 2 2 1 2 5 2 3 1 3 1-1 3 3 1 4-2 3-2 2-2 2-2 2-1 2-2 2-2 0 3 0 4-1 4-1 4-2 4-2 4-2 5-3 3-3 4-3 3-3 4-1 2-2 1-1 2-2 3-1 3-2 2 2 2-1 3 2 2 0 2 0 4-1 2-3 3-3 2-3 1-3 3-3 2-2 2 1 2-2 2-3 2-3 1-2 3-2 1-2 1-2 1-3 2-3 1-2 1-2 1-3 1-3 0-4 1-2 1-3 0-4 1-3 0-2-1-3-2-3-1-1-2-2-3-2-2-3-2 0-3 1-2 2-2 1-1 2-2-2-3 0-3-3-3-1-2-2-2-3-2-2-2-2-2 1-3 2-4-1-3-2-2-4 0-5 0-2-1-3-3-5-1-5 1-4 1-5 0-3-1-3-1-6 0-5 0-4-2-2-2-3-2-2-2-3-2-1-1-1-3-1-2-1-2-2-3-2-2-1-1-2-4 0-3 2-3 0-3 2-3 0-3 1-3-2-3 1-2 2-2 1-2 2-2 2-1 1-3 4-3 4 0 3-2 4-2 0-4 1-2 2-3 3-1 2-1 2-3 3-1 1 1 5 2 4-1 3-1 4-1 4-1 4 0 4 0 3 0 4-1 2 2 2-1-1 2 1 2 0 3-2 1 2 2 2 2 3 1 3 0 4 1 1 2 6 1 3 1 2-2-1-2 3-3 5-1 2 1 3 0 4 0 6 0 3-1 2-2 3 1 3-1 3-1 0-3 0-3 0-3 1-3-1-2-1-2-3-1-1 2-3 2-2-1-3 1-1 2-3-1-3 0-2-2-2-1 1-3-2-1 2-4 4 0 0-3 4-1 2-3 2-1 4-1 4 0 3 0 2-1 4-3-1-3-3-1-5-2-4-1 2-4 0-3-3 2-2 2-2 1 2 3 2-1-2 2-2 3-1-2-2-1 1-1-4-1-2 2-1 3-2 1 1 4-1 4 1 2 2 2-2 1-3 3-1-2-5 1 2 2-2 1-1 3 3 2-2 1 1 5-4-1-1-2-2-4-1-1-3-3 0-3-1-3-4-1-3-2-2-2-1-2-2 1-2-3-2 1 1 4 2 2 1 2 3 2 3 1 1 1 4 2-3 1-1 2 1 2-2 3 0-2-1-2-2-2-2-2-3-1-2-1-2-2-1-2-1-3-3-1-2 1-3 2-5-1-3 1 0 4-3 2-3 0-2 3-1 2-1 3-2 2-2 2-3 0-4 0-3 0-3-3-3 0 1-2-1-3 0-3 2-2 1-3 0-4 3-3 2 1 3 0 3 1 5 1 1-2 1-6-1-3-2-2-3-2 3-2 4 1-1-3 2 1 5-2 1-2 3-1 3-5 3-2 3 0 1-2-1-4 0-3 3-2 1-1 0 2 1 3-2 1 1 3 1 2 3-2 2 1 5-1 2-2 2 1 2-1 2-1-1-3 1-4 3 1 1-3-2-2 1-3 3-1 3-2-2-1-2 1-3 1-2 1-3-2 0-3-1-2 1-4 2-4-2-3-2 1-1 3-1 4-2 3 0 4 1 2 2 2-1 3-2 6 0 3-3 2-3-2-2-4-1-4-1-2-3 4-2 1-3-2 0-3 0-7 1-2 4-2 3-4 2-4 2-5 2-3 2-4 2-1 3-3 3-1 4 1 1 2 3 0 3 0 5 1 2 3-1 3-6 0 2 2 2 4 3 1-2-3 4 0-1-3 1-4 2-2-2-1-2-3 3 0 2 3 2-1 0-4 1-4 3 1 1-2 2-1-3-3 2-2 7-1-3-1-2-1-2-1-3-4-2-2 2-1 3 2 3 1 4 3 3 1 3 4 0-3-2-2-3-2-5-2-2-1-1-2-2-1 4 2-2-3 3-2-3 0-3-1 1-3-2-2-2-1-1-2-1-2-1-3-2-2 0-3zM220 117l-2 1 1-2 1 1zM175 85l2-1-1 1zM176 83l1-2 3 0-2 2zM246 88l1 3-4-1 1-2zM215 113l3 2-2 3 0 3-2-2-2-3 0-3 3 0zM219 111l1 2-4 0-1-1 2-2zM230 106l-2 1 1-2zM244 90l-2 3-3 0-2-1 4-2 3 0zM178 88l-4 0 2-2 3-1 3 0 2 1-3 1-3 1zM189 93l0 2-4 0-2 0-4 0-2-2-2 1-3-1-2 1-2-1 0-3 3-2 2 0-1 2 2-1 3 0 3-1 2-1 2 0 2 1 2 1 1 3zM198 101l1 3-5-1 2 2 4 1-2 3-3 3-3 4-3 1 0 4-1 3-3 1-2 0-1 3-1-1 0 3 0 2-2-1-3 0 2 1-3 2-3 1-4-1-2 0-3 2-4 0-2-1-4 1-1 1-2 1-3 1-1 2-3 1-2 2-1-4-2-2 2-5 2-3 1-2 2-2 2-3 2-1 4-2 3 0 2-2-3 0 2-3 2 2 1-2 3-4 2-2 3-2 1-2 1-2-1-3 2-3 2 2 1-4 3 1 2 1 2-2 3 1 3 0 2 2 1 2 4-1 3 1 1 1z"/><circle class="gl-rim" cx="210" cy="210" r="176"/><path class="gl-arc" d="M213 169l0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-1 0 0 0 0-1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0-1 0 0 0 0-1 0 0 0 0 0 0 0 0 0 0 0 0"/><circle class="gl-home" cx="213" cy="169" r="2.6"/><circle cx="210" cy="167" r="46" fill="url(#gl-the-resilience-equation--glow)"/><circle class="gl-ring" cx="210" cy="167" r="9"/><circle class="gl-pin" cx="210" cy="167" r="4"/></svg></div>
+    <p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../library.html">Library</a> / <a href="../library.html#s=World%20Cups">World Cups</a></p>
+    <div class="v4-epline"><a class="v4-series" href="../library.html#s=World%20Cups" aria-label="All of the World Cups series"><svg class="kbd dk si2" viewBox="0 0 200 138" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gl-worldcups-ln" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="200" y2="0"><stop offset="0" stop-color="#f6f4f4"/><stop offset="1" stop-color="#ffb35c"/></linearGradient><linearGradient id="gl-worldcups-ac" gradientUnits="userSpaceOnUse" x1="0" y1="138" x2="200" y2="0"><stop offset="0" stop-color="#ff7517"/><stop offset="1" stop-color="#ffd27a"/></linearGradient></defs><rect width="200" height="138" fill="#121318"/><circle cx="100" cy="69" r="58" fill="none" stroke="#ffffff" stroke-opacity=".05" vector-effect="non-scaling-stroke"/><path d="M152 64l-.2 3.3-.5 3.4-.9 3.2-1.2 3.1-1.5 3-1.8 2.8-2.1 2.6-2.4 2.4-2.6 2.1-2.8 1.8-3 1.5-3.1 1.2-3.2 .9-3.4 .5-3.3 .2-3.3-.2-3.4-.5-3.2-.9-3.1-1.2-3-1.5-2.8-1.8-2.6-2.1-2.4-2.4-2.1-2.6-1.8-2.8-1.5-3-1.2-3.1-.9-3.2-.5-3.4-.2-3.3 .2-3.3 .5-3.4 .9-3.2 1.2-3.1 1.5-3 1.8-2.8 2.1-2.6 2.4-2.4 2.6-2.1 2.8-1.8 3-1.5 3.1-1.2 3.2-.9 3.4-.5 3.3-.2 3.3 .2 3.4 .5 3.2 .9 3.1 1.2 3 1.5 2.8 1.8 2.6 2.1 2.4 2.4 2.1 2.6 1.8 2.8 1.5 3 1.2 3.1 .9 3.2 .5 3.4 .2 3.3" fill="none" stroke="url(#gl-worldcups-ln)" stroke-width="1.2" stroke-opacity="0.9" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M14 34c7.7-2.3 29.7-13.8 46-14 16.3-.2 31.3 3 52 13 20.7 10 60 39.2 72 47" fill="none" stroke="url(#gl-worldcups-ln)" stroke-width="0.7" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M14 43c7.7-2.2 29.6-11.4 46-13 16.4-1.6 31.8-5.6 52.5 3.4 20.7 9 59.6 42.2 71.5 50.6" fill="none" stroke="url(#gl-worldcups-ln)" stroke-width="0.7" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M14 52c7.7-2 29.5-9 46-12 16.5-3 32.3-14.2 53-6.2 20.7 8 59.2 45.2 71 54.2" fill="none" stroke="url(#gl-worldcups-ln)" stroke-width="0.7" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M14 61c7.7-1.8 29.4-6.5 46-11 16.6-4.5 32.8-22.8 53.5-15.8 20.7 7 58.7 48.2 70.5 57.8" fill="none" stroke="url(#gl-worldcups-ln)" stroke-width="0.7" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M14 70c7.7-1.7 29.3-4.1 46-10 16.7-5.9 33.3-31.4 54-25.4 20.7 6 58.3 51.2 70 61.4" fill="none" stroke="url(#gl-worldcups-ln)" stroke-width="0.7" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M14 79c7.7-1.5 29.2-1.7 46-9 16.8-7.3 33.8-40 54.5-35 20.7 5 57.9 54.2 69.5 65" fill="none" stroke="url(#gl-worldcups-ln)" stroke-width="0.7" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M14 88c7.7-1.3 29.2 .8 46-8 16.8-8.8 34.3-48.6 55-44.6 20.7 4 57.5 57.2 69 68.6" fill="none" stroke="url(#gl-worldcups-ln)" stroke-width="0.7" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M14 97c7.7-1.2 29.1 3.2 46-7 16.9-10.2 34.8-57.2 55.5-54.2 20.7 3 57.1 60.2 68.5 72.2" fill="none" stroke="url(#gl-worldcups-ln)" stroke-width="0.7" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M14 106c7.7-1 29 5.6 46-6 17-11.6 35.3-65.8 56-63.8 20.7 2 56.7 63.2 68 75.8" fill="none" stroke="url(#gl-worldcups-ln)" stroke-width="0.7" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><g><circle cx="120" cy="64" r="2" fill="url(#gl-worldcups-ln)"/><path d="M22 66c7.3-3.3 28-14.2 44-20 16-5.8 32-21.3 52-15 20 6.3 56.7 44.2 68 53" fill="none" stroke="url(#gl-worldcups-ac)" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><path class="fl fl-slow" d="M22 66c7.3-3.3 28-14.2 44-20 16-5.8 32-21.3 52-15 20 6.3 56.7 44.2 68 53" fill="none" stroke="#fff" stroke-opacity="0.7" stroke-width="1.2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></a><p class="cd-epno">Episode 47 &middot; World Cups</p></div>
+    <p class="v4-coord"><span>60.50°N 8.50°E</span><span>140 km WNW of Oslo</span></p>
+    <div class="ep2-hero is-media">
+      <div class="ep2-hero-copy">
+        <h1><span class="ep2-with">with <strong>Erlend Ukvitne</strong></span> <span class="ep2-h1">The Resilience Equation</span> <span class="ep2-sub">Erlend Ukvitne’s Unrelenting Path to X-Alps and the Brink of a World Record</span></h1>
+        <div class="cd-submeta"><span><strong>Erlend Ukvitne</strong></span><span class="cd-dot"></span><span>10 July 2025</span><span class="cd-dot"></span><span>40 min</span><span class="cd-dot"></span><span>Full transcript</span></div>
+
+      <div class="cd-listen ep2-listen">
+        <a class="cd-lbtn" href="https://www.youtube.com/watch?v=rFC56EjtXCY" target="_blank" rel="noopener"><span><i class="ep2-lw">Watch on </i>YouTube</span></a>
+        <a class="cd-lbtn" href="https://creators.spotify.com/pod/profile/paragliding-atlas/episodes/The-Resilience-Equation-Erlend-Ukvitnes-Unrelenting-Path-to-X-Alps-and-the-Brink-of-a-Hike-and-Fly-World-Record-e35d4bs" target="_blank" rel="noopener"><span><i class="ep2-lw">Listen on </i>Spotify</span></a>
+        <a class="cd-lbtn" href="https://podcasts.apple.com/us/podcast/the-resilience-equation-erlend-ukvitnes-unrelenting/id1735782803?i=1000716739680&amp;uo=4" target="_blank" rel="noopener"><span><i class="ep2-lw">Listen on </i>Apple</span></a>
+      </div>
+      <div class="ep2-share"><button type="button" data-share data-share-url="https://www.youtube.com/watch?v=rFC56EjtXCY" data-share-title="The Resilience Equation"></button></div>
+      </div>
+      <div class="ep2-hero-media">
+      <div class="cd-player" style="view-transition-name:ep-the-resilience-equation-erlend-ukvitnes-unrelenting-path;--cd-poster:url(https://i.ytimg.com/vi/rFC56EjtXCY/mqdefault.jpg)">
+        <span class="cd-player-corner cd-pc-tl"></span>
+        <span class="cd-player-corner cd-pc-br"></span>
+        <iframe src="https://www.youtube-nocookie.com/embed/rFC56EjtXCY?enablejsapi=1&amp;rel=0" title="The Resilience Equation: Erlend Ukvitne’s Unrelenting Path to X-Alps and the Brink of a World Record"
+          loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+        <nav class="ep2-timeline" aria-label="Chapters on a timeline"><div class="ep2-track"><a class="ep2-tick" href="#c1" data-c="1" style="--a:0.125;--w:8.875"><span class="ep2-tick-t">Welcome, and who this is</span><time>00:03</time></a><a class="ep2-tick" href="#c2" data-c="2" style="--a:9.000;--w:8.458"><span class="ep2-tick-t">Starting in Trondheim in 2018</span><time>03:36</time></a><a class="ep2-tick" href="#c3" data-c="3" style="--a:17.458;--w:10.042"><span class="ep2-tick-t">Vertical elevation in 24 hours</span><time>06:59</time></a><a class="ep2-tick" href="#c4" data-c="4" style="--a:27.500;--w:7.583"><span class="ep2-tick-t">What the track log actually showed</span><time>11:00</time></a><a class="ep2-tick" href="#c5" data-c="5" style="--a:35.083;--w:8.292"><span class="ep2-tick-t">Life at the midway point</span><time>14:02</time></a><a class="ep2-tick" href="#c6" data-c="6" style="--a:43.375;--w:7.750"><span class="ep2-tick-t">When the X-Alps thought arrived</span><time>17:21</time></a><a class="ep2-tick" href="#c7" data-c="7" style="--a:51.125;--w:6.958"><span class="ep2-tick-t">Chasing airtime, and his strongest card</span><time>20:27</time></a><a class="ep2-tick" href="#c8" data-c="8" style="--a:58.083;--w:6.958"><span class="ep2-tick-t">A media heavy race, seen from inside</span><time>23:14</time></a><a class="ep2-tick" href="#c9" data-c="9" style="--a:65.042;--w:34.958"><span class="ep2-tick-t">Getting high, and the comfort zone</span><time>26:01</time></a></div></nav>
+        <button type="button" class="v4-ls-open" data-audio="https://anchor.fm/s/ed1344d8/podcast/play/105336636/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-10%2F403701020-44100-2-c3f95e3fe8a57.m4a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.2"/><rect x="17" y="14" width="4" height="7" rx="1.2"/></svg><span>Listening mode</span></button>
+      </div>
+    </div>
+  </header>
+
+
+  <div class="ep2-stage is-side">
+    <div class="ep2-stage-side">
+      <figure class="cd-quote ep2-quote">
+        <blockquote><p>Just keep the joy of flying. Just keep that spark up, you know, don&#x27;t force it and make it work</p></blockquote>
+        <cite>Erlend Ukvitne</cite>
+      </figure>
+        <div class="ep2-guest kit-panel"><span class="ep2-k">The guest</span><p class="ep2-guest-name">Erlend Ukvitne</p></div>
+    </div>
+  </div>
+
+  <div class="cd-main">
+
+    <aside class="cd-rail" aria-label="Episode chapters">
+      <p class="cd-rail-title">Chapters</p>
+      <a class="cd-chap active" href="#c1">Welcome, and who this is<time>00:03</time></a>
+      <a class="cd-chap" href="#c2">Starting in Trondheim in 2018<time>03:36</time></a>
+      <a class="cd-chap" href="#c3">Vertical elevation in 24 hours<time>06:59</time></a>
+      <a class="cd-chap" href="#c4">What the track log actually showed<time>11:00</time></a>
+      <a class="cd-chap" href="#c5">Life at the midway point<time>14:02</time></a>
+      <a class="cd-chap" href="#c6">When the X-Alps thought arrived<time>17:21</time></a>
+      <a class="cd-chap" href="#c7">Chasing airtime, and his strongest card<time>20:27</time></a>
+      <a class="cd-chap" href="#c8">A media heavy race, seen from inside<time>23:14</time></a>
+      <a class="cd-chap" href="#c9">Getting high, and the comfort zone<time>26:01</time></a>
+    </aside>
+
+    <div class="cd-center">
+
+
+
+      <p class="cd-summary">Erlend Ukvitne talks through the route from wanting a place at the X-Alps to actually earning one, and the mindset behind his attempt at a world record. Much of it is practical advice for pilots trying to build towards hike and fly racing without a professional&#x27;s resources behind them.</p>
+
+      <p class="cd-sec-head">Full Transcript</p>
+      <p class="cd-tnote">Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.</p>
+      <div class="cd-clip" id="transcript-body">
+      <div class="cd-block" id="c1">
+        <h2>Welcome, and who this is</h2>
+        <p class="cd-block-time">00:03</p>
+        <div class="cd-line">
+          <span class="cd-ts">00:03</span>
+          <p><span class="cd-spk">Guest:</span> what is up everyone welcome back to your weekly dose of awesomeness here at paragliding atlas podcast and this time around as you can see we are coming to you as planned on a thursday with a brand new guest episode and today we are ready to dive deep into a story of resilience passion and perseverance and most importantly how it all pays off if you play your cards correctly You see, the thing is that when each of us start the sport of paragliding, we all have our own little goals that we want to accomplish. And then to make those goals happen, we have some plans. And then to put those plans into action, we need to collect our resources and</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">00:40</span>
+          <p>figure out how to make it happen. But in the end, it all depends on how we work our way around them. And this time around, we are joined by someone who dared to dream big, got a plan, got it in action, and regardless of the opportunities he had, he put in the effort and made it count. And I&#x27;m not talking about somebody from the Alps. I&#x27;m talking about a pilot who comes in from a country which is cold and dark 6 months out of 12, but allows you to have the freedom of how you spend the rest of your time when the sun is out shining bright and high in the summer months. From almost</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">01:13</span>
+          <p>breaking the world record to securing a 20th position at his very first attempt at one of the toughest races that our sport has to offer, this is a story that we all can get inspired from. So without further ado, I&#x27;m going to say what I always say, and that is tune in, and I hope you like it. And if you do, do not forget to hit the like and subscribe button and drop in a rating wherever possible. Helps us go a long way. And most importantly, this little act of yours tells the algorithm to spread this awesomeness to fellow pilots that we all share the skies with, and</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">01:46</span>
+          <p>thus making the sport a more fun and safe place to be.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">01:54</span>
+          <p>Erland Ukvikne, what an absolute honor to have you in Paragliding Atlas, man. Welcome to the show. Yeah, thank you so much for having me.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">02:01</span>
+          <p><span class="cd-spk">Aninder:</span> It&#x27;s great to be here. Erland, I want to start with a question about your body fat percentage, because you look super ripped, man. How fit are</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">02:09</span>
+          <p><span class="cd-spk">Guest:</span> you? Yeah, I think my body fat has gone down drastically when training for this. And also during the X-Ops, I saw some pictures or I saw myself in</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">02:19</span>
+          <p><span class="cd-spk">Aninder:</span> the mirror after it and I was shocked. I&#x27;m so thin now, but it&#x27;s just been a lot of training and, you know, yeah, just that, yeah, makes for a body like this, I guess. Definitely. I think it shows on your face. But you were pretty active even before the exile. So what&#x27;s your background?</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">02:39</span>
+          <p><span class="cd-spk">Guest:</span> How did you get so active in life? Well, I never done any sports like big time. I did some football and volleyball when I was younger. What you</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">02:50</span>
+          <p><span class="cd-spk">Aninder:</span> call this track and field and stuff, but never really on a high level. I always enjoyed hiking in the mountains. Yeah, that&#x27;s awesome. what I really love. And that&#x27;s actually how I got into paragliding also, because I was hiking a lot in mountains. And a friend of mine from here, he started paragliding. And then I talked to him about it and thought, yeah, this is a great opportunity to combine hiking and flying. And I thought, yeah, if I don&#x27;t have to walk down again, it&#x27;s just a really big bonus. So yeah, after I talked to him, I then applied for a course. And yeah, Like two months later, I was in the course. Yeah, that&#x27;s how I started. Beautiful. How long have you been flying for and how many</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c2">
+        <h2>Starting in Trondheim in 2018</h2>
+        <p class="cd-block-time">03:36</p>
+        <div class="cd-line">
+          <span class="cd-ts">03:36</span>
+          <p><span class="cd-spk">Guest:</span> lifetime hours do you have, if you know what? I started my course in 2018. I did it in Trondheim where the weather is really bad. So it took half a</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">03:45</span>
+          <p><span class="cd-spk">Aninder:</span> year to finish the course, actually. But yeah, in 2019, I got my license and... yeah i&#x27;m not really sure about the hours i don&#x27;t fly that much really like 100 hours a year now the last few years actually so it&#x27;s it&#x27;s not really a lot so i guess maybe 500 hours in total or something this is like almost the same as me but what i&#x27;m wondering is like for for people who do not get a lot of hours because we see a lot of professionals flocking 500 every year you know, or somewhere in that range. So for people who do not get a lot of airtime in their lives, be it be the weather</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">04:23</span>
+          <p><span class="cd-spk">Guest:</span> or be financials, be whatever the reason, how did you have the mindset of reaching the pinnacle of the sport? Like what was what was in your head? Where did you put in the effort to become better as a paraglider all these years? Like, I think I always try to learn something or get better at</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">04:41</span>
+          <p><span class="cd-spk">Aninder:</span> something for every flight I do. Like, even if it&#x27;s just a sled ride, it&#x27;s, yeah, no, I will land exactly there and, yeah, improve just a little by little, like each flight. And then, yeah, try to stay current, like flying, not having any big breaks in my flying and, yeah, keeping that. I think that also is part of it. Yeah. Also, I do quite a lot of SIV and Acro and stuff. And I feel that really helps for keeping the skills current and staying comfortable in rough conditions. Definitely. I think SIV and Acro, or SIV is still spoken about, but Acro is such an</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">05:21</span>
+          <p><span class="cd-spk">Guest:</span> underrated part of our sport. People just forget how amazing the art of acro is if you keep on practicing it and the amount of confidence it gives you, be it cross-country or be it launching or landing in sketchy conditions. Yeah, I agree on that one. Yeah, absolutely. And we see Tim</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">05:39</span>
+          <p><span class="cd-spk">Aninder:</span> Malongi and Ned Paltakats as an acro background and they&#x27;re now excellent flying cross-country. So I think it&#x27;s really a great background to have. I wouldn&#x27;t be surprised to see like Acro new beginner courses as an introduction to paragliding, because that</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">05:54</span>
+          <p><span class="cd-spk">Guest:</span> seems to be the best way to go about it. Yeah, I think that&#x27;s true. Just put a brand new pilot in an Acro course and tell them that if you can handle this, then you can take anything that comes your way in this world. Yeah, yeah, yeah. Yeah, nice. But Erlen, tell me, I&#x27;m very curious and I have been curious about this since last year and I&#x27;ve been wanting to speak to you about it. Going out and chasing the world record, it needs a lot of preparation, man. And people build up teams and there&#x27;s a whole ecosystem that goes behind even thinking or attempting a world record.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">06:26</span>
+          <p>Before we dive deep into your attempt and, you know, how you had almost gotten it according to official levels. Otherwise, you, I think, unofficially, you still have the numbers on your side. But tell me about your mindset. When did you start? How did you start thinking about this idea? And what was the visualization about all this while? Like, I started thinking about it... A couple of years ago, actually, some guys</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">06:51</span>
+          <p><span class="cd-spk">Aninder:</span> down in the Alps did like, I think it was 13,000 or 11,000 meters for the record. And I thought... Vertical elevation we&#x27;re talking about,</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c3">
+        <h2>Vertical elevation in 24 hours</h2>
+        <p class="cd-block-time">06:59</p>
+        <div class="cd-line">
+          <span class="cd-ts">06:59</span>
+          <p><span class="cd-spk">Guest:</span> right? For the listeners. Yeah, yeah. Vertical elevation during 24 hours. I thought like, yeah, I&#x27;m in okay shape now and that should be</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">07:09</span>
+          <p><span class="cd-spk">Aninder:</span> possible. And then, you know, the record got beat again and again. by andy simmons and then tanki last year or the year before i can&#x27;t remember yeah he did 17 and a half thousand vertical meters and that&#x27;s yeah that&#x27;s really a lot and for me to to break that it&#x27;s you have to everything has to line up with the weather and your shape and everything so it was from my side it was it was just really an attempt to try and beat it when i When you</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">07:43</span>
+          <p><span class="cd-spk">Guest:</span> went ahead and actually did the attempt, what was the week up to it looking like? Or did you just wake up one day, saw the weather app saying that, hey, it looks like a good window and go for it without any preparation or without any support system? Because I think you went all by yourself. yeah yeah i did and it was like it was i was working and i didn&#x27;t have much training the last few weeks actually and it was not</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">08:06</span>
+          <p><span class="cd-spk">Aninder:</span> really optimal preparation for it but when i saw there&#x27;s a window for over 24 hours where it&#x27;s flyable up in that part of norway where it&#x27;s really steep mountains i thought yeah i&#x27;ll give it a try and then i asked my boss if i could take day off and then yeah day after i drove eight hours after work after the place i would do it and then slept for a few hours and then yeah just started the started the attempt in seven in the morning So</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">08:35</span>
+          <p><span class="cd-spk">Guest:</span> you told your boss that you need a day off to attempt a world record. Is that how it looked like at the office? Yeah, yeah, kind of, kind of. My</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">08:43</span>
+          <p><span class="cd-spk">Aninder:</span> work is really, they&#x27;re supporting me and they think it&#x27;s really cool, this piloting stuff I do. Yeah, I&#x27;m happy. I think anybody&#x27;s work would</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">08:52</span>
+          <p><span class="cd-spk">Guest:</span> like the support when they say that we want to attempt a world record in the day. Like, how do you bring out that in your workplace? That&#x27;s interesting. No, but let&#x27;s talk about the preparation. Let&#x27;s talk about the things that started happening when you went in. Eight hours of driving, that itself is a lot of fatigue, man. What was going on in your head? Or were you just so determined and so motivated that no matter what may come, you were like, I&#x27;m going to make this happen? Or were you just going out and wanting to give it your best shot and not really chasing the record at all? like i really wanted to try and break the record and i was really yeah motivated and and ready for it but also i think i just took it</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">09:33</span>
+          <p><span class="cd-spk">Aninder:</span> with a relaxed mindset that it&#x27;s it&#x27;s a nice day out hiking in the mountains in nice weather and then yeah getting some beautiful flights in a beautiful area of norway so that but in the start i was really kind of pushing to to stay on track and i had a plan for how many vertical meters i had to do in an hour and yeah on each flight and stuff and i was i was doing well in the start actually i was ahead of the schedule but after a while like every time i had to pack my lighter and unpack it and then just eat when i was down at the car it took a bit longer each each flight and yeah</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">10:13</span>
+          <p>then after a while i was behind the schedule and and i saw that yeah it&#x27;s it&#x27;s not gonna be it&#x27;s not gonna happen really so yeah that was it was kind of a tough moment in the in the day and yeah i was starting to get tired and it was really hot actually i&#x27;m more of a i like cold weather it was yeah it was really a tough moment in the middle of the day but then i just yeah i took i think it was 20 minutes a break so i could just yeah try and refocus and start over and just have fresh fresh new mindset and but yeah of course then i was way behind and yeah just had to go for the best possible</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">10:53</span>
+          <p>or get as many vertical meters as i could at that moment Let&#x27;s talk about the numbers then, because I think by VFR rules or something, I&#x27;m</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c4">
+        <h2>What the track log actually showed</h2>
+        <p class="cd-block-time">11:00</p>
+        <div class="cd-line">
+          <span class="cd-ts">11:00</span>
+          <p><span class="cd-spk">Guest:</span> forgetting the details about it, because you said that you had more. I mean, I saw your track log, which you posted on flightlog.org. So what was that you had higher than the official one? And like, what is the official record like? And what are the things that exist in official record that make it official, such as the rules and everything, if you can just tell our audience a little bit about it? yeah so there&#x27;s not</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">11:22</span>
+          <p><span class="cd-spk">Aninder:</span> really an official or any official rules for this record so it&#x27;s just kind of a made-up record really and it&#x27;s there&#x27;s no you don&#x27;t yeah it&#x27;s no rules about wearing a helmet or having a rescue parachute or anything so it&#x27;s There are really no rules to it. But the record I went for was with a normal paragliding kit. And yeah, I didn&#x27;t bring a rescue parachute. But I had normal paragliding equipment, like a mini-marine. And I wanted to do it within visual flight rules, like that you fly when it&#x27;s enough light. And in that part of Norway where I did it, it&#x27;s in the middle of summer when I did it, it&#x27;s possible to fly the 24 hours actually. But yeah, like Tanguy, he got some permits to fly when it&#x27;s dark so he could do</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">12:14</span>
+          <p>it back in France. So if you count all the hours where it&#x27;s enough light to fly, I have the record. Of course, ultimately, he has the highest number. And I think, yeah, for me, he is the champion of this. That&#x27;s so humble of you to say that. But I mean, this is not an FAIs record books like</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">12:36</span>
+          <p><span class="cd-spk">Guest:</span> the aviation authority. They don&#x27;t have any classification of this record. It&#x27;s just like, you know, fun, as you said. Yeah, I know it&#x27;s just</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">12:44</span>
+          <p><span class="cd-spk">Aninder:</span> a fan record someone made up. So, yeah. Interesting, interesting. Because I was wondering, because I think FAI, they started like</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">12:52</span>
+          <p><span class="cd-spk">Guest:</span> outdating the records, which had a bit of an endurance factor to them because fatigue came with endurance and fatigue and aviation do not do well. I remember they had these like longest flight records, which people were attempting and, you know, like kind of sleeping in the middle of the flights and fainting and those kinds of things. So that&#x27;s why this record is similar to like, or this general genre of the paragliding is which is hike and fly has a lot of fatigue in it and if you have people pushing then you&#x27;re mixing fatigue and aviation which is not really a good mix so that&#x27;s why it got me thinking that is is there any recognition about this other than cross-country posting about it or is</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">13:34</span>
+          <p>it just usually you know anybody can go out and try and do their thing and get the track log around it yeah no i think it&#x27;s Yeah, it&#x27;s very true about</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">13:43</span>
+          <p><span class="cd-spk">Aninder:</span> the fatigue thing, but there&#x27;s not really any rules about it. So I guess anybody can go out and try it. But of course, yeah, it&#x27;s higher risk when you&#x27;re really tired, both physically and mentally, and still has to fly and... take safe i was actually reaching that point where i want to ask</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c5">
+        <h2>Life at the midway point</h2>
+        <p class="cd-block-time">14:02</p>
+        <div class="cd-line">
+          <span class="cd-ts">14:02</span>
+          <p><span class="cd-spk">Guest:</span> you how did life look like midway because obviously you know you&#x27;ve driven for eight hours that takes like shit loads of energy your legs are hanging down in the car so your blood is not really you know like you your feet are swollen and whatever midway when you started seeing that you were missing the point how did your thought process look like and what was what was the thing that kept you going for the next x amount of hours because obviously you could have just given it up there and then and said that you know this is not what i came here for so what&#x27;s the point yeah i</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">14:31</span>
+          <p><span class="cd-spk">Aninder:</span> think like my mindset is usually i want to finish the things i start and yeah i&#x27;d like to just walk away from it it was never really an option for me i just yeah i thought yeah this is what i do now and i&#x27;ll just yeah go for another round when i&#x27;m yeah down again and it was yeah never really an option to to quit it so yeah but it was yeah Did you see any dangers coming your way when it was getting dark and you were alone there without any</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">15:02</span>
+          <p><span class="cd-spk">Guest:</span> motivation or running low on fuel or energy and stuff like that? I think I felt pretty safe and pretty clear in my head, actually, most of the time.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">15:15</span>
+          <p><span class="cd-spk">Aninder:</span> But when it... When it&#x27;s in the middle of the night and there&#x27;s no one else around, yeah, you really have to think about the decisions you make and, yeah, just, yeah, really, really think about what you&#x27;re doing and not taking any stupid decisions. Yeah. yeah it was i felt like the fueling part also went pretty good i was able to get some nutrition almost the whole time like it was just the last trip i and my body was really tired of the gels and stuff actually that went really good also and i think that helps also for yeah having a clear mind and yeah do the skate pushing I&#x27;m</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">15:56</span>
+          <p><span class="cd-spk">Guest:</span> going to talk about the body, like pushing the body. Did you have any niggles or any injuries that you just managed? Because I&#x27;m trying to get into the mental side of the game here. How did you overcome things when you were out there all by yourself? Because obviously, as you said, Tanguy had a whole like machinery working with him. He had the permits sorted for him. Then he had people helping him, I don&#x27;t know, pack or, you know, give him food or whatever it is and cheering him on. And yet you were out there chasing this all by yourself in a corner of the world. So how</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">16:27</span>
+          <p>did, how was your mental thought process going through all of these things, especially when things started getting more difficult than they were supposed to be? yeah i think i was like in the middle of the day there was a lot of other people hiking up the mountains and it was yeah</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">16:39</span>
+          <p><span class="cd-spk">Aninder:</span> just a nice atmosphere hiking there and that really really helps i feel and then when yeah and in the night when i was the only one there it was yeah i just had to kind of look at the beauty of the of the nature around and just try to to look at all the positive stuff there and yeah just to yeah enjoy the moment i think even though it was hard it was like there is always something positive in in every moment that you can get some energy from and yeah keep your mental game at the at the good place there&#x27;s wise words man there&#x27;s always something beautiful to look at Yeah, indeed. When</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c6">
+        <h2>When the X-Alps thought arrived</h2>
+        <p class="cd-block-time">17:21</p>
+        <div class="cd-line">
+          <span class="cd-ts">17:21</span>
+          <p><span class="cd-spk">Guest:</span> did the X-Alps thought started crossing your mind? Because I think after such an attempt, obviously, you know, you&#x27;re like, where can I escalate the hike and fly capabilities that I have to? So when did that thought process start happening? And how was the roadmap like when you when you started thinking about it? like i first heard about red bull x-offs right after i finished my course yeah when i heard about it so what</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">17:45</span>
+          <p><span class="cd-spk">Aninder:</span> it was it was i i was just done like this is a crazy cool race and it&#x27;s like like the pinnacle of both paragliding and adventure and mountaineering and stuff it&#x27;s Yeah, it&#x27;s just a so cool combination of all the things I love. So I think the idea of X-Ops started just after I finished my course or about that time. But I thought it&#x27;s still a really long way to get on such a level in parallel lighting and to be in such a good shape. I never really thought about it as a real option. But like when we started with some hike and fly competitions, like the first hike and fly</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">18:24</span>
+          <p>competition in Norway was in 2021 or something. And I joined it. And yeah, I felt like this was really fun. And I want to do more of this. In the coming years, there was more hike and fly competitions here in Norway, like only one day competitions. But still, it was so much fun and stuff. Yeah, I just enjoyed doing it. And then... Like in 2023, I think, I went to the Wonderbird Hike and Fly Trophy in Meran. And yeah, got to test myself up against Aaron Delugatti and Paul Gusselbauer. And that was the guys in it. Yeah. And I didn&#x27;t do very good there, but still, I enjoyed the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">19:07</span>
+          <p>competition. Yeah. For the next year, I did... So this is, yeah, this is last year, actually. I did Bones to Fly in France, in Annecy. And then I think at that moment, I thought, yeah, I want to try and go for Red Bull X-Ops 2025. So this is early 2025. I thought, yeah, now I have to do some bigger competitions and stuff like this. So... yeah i did the monster fly did okay there then did yeah it was the dolomiti superfly i did in the the end of august and i got i got the ninth position there and i was really happy about it and it was much better than i expected then i felt like this</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">19:50</span>
+          <p>was just like so much fun it was not really too much fatigue or anything i was happy with everything i would went so so when i got that yeah placement and and like the feeling that this is just so much fun that&#x27;s that&#x27;s the moment i i decided to really apply for xl yeah right after like competition i applied for it so what i&#x27;m wondering is like you said that you&#x27;ve been flying since 2018 and you started racing in these high can fly arms since 2021 if i&#x27;m not mistaken so that&#x27;s a fairly quick progress i Especially considering the fact that you do not have the chance to</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c7">
+        <h2>Chasing airtime, and his strongest card</h2>
+        <p class="cd-block-time">20:27</p>
+        <div class="cd-line">
+          <span class="cd-ts">20:27</span>
+          <p><span class="cd-spk">Guest:</span> chase airtime as all the other athletes in these races do. What was your strongest point in here that you thought was pulling you through these competitions when airtime and the experience in general was not on your side? Yeah, so I think like my physical form is quite good, so I could</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">20:47</span>
+          <p><span class="cd-spk">Aninder:</span> always, yeah, do well on that part. And now we know what I asked you, your body fat percentage in the beginning. Yeah, yeah, yeah. But no, but like these competitions, you never win them on the ground. It&#x27;s always about the flying that really, yeah. So like I know I&#x27;m good on the ground and in the air, I have a lot to go on, but I have tried to, or I&#x27;ve been traveling to the Alps for like four summers now, I think. Just trying to get to know the area and fly as much there as possible. Right. Okay. So I want to roll back the clock to Bornes. No, not Bornes, the one which you did in 2023. How was</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">21:26</span>
+          <p><span class="cd-spk">Guest:</span> your, you know, how was your ability when it came to glider handling? Because I think one thing in Alps is that you need to really know how to fly a wing because you will put yourself in situations which will require precision control of landings, you know, or landings in the valley or uncomfortable places. Your glider handling back then, you know, from 2023 to glider handling to 2025, how has that progression been and what were the major differences in between these two timelines? Yeah, back then I recently moved on to a D wing and yeah, I was really new on flying a</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">22:05</span>
+          <p><span class="cd-spk">Aninder:</span> two-liner wing, and it was really quite new, and I was not using the potential of the wing. I was flying it really safely because I think I was a little bit nervous about the wing and stuff. And yeah, since that, I&#x27;ve tried just flying it a lot, doing SIV on it to get familiar with these kinds of wings. And I feel like the last... Yeah, a couple of months, actually. I think I&#x27;ve really progressed when I was traveling down to the Alps in the start of May now to prepare for X-Alps. And then I got to really fly a lot and try to fly efficiently and fast and fly in conditions</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">22:42</span>
+          <p>I didn&#x27;t fly in before. Yeah, more turbulence in the lee sides and stuff. And saw that it&#x27;s, yeah, it&#x27;s possible to fly in these conditions quite safe, actually, when you are really current and know what to do. So I think my flying has progressed quite a lot since that first competition. Right. So basically airtime, you know, just going out there and putting in the effort. Yeah. Yeah. I think so. It&#x27;s all about airtime and getting the hours in and yeah. And a little bit of acro and SIVs as you said. Yeah. Cool. Right. Let&#x27;s talk about XRs because</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c8">
+        <h2>A media heavy race, seen from inside</h2>
+        <p class="cd-block-time">23:14</p>
+        <div class="cd-line">
+          <span class="cd-ts">23:14</span>
+          <p><span class="cd-spk">Guest:</span> obviously, you know, this is a media heavy race. We get to see a lot of sides of it, but mostly through the organizer&#x27;s perspective. From you as an athlete, how was the mindset when you were about to start the race? You know, what was the, what did the preparation up to the race look like? Because, you know, as a 500 hour pilot with just five, six years behind your belt, you&#x27;re racing with like the elite of the paragliding world so</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">23:41</span>
+          <p><span class="cd-spk">Aninder:</span> what was your strategy what was your what was what was your brain like that how am i going to tackle this yeah i think it&#x27;s probably like a naive mindset but i think i was i was thinking like yeah it&#x27;s how hard can it be like just try to hang on to the to the top flyers and and it was like yeah maybe kind of delusional but i thought like yeah this is this is gonna go well and it&#x27;s i never had a doubt actually it was like yeah just really optimistic how it would go so yeah that&#x27;s my mindset when i went into it actually i think That&#x27;s kind of cool, man, that you had so much</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">24:21</span>
+          <p><span class="cd-spk">Guest:</span> confidence in your ability that you were expecting a good outcome, which you eventually did. So let&#x27;s talk about the race. Did you have a strategy? Did you have some kind of plan that you wanted to stick to? How did it materialize in the first couple of days once you went through the prologue and the first few turnpoints? Yeah, I mean, I had planned pretty much like looking at possible routes and stuff and where it&#x27;s</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">24:46</span>
+          <p><span class="cd-spk">Aninder:</span> possible to hike and all of these things. But like you never know which conditions you will get once you&#x27;re in the race and stuff. So it only gets you so far. But of course, you need to have some kind of plan and stuff. And yeah, for the team, like we had a pretty good understanding of how we should work together and everything. and what roles everybody had and, and stuff like that. And I think, yeah, like, like my team, I was really happy about it and how we worked together and worked for, yeah, following the plan and, and, going further but like i had a plan for my</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">25:26</span>
+          <p>flight on the first day it was like yeah i&#x27;m gonna fly here and here and here and then suddenly you get like over 4000 meter cloud base and then everybody just goes straight down towards the turn point and it&#x27;s yeah you get so much better conditions that you thought you would get and and then it&#x27;s yeah it&#x27;s really a nice surprise and it&#x27;s yeah for such a difficult crossing over the main chain of the alps it&#x27;s yeah it&#x27;s really a confidence boost when you get such good conditions on the first day actually I know. I mean, height is a lot, is a huge comfort factor,</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c9">
+        <h2>Getting high, and the comfort zone</h2>
+        <p class="cd-block-time">26:01</p>
+        <div class="cd-line">
+          <span class="cd-ts">26:01</span>
+          <p><span class="cd-spk">Guest:</span> comfort zone for us paragliders, you know, because once you get high, yeah, I can glide almost endlessly to wherever I can look forward to. But when did you actually think that, okay, now this is a race. Now it&#x27;s just not as strong in the park. Like when did the pressure, if at all, there was any pressure coming in? yeah i mean like on the prologue it was the prologue is it&#x27;s so fast you know it&#x27;s it&#x27;s just yeah really fast race but</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">26:26</span>
+          <p><span class="cd-spk">Aninder:</span> this year we got really slow conditions and i i did well on the hike up and then like when it was time to start flying and really racing the conditions were so slow and i actually bombed out or landed halfway down and had to hike back up and then had to kind of change the mindset to this is more of a yeah you have to be patient and yeah fly safe than land because I saw like Alan Delgatti and big other pilots like landed and yeah waste so much time so then it was just trying to be patient and and get the goal so that was yeah was the kind of a difference uh yeah it was it was not really</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">27:12</span>
+          <p>feeling as much as the race but for the main race was like the hike up to hong kong was so fast and we had to be fast to get before the um get in here and fly before the cold front came and the over development yeah Once we were in the air, it was like gaggle flying. It was two gaggles and really racing conditions at once. And yeah, now it&#x27;s just time to push on and keep up with the other top pilots. Is there a lot of speed bar pushing as</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">27:43</span>
+          <p><span class="cd-spk">Guest:</span> well in these hike and fly races? Or is it mostly, you know, conserving your height and making sure that you don&#x27;t land too low or choose something which makes you regret your decisions of pushing too hard? Yeah, I mean, when it&#x27;s good flying conditions, it&#x27;s a lot of speedbar.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">27:59</span>
+          <p><span class="cd-spk">Aninder:</span> But on the weaker days, it&#x27;s more about preserving your height and not landing. I&#x27;ll tell you why I asked this question, because of course, you</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">28:07</span>
+          <p><span class="cd-spk">Guest:</span> know, prologue is one thing which is only kind of it matters for the top three athletes but later on the gaggle eventually split and there were like two or three groups which usually is a part of the excel scheme as we are seeing in the in the in the later few years where do the gaps start opening because once you&#x27;re in the gaggle okay you can almost try and keep up with the leaders or at least you know where they&#x27;re landing it&#x27;s not like a world cup race that you know two minutes coming into the goal two minutes later will reduce your score are these races the advantage</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">28:37</span>
+          <p><span class="cd-spk">Aninder:</span> that has been gained in these races is it being gained on the crown or is it being gained in the air yeah i think it depends but like this year it was the hike up to the first takeoff really had a lot to say and where you ended up in the final results i think because the first gaggle really could fly fast and and they got a little head of of the second gaggle and the other guys and yeah they managed to keep this up actually for the whole race I think almost like of course Alvin Duigati he was in the second gaggle but he yeah he&#x27;s so good at flying so he caught up with the first gaggle I think</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">29:15</span>
+          <p>and Yeah. And then later we had, in the first day, we had the Via Ferrata in the Dolomites. And that also, in this year, it was really making a big difference for... Yeah. Some guys were able to do it, and then the thunderstorms rolled in, and the Via Ferrata got closed. And then everybody who didn&#x27;t do it had to wait at the hut. Then it was closed for the rest of the day. Yeah. so that really made the pilots who had done it they could run get a more of a lead and the other guys had to wait and then the guys from behind got up and everybody was kind of in that position</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">29:56</span>
+          <p>except from the guys who&#x27;d done it so and further on it was like yeah was kind of a lead gaggle and then group i was in and yeah it kind of stayed like that for the rest of the race almost i think Yeah, yeah. And that is what kind of gets me thinking that when it kind of stays, it&#x27;s, you know, once</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">30:14</span>
+          <p><span class="cd-spk">Guest:</span> we see the groups being formed, and then we see that people find it easier to stick to those groups because they don&#x27;t increase or reduce in numbers that often. often as they do while forming of the groups. So is it just like chances that, you know, some other athletes were a little bit faster in some sections of the ground or some section of the air that they got away? Or are we looking at the field becoming, forming bigger and bigger rivals and groups in time to come? Like how do you see this race progressing towards in time to come? Yeah, that&#x27;s an interesting</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">30:47</span>
+          <p><span class="cd-spk">Aninder:</span> question. It&#x27;s hard to tell because I feel like the sport is getting more and more professional, kind of. So everybody is training more for it. And it&#x27;s, yeah, both the physical part and the flying part. And it&#x27;s, I feel like... the playing field is much more level than before. Like, you see when, yeah, we finally get another winner, then TGL, I think it tells about that. It&#x27;s really, yeah, like, the pilots are getting better at everything now, I think. Makes sense, makes sense. There are a lot of pilots who do bail out and, you know, drop in between the race did you have</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">31:26</span>
+          <p><span class="cd-spk">Guest:</span> any key strategy to making it to the finish or is it just your you know physical form that gave you an edge over the other ones who were bailing out earlier yeah like my number one priority in the competition was to stay safe and healthy So I really focused on, yeah, taking safe</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">31:43</span>
+          <p><span class="cd-spk">Aninder:</span> decisions and not doing anything stupid. Like there was, we saw some videos of people flying in really shitty thorn conditions. And me and Patrick Colbert walked down 1,100 meters and had to walk a lot further just because we didn&#x27;t want to fly in these thorn conditions. Yeah, I think, yeah, just to stay safe gets you a long way on the way. I saw your infographic which said you hiked 81 kilometers, like the longest</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">32:16</span>
+          <p><span class="cd-spk">Guest:</span> distance by any athlete and Red Bull XLs. Was that in a day or was that cumulative? Yeah, that was in a day, but I think there are some</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">32:24</span>
+          <p><span class="cd-spk">Aninder:</span> calculation errors in their tracking or something because I only got 73 kilometers on my clock. So there&#x27;s a difference there. yeah no but yeah it wasn&#x27;t a day and it was a day where actually we fly every day we got some distance flight but on this day was a short flight and then a cold front hit and then it was walking rest of the day or running yeah but luckily we didn&#x27;t get any like days just filled with rain or too much wind and stuff so was really not too much on the ground actually which was yeah was quite nice I don&#x27;t know, man. 73 kilometers on ground seems a lot like... What</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">33:05</span>
+          <p><span class="cd-spk">Guest:</span> was your playlist like during those kilometers? What made you do 73 kilometers with a backpack for at least, I think, five to eight kilograms, depending on whatever your setup was? How does a human brain work when you have a task like that in front of you? Yeah, I kind of wanted</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">33:21</span>
+          <p><span class="cd-spk">Aninder:</span> to listen to music, but I broke my phone the day earlier. So I was borrowing my supporter&#x27;s phone and I didn&#x27;t have any music on it. So it was just me and my thoughts. Yeah, I was just enjoying the views, I think, running along and yeah just enjoying the moment and also i hiked a little bit with uh jared from the united states and yeah like talking with other athletes when you meet them it&#x27;s it&#x27;s just a really nice to catch up with them and yeah they&#x27;re about their last days nice nice I mean, I was curious with respect to the body, like, you know, do you get any</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">33:55</span>
+          <p><span class="cd-spk">Guest:</span> injuries? Do you get any like, because a lot of people struggle with blisters, a lot of people have like muscle pains and, you know, inflammations and all of that. So how did you deal with physical aspect of this challenge when you&#x27;re putting in such a Herculean effort in one single day? Yeah, I&#x27;m quite lucky I never get blisters. I can really feel it. I felt sore in my legs after that day, but it&#x27;s not so strange maybe.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">34:20</span>
+          <p><span class="cd-spk">Aninder:</span> But also I think before the competition, I tried to really get a lot of kilometers in my legs just to... be ready for these days because you know it&#x27;s they&#x27;re gonna come and yeah you kind of have to be ready for it so getting enough kilometers on the tarmac is i think it&#x27;s smart to be ready for this okay now you&#x27;re making it sound super simple so i&#x27;m gonna ask you the toughest question what was the toughest moment of the race that you had that you can share with our audience. Yeah, I think, yeah, I did some, I bombed out a couple of times. And I think when we were on the way back from</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">34:57</span>
+          <p>Les Deux Alpes towards Italy or to Ascona, Locarno, all the other guys were flying good. I bombed out in the middle of the day when it&#x27;s at the best flying conditions. And Yeah, that was really hard. And yeah, just had to sit down for 10 minutes and just collect my mind. And yeah, just think, yeah, you just have to get back up to take off to get that mindset again. And yeah, when I got back up and I take off, it&#x27;s just, yeah, you think, yeah, I&#x27;ll just go fly again and try to do as good as possible now. of frustrating thoughts that linger on like you have this self-defense</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">35:36</span>
+          <p><span class="cd-spk">Guest:</span> mechanism that kind of allows you to block away that negativity and just focus on the next part and I think that&#x27;s the key here right yeah yeah I think that&#x27;s the key or at least for me it&#x27;s don&#x27;t linger with it just just keep going and and get back up and do it do as good as you can Wow, golden words said so simply. Erlend, a lot of people will be wishing to accomplish something that you have. What is your advice to people wanting to walk in your footsteps? Yeah, that&#x27;s a hard question. But I think for me, like my whole flying journey has been just keep the joy of</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">36:09</span>
+          <p><span class="cd-spk">Aninder:</span> flying. Just keep that spark up, you know, don&#x27;t force it and make it work. uh just enjoy the hiking flies you do and just yeah find the joy in the flying every time and yeah enjoy the moments i think that&#x27;s that&#x27;s kind of my main thing that that&#x27;s yeah got me here you seem to be a man of few words but those words are filled with business yeah yeah and also of course like like do siv and get flying hours and stuff that&#x27;s also important that&#x27;s but that&#x27;s i think people know know that that&#x27;s I think a lot of us know what we want to do, but somehow we develop this facade of</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">36:51</span>
+          <p><span class="cd-spk">Guest:</span> confidence as well at a lot of times where we&#x27;re like, I don&#x27;t want to think about what I have to do. I just want to think about what I feel like doing. This is upgrading gliders or whatever. There is an inner voice which tells you that, yes, you should do three SIVs before upgrading. You should know how to full stall this one without shitting your pants before upgrading. But it&#x27;s like, no, I don&#x27;t want to think about it. i want to think about how cool the next wing will be those like if you can manage that little bridge where you don&#x27;t switch over to the thoughts</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">37:23</span>
+          <p>which are giving you pseudo satisfaction but rather stay with the ones which are giving you the reality check i think that will accelerate your progression in a much faster manner like like you you have You know, 500 hours, you are six hours, six years of flying and you have pushed the limits, not just in Excel, you push the limits multiple times, but every time in a safe way. And yeah, I hope it stays that way, man. I think it takes a lot to have that kind of courage and develop a mindset around that courage, which got you where you are right now. Yeah, yeah, I agree.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">37:54</span>
+          <p>What&#x27;s coming next, Erland? Because so far, the way you have come, it&#x27;s a very inspiring journey. So for the people who follow you out there, what can they expect from Team Erland in time to come? yeah i don&#x27;t really have any big plans for the next a couple of months i kind of just want to do what i</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">38:12</span>
+          <p><span class="cd-spk">Aninder:</span> want like maybe some acro and some hiking fly in some really nice places and stuff and yeah just take it easy i think and relax a bit after this exhaust journey and uh yeah maybe i&#x27;ll do some i really enjoy like mountaineering or alpine stuff combined with the flying so yeah Do you</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">38:31</span>
+          <p><span class="cd-spk">Guest:</span> have a strategy to have a mindset? Like, are you into meditation or mindfulness or any of those sorts of things? No, not really, actually. Okay, no, you sound super chill. So that&#x27;s why I was like, just curious. Or maybe it&#x27;s just the English because Norwegians are more comfortable speaking Norwegian and more expressive than that as well. Yeah, yeah, yeah, maybe. yeah cool man this has been quite an insightful talk that we you know I think we scheduled this much before Xouts because your Herculean world record attempt was inspiring enough for me to you know tell your story out to the audiences but i&#x27;m so glad that we waited until later on because now there&#x27;s more data points to collect and talk yeah</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">39:11</span>
+          <p>yeah i agree yeah man thanks for your time thanks for your inspiration and uh keep rocking i would say and yeah uh let&#x27;s let&#x27;s have you back whenever you bring out this awesomeness to the world in a in another manner in time to go yeah yeah thank you so much for having me it was great talking to you likewise</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">39:31</span>
+          <p><span class="cd-spk">Aninder:</span> Free audio post-production.</p>
+        </div>
+      </div>
+      </div>
+      <button class="cd-more" type="button" aria-expanded="false"
+              aria-controls="transcript-body">
+        <span class="cd-more-open">Continue reading, about 49 more minutes</span>
+        <span class="cd-more-shut">Collapse the transcript</span>
+      </button>
+
+    </div>
+
+    <aside class="cd-side">
+
+      <div class="cd-box ep2-fly">
+        <h2>Fly With Us</h2>
+        <a class="ep2-fly-row" href="../destinations/india.html"><b>India</b><span>15 to 24 Mar 2027 &middot; 10 days &middot; from &euro;1,300</span><i aria-hidden="true">&rarr;</i></a>
+        <a class="ep2-fly-row" href="../destinations/kenya.html"><b>Kenya</b><span>18 to 29 Jan 2028 &middot; 12 days &middot; from US$2,100</span><i aria-hidden="true">&rarr;</i></a>
+        <p class="ep2-fly-note">Small-group guided expeditions, from the people behind the podcast.</p>
+      </div>
+      <div class="cd-box">
+        <h2>Download Audio</h2>
+        <a class="cd-dl" href="https://anchor.fm/s/ed1344d8/podcast/play/105336636/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-10%2F403701020-44100-2-c3f95e3fe8a57.m4a" download>
+          <span class="cd-dl-v">M4A, 37 MB</span>
+          <span class="cd-dl-s">Listen offline</span>
+        </a>
+      </div>
+
+      <div class="cd-box">
+        <h2>Related Episodes</h2>
+        <a class="cd-link" href="shane-tighes-road-to-x-alps-engineering-conquests-in-the.html">Shane Tighe: Road to X-Alps</a>
+        <a class="cd-link" href="risk-vs-reward-4-raul-rodriguez.html">Raúl Rodríguez: Risk Vs Reward 4</a>
+        <a class="cd-link" href="metacognition-paragliding-s-hidden-psychology-with-beni.html">Beni Kalin &amp; Heli Schrempf: Metacognition</a>
+      </div>
+
+      <div class="cd-box">
+        <h2>Knowledge Base</h2>
+        <a class="cd-link" href="../knowledge-base/world-cups.html">How Do Paragliding Competitions Work?</a>
+      </div>
+
+
+      <div class="cd-box">
+        <h2>Topics</h2>
+        <div class="cd-tags tag-pulse">
+        <a class="cd-tag" href="../tags/hike-and-fly.html">Hike and Fly</a>
+        <a class="cd-tag" href="../tags/world-record.html">World Record</a>
+        <a class="cd-tag" href="../tags/x-alps.html">X-Alps</a>
+        <span class="cd-tag">Physical Form</span>
+        <a class="cd-tag" href="../tags/mental-game.html">Mental Game</a>
+        <a class="cd-tag" href="../tags/safety.html">Safety</a>
+        <a class="cd-tag" href="../tags/siv.html">SIV</a>
+        <a class="cd-tag" href="../tags/acro.html">Acro</a>
+        </div>
+      </div>
+
+    </aside>
+
+  </div>
+
+  <section class="ep2-next" aria-labelledby="ep2-next-h">
+    <div class="ep2-next-head"><span class="ep2-k">Up next</span><h2 id="ep2-next-h">More From World Cups</h2><a class="ep2-next-all" href="../library.html#s=World%20Cups">All of the series <i aria-hidden="true">&rarr;</i></a></div>
+    <div class="ep2-next-grid"><a class="ep2-card" href="shane-tighes-road-to-x-alps-engineering-conquests-in-the.html"><span class="ep2-card-art is-still"><picture class=""><img width="320" height="180" src="https://i.ytimg.com/vi/cnizMhvNQrM/mqdefault.jpg" alt="" loading="lazy" decoding="async"></picture></span><span class="ep2-card-body"><span class="ep2-card-k">Episode 40</span><span class="ep2-card-t">Road to X-Alps</span><span class="ep2-card-m">Shane Tighe &middot; 53 min</span></span></a><a class="ep2-card" href="bruce-goldsmith-explains-mrt-scoring-system-and-its-impact.html"><span class="ep2-card-art is-still"><picture class=""><img width="320" height="180" src="https://i.ytimg.com/vi/nlgbMKLNNk4/mqdefault.jpg" alt="" loading="lazy" decoding="async"></picture></span><span class="ep2-card-body"><span class="ep2-card-k">Episode 58</span><span class="ep2-card-t">MRT scoring system and its impact on Paragliding Competitions</span><span class="ep2-card-m">Bruce Goldsmith &middot; 28 min</span></span></a><a class="ep2-card" href="the-inside-story-of-sports-racing-series-by-brett-janaway.html"><span class="ep2-card-art is-still"><picture class=""><img width="320" height="180" src="https://i.ytimg.com/vi/i9z4MyL6KgQ/mqdefault.jpg" alt="" loading="lazy" decoding="async"></picture></span><span class="ep2-card-body"><span class="ep2-card-k">Episode 61</span><span class="ep2-card-t">The Inside Story of Sports Racing Series (SRS)</span><span class="ep2-card-m">Brett Janaway &middot; 75 min</span></span></a><a class="ep2-card" href="scoring-in-paragliding-competitions-a-new-pilot-s-guide-to.html"><span class="ep2-card-art is-still"><picture class=""><img width="320" height="180" src="https://i.ytimg.com/vi/CYVrlWuls6o/mqdefault.jpg" alt="" loading="lazy" decoding="async"></picture></span><span class="ep2-card-body"><span class="ep2-card-k">Episode 64</span><span class="ep2-card-t">Scoring in Paragliding Competitions</span><span class="ep2-card-m">Joerg Ewald &middot; 74 min</span></span></a></div>
+  </section>
+</main>
+
+
+<div class="v4-epbar" id="v4Epbar"><button type="button" class="btn-solid v4-play"><span>Play</span></button><a class="btn-lines v4-next" href="shane-tighes-road-to-x-alps-engineering-conquests-in-the.html"><span class="v4-next-k">Next</span> Shane Tighe</a></div>
+</div><!-- /.page-wrap -->
+
+<footer><!--v4f-->
+  <div class="footer-content v4f-on">
+  <div class="footer-top">
+    <div class="footer-col footer-brand">
+      <a href="../index.html" class="wordmark" aria-label="Paragliding Atlas, home"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100" loading="lazy"></a>
+      <p class="footer-tagline">Touch The Sky With Glory</p>
+      <p class="footer-addr">Paragliding Atlas · Org. nr 937116934<br>Olav Troviks Vei M 68, 0864 Oslo, Norway</p>
+    </div>
+    <div class="footer-col">
+      <h2>Listen</h2>
+      <a href="../podcast.html">Podcast</a>
+      <a href="../library.html">Episode Library</a>
+      <a href="../tags.html">Topics</a>
+      <a href="../knowledge-base.html">Knowledge Base</a>
+    </div>
+    <div class="footer-col">
+      <h2>Fly With Us</h2>
+      <a href="../destinations/kenya.html">Kenya</a>
+      <a href="../destinations/india.html">India</a>
+      <a href="../destinations/panchgani.html">Panchgani</a>
+      <a href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a Call</a>
+    </div>
+    <div class="footer-col">
+      <h2>Atlas</h2>
+      <a href="../about.html">About</a>
+      <a href="../mission.html">Mission</a>
+      <a href="../partners.html">Partner With Me</a>
+      <a href="../media.html">Media</a>
+      <a href="../safety-and-disclosure.html">Safety &amp; Disclosure</a>
+    </div>
+    <div class="footer-col">
+      <h2>Legal</h2>
+      <a href="../terms.html">Terms</a>
+      <a href="../privacy-policy.html">Privacy</a>
+      <a href="../participant-agreement.html">Participant Agreement</a>
+      <a href="../corrections.html">Corrections</a>
+    </div>
+  </div>
+  <div class="v4f-k"><span class="footer-listen-label">Listen on</span></div>
+  <div class="footer-bottom v4f">
+    <div class="v4f-ls"><a href="https://www.youtube.com/@ParaglidingAtlas" target="_blank" rel="noopener">YouTube</a><a href="https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec" target="_blank" rel="noopener">Spotify</a><a href="https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445" target="_blank" rel="noopener">Castbox</a><a href="https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast" target="_blank" rel="noopener">Podbean</a><a href="https://www.patreon.com/cw/ParaglidingAtlas" target="_blank" rel="noopener">Patreon</a></div>
+    <div class="v4f-lg"><a href="../cookie-policy.html">Cookies</a><a href="../sitemap.html">Sitemap</a><span>© Paragliding Atlas <span data-year>2026</span></span></div>
+  </div>
+  </div>
+<!--/v4f-->
+</footer>
+
+<script>
+/* The transcript is clipped by CSS only. Every word is already in the HTML
+   above, so a crawler that does not run scripts still reads all of it. */
+(function () {
+  var btn = document.querySelector('.cd-more');
+  var body = document.getElementById('transcript-body');
+  if (!btn || !body) return;
+  btn.addEventListener('click', function () {
+    var open = body.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (!open) body.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
+})();
+/* Scrollspy: highlight the chapter you are currently reading. */
+(function () {
+  var chaps = [].slice.call(document.querySelectorAll('.cd-chap'));
+  var blocks = [].slice.call(document.querySelectorAll('.cd-block'));
+  if (!chaps.length || !blocks.length) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      // while the video plays, the rail follows the video (episode-sync.js)
+      if (!e.isIntersecting || document.body.classList.contains('cd-playing')) return;
+      var id = e.target.id;
+      chaps.forEach(function (a) {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+      });
+    });
+  }, { rootMargin: '-20% 0px -70% 0px' });
+  blocks.forEach(function (b) { io.observe(b); });
+})();
+</script>
+<script defer src="episode-sync.js?v=9eba1e10"></script>
+<!-- site-script -->
+<script defer src="../script.js?v=f322c4be"></script>
+<!-- /site-script -->
+<!-- nav-menu -->
+<script defer src="../nav-menu.js?v=001fbbf6"></script>
+<!-- /nav-menu -->
+</body>
+</html>

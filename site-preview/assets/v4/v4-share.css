@@ -1,0 +1,53 @@
+/* v4-share.css: the Share button and its fallback panel (v4-share.js). Owner, 12 Nov 2026. */
+[data-share]{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:0 .2rem;border:0;background:none;color:var(--white,#f6f4f4);
+  font:inherit;font-size:var(--fs-small,.875rem);cursor:pointer;-webkit-tap-highlight-color:transparent;border-bottom:1px solid transparent}
+[data-share] svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+[data-share]:hover{color:var(--orange,#ff7517)}
+/* without script a Share button does nothing: not shown */
+@media (scripting:none){[data-share]{display:none}}
+[data-share]:focus-visible{outline:2px solid var(--orange,#ff7517);outline-offset:2px}
+
+.v4sh{position:fixed;inset:0;z-index:2147483000;display:grid;align-items:end;justify-items:center;background:rgba(8,9,11,.55);
+  -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.v4sh[hidden]{display:none}
+.v4sh-in{position:relative;width:100%;max-width:440px;padding:1.4rem 1.25rem calc(1.25rem + env(safe-area-inset-bottom,0px));
+  background:#16171b;border:1px solid rgba(246,244,244,.12);border-radius:16px 16px 0 0;color:#f6f4f4;box-shadow:0 -12px 40px rgba(0,0,0,.45);
+  animation:v4sh-up .32s cubic-bezier(.2,.8,.2,1)}
+@keyframes v4sh-up{from{transform:translateY(24px);opacity:0}}
+.v4sh-k{margin:0;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--orange,#ff7517)}
+.v4sh-t{margin:.35rem 2.5rem .9rem 0;font-family:var(--font-display,Poppins,sans-serif);font-weight:600;font-size:1.05rem;line-height:1.3}
+.v4sh-copy{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;margin-bottom:.75rem;border:0;border-radius:10px;
+  background:var(--orange,#ff7517);color:#0e0f12;font:inherit;font-weight:600;cursor:pointer}
+.v4sh-apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}
+.v4sh-apps a{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;background:rgba(246,244,244,.06);
+  color:#f6f4f4;text-decoration:none;font-size:.875rem}
+.v4sh-apps a:hover,.v4sh-apps a:focus-visible{background:rgba(246,244,244,.14);outline:none}
+.v4sh-x{position:absolute;top:.8rem;right:.8rem;width:44px;height:44px;border:0;background:none;cursor:pointer}
+.v4sh-x::before,.v4sh-x::after{content:"";position:absolute;left:13px;top:21px;width:18px;height:1.6px;background:#f6f4f4;transform:rotate(45deg)}
+.v4sh-x::after{transform:rotate(-45deg)}
+@media (min-width:640px){
+  .v4sh{align-items:center}
+  .v4sh-in{border-radius:16px;padding-bottom:1.25rem}
+}
+@media (prefers-reduced-motion:reduce){.v4sh-in{animation:none}}
+
+/* where the button sits (audit 1.15): at the end of a photo's caption (.v4sh-cap), or over the photo's corner on a
+   small dark glass when the photo has no caption (.v4sh-ph; its block holds the picture and is positioned) */
+.v4sh-cap{display:flex;width:max-content;margin:.35rem 0 0 -.2rem}
+.v4sh-ph{position:absolute;right:.75rem;bottom:.75rem;z-index:3;min-height:40px;padding:0 .85rem;border-radius:999px;
+  background:rgba(20,21,25,.58);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px rgba(246,244,244,.18)}
+.v4sh-ph:hover{color:var(--white,#f6f4f4);background:rgba(20,21,25,.78)}
+/* Partners' opening photograph lies behind its words: its Share sits at the photo's top right, under the header */
+.pw-hero>.pw-hero-share{top:7rem;bottom:auto;right:var(--edge-x,var(--gutter))}
+/* OverOslo fades out at its foot (audit 1.10): its Share sits at the top right, where the photograph is whole */
+.pw-air-photo>.pw-air-share{top:14%;bottom:auto}
+/* the podcast host's portrait fades out at its edges (a mask on its own block, so its Share follows the block): the
+   Share is laid over the portrait's lower right, on his shoulder where the picture is still whole, on the same small
+   glass as About's and Partners' (under the portrait it floated alone between the sections; audit 1.15 repair). It
+   shares the portrait's cell; its offsets are shares of the portrait's own width (--host-w: on a phone or tablet the
+   portrait is at most 380px, centred in its column) */
+.v2-host-grid>.v2-host-photo{grid-column:1;grid-row:1}
+.v2-host-grid>.v2-host-share{grid-column:1;grid-row:1;align-self:end;justify-self:end;position:relative;right:auto;bottom:auto;z-index:2;
+  margin:0 calc((100% - min(100%,var(--host-w,100%))) / 2 + min(100%,var(--host-w,100%)) * .15) calc(min(100%,var(--host-w,100%)) * .2) 0}
+.v2-host-grid>.v2-host-copy{grid-column:2;grid-row:1}
+@media (max-width:820px){.v2-host-grid{--host-w:380px}.v2-host-grid>.v2-host-copy{grid-column:1;grid-row:2}}

@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<!--v4ld--><style>.v4ld{position:fixed;inset:0;z-index:2147483000;color:#f6f4f4;opacity:0;transition:opacity .3s cubic-bezier(.16,1,.3,1)}.v4ld.on{opacity:1}.v4ld svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.v4ld-a,.v4ld-b{position:absolute;left:0;right:0;background:#141519;transition:transform .75s cubic-bezier(.16,1,.3,1)}.v4ld-a{top:0}.v4ld-b{bottom:0}.v4ld.open .v4ld-a{transform:translateY(-101%)}.v4ld.open .v4ld-b{transform:translateY(101%)}.v4ld svg,.v4ld-n,.v4ld-p,.v4ld-w{transition:opacity .35s}.v4ld.open svg,.v4ld.open .v4ld-n,.v4ld.open .v4ld-p,.v4ld.open .v4ld-w{opacity:0}.v4ld-n{position:absolute;left:0;right:0;top:27%;text-align:center;padding:0 16px;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.5em;text-indent:.5em;text-transform:uppercase}.v4ld-n small{display:block;margin-top:1.1em;font-size:10px;letter-spacing:.32em;text-indent:.32em;color:#8d8c92}.v4ld-p{position:absolute;font:11px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;color:#c9c7cc;transform:translate(10px,-170%);font-variant-numeric:tabular-nums;white-space:nowrap}.v4ld-p i{font-style:normal;color:#8d8c92}.v4ld-w{position:absolute;left:0;right:0;top:12%;text-align:center;font:800 min(25vw,23rem)/1 Poppins,system-ui,sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(246,244,244,.32);white-space:nowrap}.v4ld-n{text-wrap:balance}@media (max-width:700px){.v4ld-w{top:18%}.v4ld-n{letter-spacing:.3em;text-indent:.3em}.v4ld-n small{letter-spacing:.2em;text-indent:.2em}}</style><script type="application/json" id="v4ld-c">{"k":"page","n":"Terms and Conditions"}</script><script>(function(){var d=document,w=window,C=JSON.parse(d.getElementById("v4ld-c").textContent);
+try{if(sessionStorage.getItem("v4ld"))return}catch(e){}
+var ready=false,tR=0,fi=null,el,t0,tl,raf=0,P=0,Pr=-1,reduce=w.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function go(){if(!ready){ready=true;tR=performance.now()}}
+function first(){var a=d.body?d.body.querySelectorAll("img,video[poster]"):[];for(var i=0;i<a.length;i++){var x=a[i];if(x.closest("nav")||(x.tagName=="IMG"&&x.loading=="lazy"))continue;return x}return null}
+function watch(){if(watch.on||d.readyState=="loading")return;watch.on=1;var x=first();if(!x){go();return}
+ if(x.tagName=="VIDEO"){fi=new Image();fi.src=x.poster}else fi=x;
+ if(fi.decode)fi.decode().then(go,go);else if(fi.complete)go();else{fi.addEventListener("load",go);fi.addEventListener("error",go)}}
+d.addEventListener("readystatechange",watch);w.addEventListener("load",go);watch();
+function share(){var im=d.images,n=0,k=0;for(var i=0;i<im.length;i++){if(im[i].loading=="lazy")continue;n++;if(im[i].complete)k++}
+ var f=d.fonts&&d.fonts.status=="loaded"?1:0;return Math.min(.9,(k+f+(d.readyState!="loading"?1:0))/(n+2))}
+function ns(t,a){var e=d.createElementNS("http://www.w3.org/2000/svg",t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function show(){if(ready)return;try{sessionStorage.setItem("v4ld","1")}catch(e){}
+ el=d.createElement("div");el.className="v4ld";el.setAttribute("role","status");el.setAttribute("aria-label","Loading");
+ var W=1000,H=600,s=ns("svg",{viewBox:"0 0 1000 600",preserveAspectRatio:"none","aria-hidden":"true"}),line,len=0,cols=[],tipY=360,x0=0,x1=1000;
+ if(C.k=="trip"){var pts=C.r||[],dd="";if(pts.length){for(var i=0;i<pts.length;i++)dd+=(i?"L":"M")+(i/(pts.length-1)*1000).toFixed(1)+" "+(400-pts[i]*150).toFixed(1)}else dd="M0 360L1000 360";
+  line=ns("path",{d:dd,fill:"none",stroke:"#ff7517","stroke-width":"1.2","stroke-linejoin":"round"});s.appendChild(line)}
+ else if(C.k=="home"){tipY=560;x0=50;x1=950;s.appendChild(ns("line",{x1:50,y1:560,x2:950,y2:560,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  line=ns("line",{x1:50,y1:560,x2:50,y2:560,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ else if(C.k=="listen"){tipY=520;x0=60;x1=940;s.appendChild(ns("line",{x1:60,y1:520,x2:940,y2:520,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  (C.c||[]).forEach(function(c){var l=ns("line",{x1:60+c[0]*880,x2:60+c[0]*880,y1:520,y2:520,stroke:"#ff7517","stroke-width":"1.2","vector-effect":"non-scaling-stroke"});l._h=c[1];l._x=60+c[0]*880;s.appendChild(l);cols.push(l)})}
+ else{tipY=360;x0=300;x1=700;line=ns("line",{x1:300,y1:360,x2:300,y2:360,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ var cut=(C.k=="trip"?400:tipY)/6,A=d.createElement("div"),B=d.createElement("div");A.className="v4ld-a";B.className="v4ld-b";A.style.height=cut+"%";B.style.height=(100-cut)+"%";el.appendChild(A);el.appendChild(B);
+ el.appendChild(s);
+ if(C.k=="home"&&C.w){var wd=d.createElement("div");wd.className="v4ld-w";wd.setAttribute("aria-hidden","true");wd.textContent=C.w;el.appendChild(wd)}
+ var nm=d.createElement("div");nm.className="v4ld-n";nm.textContent=C.n;if(C.f){var sm=d.createElement("small");sm.textContent=C.f;nm.appendChild(sm)}if(C.k!="home")el.appendChild(nm);
+ var pc=d.createElement("div");pc.className="v4ld-p";pc.setAttribute("aria-hidden","true");el.appendChild(pc);
+ (d.body||d.documentElement).appendChild(el);if(line&&line.getTotalLength&&C.k=="trip"){len=line.getTotalLength();line.style.strokeDasharray=len;line.style.strokeDashoffset=len}
+ el.addEventListener("click",out);requestAnimationFrame(function(){el.classList.add("on")});t0=tl=performance.now();
+ function frame(now){var t=now-t0,k=0,x;
+  if(!ready&&fi&&fi.complete&&fi.naturalWidth)go();
+  if(!ready){var a=Math.max(share(),.9*(1-Math.exp(-t/700)));P=reduce?a:P+(a-P)*(1-Math.exp(-Math.max(0,now-tl)/120))}
+  else{if(Pr<0)Pr=P;k=Math.min(1,Math.max(0,(now-tR)/300));P=reduce||k>=1?1:Pr+(1-Pr)*(1-Math.pow(1-k,3))}
+  tl=now;
+  if(C.k=="trip"){line.style.strokeDashoffset=(len*(1-P)).toFixed(1);var pt=line.getPointAtLength(len*P);x=pt.x;tipY=pt.y}
+  else if(C.k=="listen"){x=x0+(x1-x0)*P;cols.forEach(function(l){var k=Math.max(0,Math.min(1,(x-l._x)/80));l.setAttribute("y2",(520-l._h*170*(1-Math.pow(1-k,3))).toFixed(1))})}
+  else{x=x0+(x1-x0)*P;line.setAttribute("x2",x.toFixed(1))}
+  pc.style.left="min("+(x/10)+"%,calc(100% - 3.5rem))";pc.style.top=(tipY/6)+"%";pc.innerHTML=Math.round(P*100)+"<i>%</i>";
+  if((ready&&k>=1)||t>1500){out();return}raf=requestAnimationFrame(frame)}
+ raf=requestAnimationFrame(frame)}
+function out(){if(!el||el._out)return;el._out=1;cancelAnimationFrame(raf);
+ if(reduce)el.classList.remove("on");else el.classList.add("open");setTimeout(function(){if(el&&el.parentNode)el.parentNode.removeChild(el)},reduce?350:850)}
+setTimeout(show,500)})();</script><!--/v4ld-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms and Conditions | Paragliding Atlas</title>
+<meta name="description" content="Booking terms for Paragliding Atlas guided trips, including package travel rights, cancellation, insurance requirements and the risks of the activity.">
+<link rel="canonical" href="https://paraglidingatlas.com/terms.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Terms and Conditions">
+<meta property="og:description" content="Booking terms for Paragliding Atlas guided trips, including package travel rights, cancellation, insurance requirements and the risks of the activity.">
+<meta property="og:image" content="https://paraglidingatlas.com/assets/images/hero.jpg">
+<meta property="og:url" content="https://paraglidingatlas.com/terms.html">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://paraglidingatlas.com/terms.html#webpage",
+  "name": "Terms and Conditions",
+  "url": "https://paraglidingatlas.com/terms.html",
+  "description": "Booking terms for Paragliding Atlas guided trips, including package travel rights, cancellation, insurance requirements and the risks of the activity.",
+  "isPartOf": {
+    "@id": "https://paraglidingatlas.com/#website"
+  },
+  "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+  },
+  "inLanguage": "en",
+  "dateModified": "2026-09-25"
+}
+</script>
+<link rel="icon" type="image/png" href="assets/v4/img/favicon-96.png">
+<link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#141519">
+<link rel="alternate" type="application/rss+xml" title="Paragliding Atlas Podcast" href="https://anchor.fm/s/ed1344d8/podcast/rss">
+<link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css?v=1f73ef11">
+<link rel="stylesheet" href="styles.css?v=0f20df0d">
+<link rel="stylesheet" href="assets/v4/v2.css?v=bc2f01e8">
+<link rel="stylesheet" href="policies.css?v=255207ee">
+<!-- site-schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://paraglidingatlas.com/#organization",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "email": "aninder@paraglidingatlas.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://paraglidingatlas.com/assets/logo/atlas-logo-white.png"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Aninder Singh"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Olav Troviks Vei M 68",
+    "postalCode": "0864",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+   },
+   "identifier": "937116934",
+   "sameAs": [
+    "https://www.youtube.com/@ParaglidingAtlas",
+    "https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803",
+    "https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec",
+    "https://www.patreon.com/cw/ParaglidingAtlas",
+    "https://www.instagram.com/anindersingh13",
+    "https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445",
+    "https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://paraglidingatlas.com/#website",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   }
+  }
+ ]
+}
+</script>
+<!-- /site-schema --><script src="assets/v4/v2.js?v=65d2113c"></script>
+<script src="assets/v4/v2-immersive.js?v=edb42602"></script>
+<!-- app --><link rel="manifest" href="assets/v4/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/v4/img/app-180.png">
+<script defer src="assets/v4/pwa.js?v=7c836a4a"></script><!-- /app -->
+</head>
+<body data-v2="pg">
+
+<div class="page-wrap">
+
+<nav>
+  <span class="nav-corner-l"></span>
+  <span class="nav-corner-r"></span>
+  <span class="nav-coords">59.9139&deg;N &middot; 10.7522&deg;E</span>
+  <a href="index.html" class="wordmark"><img src="assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100"></a>
+  <div class="nav-links v4-nav">
+    <a href="expeditions.html">Expeditions</a>
+    <span class="nav-sep">|</span>
+    <a href="podcast.html">Podcast</a>
+    <span class="nav-sep">|</span>
+    <a href="knowledge-base.html">Knowledge Base</a>
+    <span class="nav-sep">|</span>
+    <a href="about.html">About</a>
+    <span class="nav-sep">|</span>
+    <a class="v4-wr" href="record-attempt.html" title="Speed Record"><svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M6 1.5h9"/><path d="M2 5h13"/><path d="M8 8.5h7"/></svg>Speed Record</a>
+    <!-- v4:live --><span class="nav-sep">|</span>
+    <a class="v4-live v4-cal" href="srs-2027-calendar.html" title="SRS 2027 Calendar"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">SRS 2027 Calendar</span><span class="v4-live-s" aria-hidden="true">Calendar</span></a><!-- /v4:live -->
+  </div>
+  <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Search</span></button><!-- /v4:search -->
+  <a href="enquire.html" class="nav-cta" data-hover><span>Enquire Now</span></a>
+</nav>
+<div class="nav-chevron"></div>
+<main id="v4-main">
+
+<header class="kit-hero is-sky v2-page-hero">
+  <div class="kit-hero-copy">
+    <span class="kit-kicker">Booking Terms</span>
+    <h1>Terms And Conditions</h1>
+    <p class="kit-intro v2-meta">Last updated 11 September 2026 &middot; Paragliding Atlas, Oslo, Norway</p>
+  </div>
+</header>
+
+<div class="pol-wrap">
+  <nav class="pol-toc" aria-label="On this page">
+    <h2>On This Page</h2>
+    <a href="#who">Who we are</a>
+    <a href="#package">Package travel rights</a>
+    <a href="#booking">Booking and payment</a>
+    <a href="#price">What the price includes</a>
+    <a href="#cancel-you">If you change or cancel</a>
+    <a href="#cancel-us">If we change or cancel</a>
+    <a href="#risk">The nature of the activity, and what you take on</a>
+    <a href="#insurance">Insurance is mandatory</a>
+    <a href="#liability">Our responsibility to you</a>
+    <a href="#conduct">Behaviour, equipment and other people</a>
+    <a href="#media">Photographs and film</a>
+    <a href="#complaints">If something goes wrong</a>
+    <a href="#data">Your personal data</a>
+    <a href="#law">Governing law</a>
+    <a href="#changes">Changes to these terms</a>
+  </nav>
+  <div class="pol-body">
+
+<h2 id="who">1. Who We Are</h2>
+<p>Paragliding Atlas is a paragliding travel and media company registered in Norway. Organisasjonsnummer 937116934, Olav Troviks Vei M 68, Oslo, Norway. In these terms "we", "us" and "our" mean Paragliding Atlas, and "you" means the person making a booking and every participant named on it.</p>
+<p>These terms apply to guided paragliding trips we organise. They do not restrict any right you have under Norwegian or EU consumer law that cannot be restricted by agreement.</p>
+
+<h2 id="package">2. Package Travel Rights</h2>
+<p>If your booking combines two or more travel services, for example flights and accommodation, or accommodation and guided flying that forms a significant part of the trip, it is likely to be a <strong>package</strong> under Directive (EU) 2015/2302 and the Norwegian Package Travel Act.</p>
+<p>Where the trip is a package, you have the full set of rights that legislation gives you. Those include the right to receive all essential information before you book, the right to transfer your booking to another person, the right to cancel without a fee if the price rises by more than eight per cent, the right to cancel without a fee in the event of unavoidable and extraordinary circumstances at the destination, and protection of your payments if we become insolvent. We will give you the standard information form for package travel before you book, and it forms part of your contract.</p>
+
+<h2 id="booking">3. Booking And Payment</h2>
+<p>A booking is made when we confirm your place in writing and you have paid the deposit. That confirmation, together with these terms and the trip description on this site, forms the contract between us.</p>
+<p>Unless your trip page or confirmation says otherwise:</p>
+<ul>
+  <li>A <strong>deposit is due with your registration materials</strong> and secures your place.</li>
+  <li>The <strong>full balance is due 120 days before departure</strong>.</li>
+  <li>If the balance has not reached us by that 120 day deadline, you risk forfeiting your funds and your place on the tour.</li>
+</ul>
+<p>You may pay by any lawful means. If you send money by electronic bank transfer you are responsible for the transfer fees, so that we receive the full amount shown on your invoice, in the currency shown on your invoice.</p>
+
+<p>Please check your confirmation carefully as soon as you receive it and tell us straight away if anything is wrong, particularly the spelling of names, which must match your passport.</p>
+
+<h2 id="price">4. What The Price Includes</h2>
+<p>What is included and excluded is listed on the trip page and repeated in your booking confirmation. Unless we state otherwise, the price does not include international flights, visas, travel and rescue insurance, personal flying equipment, or anything of a personal nature.</p>
+<p>We may increase the price after booking only for the reasons the Package Travel Act allows, such as changes to fuel costs, taxes or exchange rates, and never in the twenty days before departure. If an increase exceeds eight per cent of the trip price you may accept it, accept a substitute trip if we offer one, or cancel and receive a full refund. If the same costs fall, you are entitled to a corresponding reduction.</p>
+
+<h2 id="cancel-you">5. If You Change Or Cancel</h2>
+<p>Tell us in writing as soon as you know. Your booking ends on the day that notice reaches us.</p>
+<div class="pol-note">
+<p><strong>A termination fee applies, and on a trip like this it is usually most of the price.</strong> The permits, guiding, vehicles, park entry and local arrangements behind a Kenya departure are committed and paid for long before anyone arrives, and a place given up close to departure rarely finds another pilot.</p>
+</div>
+<p>The fee is worked out the way the Package Travel Act requires, so you can check it rather than take it on trust. It is the price of your trip, less what we genuinely save by you not coming, less anything we recover by selling your place to someone else. If we cannot save or recover anything, the fee is the full price. <strong>If you ask, we will show you the calculation.</strong></p>
+<p>Your deposit is not refunded. It is set to reflect the costs we commit at the moment you book.</p>
+<h3>Where no fee is due</h3>
+<p>You may terminate <strong>free of charge, with a full refund</strong>, where unavoidable and extraordinary circumstances at the destination or its immediate vicinity significantly affect the trip or your carriage to it. War, a serious security situation, a natural disaster or an outbreak of disease at the destination are the usual examples. Weather that stops flying is not one of them, for the reason set out below.</p>
+<p>Any refund due under this section is paid within <strong>14 days</strong>.</p>
+<h3>Weather, and what you are actually buying</h3>
+<p>You are buying guiding, logistics, local expertise and access, not a guaranteed number of flights or a particular cross country goal. A tour that ends without meeting a flight objective because of weather, route or airspace conditions, or anything else outside our control, is not a failure to perform, and no refund or price reduction is due for it.</p>
+<p>The expedition leader has the final say on when a tour concludes, and will make every effort towards the objectives within our margin of safety.</p>
+<h3>Leaving early</h3>
+<p>If you choose to leave an active tour, no refund is due for the days you do not use. That is different from us failing to provide something we promised, where the Package Travel Act gives you a price reduction, and this paragraph does not touch that.</p>
+<div class="pol-note">
+<p><strong>This is why we ask you to hold trip cancellation insurance.</strong> A policy covering illness, injury or a change in your circumstances will meet what a termination fee leaves you out of pocket for, and on a trip of this cost that is the difference between a bad month and a lost year.</p>
+</div>
+<p>You may transfer your booking to another person who meets the pilot requirements in section 7, provided you tell us with reasonable notice and pay any costs the transfer causes.</p>
+<div class="pol-note">
+<p><strong>There is no fourteen day cooling off period.</strong> Under Article 16(l) of the Consumer Rights Directive, the right of withdrawal that normally applies to distance contracts does not apply to leisure services provided on a specific date. This is normal for guided trips and it is why insurance matters.</p>
+</div>
+
+<h2 id="cancel-us">6. If We Change Or Cancel</h2>
+<p>Flying trips depend on weather, airspace and ground conditions, and the daily plan will change to suit them. That is not a change to your contract, it is the trip working as intended. Where we have to make a significant change to a main feature of the trip before departure, we will tell you without delay and you may accept it, accept a substitute we offer, or cancel and receive a full refund.</p>
+<p>We may cancel a trip if too few people book, provided we tell you at least 20 days before departure for a trip of more than six days, or if we are prevented by unavoidable and extraordinary circumstances. In either case you receive a full refund of everything you have paid us, <strong>within 14 days</strong>. We are not liable for costs you have incurred separately, such as flights booked independently, which is another reason to insure.</p>
+
+<h2 id="risk">7. The Nature Of The Activity, And What You Take On</h2>
+<div class="pol-note">
+<p>Paragliding is an air sport with inherent risks that cannot be removed by good organisation, good equipment or good judgement. Those risks include serious injury and death.</p>
+</div>
+<p>By booking you confirm that you understand this and that you choose to take part anyway. Specifically, you acknowledge that:</p>
+<ul>
+  <li>Conditions in the mountains and at altitude change quickly and can exceed forecasts.</li>
+  <li>Sites may be remote, and medical help, road access and mobile coverage may be hours away.</li>
+  <li>Rescue may require a helicopter, may be delayed by weather or darkness, and can be expensive.</li>
+  <li>You fly as pilot in command. Every decision to launch, to continue and to land is yours, and no guide, briefing or forecast transfers that decision to us.</li>
+  <li>Other pilots, both in our group and outside it, may make mistakes that affect you.</li>
+</ul>
+<p>You are responsible for holding a valid licence, for flying within the limits of your own experience and current fitness, for the airworthiness of your own equipment, and for complying with the air law of the country you are flying in.</p>
+<p>Before departure we will ask you to complete our <a href="participant-agreement.html">Participant Agreement</a>, which records your licence, experience, insurance, emergency contact and any medical information relevant to flying. Participation is conditional on it.</p>
+<p><strong>Minimum requirement.</strong> Unless the trip page states otherwise, you need an IPPI 2, APPI or equivalent national rating, and you must be able to launch yourself and land out on your own. Tell us honestly about your experience, recency and fitness when you book. We may refuse or end participation if we judge, at our sole discretion, that a participant is not safe to fly with the group, is unfit, or is affecting the safety or enjoyment of others. Where we do that for good reason, no refund is due.</p>
+
+<h2 id="insurance">8. Insurance Is Mandatory</h2>
+<p>You must hold travel and accident insurance that covers paragliding as an activity, at the altitudes flown on the trip, and that includes helicopter search and rescue, mountain rescue, medical treatment and repatriation. Cover that excludes air sports is not sufficient, and a policy that covers "adventure sports" generally often excludes paragliding, so read the wording.</p>
+<p>We may ask for proof of cover before departure and may refuse participation without it. You remain responsible for rescue and medical costs your policy does not meet.</p>
+
+<h2 id="liability">9. Our Responsibility To You</h2>
+<p>We are responsible for performing the travel services included in your booking with reasonable skill and care, and for putting things right where we do not.</p>
+<div class="pol-note">
+<p><strong>We do not ask you to sign away your right to claim for negligence, and we could not do so if we tried.</strong> Under Norwegian and EU law, a term that excludes or limits liability for death or personal injury caused by negligence is not binding. Any waiver you may have signed with an operator elsewhere that purports to do this has no effect here.</p>
+</div>
+<p>We are not responsible for a failure that is attributable to you, to a third party unconnected with the travel services and unforeseeable or unavoidable, or to unavoidable and extraordinary circumstances. Where our liability is capped by an international convention that applies to a service, that cap applies here too.</p>
+<p>Nothing in these terms limits your rights under the Package Travel Act or other mandatory consumer law.</p>
+
+<h2 id="conduct">10. Behaviour, Equipment And Other People</h2>
+<p>You are responsible for your own equipment throughout the trip. Anything we lend you is to be returned in the condition it was given, fair wear and tear aside, and you are responsible for loss or damage beyond that.</p>
+<p>Flying under the influence of alcohol or drugs is not permitted and will end your participation immediately, without refund. The same applies to behaviour that endangers or seriously disrupts other participants or local people.</p>
+
+<h2 id="media">11. Photographs And Film</h2>
+<p>We often photograph and film our trips, and we may want to use those images in our own marketing, on this site, in the podcast, or on social media. If you would prefer not to appear, tell us at any point, before or after the trip, and we will not use images in which you are identifiable. You do not need to give a reason, and it will not affect your booking.</p>
+
+<h2 id="complaints">12. If Something Goes Wrong</h2>
+<p>Tell your guide at the time, so we have the chance to fix it while you are still on the trip. If it cannot be resolved there, write to us at <a href="mailto:aninder@paraglidingatlas.com">aninder@paraglidingatlas.com</a> and we will reply within a reasonable time.</p>
+<p>If we cannot settle it between us, you can bring the matter to the Norwegian Package Travel Complaints Board, Pakkereisenemnda. If you live elsewhere in the EEA you may also use the European Commission's online dispute resolution platform, and you keep the right to bring proceedings in the courts of the country where you live.</p>
+
+<h2 id="data">13. Your Personal Data</h2>
+<p>How we handle your data is set out in our <a href="privacy-policy.html">Privacy Policy</a>. In short, we collect what we need to run your booking and to keep you safe on the trip, including emergency contact and relevant medical information, and we do not sell it to anyone.</p>
+
+<h2 id="law">14. Governing Law</h2>
+<p>These terms are governed by Norwegian law. If you are a consumer resident elsewhere in the EEA, this does not deprive you of the protection of the mandatory rules of the country where you live.</p>
+<p>If any part of these terms is found to be unenforceable, the rest continues to apply.</p>
+
+<h2 id="changes">15. Changes To These Terms</h2>
+<p>We may update these terms. The version that applies to your booking is the one published when you booked, and we will send it with your confirmation. The date at the top of this page shows when this version was published.</p>
+
+<div class="pol-contact">
+  <h3>Questions about these terms</h3>
+  <p>Email <a href="mailto:aninder@paraglidingatlas.com">aninder@paraglidingatlas.com</a>, or write to Paragliding Atlas, Olav Troviks Vei M 68, Oslo, Norway.</p>
+</div>
+  </div>
+</div>
+
+<section class="v4-next"><div class="v4-next-in"><span class="kit-kicker">Ready To Touch The Sky With Glory?</span><a class="v4-next-a" href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a free <span class="v4-nw">30-minute</span>, no obligation virtual call <i aria-hidden="true">&rarr;</i></a></div></section>
+</main>
+</div><!-- /.page-wrap -->
+
+<footer><!--v4f-->
+  <div class="footer-content v4f-on">
+  <div class="footer-top">
+    <div class="footer-col footer-brand">
+      <a href="index.html" class="wordmark" aria-label="Paragliding Atlas, home"><img src="assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100" loading="lazy"></a>
+      <p class="footer-tagline">Touch The Sky With Glory</p>
+      <p class="footer-addr">Paragliding Atlas · Org. nr 937116934<br>Olav Troviks Vei M 68, 0864 Oslo, Norway</p>
+    </div>
+    <div class="footer-col">
+      <h2>Listen</h2>
+      <a href="podcast.html">Podcast</a>
+      <a href="library.html">Episode Library</a>
+      <a href="tags.html">Topics</a>
+      <a href="knowledge-base.html">Knowledge Base</a>
+    </div>
+    <div class="footer-col">
+      <h2>Fly With Us</h2>
+      <a href="destinations/kenya.html">Kenya</a>
+      <a href="destinations/india.html">India</a>
+      <a href="destinations/panchgani.html">Panchgani</a>
+      <a href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a Call</a>
+    </div>
+    <div class="footer-col">
+      <h2>Atlas</h2>
+      <a href="about.html">About</a>
+      <a href="mission.html">Mission</a>
+      <a href="partners.html">Partner With Me</a>
+      <a href="media.html">Media</a>
+      <a href="safety-and-disclosure.html">Safety &amp; Disclosure</a>
+    </div>
+    <div class="footer-col">
+      <h2>Legal</h2>
+      <a href="terms.html">Terms</a>
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="participant-agreement.html">Participant Agreement</a>
+      <a href="corrections.html">Corrections</a>
+    </div>
+  </div>
+  <div class="v4f-k"><span class="footer-listen-label">Listen on</span></div>
+  <div class="footer-bottom v4f">
+    <div class="v4f-ls"><a href="https://www.youtube.com/@ParaglidingAtlas" target="_blank" rel="noopener">YouTube</a><a href="https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec" target="_blank" rel="noopener">Spotify</a><a href="https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445" target="_blank" rel="noopener">Castbox</a><a href="https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast" target="_blank" rel="noopener">Podbean</a><a href="https://www.patreon.com/cw/ParaglidingAtlas" target="_blank" rel="noopener">Patreon</a></div>
+    <div class="v4f-lg"><a href="cookie-policy.html">Cookies</a><a href="sitemap.html">Sitemap</a><span>© Paragliding Atlas <span data-year>2026</span></span></div>
+  </div>
+  </div>
+<!--/v4f-->
+</footer>
+
+<script src="script.js?v=f322c4be"></script>
+<!-- nav-menu -->
+<script defer src="nav-menu.js?v=001fbbf6"></script>
+<!-- /nav-menu -->
+</body>
+</html>

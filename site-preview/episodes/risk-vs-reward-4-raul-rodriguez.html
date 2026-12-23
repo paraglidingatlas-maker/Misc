@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<!--v4ld--><style>.v4ld{position:fixed;inset:0;z-index:2147483000;color:#f6f4f4;opacity:0;transition:opacity .3s cubic-bezier(.16,1,.3,1)}.v4ld.on{opacity:1}.v4ld svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.v4ld-a,.v4ld-b{position:absolute;left:0;right:0;background:#141519;transition:transform .75s cubic-bezier(.16,1,.3,1)}.v4ld-a{top:0}.v4ld-b{bottom:0}.v4ld.open .v4ld-a{transform:translateY(-101%)}.v4ld.open .v4ld-b{transform:translateY(101%)}.v4ld svg,.v4ld-n,.v4ld-p,.v4ld-w{transition:opacity .35s}.v4ld.open svg,.v4ld.open .v4ld-n,.v4ld.open .v4ld-p,.v4ld.open .v4ld-w{opacity:0}.v4ld-n{position:absolute;left:0;right:0;top:27%;text-align:center;padding:0 16px;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.5em;text-indent:.5em;text-transform:uppercase}.v4ld-n small{display:block;margin-top:1.1em;font-size:10px;letter-spacing:.32em;text-indent:.32em;color:#8d8c92}.v4ld-p{position:absolute;font:11px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;color:#c9c7cc;transform:translate(10px,-170%);font-variant-numeric:tabular-nums;white-space:nowrap}.v4ld-p i{font-style:normal;color:#8d8c92}.v4ld-w{position:absolute;left:0;right:0;top:12%;text-align:center;font:800 min(25vw,23rem)/1 Poppins,system-ui,sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(246,244,244,.32);white-space:nowrap}.v4ld-n{text-wrap:balance}@media (max-width:700px){.v4ld-w{top:18%}.v4ld-n{letter-spacing:.3em;text-indent:.3em}.v4ld-n small{letter-spacing:.2em;text-indent:.2em}}</style><script type="application/json" id="v4ld-c">{"k":"listen","n":"The Paragliding Atlas Podcast","f":"92 conversations","c":[[0.0,0.012],[0.0044,0.422],[0.0098,0.301],[0.0151,0.208],[0.0222,0.387],[0.0285,0.624],[0.0347,0.474],[0.0436,0.087],[0.0472,0.312],[0.0792,0.301],[0.0907,0.561],[0.0996,0.416],[0.1032,0.497],[0.1753,0.474],[0.2438,0.474],[0.25,0.341],[0.2562,0.376],[0.2633,0.324],[0.2705,0.341],[0.2802,0.283],[0.2856,0.283],[0.29,0.098],[0.2963,0.364],[0.3185,0.329],[0.3256,0.272],[0.3319,0.584],[0.3452,0.364],[0.3514,0.439],[0.3585,0.474],[0.3648,0.324],[0.371,0.046],[0.3754,0.462],[0.3817,0.584],[0.3879,0.37],[0.3932,0.37],[0.4155,0.295],[0.4279,0.555],[0.452,0.249],[0.4564,0.543],[0.4617,0.306],[0.468,0.96],[0.4742,0.41],[0.5116,0.59],[0.5196,0.451],[0.5249,0.364],[0.5338,0.116],[0.5365,0.231],[0.54,0.092],[0.5427,0.416],[0.5552,0.595],[0.5614,0.329],[0.5756,0.329],[0.5819,0.364],[0.6059,0.168],[0.613,0.393],[0.6183,0.52],[0.6263,0.231],[0.6299,0.162],[0.6352,0.439],[0.6468,0.497],[0.6548,0.434],[0.6673,0.387],[0.6735,0.029],[0.6779,0.428],[0.6868,0.376],[0.6975,0.532],[0.7171,0.445],[0.7482,0.422],[0.7571,0.283],[0.7616,0.289],[0.7678,0.393],[0.7802,0.052],[0.7874,0.052],[0.7954,0.48],[0.8514,0.763],[0.8879,0.63],[0.8968,0.653],[0.9021,0.514],[0.9084,0.121],[0.9146,0.422],[0.9217,0.497],[0.927,1.0],[0.9706,0.306],[0.9742,0.208],[0.9929,0.653],[1.0,0.514]]}</script><script>(function(){var d=document,w=window,C=JSON.parse(d.getElementById("v4ld-c").textContent);
+try{if(sessionStorage.getItem("v4ld"))return}catch(e){}
+var ready=false,tR=0,fi=null,el,t0,tl,raf=0,P=0,Pr=-1,reduce=w.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function go(){if(!ready){ready=true;tR=performance.now()}}
+function first(){var a=d.body?d.body.querySelectorAll("img,video[poster]"):[];for(var i=0;i<a.length;i++){var x=a[i];if(x.closest("nav")||(x.tagName=="IMG"&&x.loading=="lazy"))continue;return x}return null}
+function watch(){if(watch.on||d.readyState=="loading")return;watch.on=1;var x=first();if(!x){go();return}
+ if(x.tagName=="VIDEO"){fi=new Image();fi.src=x.poster}else fi=x;
+ if(fi.decode)fi.decode().then(go,go);else if(fi.complete)go();else{fi.addEventListener("load",go);fi.addEventListener("error",go)}}
+d.addEventListener("readystatechange",watch);w.addEventListener("load",go);watch();
+function share(){var im=d.images,n=0,k=0;for(var i=0;i<im.length;i++){if(im[i].loading=="lazy")continue;n++;if(im[i].complete)k++}
+ var f=d.fonts&&d.fonts.status=="loaded"?1:0;return Math.min(.9,(k+f+(d.readyState!="loading"?1:0))/(n+2))}
+function ns(t,a){var e=d.createElementNS("http://www.w3.org/2000/svg",t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function show(){if(ready)return;try{sessionStorage.setItem("v4ld","1")}catch(e){}
+ el=d.createElement("div");el.className="v4ld";el.setAttribute("role","status");el.setAttribute("aria-label","Loading");
+ var W=1000,H=600,s=ns("svg",{viewBox:"0 0 1000 600",preserveAspectRatio:"none","aria-hidden":"true"}),line,len=0,cols=[],tipY=360,x0=0,x1=1000;
+ if(C.k=="trip"){var pts=C.r||[],dd="";if(pts.length){for(var i=0;i<pts.length;i++)dd+=(i?"L":"M")+(i/(pts.length-1)*1000).toFixed(1)+" "+(400-pts[i]*150).toFixed(1)}else dd="M0 360L1000 360";
+  line=ns("path",{d:dd,fill:"none",stroke:"#ff7517","stroke-width":"1.2","stroke-linejoin":"round"});s.appendChild(line)}
+ else if(C.k=="home"){tipY=560;x0=50;x1=950;s.appendChild(ns("line",{x1:50,y1:560,x2:950,y2:560,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  line=ns("line",{x1:50,y1:560,x2:50,y2:560,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ else if(C.k=="listen"){tipY=520;x0=60;x1=940;s.appendChild(ns("line",{x1:60,y1:520,x2:940,y2:520,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  (C.c||[]).forEach(function(c){var l=ns("line",{x1:60+c[0]*880,x2:60+c[0]*880,y1:520,y2:520,stroke:"#ff7517","stroke-width":"1.2","vector-effect":"non-scaling-stroke"});l._h=c[1];l._x=60+c[0]*880;s.appendChild(l);cols.push(l)})}
+ else{tipY=360;x0=300;x1=700;line=ns("line",{x1:300,y1:360,x2:300,y2:360,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ var cut=(C.k=="trip"?400:tipY)/6,A=d.createElement("div"),B=d.createElement("div");A.className="v4ld-a";B.className="v4ld-b";A.style.height=cut+"%";B.style.height=(100-cut)+"%";el.appendChild(A);el.appendChild(B);
+ el.appendChild(s);
+ if(C.k=="home"&&C.w){var wd=d.createElement("div");wd.className="v4ld-w";wd.setAttribute("aria-hidden","true");wd.textContent=C.w;el.appendChild(wd)}
+ var nm=d.createElement("div");nm.className="v4ld-n";nm.textContent=C.n;if(C.f){var sm=d.createElement("small");sm.textContent=C.f;nm.appendChild(sm)}if(C.k!="home")el.appendChild(nm);
+ var pc=d.createElement("div");pc.className="v4ld-p";pc.setAttribute("aria-hidden","true");el.appendChild(pc);
+ (d.body||d.documentElement).appendChild(el);if(line&&line.getTotalLength&&C.k=="trip"){len=line.getTotalLength();line.style.strokeDasharray=len;line.style.strokeDashoffset=len}
+ el.addEventListener("click",out);requestAnimationFrame(function(){el.classList.add("on")});t0=tl=performance.now();
+ function frame(now){var t=now-t0,k=0,x;
+  if(!ready&&fi&&fi.complete&&fi.naturalWidth)go();
+  if(!ready){var a=Math.max(share(),.9*(1-Math.exp(-t/700)));P=reduce?a:P+(a-P)*(1-Math.exp(-Math.max(0,now-tl)/120))}
+  else{if(Pr<0)Pr=P;k=Math.min(1,Math.max(0,(now-tR)/300));P=reduce||k>=1?1:Pr+(1-Pr)*(1-Math.pow(1-k,3))}
+  tl=now;
+  if(C.k=="trip"){line.style.strokeDashoffset=(len*(1-P)).toFixed(1);var pt=line.getPointAtLength(len*P);x=pt.x;tipY=pt.y}
+  else if(C.k=="listen"){x=x0+(x1-x0)*P;cols.forEach(function(l){var k=Math.max(0,Math.min(1,(x-l._x)/80));l.setAttribute("y2",(520-l._h*170*(1-Math.pow(1-k,3))).toFixed(1))})}
+  else{x=x0+(x1-x0)*P;line.setAttribute("x2",x.toFixed(1))}
+  pc.style.left="min("+(x/10)+"%,calc(100% - 3.5rem))";pc.style.top=(tipY/6)+"%";pc.innerHTML=Math.round(P*100)+"<i>%</i>";
+  if((ready&&k>=1)||t>1500){out();return}raf=requestAnimationFrame(frame)}
+ raf=requestAnimationFrame(frame)}
+function out(){if(!el||el._out)return;el._out=1;cancelAnimationFrame(raf);
+ if(reduce)el.classList.remove("on");else el.classList.add("open");setTimeout(function(){if(el&&el.parentNode)el.parentNode.removeChild(el)},reduce?350:850)}
+setTimeout(show,500)})();</script><!--/v4ld-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Risk Vs Reward 4 : Raúl Rodríguez | Paragliding Atlas</title>
+<meta name="description" content="Raul Rodriguez invented many of the manoeuvres that acro is built on, and the conversation covers how a pilot should come into the discipline, starting…">
+<link rel="canonical" href="https://paraglidingatlas.com/episodes/risk-vs-reward-4-raul-rodriguez.html">
+<link rel="icon" type="image/png" href="../assets/v4/img/favicon-96.png">
+<link rel="apple-touch-icon" href="../assets/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#141519">
+<link rel="alternate" type="application/rss+xml" title="Paragliding Atlas Podcast" href="https://anchor.fm/s/ed1344d8/podcast/rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Risk Vs Reward 4 : Raúl Rodríguez">
+<meta property="og:description" content="Raul Rodriguez invented many of the manoeuvres that acro is built on, and the conversation covers how a pilot should come into the discipline, starting…">
+<meta property="og:image" content="https://i.ytimg.com/vi/MFYb9KmT15s/maxresdefault.jpg">
+<meta property="og:url" content="https://paraglidingatlas.com/episodes/risk-vs-reward-4-raul-rodriguez.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts.css?v=1f73ef11">
+<link rel="stylesheet" href="../styles.css?v=0f20df0d">
+<link rel="stylesheet" href="../assets/v4/v2.css?v=bc2f01e8"><!--v4u-css--><style>@media (max-width:820px){html .cd-v2 .cd-line{display:block}html .cd-v2 .cd-line .cd-ts{display:inline-block;padding:0;margin:0 0 .2rem}html .cd-v2 .cd-line::before{left:-.7rem}}@media (max-width:820px){html .cd-v2 .cd-rail{display:block;overflow:visible;margin:0;padding:0;-webkit-mask-image:none;mask-image:none}html .cd-v2 .cd-rail-title{margin:0 0 var(--sp-2)}html .cd-v2 .cd-rail .cd-chap{width:auto;display:flex;justify-content:space-between;align-items:baseline;gap:var(--sp-3);background:none;border:0;border-left:2px solid var(--line);padding:.7rem 0 .7rem .9rem;min-height:44px}html .cd-v2 .cd-rail .cd-chap.active{border-left-color:var(--orange)}html .cd-v2 .cd-rail .cd-chap time{flex:none;margin:0}}.ep2-share{margin:.6rem 0 0}@media (max-width:820px){.ep2-share{order:3;grid-column:1 / -1;margin:0}}@media (max-width:760px){html body :is(.cd-ts,.cd-block-time,.cd-chap time,.band .chips .lab){font-size:var(--fs-micro)}}</style><!--/v4u-css-->
+<link rel="stylesheet" href="../tags.css?v=71f8244d">
+<link rel="stylesheet" href="episode.css?v=97846b63">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PodcastEpisode",
+  "name": "Risk Vs Reward 4 : Raúl Rodríguez",
+  "datePublished": "2024-11-07",
+  "description": "Raul Rodriguez invented many of the manoeuvres that acro is built on, and the conversation covers how a pilot should come into the discipline, starting with SIV on an ordinary wing to learn what it feels like when the glider is no longer above your head. He is direct about where the equipment's limits sit, and what happens when a wing is pushed past them.",
+  "partOfSeries": {
+    "@type": "PodcastSeries",
+    "name": "Paragliding Atlas"
+  },
+  "url": "https://paraglidingatlas.com/episodes/risk-vs-reward-4-raul-rodriguez.html",
+  "duration": "PT57M",
+  "video": {
+    "@type": "VideoObject",
+    "name": "Risk Vs Reward 4 : Raúl Rodríguez",
+    "description": "Raul Rodriguez invented many of the manoeuvres that acro is built on, and the conversation covers how a pilot should come into the discipline, starting with SIV on an ordinary wing to learn what it feels like when the glider is no longer above your head. He is direct about where the equipment's limits sit, and what happens when a wing is pushed past them.",
+    "thumbnailUrl": "https://i.ytimg.com/vi/MFYb9KmT15s/maxresdefault.jpg",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/MFYb9KmT15s",
+    "url": "https://www.youtube.com/watch?v=MFYb9KmT15s"
+  },
+  "actor": {
+    "@type": "Person",
+    "name": "Raúl Rodríguez"
+  },
+  "abstract": "If I don't try a new thing because I'm scared, my evolution is stopped. It's only a question of fear that you need to try, and for me, I always try. That's how we crossed many limits",
+  "keywords": "Acro, Risk Management, Competition, Safety, Innovation, Teamwork, Mental Game, Equipment"
+}
+</script>
+<!-- site-schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://paraglidingatlas.com/#organization",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "email": "aninder@paraglidingatlas.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://paraglidingatlas.com/assets/logo/atlas-logo-white.png"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Aninder Singh"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Olav Troviks Vei M 68",
+    "postalCode": "0864",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+   },
+   "identifier": "937116934",
+   "sameAs": [
+    "https://www.youtube.com/@ParaglidingAtlas",
+    "https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803",
+    "https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec",
+    "https://www.patreon.com/cw/ParaglidingAtlas",
+    "https://www.instagram.com/anindersingh13",
+    "https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445",
+    "https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://paraglidingatlas.com/#website",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://paraglidingatlas.com/episodes/risk-vs-reward-4-raul-rodriguez.html#webpage",
+   "url": "https://paraglidingatlas.com/episodes/risk-vs-reward-4-raul-rodriguez.html",
+   "isPartOf": {
+    "@id": "https://paraglidingatlas.com/#website"
+   },
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   },
+   "inLanguage": "en",
+   "dateModified": "2026-09-25",
+   "name": "Risk Vs Reward 4 : Raúl Rodríguez | Paragliding Atlas"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://paraglidingatlas.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Library",
+     "item": "https://paraglidingatlas.com/library.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Risk vs Reward",
+     "item": "https://paraglidingatlas.com/library.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- /site-schema --><script src="../assets/v4/v2.js?v=65d2113c"></script>
+<script src="../assets/v4/v2-immersive.js?v=edb42602"></script>
+<!--v4u-share--><link rel="stylesheet" href="../assets/v4/v4-share.css?v=ab503a6a"><script defer src="../assets/v4/v4-share.js?v=16cf5afc"></script><!--/v4u-share-->
+<!-- app --><link rel="manifest" href="../assets/v4/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/v4/img/app-180.png">
+<script defer src="../assets/v4/pwa.js?v=7c836a4a"></script><!-- /app -->
+</head>
+<body data-v2="ep">
+
+<div class="page-wrap">
+
+<nav>
+  <span class="nav-corner-l"></span>
+  <span class="nav-corner-r"></span>
+  <span class="nav-coords">59.9139&deg;N &middot; 10.7522&deg;E</span>
+  <a href="../index.html" class="wordmark"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100"></a>
+  <div class="nav-links v4-nav">
+    <a href="../expeditions.html">Expeditions</a>
+    <span class="nav-sep">|</span>
+    <a href="../podcast.html" aria-current="page" class="is-here">Podcast</a>
+    <span class="nav-sep">|</span>
+    <a href="../knowledge-base.html">Knowledge Base</a>
+    <span class="nav-sep">|</span>
+    <a href="../about.html">About</a>
+    <span class="nav-sep">|</span>
+    <a class="v4-wr" href="../record-attempt.html" title="Speed Record"><svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M6 1.5h9"/><path d="M2 5h13"/><path d="M8 8.5h7"/></svg>Speed Record</a>
+    <!-- v4:live --><span class="nav-sep">|</span>
+    <a class="v4-live v4-cal" href="../srs-2027-calendar.html" title="SRS 2027 Calendar"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">SRS 2027 Calendar</span><span class="v4-live-s" aria-hidden="true">Calendar</span></a><!-- /v4:live -->
+  </div>
+  <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Search</span></button><!-- /v4:search -->
+  <a href="../enquire.html" class="nav-cta" data-hover><span>Enquire Now</span></a>
+</nav>
+<div class="nav-chevron"></div>
+
+<main id="v4-main" class="cd-wrap cd-v2 ep2" style="--cd-art:url('https://i.ytimg.com/vi/MFYb9KmT15s/hqdefault.jpg')">
+
+  <header class="cd-head v4-has-globe">
+  <div class="v4-globe-wrap"><svg class="v4-globe gl-risk-vs-reward-4-raul-ro" viewBox="0 0 420 420" role="img" aria-labelledby="gl-risk-vs-reward-4-raul-ro-t gl-risk-vs-reward-4-raul-ro-d" xmlns="http://www.w3.org/2000/svg"><title id="gl-risk-vs-reward-4-raul-ro-t">A globe turned to 40.40°N 3.70°W, where this episode is from</title><desc id="gl-risk-vs-reward-4-raul-ro-d">The episode&#x27;s pin on the podcast globe, 40.40°N 3.70°W, 2,390 km SSW of Oslo.</desc><defs><radialGradient id="gl-risk-vs-reward-4-raul-ro-sea" cx="42%" cy="36%" r="70%"><stop offset="0" stop-color="#23252d"/><stop offset="1" stop-color="#15161b"/></radialGradient><radialGradient id="gl-risk-vs-reward-4-raul-ro-glow"><stop offset="0" stop-color="#ff7517" stop-opacity=".35"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="210" cy="210" r="176" fill="url(#gl-risk-vs-reward-4-raul-ro-sea)"/><path class="gl-land" d="M348 292l0 3-1 3-1 3-2 2-1 4-2 3-3 5-2 4-2 3-2 1-2 2-2-1 1-4 1-3 2-1 1-3 1-2 0-3 2-4 2-1 2-2 2-1 1-3 1-2 2-3 2-3 0 3zM385 200l-2-4 0-5 1 2 1 5zM64 224l-1-3 1 3zM62 196l-2-1 2 1zM49 183l-1-3 2 3zM55 183l2 2 1 3 1 2-1 2-1-2-3 1 0-3-2-2 2-1 1-3zM52 166l1 3 0 3 0 4 1 4-2-2 0-3 0-4-1-3-1-3-1-2 1-2 1 2 1 3zM55 166l0-3 0 3zM299 168l-2 4-2-1 2-2 2-1zM276 174l3 0 3 0-3 2-3 0zM256 170l-1 3 1 2-2-1-5-1 3-1 2-1zM240 163l1 2 1 4-2 1-2-4 2-3zM240 161l-1 1-1-3 2 2zM105 122l2 2-3-2 2-1zM112 118l-1-2 1 1zM109 66l2-2 3-2 2-1 2-2-2 2-3 2-3 2zM121 118l-2 2 1 2 2 1-2 2 0 3-2 2 1-3-4 1-1-3-2-2 2-1 2-2 4-3 4-1-3 2zM130 53l-3 2-3 1 2-1 3-2zM204 133l-3 2-3-1 2-3-1-3 3-2 3-1 1 2-1 2-1 4zM238 122l-2 1 1-2zM211 116l-2 3 4-1-2 5 4 4 2 3 3 2-1 2-1 3-6 1-2 1-3 0 2-3-2-2 2-1-1-3 3 0-1-3-2-2-1-3 0-4 1-2 3 0zM194 34l-3 1 3-1zM138 71l-2 2-2 2-3-1 2-2 3-1 2-1zM197 96l0 3-2 2-4 1-3 0-3-1-1-3 3-1-3-1 4-1 1 2 2-1 4 0zM145 74l2-2-1 2zM199 34l-3 1-3 0 3-1 4 0 3 0 3 0-3 0-3 0zM147 61l1-2-1 2zM148 64l-3 1-1 1-2 2 5-1 3-2-1 3-3 1-3 2-3-1-3 0-4 1-3 0-3 0-3 1-2 0-3 2-3 3-2 1 0 3-2 3-1 3 0 2-2 2-2 2-3 2-1 4 3-2 4-3 3-2 4-1 2-1 1-2 2-3 3-1 2-1 4-3 1 2 0 3-2 4-3 2 0 3 5-2-2 5-1 3-2 1 0 4 1 3-2 2-1 5-3 1-3-1-3 1-2-1-2-2-2-1-3 1-6 1-2 1 5-1 3 0 2 3-3 1-1 2-1 2 2 4 3-2-1 2-3 2-3-1-5 1 1-3 4 0-2-2-4 1-3 0-2 1-1 1-1 3-2-1-2-1 1 1-2-1-2 2-2 1-2 2-2 1 2-1 1-4-2 3-1 3-3 4-1 1-3 0-4 1-2 2-2 3-1 3-1 2-2 5-1 3-1-2 1-3 0-3 2-2 1-5 0-3-1-4-1 2 0-4-1-3-2 1-1 3-1 2-2 3-2 3-1 3-2 4-1 3-1 3-1 4 1 2 2-4 2 2-1 3-1 2-2 3-1 3-1 2 0 3 1 2 0 3 0 3-1 2-1 4 0 2-1 3 0 4 0 2 2 2 1 2 1 3 2-1 1-3 2 2 2-1 0 3-1 2-1 4 1-3 2-1 2 1 1 2 1 2 2 3 2 1 4 2 0 3 1 2 1 3 1 3 1 3 1 4 3 3 4 2 2 2 2 4 1 3 1 5 2 3-2 2 4 3 1 3 4 1 4 3 1 2 2 2 5 3 4 1 4 3 3 4 2 2 2 1 2 4 0 6-4 4-1 2-2 1 0 6 0 4 0 5-1 2-2 2-5 0-3 0-3 2 1 3 1 2-1 3 0 3-3 0-3-2-3-2 4 3 3 3 1 2-4-2 2 2-3-2 2 2 3 2-11-10-10-11-3-3-2-2-2-4-3-4-1-2-2-4-2-4-2-5-2-4-2-4-1-2-4-6-2-5-2-3-1-3-1-5-2-6-2-6-1-4-1-3 0-3-1-3 1-4-1-3 0-3 1-2 0-3 2-2 0-4 0-3 1-3-1-3 1-3-1-2-1 3-1-3 0-3-1-2 0-3 0-3 0-3 1-4 0-2 0-3 0-3 0-3 0-4 1-4 1-3 0-5 1-2 1-4 1-2 1-3 4-12 6-11 6-11 7-10 8-10 8-9 9-8 10-8 3-2 2-2-3 2 2-1 2-1 4-3 4-3 3-1 3-2 5-3 2-1 4-2 3-1 2-1 3-1 6-3 4-1 5-2 3-1 3-1 21-4-3 0 3 0 4-1 2 0-3 1-4 0 4 0 2 0-2 1-3 1-3 0-3 1-3 1-3 1-2 0-3 1-4 1-1 2-2 1-2 1-2 2-4 2-3 2-3 2-1 1 2 0-2 2-1 2 2 1-4 2 5-1 2-1 4-2-3 3-2 2zM162 51l-3 1-3 2 4-1-1 1-3 1-4 2-2 1-3 0 2-2 0-3 3-1 3-1 3-1 3-1zM161 66l1-3-1 3zM159 62l3 1-3 1-1 4-1 2-1 3-2 2-3 2-1 3-1 2-4 1 2-4-3 1-1 3-2 3-2 1 0-4-1 2-2 3 0-3 0-3 2-2-2-3 3-2 2 2 2-1 3-1 2-1 1-3 2-2-1-1 1-4 1-1 4-2 3-1 2 1zM161 56l-1 1-3 1-2 1 3-3 3 0zM238 40l2 0-3 0zM158 59l2-1 2 1-4 1zM160 49l4-2 3 0-1 2-3 1-2-1zM230 39l3 1-3-1zM164 57l2 0-2 0zM233 40l4 1-3 0zM170 55l-3 1 2-2zM169 52l-2 1-2-2 3-1 3-1-3 2 3 0zM261 73l-2 2-3-1-1-1-3-3-2-2-1-2-1-3 3 3 1 2 2 2 2 2 2 1 3 0zM171 56l-2 1-3 1 1 2-2 2-2-1 1-3 3-1 2-1 2-1zM175 49l-3 0 2-1zM247 50l1-2 3 0 2 1-1-2-3-2-1-2 3 0-3-1-2-1-3-1-3 0-2-1-4-1-5-1-3-2-3 0-4 0-3 0-3 0-5 0-3-1 4 0 10 0 13 1 12 2 12 3 12 3 12 5 11 5 11 7 11 6 9 8 10 8 9 9 8 10 7 10 7 11 6 11 5 11 4 12-1-4-1-2-1-3-2-3-1-2 1 4 1 3 1 4 1 2 0 4 1 4 1 3 0 3 1 3 0 3 0 2 1 3 1 6 1 4 1 4 0 5-2-4-1-2-1-3-1-3-3-4-2-5-1-3-1-3-1-2-1 3-3-1 0-2-2-1-3-2-1-1-2 3-2 2-1 2-3 1-3 2-2-3-2 1 0 2-5 0-4-2-3-3-2 2 1 4 2 2 3 1 1 3 2 2-1-4 2 2 1 3 3-2 1-3 1-3 0-3 2 4 1 1 3 0 2 2 1 2 0 5 0 3 0 2-1 2-1 4 0 3-2 2-2 2-1 5-2 3-1 3-3 3-2 2-2 2-1 2-3-1 0-2-2-3 0-4-2-1-1-2-2-2-1-2-2-1-3-3-1-4-3-2-2-1-1-2-2-2-2-2-2-2-1-1-2-3 0 4-3-1-3-4 2 3 2 3 3 4 2 3 3 2 1 3 3 2 2 3 0 3 2 4 2 1 2 2 2 3 5 2 2 3 2 1 0 3 2 1 4-1 2-1 2-2 1-2 3-2 1-2 1 2 0 3 0 3 0 4-1 4-1 5-1 4-3 5-1 4-3 4-2 3-3 4-1 3-1 2-2 1-1 4-1 3-2 4 2 2-1 2 0 3 2 3-1 3-1 6 0 3-2 2-1 2-3 2-2 2-4 3-3 3-1 3 0 2 0 3-1 2-4 2-3 2-1 2-1 3-2 3-2 1-2 2-3 3-3 2-3 2-2 1-2 1-3 1-4 1-2 0-3 2-4 1-3 0 1-3-1-2-2-4-2-2-1-3 0-3 0-3-2-3-1-2-2-3 0-3 1-4 2-4 2-3 2-3-1-2-1-3 0-4-2-3-1-3-2-2-3-3-2-2-2-2 2-4 1-6-1-4-2-2-4 1-2 0-4-1-1-2-3-2-4 0-3 1-2 0-5 2-5 2-2-1-4 0-6 0-2 1-3 1-4-1-3-3-3-2-2-1-3-2-1-2-1-3-1-2-2-2-1-2-3-2-2-1-1-2 0-4-1-2 2-4 0-3 2-4 0-3 0-3-2-3 0-3 3-2 1-3 1-2 2-2 2-4 1-1 2-3 4-1 3-2 3-3 0-4 1-3 2-3 3-2 2-1 2-3 2-2 4 1 3 1 3-2 3 0 1-2 3-1 4 0 4-1 3-1 3 0 3 0 2-1 2 2 2-2-1 2 1 2-1 5 2 1 2 2 3 1 3 0 3 0 2 3 6 1 3 1 2-3-1-2 2-3 5-1 1 1 4 0 4 0 4 0 3-1 3-2 2 1 2-1 3-1 0-3 0-3 0-5-1-2-2-3-2 0-1 2-3 1-2-1-2 2-4 0-2 0-3-2-2-1-1-4 1-3 3-1 4-3 1-3 2-1 3-1 4 0 3 0 2-1 3-2-2-3-3-1-4-2-5-1 2-4 0-2-3 1-2 2 0 3 3-1-2 3-1 2-2-2-2 0-2-2-2 1-1 3 0 5 0 3 2 3 1 1-2 1-1 3-2-2-4 2 2 1-3 1-1-1 1 2 1 2 2 2-1 1 1 4-4 0-1-2-2-3-2-2-2-2-1-3-2-3-3-1-4-1-2-2-1-2-2 1-1-2-3 0 2 4 2 1 1 3 3 2 2 1 2 0 5 2-4 0 2 3-2 5-1-2-1-3-2-1-2-2-3-1-2-1-2-1-2-2-1-3-4-1-1 2-3 2-5 0-3 1 0 3-2 3-3 0-1 3-1 2 0 4-2 2-2 3-3 0-4 1-2 0-2-2-2-1-4 1 1-3-1-2-1-3 2-2 0-3 0-4 2-4 3 1 3 0 3 0 5 0 1-1 0-6-2-3-1-2-4-1 3-3 3 1 0-3 1 1 5-2 2-3 2-2 1-4 3-1 3-1 0-3-1-4 2-2 1-2 1 3-1 3 1 2 2 2 3-2 2 1 4-2 2-1 2 1 2-2 2-1-2-2 0-4 3 1 0-3-2-2 0-2 4-1 2-2-5 0-1 2-2 1-4-2 0-2-2-3 0-3 2-3-3-2-2 3 0 3-1 3 0 4 2 1 2 1-1 3 0 5-2 3-2 3-1-3-3-2-2-4-1-1-3 3-4-1-1-2-1-6 4-4 2-3 1-3 1-5 1-2 2-3 1-2 2-2 3-1 4 1 1 1 3 0 3 0 5 1 3 2-1 2-6 0 3 2 3 3 3 0-2-1 3-1-2-2 0-3 2-2-3-2 3 0 2 2-1-2 1-5 2 1 0-3-1-3 2 0 6-1-3-1-3-1-2 0-3-3-2-1 2-1 2 1 4 1 3 2 4 1 3 3-1-2-3-2-2-1-5-2-2 0-2-2-2-1 4 2-2-2 2-1-2 0-4-1 0-3-4-1-1-1-2-3-2-1-3-1zM228 70l-2 1 2-1zM174 55l2-1-2 1zM175 54l2-2-2 2zM244 50l2 2-4-1 2-1zM222 68l2 1 0 2-2 1-3-2 1-2zM224 66l2 1-3 1-2-1 2-2zM234 62l-2 1 1-2zM243 51l-3 2-3-1 3-1 3 0zM179 56l-5 1 2-2 3-1 2 0-2 2zM191 57l-3 2-3 0-4 1-2-1-2 1-4 0-2 1-2-1 1-3 3 0 3 0 3-1 2 1 2-2 3-1 2 1 3 1zM202 61l1 2-2 0 1 2 3-1-1 3-3 2-1 3-3 2 1 2-3 2-1 2-1 2-1 4-2-1-3 1 3 0-3 2-3 1-4 0-3 1-2 2-4 1-4 0-2 1-3 2-3 2-3 3-2 2-2-3-2-1 1-4 1-3 2-4 1-2 2-1 4-3 3-1 2-1-4 0 2-2 3 1 0-3 2-2 2-2 2-2 1-2-1-3 0-2 3 1 1-3 4 0 3-1 3 0 4 0 2 0 4 0 3 0 2 1z"/><circle class="gl-rim" cx="210" cy="210" r="176"/><path class="gl-arc" d="M232 111l0 1-1 1 0 1 0 1-1 1 0 0 0 1-1 1 0 1 0 1-1 1 0 1-1 1 0 0 0 1-1 1 0 1 0 1-1 1 0 1 0 1-1 1 0 1-1 1 0 0 0 1-1 1 0 1 0 1-1 1 0 1-1 1 0 1 0 1-1 1 0 1 0 1-1 1 0 1 0 1-1 1 0 1-1 1 0 0 0 1-1 1 0 1 0 1-1 1 0 1-1 1 0 1 0 1-1 1 0 1 0 1-1 1 0 1-1 1 0 1"/><circle class="gl-home" cx="232" cy="111" r="2.6"/><circle cx="210" cy="167" r="46" fill="url(#gl-risk-vs-reward-4-raul-ro-glow)"/><circle class="gl-ring" cx="210" cy="167" r="9"/><circle class="gl-pin" cx="210" cy="167" r="4"/></svg></div>
+    <p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../library.html">Library</a> / <a href="../library.html#s=Risk%20vs%20Reward">Risk vs Reward</a></p>
+    <div class="v4-epline"><a class="v4-series" href="../library.html#s=Risk%20vs%20Reward" aria-label="All of the Risk vs Reward series"><svg class="kbd dk si2" viewBox="0 0 200 138" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gl-risk-ln" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="200" y2="0"><stop offset="0" stop-color="#f6f4f4"/><stop offset="1" stop-color="#ffb35c"/></linearGradient><linearGradient id="gl-risk-ac" gradientUnits="userSpaceOnUse" x1="0" y1="138" x2="200" y2="0"><stop offset="0" stop-color="#ff7517"/><stop offset="1" stop-color="#ffd27a"/></linearGradient></defs><rect width="200" height="138" fill="#121318"/><circle cx="100" cy="69" r="58" fill="none" stroke="#ffffff" stroke-opacity=".05" vector-effect="non-scaling-stroke"/><path d="M0 97.9c.7-.4 2.7-1.4 4-2.4 1.3-1.1 2.7-2.4 4-4 1.3-1.5 2.7-3.5 4-5.5 1.3-1.9 2.7-4.3 4-6.3 1.3-2 2.7-4.2 4-5.8 1.3-1.5 2.7-2.9 4-3.4 1.3-.6 2.7-.6 4 0 1.3 .5 2.7 1.9 4 3.4 1.3 1.6 2.7 3.8 4 5.8 1.3 2 2.7 4.4 4 6.3 1.3 2 2.7 4 4 5.5 1.3 1.6 2.7 2.9 4 4 1.3 1 2.7 1.8 4 2.4 1.3 .6 2.7 .9 4 1.2 1.3 .3 2.7 .4 4 .6 1.3 .1 2.7 .1 4 .2 1.3 0 2.7 .1 4 .1 1.3 0 2.7-.1 4 0 1.3 .1 2.7 .1 4 .6 1.3 .6 2.7 1.3 4 2.7 1.3 1.4 2.7 3.5 4 5.5 1.3 2.1 2.7 4.9 4 6.7 1.3 1.7 2.7 3.5 4 3.8 1.3 .4 2.7-.3 4-1.6 1.3-1.4 2.7-4.1 4-6.2 1.3-2.1 2.7-4.9 4-6.6 1.3-1.7 2.7-3 4-3.8 1.3-.9 2.7-.9 4-1.1 1.3-.1 2.7 0 4 0 1.3 0 2.7 0 4 0 1.3 0 2.7 0 4 0 1.3 0 2.7 0 4 0 1.3 0 2.7 0 4 0 1.3-.1 2.7-.1 4-.1 1.3 0 2.7-.1 4-.2 1.3 0 2.7-.1 4-.3 1.3-.1 2.7-.3 4-.6 1.3-.3 2.7-.6 4-1.1 1.3-.5 2.7-1.1 4-1.9 1.3-.8 2.7-1.8 4-3 1.3-1.2 2.7-2.6 4-4.2 1.3-1.6 2.7-3.5 4-5.5 1.3-2.1 2.7-4.4 4-6.7 1.3-2.2 2.7-4.8 4-7.1 1.3-2.3 2.7-4.7 4-6.7 1.3-2 2.7-3.9 4-5.3 1.3-1.4 2.7-2.4 4-2.9 1.3-.5 2.7-.5 4 0 1.3 .5 2.7 1.5 4 2.9 1.3 1.4 3.3 4.4 4 5.3" fill="none" stroke="url(#gl-risk-ln)" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M32 62c.1-.1 .6-.2 .8-.3 .3-.2 .6-.3 .8-.4 .3-.1 .6-.2 .8-.3 .3-.1 .5-.2 .8-.4 .2-.1 .5-.2 .7-.3 .2-.1 .4-.2 .6-.3 .2-.2 .4-.3 .5-.4 .2-.1 .4-.2 .5-.3 .1-.1 .3-.2 .4-.4 .1-.1 .2-.2 .2-.3 .1-.1 .2-.2 .2-.3 .1-.2 .1-.3 .1-.4 0-.1 0-.2 0-.3-.1-.1-.1-.2-.2-.4 0-.1-.1-.2-.2-.3-.1-.1-.2-.2-.3-.3-.1-.2-.2-.3-.4-.4-.1-.1-.3-.2-.4-.3-.2-.1-.4-.2-.5-.4-.2-.1-.4-.2-.6-.3-.2-.1-.4-.2-.6-.3-.2-.2-.4-.3-.6-.4-.2-.1-.4-.2-.6-.3-.2-.1-.3-.2-.5-.4-.2-.1-.4-.2-.6-.3-.2-.1-.3-.2-.5-.3-.1-.2-.3-.3-.4-.4-.2-.1-.3-.2-.4-.3-.1-.1-.2-.2-.3-.4-.1-.1-.2-.2-.3-.3 0-.1-.1-.2-.1-.3 0-.2 0-.3 0-.4 0-.1 0-.2 .1-.3 0-.1 .1-.2 .1-.4 .1-.1 .2-.2 .3-.3 .1-.1 .2-.2 .4-.3 .1-.2 .3-.3 .4-.4 .2-.1 .4-.2 .6-.3 .2-.1 .4-.2 .6-.4 .2-.1 .5-.2 .7-.3 .2-.1 .5-.2 .8-.3 .2-.2 .5-.3 .7-.4 .3-.1 .6-.2 .9-.3 .2-.1 .5-.2 .8-.4 .3-.1 .5-.2 .8-.3 .3-.1 .6-.2 .8-.3 .3-.2 .6-.3 .8-.4 .3-.1 .5-.2 .8-.3 .2-.1 .4-.2 .7-.4 .2-.1 .4-.2 .6-.3 .2-.1 .4-.2 .5-.3 .2-.2 .4-.3 .5-.4 .1-.1 .3-.2 .4-.3 .1-.1 .2-.2 .2-.4 .1-.1 .2-.2 .2-.3 0-.1 .1-.2 .1-.3 0-.2 0-.3-.1-.4 0-.1 0-.2-.1-.3-.1-.1-.1-.2-.2-.4-.1-.1-.2-.2-.3-.3-.1-.1-.3-.2-.4-.3-.2-.2-.3-.3-.5-.4-.1-.1-.3-.2-.5-.3-.2-.1-.3-.2-.5-.4-.2-.1-.4-.2-.6-.3-.2-.1-.4-.2-.6-.3-.2-.2-.4-.3-.6-.4-.2-.1-.4-.2-.6-.3-.2-.1-.4-.3-.5-.4" fill="none" stroke="url(#gl-risk-ln)" stroke-width="1" stroke-opacity="0.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M38.2 38.5c6.6-1 25.2-6.3 39.8-6 14.6 .4 33.3 5.8 48 8 14.7 2.3 29.7 4 40 5.5 10.3 1.5 18.3 2.8 22 3.4" fill="none" stroke="url(#gl-risk-ln)" stroke-width="1" stroke-opacity="0.9" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M44 97.3l18 0" fill="none" stroke="url(#gl-risk-ln)" stroke-width="2.2" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M122 99l18 0" fill="none" stroke="url(#gl-risk-ln)" stroke-width="2.2" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M150 93.5l16 0" fill="none" stroke="url(#gl-risk-ln)" stroke-width="2.2" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><g><path d="M26 66c.2 0 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .2 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .2 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .2 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .2 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 .1 .7 .2 1 .2 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .2 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 .1 .7 .2 1 .2 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 .1 .7 .2 1 .2 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 0 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 0 .7 .1 1 .2 .3 0 .7 .1 1 .2 .3 0 .7 .1 1 .1 .3 .1 .7 .2 1 .2 .3 .1 .7 .1 1 .2 .3 0 .7 .1 1 .2 .3 0 .7 .1 1 .1 .3 .1 .7 .1 1 .2 .3 0 .7 .1 1 .2 .3 0 .7 .1 1 .1 .3 .1 .7 .1 1 .2 .3 0 .7 .1 1 .1 .3 .1 .7 .1 1 .2 .3 0 .7 .1 1 .1 .3 .1 .7 .1 1 .2 .3 0 .7 0 1 .1 .3 0 .7 .1 1 .1 .3 .1 .8 .1 1 .2" fill="none" stroke="url(#gl-risk-ac)" stroke-width="1.6" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="32" cy="59" r="4.5" fill="none" stroke="url(#gl-risk-ac)" stroke-width="1.4" vector-effect="non-scaling-stroke"/><circle cx="32" cy="59" r="1.8" fill="url(#gl-risk-ac)"/></g><path class="fl fl-slow" d="M26 66c.2 0 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .2 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .2 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .2 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .2 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 .1 .7 .2 1 .2 .3 .1 .7 .2 1 .3 .3 .1 .7 .2 1 .2 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 .1 .7 .2 1 .2 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 .1 .7 .2 1 .2 .3 .1 .7 .2 1 .3 .3 0 .7 .1 1 .2 .3 0 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 .1 .7 .1 1 .2 .3 0 .7 .1 1 .2 .3 0 .7 .1 1 .2 .3 0 .7 .1 1 .1 .3 .1 .7 .2 1 .2 .3 .1 .7 .1 1 .2 .3 0 .7 .1 1 .2 .3 0 .7 .1 1 .1 .3 .1 .7 .1 1 .2 .3 0 .7 .1 1 .2 .3 0 .7 .1 1 .1 .3 .1 .7 .1 1 .2 .3 0 .7 .1 1 .1 .3 .1 .7 .1 1 .2 .3 0 .7 .1 1 .1 .3 .1 .7 .1 1 .2 .3 0 .7 0 1 .1 .3 0 .7 .1 1 .1 .3 .1 .8 .1 1 .2" fill="none" stroke="#fff" stroke-opacity="0.7" stroke-width="1.2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></a><p class="cd-epno">Episode 24 &middot; Risk vs Reward</p></div>
+    <p class="v4-coord"><span>40.40°N 3.70°W</span><span>2,390 km SSW of Oslo</span></p>
+    <div class="ep2-hero is-media">
+      <div class="ep2-hero-copy">
+        <h1><span class="ep2-with">with <strong>Raúl Rodríguez</strong></span> <span class="ep2-h1">Risk Vs Reward 4</span></h1>
+        <div class="cd-submeta"><span><strong>Raúl Rodríguez</strong></span><span class="cd-dot"></span><span>7 November 2024</span><span class="cd-dot"></span><span>57 min</span><span class="cd-dot"></span><span>Full transcript</span></div>
+
+      <div class="cd-listen ep2-listen">
+        <a class="cd-lbtn" href="https://www.youtube.com/watch?v=MFYb9KmT15s" target="_blank" rel="noopener"><span><i class="ep2-lw">Watch on </i>YouTube</span></a>
+        <a class="cd-lbtn" href="https://creators.spotify.com/pod/profile/paragliding-atlas/episodes/Risk-Vs-Reward-4--Ral-Rodrguez-e2qm9s5" target="_blank" rel="noopener"><span><i class="ep2-lw">Listen on </i>Spotify</span></a>
+        <a class="cd-lbtn" href="https://podcasts.apple.com/us/podcast/risk-vs-reward-4-ra%C3%BAl-rodr%C3%ADguez/id1735782803?i=1000676086860&amp;uo=4" target="_blank" rel="noopener"><span><i class="ep2-lw">Listen on </i>Apple</span></a>
+      </div>
+      <div class="ep2-share"><button type="button" data-share data-share-url="https://www.youtube.com/watch?v=MFYb9KmT15s" data-share-title="Risk Vs Reward 4"></button></div>
+      </div>
+      <div class="ep2-hero-media">
+      <div class="cd-player" style="view-transition-name:ep-risk-vs-reward-4-raul-rodriguez;--cd-poster:url(https://i.ytimg.com/vi/MFYb9KmT15s/mqdefault.jpg)">
+        <span class="cd-player-corner cd-pc-tl"></span>
+        <span class="cd-player-corner cd-pc-br"></span>
+        <iframe src="https://www.youtube-nocookie.com/embed/MFYb9KmT15s?enablejsapi=1&amp;rel=0" title="Risk Vs Reward 4 : Raúl Rodríguez"
+          loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+        <nav class="ep2-timeline" aria-label="Chapters on a timeline"><div class="ep2-track"><a class="ep2-tick" href="#c1" data-c="1" style="--a:0.000;--w:21.462"><span class="ep2-tick-t">Introduction</span><time>00:00</time></a><a class="ep2-tick" href="#c2" data-c="2" style="--a:21.462;--w:16.140"><span class="ep2-tick-t">Two turns, then three, and the tumbling</span><time>12:14</time></a><a class="ep2-tick" href="#c3" data-c="3" style="--a:37.602;--w:12.398"><span class="ep2-tick-t">Carrying two rescues, and why</span><time>21:26</time></a><a class="ep2-tick" href="#c4" data-c="4" style="--a:50.000;--w:9.620"><span class="ep2-tick-t">Mental preparation before trying something new</span><time>28:30</time></a><a class="ep2-tick" href="#c5" data-c="5" style="--a:59.620;--w:7.076"><span class="ep2-tick-t">The wing in that Instagram video</span><time>33:59</time></a><a class="ep2-tick" href="#c6" data-c="6" style="--a:66.696;--w:7.749"><span class="ep2-tick-t">Was he an impatient child</span><time>38:01</time></a><a class="ep2-tick" href="#c7" data-c="7" style="--a:74.444;--w:25.556"><span class="ep2-tick-t">Combinations he still wants to try</span><time>42:26</time></a></div></nav>
+        <button type="button" class="v4-ls-open" data-audio="https://anchor.fm/s/ed1344d8/podcast/play/94102853/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-7%2F389418880-44100-2-8e953dda183a7.m4a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.2"/><rect x="17" y="14" width="4" height="7" rx="1.2"/></svg><span>Listening mode</span></button>
+      </div>
+    </div>
+  </header>
+
+
+  <div class="ep2-stage is-side">
+    <div class="ep2-stage-side">
+      <figure class="cd-quote ep2-quote">
+        <blockquote><p>If I don&#x27;t try a new thing because I&#x27;m scared, my evolution is stopped. It&#x27;s only a question of fear that you need to try, and for me, I always try. That&#x27;s how we crossed many limits</p></blockquote>
+        <cite>Raúl Rodríguez</cite>
+      </figure>
+        <div class="ep2-guest kit-panel"><span class="ep2-k">The guest</span><p class="ep2-guest-name">Raúl Rodríguez</p></div>
+    </div>
+  </div>
+
+  <div class="cd-main">
+
+    <aside class="cd-rail" aria-label="Episode chapters">
+      <p class="cd-rail-title">Chapters</p>
+      <a class="cd-chap active" href="#c1">Introduction<time>00:00</time></a>
+      <a class="cd-chap" href="#c2">Two turns, then three, and the tumbling<time>12:14</time></a>
+      <a class="cd-chap" href="#c3">Carrying two rescues, and why<time>21:26</time></a>
+      <a class="cd-chap" href="#c4">Mental preparation before trying something new<time>28:30</time></a>
+      <a class="cd-chap" href="#c5">The wing in that Instagram video<time>33:59</time></a>
+      <a class="cd-chap" href="#c6">Was he an impatient child<time>38:01</time></a>
+      <a class="cd-chap" href="#c7">Combinations he still wants to try<time>42:26</time></a>
+    </aside>
+
+    <div class="cd-center">
+
+
+
+      <p class="cd-summary">Raul Rodriguez invented many of the manoeuvres that acro is built on, and the conversation covers how a pilot should come into the discipline, starting with SIV on an ordinary wing to learn what it feels like when the glider is no longer above your head. He is direct about where the equipment&#x27;s limits sit, and what happens when a wing is pushed past them.</p>
+
+      <p class="cd-sec-head">Full Transcript</p>
+      <p class="cd-tnote">Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.</p>
+      <div class="cd-clip" id="transcript-body">
+      <div class="cd-block" id="c1">
+        <h2>Introduction</h2>
+        <p class="cd-block-time">00:00</p>
+        <div class="cd-line">
+          <span class="cd-ts">00:02</span>
+          <p><span class="cd-spk">Aninder:</span> We saw the smoke coming out like crazy. And we was, yeah, we got to fly there on the front. If you collapse and open really hard, for sure it will break. When it comes to learning the acro sport, as you said, you start</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">00:20</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> with SIV maneuvers on a regular glider to know how it feels when it&#x27;s not above your head. But how far does a high V glider go in the role of acro paragliding?</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">00:37</span>
+          <p>Hello everyone, welcome back to Paragliding Atlas. I am Aninder Singh and this time around we will be joined by a very special guest. This guy happens to be an inventor, a creator, an inspirer and most importantly a lover of paragliding. How often does it happen that we go out and say that there&#x27;s an itch to invent something today? That I feel like I should revolutionize the thing that I&#x27;m doing or the sport or the field that I&#x27;m in. And There are a handful of men and women out there who are still challenging the status quo and trying to increase the fun factor while staying within the limits of flight envelope. And Raul Rodriguez is exactly one of them. He went out and believed in his way of life when</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">01:35</span>
+          <p>majority of the community was giving him shit for what he was doing. Imagine landing at a comp and 70% of the gaggle or 90% of the pilots there just being pissed by you saying that you&#x27;re flying very dangerously, you&#x27;re going to kill yourself and blah, blah, blah. And then, yet, regardless of all of these challenges, you have the will, you have the motivation, you have the belief, most importantly, to say that, you know what, thank you for your concern, but I&#x27;ll keep going. And eventually, because he did not give up back then when he started, and, you know, as you will find out in the show, that he found a really good bunch of friends and made a beautiful tribe that went around the world,</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">02:22</span>
+          <p>Thank you. he was able to create something so unique that it has essentially become one of the most important parts of the sport that we</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">02:33</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> practice. Inventing acro wasn&#x27;t easy, and streamlining it into the main teaching and trying to make a living out of it was a world only existing in dreams. But, as we all know, if you dream hard enough, If you believe hard enough, you&#x27;ll find a way to achieve it hard enough.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">03:02</span>
+          <p>I don&#x27;t know if the last part made sense or not grammatically. But yeah, dream, believe, achieve is the mantra. And Raul Rodriguez seems to have lived it to the fullest. So without further ado, here&#x27;s presenting episode number four in the series Risk vs. Reward with one of the true legends and a great person to talk to, Raul Rodriguez. I hope you like it. And if you do, please consider dropping in a like or a subscribe or even better rating. Yeah, that was a call to action that I just had to, you know, Spotify has been giving me too many emails and prompts on how to grow my podcast. And they were like, bring out call to action to your audience. And I was like, all right, fair enough. So here is the first</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">03:50</span>
+          <p>call to action, ladies and gentlemen, boys and girls and everybody along with them. Risk vs. Reward Part 4 from Paragliding Atlas in your ears right away.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">04:06</span>
+          <p>Raul Rodriguez. five times world champion, six times acro world champion, and now an owner of a paragliding school. Who are you, sir? And how did you get to be this awesome in life? Hello. Nice to be here. And yeah, it was a long way to make all this. But the beginning was because my</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">04:29</span>
+          <p><span class="cd-spk">Aninder:</span> father he was a really like crazy sportive guy on this early times that he created a school teaching friends so i was there and from 12 years old i started to fly and from there i think that This was my way of life, the only way I want to live, like flying. It was progressive. For me, the most important was, or the thing that I really love these times, every day and still now, is that you can learn something every day. Learn something. small move or something about the wind, about the thermals. It was a long way like competing in cross country on these times to learning how to</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">05:20</span>
+          <p>move to the mountains and in the distance. But at the same time was more my passion like control the glider than others. So really from the first flights, I was thinking that I want to fly straight. I need to fly making something better than straight. And so I start to break and release and making of dolphins. I see on the magazines, the paragliding Spanish magazine, that all the DHB manoeuvres. So I had a list of manoeuvres. So I was like, yeah, 12 or 13 years old. And then I see this list and tell to my brother Felix, he started also to fly at this time. And I told Felix, this</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">06:08</span>
+          <p>is the list of the manoeuvres existing. This is the manoeuvres we need to control. But it was not one. that I can ask around because we live in the middle Spain like flatlands only my father and me and my brother flies but I was playing all of this alone and teaching to Felix and then also to Horacio my cousin and very soon I finished all the list so it was like the list was just like The B stall, collapse, spiral, full stall and negative. And not many things more. Really, I finished very fast all the lists. So I practiced a lot this, but then I needed to get something new,</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">07:02</span>
+          <p>always. I was pushing all these manoeuvres a bit on the limits, trying to find something. I start with the negative because dynamic moves was the loop, the most top. But then I found in the negative, something like different, like a negative that goes around me. that at the end it was like one year playing this negative and at the end it becomes the set negative the glider in one side pin so the other side flying it was around me and at the end i released a bit more and it was like a set it takes one year And from this set, I understood that I can do set asymmetric and tumbling</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">07:55</span>
+          <p>for sure. And at the same time, I was playing negative to pull, keep, pull, release. So Misty Flip, McTwist. And I was like this every day, trying something different. I see the videos that we were filming, all the history we were filming with these mini cameras. And when I see every day is my flight, it was like crazy trying many things every day. But the important thing really on this time was the family team. Like we create the SAP team, safety acro team with these cross country pilots that likes acro. So Richard Gallon, Daniel Crespo, Felix Horacio, David Heró, many small groups like this. Just to be close and play acro, watch each other and learn from the team, from the group. And this group</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">09:01</span>
+          <p>created a good way to be safe and play very hard like crazy. Like me alone making manoeuvres is good, but trying to be close to your friend making manoeuvres is really incredible. Still is the best feeling I have. like now with last years with Horacio Maikuse doing block hook manoeuvres like stall manoeuvres connected with the feeds for me the most important really from always was more like create manoeuvres was most important than be the best on the competitions it was crazy but For sure, new manoeuvres give me more energy for me. 100% man, and we all know</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">09:58</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> sharing the joy with your near and dear ones increases the tempo, so I can imagine how amazing it must be exploring all these new experiences with your friends and family. Can you share with us how did your visualization look like? Did you dream? Did you have dreams like this? Or how did you plan to go out and make all of this happen? What were your thought process during all of those years when you were progressing?</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">10:22</span>
+          <p><span class="cd-spk">Aninder:</span> And yeah, I was really progressive on the maneuvers, landing. From the beginning, like a spiral, I was really progressive on the energy, not going to the maximum spin, just taking, making use to the energy. But at the end, when I need to create something new, like a set, or a tumbling but it was in my mind already to make a tumbling because yeah why not hang glider can do a tumbling airplane can do tumbling why not a paraglider can just go to the front like one it was the idea to make one turn for sure And then I was trying a few times the tumbling, but it was not really nice</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">11:11</span>
+          <p>out of my understanding. So I was really progressive from set to set asymmetric to tumbling lateral to more vertical. It was really day by day making a bit of progression on the inclination of the set. But then in one year or two years, we were like nice tumblings. And then it was the first time it was one turn. So then the objective was to make more turns, like two turns. So it was at the beginning only one turn. Then we started to try to make two turns. Then three turns. So I said to Felix that the only new way to go to tumbling that I was in my mind is to go totally straight.</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c2">
+        <h2>Two turns, then three, and the tumbling</h2>
+        <p class="cd-block-time">12:14</p>
+        <div class="cd-line">
+          <span class="cd-ts">12:14</span>
+          <p><span class="cd-spk">Aninder:</span> Because even now I can keep a tumbling like a bit lateral three times. Why not to go totally straight? But I was never thinking that it will be more than one turn. I was like, yeah, okay, it will be straight, totally straight. release from hands center okay one turn will be one turn and then i don&#x27;t know what will happen but then it stay into infinity and stay like one two three until eight turns without stopping so the same energy all move every time. I land and then I say, this is the infinity. The manoeuvre, the name happens to my mind because you can keep forever</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">13:09</span>
+          <p>infinity tunes. I was thinking in all the progression from sad to infinite to tumbling, but I never imagined that infinity can happen because, yeah, nobody trained. I was like, really? Not on the progression. Progression can be a straight one turn, but to keep infinity was an idea that I never imagined. So at the end, all the manoeuvres I was thinking, imagining these manoeuvres, progressive, like with more energy or combinations between. like dynamic and negative but infinity really appears like it was a dream the most important at the end the perfection From set to infinity takes me five years of progression. Wow. So that&#x27;s five years of pure hard work going</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">14:12</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> out, dreaming, and putting in the effort. Five years. And at the end, the last manoeuvre to be like crazy was infinity. And all the rest</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">14:23</span>
+          <p><span class="cd-spk">Aninder:</span> manoeuvres was in between these five years. So all the synchro and solo, McTwist, Misty Elite, all these manoeuvres that we played, Twisted from 2003.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">14:38</span>
+          <p>I was playing Twisted, like simple manoeuvres, like Little Winovers or Spiral or Stall. I also saw Misty Flips. It takes 10 years for other pilots to start to play Twisted. It was 10 years alone playing Twisted. But the guys didn&#x27;t want to play. They said it was crazy. They didn&#x27;t even want to try. But at the end, Zeo and the team started to play Twisted and now everybody is Twisted. But that is good because twisted is very important to the progression. It makes it increase the number of combinations because normal spiral like to the right you can go twisted to the right or you can go twisted to the left so in the same spiral or you can change the twist so in one maneuver you have three maneuvers more</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">15:44</span>
+          <p>twisted combinations and this happens in all the maneuvers so you can make all with a lot of variants of twisted That is for us is a manoeuvre. Every new twisted combination is a manoeuvre because you need to learn the move and it&#x27;s different totally if you twist the right or twist the left or changing the twist. So the game now is really funny, complicated. They have a lot of possibilities.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">16:24</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> Sounds amazing, Raul. But before I move on to the equipment part, I just want to figure out, let&#x27;s say these five years of hard work when you guys were inventing from the beginning of something outside the DHV safety maneuvers. Everyone around you must be questioning your moves as these guys are just pushing the limits way too much. Why are they being so stupid? Like even today, if somebody tries something out of the box, people are like, just don&#x27;t do this. You&#x27;re going to kill yourself or something. So the risk must have been pretty high. And I understand you were working hard to make sure that you were diminishing the risk as much. But how did you manage to stay safe during these years of</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">17:07</span>
+          <p>progression? And what was your strategy to try and keep everything under control? And you and everyone around you of the Acro team as well. So how did you guys stay within the limits of paragliding while you were chasing this? yeah it was like you said it was at times that we was pushing</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">17:27</span>
+          <p><span class="cd-spk">Aninder:</span> the limits and for the rest of the world was we was like a crazy voice even for the professional pilots like the hv pilot was telling that the full stall was not possible to control things like this like it was maneuvers that you cannot control we was already controlling all these maneuvers so The way to be safe was really to be progressive on the control, like not to be trying to not push too much the limits, just to push a little bit more every day by day, just a little bit more than the day before or the flight before. Because always when we try to push a lot more, it was like not</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">18:17</span>
+          <p>control situations. We had a lot of crashes anyway, rescues, a lot. Even I crashed with one friend, Pablo López, 100 meters high, making synchro. So we cannot use the rescue and both crashed. It was like, yeah. We don&#x27;t break nothing. Pablo break only the backside. Yeah. Boom. But yeah, it was difficult to manage the risks. Yes. Sometimes it was a question of lucky. When we push the limits hard, it&#x27;s difficult to not have the risk. Many times I was crushed to really crash so close. Many times I said, well, today I was lucky. Like every day, wow, look at this. I almost crashed to Richard. Well, for a meter, I almost crashed to the ground. But the thing I want to tell you was that everybody around was</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">19:24</span>
+          <p>telling us that we are crazy. Even in some places we cannot do acro because it&#x27;s forbidden or organizations telling me to test the wind. Then I go and make acro, but then I make acro into the competition and the cross country competition. And always telling me like, I cannot make these things. So it was a big fight from Bowie against the rest of the world. Me making manoeuvres that they don&#x27;t understand and the rest coming to me, please Raúl, stop this. You are crazy. Like the best, the best cross country pilots in the World Cups comes to me many times and tell me this or Raúl, you are crazy. Don&#x27;t do these manoeuvres or. But at the time that I found the set and the rest of the manoeuvres, like these</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">20:26</span>
+          <p>tanks, nobody more told me this, you&#x27;re crazy. It was different. From the time I invented the manoeuvres, the new manoeuvres, the people came to me and told me, wow, congratulations and thank you. More and more, the people that come now, the new generations give me like feedback as crazy that Acro changed their lives. And thanks for Manobers and all this. And this is what really makes me happy. For sure, the feedback from the people. And then about to manage the risk, we was on the progression away, way of progression about the learning crash and learn something. We crash or we have some problem and then we learn. So we put two rescues and at the beginning there was only one rescue, but then we saw the rescue</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c3">
+        <h2>Carrying two rescues, and why</h2>
+        <p class="cd-block-time">21:26</p>
+        <div class="cd-line">
+          <span class="cd-ts">21:26</span>
+          <p><span class="cd-spk">Aninder:</span> goes on the lines, so maybe two rescues to have two opportunities. Then, yeah, how to use these rescues? The rogalo appears, it was so important. So rogalo gave us the possibility to use the rescue and go maybe to the landing, a safe landing. We learned to use the rescue and finally it became our best friend because always it saved our lives. We learned to use the rescue, take the glider and land safe. So like this time to use the rescue was not a big fear or We always have fear on the manoeuvres. When I&#x27;m going to the box thinking that I will do something new, for sure I</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">22:18</span>
+          <p>feel, wow, I know I&#x27;ve been three times inside the glider. So it can be again, for sure. So I&#x27;m scared. I feel fear on the way to the box, but then you need to decide if I need to decide if I will do or not. And I always decide to try. And at the time I decide to try, the fear disappears. Then I just focus on the maneuver. So with the rescue, it&#x27;s the same. When you never use the rescue, it&#x27;s like so scary. It sounds like crazy that maybe you will die or I don&#x27;t know. But really, when you use the rescue many times, then you understand that it saves your life as soon as you are out</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">23:06</span>
+          <p>of control use the rescue and this also Organia it was a crazy and nice casualty to to to be there because we were the first to be there when no acro pilots existed. We were in the manoeuvre for four years alone, like the sub-team. And the place is really safe because all the mountains have little trees and then the landing is like clean. So we learned how to use the rescue in this mountain. It&#x27;s important also the group on this situation. When you use a rescue, like in Orgaña, a lot of pilots flying there. So when someone uses the rescue, everybody looking what&#x27;s happened. If the pilot&#x27;s close, I can fly and be really close to the pilot to see if it&#x27;s okay. And this gives you some kind of a good feeling. If I fly</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">24:17</span>
+          <p>in Orgaña with nobody, alone, and then I use a rescue, it can be a problem. I don&#x27;t know, maybe I land on the mountain, cannot escape from there, nobody sees me. You alone is not the same. As with the group. So for the safety also, this group, like your friends or like in Orgaña is everybody a big group of family that everybody look to the other and we all talk and learn from the others. It&#x27;s important. I think we have a very good progression in Organia because the group make you progress safety, like better feeling and also like safety. 100% Raul, I think</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">25:08</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> teamwork makes dream work is the saying that comes to my mind. And that&#x27;s what you guys did. You as a team, you made your dreams a reality in the sport of acro. But tell me something about the early days, Raul, let&#x27;s say that five year period when you had World Cup pilots coming up to you and saying that, hey, you&#x27;re doing something wrong and don&#x27;t do this, you&#x27;re going to hurt yourself and all. How did you manage to shut away all that negativity and still focus on your dream and passion? Yeah, it was a question of belief in me. They really need to believe in me. It was the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">25:42</span>
+          <p><span class="cd-spk">Aninder:</span> best pilots on the world coming to me and telling these things to negative words. But I know what I&#x27;m doing. I know that I control these guys. The response was like, OK, you tell me that I cannot control my winovers like this. But I see that you cannot put the glider on the side. So for me, the guys that are crazy flying, they don&#x27;t know how to control the glider in all the positions. So I know really what I was doing and I was just like passing away. These things continue with my focus and it&#x27;s still the same because it&#x27;s crazy sometimes. Even for me, the things</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">26:25</span>
+          <p>that I have are crazy. Then I need to tell to someone like Horacio. Okay, Horacio, we go to SAP together, connected with the FITS. And then it&#x27;s okay. Really, we want to do this. If something happens, we are like close. We will just crash each other. But I need to believe in me. Because if not, it&#x27;s like always about the question of fear. If I&#x27;m scared to die and I don&#x27;t try, for sure, if I don&#x27;t try a new thing, a new idea, because I&#x27;m scared, my evolution is stopped, it&#x27;s done. So... it&#x27;s only a question of fear that you need to try and you always for me at least I</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">27:12</span>
+          <p>always I was really scared to try something like a sad fusion with Horacio really scared how we will escape from this manoeuvre or but at the end we tried and we it was okay like we don&#x27;t crash so this fight against the fear it&#x27;s always when you try and you see that is not like you thought that you will die it helps like it&#x27;s easier and easier to cross this limit because we cross many times how many times we say maybe today is the day that I will die because yes I will try to do this and I know I can go on the glider or can go to my friend, it always is passing in these</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">28:05</span>
+          <p>thinking on the mind. But we need to fight against these negative vibrations and just to focus on the idea, on the way to make it. But yeah, I&#x27;m really like very obsessive with these things. If I want to try something, I for sure will go. Doesn&#x27;t matter. the risk because I needed to try everything. Do you have any sort of mental preparation that you prepare for high-risk situations? Let&#x27;s say the latest maneuver that</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c4">
+        <h2>Mental preparation before trying something new</h2>
+        <p class="cd-block-time">28:30</p>
+        <div class="cd-line">
+          <span class="cd-ts">28:40</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> you did with Horatio, like legs-locked SAT maneuver. Was it SAT or was it something else? Yeah, SAT. So let&#x27;s say the one which got you drones in the latest world championship. How do you mentally prepare yourself? What does your training regime look like when you try to go into these brand new situations which are alien even to you? How do you navigate that one? Yeah, just before this try, we made a lock with the legs locked</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">29:08</span>
+          <p><span class="cd-spk">Aninder:</span> spiral, like very strong spiral, like 360, but with the gliders really diving. So it was a feeling that it gave me the point to tell to Horacio that we can go to the next step. And then we just prepare thinking about the manoeuvre together. trying to see all the possible situations. If we go to shut, if I brake too much, if I want to release, then if I release, what the gliders do, pulling down or pulling up. So we just talked a lot about the manoeuvre. And the night it was like difficult to sleep, thinking that we will try this thing the next day. But at the end, it was</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">29:59</span>
+          <p>really like always on the way to the box, wow, why we want to try this? The thinking, why maybe we crash, I don&#x27;t know. But it&#x27;s always the same. As soon as I start to make the manoeuvre, all the fears disappear and just focus on the manoeuvre. Focus on the glider, so there&#x27;s no way to have fear. Better preparation is more like mentality. Make, imagine the manoeuvre in your mind as many times as possible with all the variations. Got it. Can you talk to our audience a little bit about how this mental preparation or the flying in the air has changed over a</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">30:51</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> period of time? Let&#x27;s say you&#x27;ve been doing this for nearly 30 years now. And how have you as a pilot evolved in this decision making when you were a teenager compared to what you are now? Although you&#x27;re still winning podiums. Yeah, it changes, always changes for sure. I think when I was 20</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">31:10</span>
+          <p><span class="cd-spk">Aninder:</span> years old and pushing all these limits, I was really pushing a lot, crazy. But I still feel the same sometimes. Like this summer, I was pushing the limits a lot with Horacio in this synchro, trying this set fusion. But during the summer in Orgaña with Jose, a Colombian guy, we fly together really close into the lines, crossing the gliders all the time. A different way of, not really manoeuvres, but different ways of flying close, trying to be inside the glider as much as possible, grab the gliders, touch. So we were really crazy. I pushed the limits really strong there against Jose. But also, I was feeling good enough to play maneuvers close to the ground, like a proximity acro. It was an idea that</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">32:14</span>
+          <p>I had for a long time. thinking about making in a mountain with snow. It was taking energy, 360, touching a tree, a misty flip, and then touching tree, misty flip, tree. So I attacked the mountain in three maneuvers. And this was really scary, really impressed me a lot because on the way to pull the Misty Flea was like maybe 20 meters from the mountain. So I cannot make a mistake, like not a rescue possible. but it was the feeling, it was different. On the same manoeuvre, Misty Flip was really different to make it close to the ground than in the sky, like in the box, that you have no reference. So close to the ground was like really focused me on the manoeuvre, on the energy, on my all move, rotations,</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">33:25</span>
+          <p>energy. And I played this like really hard. I found the limits. Yeah, absolutely. I almost touched all the mountain all the way down, touching the trees, making misty flips and McTwists. Misty flips one turn and McTwists two turns. Sounds so exciting. In fact, I saw an</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">33:48</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> Instagram video of yours. I don&#x27;t know which size ozone were you flying, maybe 14 or 18. And you were doing helicos so low to the ground. It was</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c5">
+        <h2>The wing in that Instagram video</h2>
+        <p class="cd-block-time">33:59</p>
+        <div class="cd-line">
+          <span class="cd-ts">33:59</span>
+          <p><span class="cd-spk">Aninder:</span> like... Is this the same one that you&#x27;re talking about? Yeah, but not helicos, like misty flip rotation, one turn just to escape again. And so close, like really between the trees. So crazy. The rest of the acro pilots there was not... No one wants to even try, so... I was pushing really hard. So it&#x27;s different from when I was 20, but I still like to push a lot. Can I ask you, why do you push so hard? I need to really understand everything. I want to try to create as much as I can. Create a new maneuver for me is so important, really. Or a new style. Create proximity acro is</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">34:49</span>
+          <p>wow. so it&#x27;s something new maybe in the future the rest of the pilots will do it for me it&#x27;s the best feeling to create something that in the future everybody can play but for sure they stay for everyone they want and into the future forever so it&#x27;s a crazy thing idea like maneuvers like infinity it will be infinity forever for everyone and this makes me yeah really happy wow what a way to cement your legacy in the sport i would say</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">35:25</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> proximity acro god that sounds super exciting though because i&#x27;m just a cross-country pilot and when i fly close to the terrain or just close to the treetops it&#x27;s a whole different feeling than flying super high up where the reference point does not exist so i can just imagine how much adrenaline you must be chasing when you&#x27;re doing all of these acros so close Crazy. I was in one, yeah, maybe I do two, three, four consecutives</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">35:53</span>
+          <p><span class="cd-spk">Aninder:</span> and then I need to stop because my hair will explode. At the end I get used to and I can do all the mountain down, but then I land like crazy. 10 manoeuvres at this level is 10 base jumps. Wow, I can imagine, acro-fair gliding is a whole different scenario compared to any other form of</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">36:18</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> flying. Yeah, but on the idea, it&#x27;s not like this proximity we will have on the mountains, like big mountains with cliffs and trees. So I can make</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">36:31</span>
+          <p><span class="cd-spk">Aninder:</span> lines that they will be like unique lines, like proximity with also infinity. If I have a cliff that I can do close to the trees and then side of the cliff make a few turns in infinity and then fly back and then yeah it&#x27;s like acro proximity so the lines will be crazy this winter i want to play on the snow god needless to say looking forward raul and i&#x27;m pretty sure all our listeners are as well so i think they can chase you on instagram and see all your adventures there right yeah for sure amazing No, the idea of the proximity is really proximity begins to mix it with the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">37:19</span>
+          <p>snowboard, okay, in the snow. Because I love snowboard and then paragliding and snowboard is a nice combination to play in the mountain, like touching, making a crew on the snow, like kind of this. It&#x27;s like question of need to try something different always. Yeah.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">37:44</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> Were you a very restless child when you were young? Because usually that is how these kind of people are, you know? They can&#x27;t sit in one place for too long. So were you one of those kinds when you were growing up that eventually you turned out to be the coolest acrobat in the world? What,</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c6">
+        <h2>Was he an impatient child</h2>
+        <p class="cd-block-time">38:01</p>
+        <div class="cd-line">
+          <span class="cd-ts">38:01</span>
+          <p><span class="cd-spk">Aninder:</span> sorry? I&#x27;m saying, were you a very impatient child when you were young? Yeah. Absolutely. I need to... You know, the place I am in now is my parents&#x27; house in Albabacete. It&#x27;s a small city in the flatlands. So... I was trying to escape from this small city because there&#x27;s nothing around. No trees even, no rivers, no mountains. So I always wanted to stay out of here and fly in the mountains. But also I need to always create something.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">38:42</span>
+          <p>inventions yeah i have sewing machines so i make the acro handles that over all the acro pilots cars now it was my invention because i need something different than a normal brake handle or the base system because I think I was looking at the base jams and then I thought that it can be good to have a base jam also in the harness. So I go with a rigger and create the first base system. like this i need to always create things i have a lot ideas like crazy cannot stop and then i need to find because the videos and the pictures are not good to express even maneuvers or moves</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">39:33</span>
+          <p>so better just making painting or designs on the computer a lot also with the accrue manoeuvres and bursts. So yes, also that I have a list of manoeuvres that I always from this list, I have the list, so increase the list.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">40:03</span>
+          <p>And I play in the Excel with a group of manoeuvres and manoeuvres combinations. And the list is so big, really. Now I have more than 4,000 possible combinations. Wow.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">40:22</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> That&#x27;s the biggest secret I&#x27;ve heard in the world of paragliding, Raúl. Yeah, I think it&#x27;s more than 1,000 solo and more than 3,000 synchro.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">40:33</span>
+          <p><span class="cd-spk">Aninder:</span> But the thing in this list that all the time that I go to the list to check, then it increased because I see more combinations, because we have new combinations so I can put there. So the list is always increasing. I stopped to this 4,000 like two years ago. I stopped to check the list and I decided that The number is increasing to infinity. This is my conclusion. But for the moment, we have a lot. In this list, maybe we need a few generations to make all these manoeuvres. It&#x27;s so big. With pilots, synchro, two pilots, three pilots, manoeuvres of groups. There are too much. A lot. Infinity of possibilities, I&#x27;m sure. But do you have your favorite ones from the list? Do you have like top five, top</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">41:34</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> ten, which you can tell our listeners right now? Yeah, the best are the first ones for sure. Infinity or Misty Fleet and Mass Tweezer. the best</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">41:47</span>
+          <p><span class="cd-spk">Aninder:</span> for sure because are the basics move like different feelings like straight totally straight or one two rotation or full power rotation mark twist and then synchro but a hook is crazy like really connect to your friend and maybe just fly straight and then it&#x27;s crazy but making maneuvers wow Yes, and for future maneuvers, I have some that I really want to play, that need to be in groups for pilots, maybe five pilots, but there are a lot of really beautiful combinations I need to try. Is it a secret list or do your friends get to see it now and then? I&#x27;m a secret. All right, fair enough. But I think it&#x27;s important not too far to put this list in public. And like this, we can all go to a new trick or try to,</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c7">
+        <h2>Combinations he still wants to try</h2>
+        <p class="cd-block-time">42:26</p>
+        <div class="cd-line">
+          <span class="cd-ts">42:53</span>
+          <p><span class="cd-spk">Aninder:</span> because there are a lot. If you had the level and you can try, why not? You go to the list and then, well, maybe I can try this. Just to be faster on the evolution. But yeah, for the moment it&#x27;s just like Excel with names. So to make the list, I need a lot of work to put dream manoeuvre explanation with some kind of draws or pictures, because it&#x27;s not only names. But it can be, yeah, it&#x27;s a work that I need to do for sure. Raoul, before I</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">43:29</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> proceed to your school and imparting knowledge to the next generation, I quickly want to touch upon the topic of equipment. Gliders have come a very long way since you guys started. And of course, you were practicing on very different technology of links. And now the wings are getting smaller and smaller. We have 14 square meter acro sizes. So how have you seen the technology in acro paragliding evolved? And is it getting safer or is it getting more exciting? The Volusion was like the first acroglider that I have. It was a millennium from the cross-country top</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">44:09</span>
+          <p><span class="cd-spk">Aninder:</span> glider. but it was good to to set at least because at these times when the sat appear then we try with other gliders and it was like not all the gliders can do more of them collapse the tips the cross country gliders because the competitions and then we ask for small sizes and less aspect ratio to this submanoeuvre to not collapse. It was becoming the gliders better and better, like in two years, three years from the first competition with the gliders was really crazy good. making perfect tumblings, all of the competition acrobladers, if you stall and release, it will pass under you. Maybe you go on the glider because you make it in the good time,</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">45:10</span>
+          <p>But it means that these competition gliders are really technical and dangerous. If you don&#x27;t control, if you make a stall or misty flip and you forget to break the shooting, you can go on the glider. I quickly, when it comes to learning the acro sport, as you said, you start with SIV</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">45:32</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> maneuvers on a regular glider to know how it feels when it&#x27;s not above your head. But how far does a high V glider go in the role of acro paragliding? Can a high B glider do majority of the tricks but tumbling? Better, yeah. Can do their tricks, but it&#x27;s like more aspect ratio, so</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">45:54</span>
+          <p><span class="cd-spk">Aninder:</span> you need more control. It&#x27;s not designed for manoeuvres. Like simple stall, fly backwards. If I have a glider with low aspect ratio, the tips are really solid. But if I have a lot of aspect ratio, even if I&#x27;m really good on the brakes, the tips will go to the front. and then so they can do the maneuvers but not that clean as acro gliders for sure the acro gliders are the gliders perfect designed for stall and fly backwards because dynamic maneuvers every glider will do okay dynamic doesn&#x27;t matter competition first country or a glider What is dynamic maneuvers? Like spiral and windovers and loop. These are dynamic, positive flying. But then the problem is when they&#x27;re negative flying,</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">46:52</span>
+          <p>like stall. If the glider is not designed for stall maneuvers, like it moves a lot, it&#x27;s not clean. And then it&#x27;s not flying backwards, like stable. It&#x27;s super unstable. So for these gliders that have low aster radius, it&#x27;s much better. Like an A glider, a school glider, you will stall and then the glider will stay open. Can you damage the fabric or the stitching of a cross-country glider if you try and put it in some sort of</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">47:27</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> introductory acro paragliding? We will not be damaged by the manoeuvres like in Spiral. You will have a lot of tension. But the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">47:39</span>
+          <p><span class="cd-spk">Aninder:</span> problem is, for me, I think, is when you get a collapse in the manoeuvre, like a win over. You make a win over and then collapse. And then it opens really hard. Then you can then break the lines for sure or the fabric in the re-openings from collapses into the manoeuvres. Maybe the manoeuvre is not that strong, but if you collapse and open really hard, for sure it will break. Makes sense, makes sense. Let&#x27;s talk a little bit</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">48:13</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> about your latest project, Raul, the one which you&#x27;re doing with your cousin Horacio, Fusion Paralyzing School. Tell us about this brand new epic journey that you both of you have started on about sharing the knowledge and how is it going so far? Yeah, we started with this idea a few</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">48:29</span>
+          <p><span class="cd-spk">Aninder:</span> years ago. I make a lot of SAV courses before, but now the idea is just to teach. We don&#x27;t make a lot of courses. We&#x27;re more focused, at least this year, we were focused on the competition and training. So we did one, two courses only. But the project we have now is, we are focused now, is a film from the family about the history of the Acro. And so it&#x27;s a film that we will try to sell to like the Amazon or Netflix. So a big film from the family that we already close to finish filming. And we&#x27;ll be done, we&#x27;ll be finished in July next year. So this is our big project now. We have more</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">49:28</span>
+          <p>than 300 hours of filming from the beginning of the acro, from the first manoeuvre. All the manoeuvres are filmed. We&#x27;re filming all the parties, the trips, the family life, the manoeuvres, the competitions.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">49:46</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> This is the big project. Love it. I think sharing the intimate journey that all of you guys have had together with the audiences around the world is going to be priceless. So cannot wait for July next year to come around and But Raul, while we&#x27;re talking about filming, I forgot to ask you this. GoPros have just grown up in popularity and acro paragliding or any sort of paragliding comes with its own challenges of lines being thrown around your head or somewhere around that. When a new beginner is going out there with a camera, how have you navigated filming in flight and staying safe while doing that? Because any external attachment is quite a risky thing in paragliding. Yeah, the best place is to put it in</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">50:33</span>
+          <p><span class="cd-spk">Aninder:</span> the knee. It&#x27;s like a helmet. GoPro is dangerous, really. In case you have a collapse, the lines can grab the GoPro, even the brake line. So the helmet, GoPro is like really not, I don&#x27;t suggest to use it because really dangerous but I use it there. I use the helmet because it&#x27;s the best view. But for me the most important if I want to check and make a report from the pilot is the camera on the knee, GoPro face to the glider so I can see like the head and the arms on the glider. and then all the moves then i can check yeah i think gopro&#x27;s basically opened up a whole new</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">51:21</span>
+          <p>world which people were not able to so at the beginning we need to use cameras like with mini dv cassettes so it was a big cameras and then with it we need to buy the gran yeah fish eyes And then this we need to fix by tapes on the knee, on the helmet, just because it&#x27;s not possible to put in another way, only by tape all around. And then when GoPros appear, it makes our progression faster. Yes. Makes sense. We are almost reaching</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">51:58</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> the end of the show here with the time that we have. I quickly want to touch upon a topic with your school that this is a question that I forgot to ask you earlier, that when a new student comes, from an instructor&#x27;s point of view, if there are any instructors listening to this, how do you assess the student and how do you decide giving that how to design the progression for the instructor or for the student that that comes in?</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">52:25</span>
+          <p><span class="cd-spk">Aninder:</span> For me, it&#x27;s a work of psychology. I need to go in everyone and then make a simple routine for the first flight and ask a few manoeuvres, very simple. Spiral, soft, or dolphins, or collapse. Then from this flight, I can see if the pilot is pulling, is feeling comfortable or not into the energy. It&#x27;s very personal work. Like every pilot has his own fears and limits. So I try to not push the limits. I try that the pilot push the limit himself. Something like this is my way of checking. True. Do you say no to some students as well who you think are like not ready to be a part of the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">53:19</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> course yet? No, but the course for sure for every level is not a question of level. I think every pilot is ready to go for this. The objectives are</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">53:30</span>
+          <p><span class="cd-spk">Aninder:</span> like learn something new. learn something about maybe control the glider but not means that the pilot need to make all the maneuvers so for me every pilot is welcome so yeah I think anyways, any of our listeners who are curious about what we are talking about, they can head over to the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">53:56</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> website of the school called fusionflyingschool.com, the link to which will be posted in the show notes below. So feel free to check out Fusion Flying School. This is a joint venture by Raul and Horacio in sharing their knowledge with all of us and making paragliding and acroparagliding a better place in all together. I think with that role, we are coming to the end of the show. So before I let you go, I would request you as I do to a lot of my guests. Can you share one story that has stuck with you throughout your career? For me, the most important about flying is</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">54:37</span>
+          <p><span class="cd-spk">Aninder:</span> like friends and of course a connection with the nature. And I think one of the stories is that the most exciting story about connection with the nature was in a trip with the SAP team in Chile. And then we were all together with like 10 pilots, tripping, traveling for Chile. And we arrived to a boulders to 3000 meters high. Pucon volcano, full of snow. But then, and it&#x27;s an active volcano. So we saw the smoke coming out like crazy. And we was, yeah, we got to fly there on the, from the volcano, from the bottom. So we go to the rotor side, which was the only place that we can</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">55:25</span>
+          <p>go by car. So we really take off from the lee side, but it was from wind on the bottom side. So we all take off trying to reach the volcano, the top. Like all the sub-team trying to see the magma, the volcano, but it was super turbulent, collapsing, crazy. And all my friends just fly down. because it was so turbulent and I was there fighting and at the end I can climb over the volcano and go to the yeah to the just over the volcano and see the magma and the whole was I was just there watching and some some little magma was like coming out and inside again and it was like wow then</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">56:18</span>
+          <p>i top land there and the mountaineers that i there they were there it was like calling me crazy because they took eight hours to climb and i was like like in normal shoes Yeah, it was so funny. Then I know I can take off again. So it was a nice experience with the nature. But there are many stories like that. I can imagine. And no one podcast episode can do justice to the amount of experience and the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">56:53</span>
+          <p><span class="cd-spk">Raúl Rodríguez:</span> excitement you&#x27;ve had in your life. So we&#x27;ll be sure to bring you back for another one. But flying over a volcano is not something that a lot of people can boast about, but neither can they boast about inventing Acro. So you are one of a kind, Raoul, and it&#x27;s been an absolute honor and pleasure to have you on the show and have you in the community and have you as a part of the paragliding sport as a whole. Thank you so much, Raul. It&#x27;s been a pleasure. Thanks to you for the invitation, the experience.</p>
+        </div>
+      </div>
+      </div>
+      <button class="cd-more" type="button" aria-expanded="false"
+              aria-controls="transcript-body">
+        <span class="cd-more-open">Continue reading, about 52 more minutes</span>
+        <span class="cd-more-shut">Collapse the transcript</span>
+      </button>
+
+    </div>
+
+    <aside class="cd-side">
+
+      <div class="cd-box ep2-fly">
+        <h2>Fly With Us</h2>
+        <a class="ep2-fly-row" href="../destinations/india.html"><b>India</b><span>15 to 24 Mar 2027 &middot; 10 days &middot; from &euro;1,300</span><i aria-hidden="true">&rarr;</i></a>
+        <a class="ep2-fly-row" href="../destinations/kenya.html"><b>Kenya</b><span>18 to 29 Jan 2028 &middot; 12 days &middot; from US$2,100</span><i aria-hidden="true">&rarr;</i></a>
+        <p class="ep2-fly-note">Small-group guided expeditions, from the people behind the podcast.</p>
+      </div>
+      <div class="cd-box">
+        <h2>Download Audio</h2>
+        <a class="cd-dl" href="https://anchor.fm/s/ed1344d8/podcast/play/94102853/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-7%2F389418880-44100-2-8e953dda183a7.m4a" download>
+          <span class="cd-dl-v">M4A, 53 MB</span>
+          <span class="cd-dl-s">Listen offline</span>
+        </a>
+      </div>
+
+      <div class="cd-box">
+        <h2>Related Episodes</h2>
+        <a class="cd-link" href="helmut-schrempf-modernizing-siv-courses-how-this-new.html">Helmut Schrempf: Modernizing SIV Courses</a>
+        <a class="cd-link" href="risk-vs-reward-1-philipp-zellner.html">Philipp Zellner: Risk Vs Reward 1</a>
+        <a class="cd-link" href="sky-gods-flying-to-win-honorin-hamard.html">Honorin Hamard: Flying to Win</a>
+      </div>
+
+      <div class="cd-box">
+        <h2>Knowledge Base</h2>
+        <a class="cd-link" href="../knowledge-base/risk-vs-reward.html">When to Push and When to Stop</a>
+      </div>
+
+
+      <div class="cd-box">
+        <h2>Topics</h2>
+        <div class="cd-tags tag-pulse">
+        <a class="cd-tag" href="../tags/acro.html">Acro</a>
+        <a class="cd-tag" href="../tags/risk-management.html">Risk Management</a>
+        <a class="cd-tag" href="../tags/competition.html">Competition</a>
+        <a class="cd-tag" href="../tags/safety.html">Safety</a>
+        <a class="cd-tag" href="../tags/innovation.html">Innovation</a>
+        <span class="cd-tag">Teamwork</span>
+        <a class="cd-tag" href="../tags/mental-game.html">Mental Game</a>
+        <a class="cd-tag" href="../tags/equipment.html">Equipment</a>
+        </div>
+      </div>
+
+    </aside>
+
+  </div>
+
+  <section class="ep2-next" aria-labelledby="ep2-next-h">
+    <div class="ep2-next-head"><span class="ep2-k">Up next</span><h2 id="ep2-next-h">More From Risk vs Reward</h2><a class="ep2-next-all" href="../library.html#s=Risk%20vs%20Reward">All of the series <i aria-hidden="true">&rarr;</i></a></div>
+    <div class="ep2-next-grid"><a class="ep2-card" href="risk-vs-reward-5-gabriel-orsini.html"><span class="ep2-card-art is-still"><picture class=""><img width="320" height="180" src="https://i.ytimg.com/vi/DmyYSA6NeMw/mqdefault.jpg" alt="" loading="lazy" decoding="async"></picture></span><span class="ep2-card-body"><span class="ep2-card-k">Episode 26</span><span class="ep2-card-t">Gabriel Orsini</span><span class="ep2-card-m">Risk Vs Reward 5 &middot; 101 min</span></span></a><a class="ep2-card" href="risk-vs-reward-3-manfred-ruhmer.html"><span class="ep2-card-art is-still"><picture class=""><img width="320" height="180" src="https://i.ytimg.com/vi/njoPDwe457w/mqdefault.jpg" alt="" loading="lazy" decoding="async"></picture></span><span class="ep2-card-body"><span class="ep2-card-k">Episode 19</span><span class="ep2-card-t">Manfred Ruhmer</span><span class="ep2-card-m">Risk Vs Reward 3 &middot; 59 min</span></span></a><a class="ep2-card" href="risk-vs-reward-2-subir-sidhu.html"><span class="ep2-card-art is-still"><picture class=""><img width="320" height="180" src="https://i.ytimg.com/vi/J8visA4lxys/mqdefault.jpg" alt="" loading="lazy" decoding="async"></picture></span><span class="ep2-card-body"><span class="ep2-card-k">Episode 18</span><span class="ep2-card-t">Subir Sidhu</span><span class="ep2-card-m">Risk Vs Reward 2 &middot; 56 min</span></span></a><a class="ep2-card" href="risk-vs-reward-1-philipp-zellner.html"><span class="ep2-card-art is-still"><picture class=""><img width="320" height="180" src="https://i.ytimg.com/vi/md9ls8OtBiA/mqdefault.jpg" alt="" loading="lazy" decoding="async"></picture></span><span class="ep2-card-body"><span class="ep2-card-k">Episode 17</span><span class="ep2-card-t">Philipp Zellner</span><span class="ep2-card-m">Risk Vs Reward 1 &middot; 65 min</span></span></a></div>
+  </section>
+</main>
+
+
+<div class="v4-epbar" id="v4Epbar"><button type="button" class="btn-solid v4-play"><span>Play</span></button><a class="btn-lines v4-next" href="risk-vs-reward-5-gabriel-orsini.html"><span class="v4-next-k">Next</span> Gabriel Orsini</a></div>
+</div><!-- /.page-wrap -->
+
+<footer><!--v4f-->
+  <div class="footer-content v4f-on">
+  <div class="footer-top">
+    <div class="footer-col footer-brand">
+      <a href="../index.html" class="wordmark" aria-label="Paragliding Atlas, home"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100" loading="lazy"></a>
+      <p class="footer-tagline">Touch The Sky With Glory</p>
+      <p class="footer-addr">Paragliding Atlas · Org. nr 937116934<br>Olav Troviks Vei M 68, 0864 Oslo, Norway</p>
+    </div>
+    <div class="footer-col">
+      <h2>Listen</h2>
+      <a href="../podcast.html">Podcast</a>
+      <a href="../library.html">Episode Library</a>
+      <a href="../tags.html">Topics</a>
+      <a href="../knowledge-base.html">Knowledge Base</a>
+    </div>
+    <div class="footer-col">
+      <h2>Fly With Us</h2>
+      <a href="../destinations/kenya.html">Kenya</a>
+      <a href="../destinations/india.html">India</a>
+      <a href="../destinations/panchgani.html">Panchgani</a>
+      <a href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a Call</a>
+    </div>
+    <div class="footer-col">
+      <h2>Atlas</h2>
+      <a href="../about.html">About</a>
+      <a href="../mission.html">Mission</a>
+      <a href="../partners.html">Partner With Me</a>
+      <a href="../media.html">Media</a>
+      <a href="../safety-and-disclosure.html">Safety &amp; Disclosure</a>
+    </div>
+    <div class="footer-col">
+      <h2>Legal</h2>
+      <a href="../terms.html">Terms</a>
+      <a href="../privacy-policy.html">Privacy</a>
+      <a href="../participant-agreement.html">Participant Agreement</a>
+      <a href="../corrections.html">Corrections</a>
+    </div>
+  </div>
+  <div class="v4f-k"><span class="footer-listen-label">Listen on</span></div>
+  <div class="footer-bottom v4f">
+    <div class="v4f-ls"><a href="https://www.youtube.com/@ParaglidingAtlas" target="_blank" rel="noopener">YouTube</a><a href="https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec" target="_blank" rel="noopener">Spotify</a><a href="https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445" target="_blank" rel="noopener">Castbox</a><a href="https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast" target="_blank" rel="noopener">Podbean</a><a href="https://www.patreon.com/cw/ParaglidingAtlas" target="_blank" rel="noopener">Patreon</a></div>
+    <div class="v4f-lg"><a href="../cookie-policy.html">Cookies</a><a href="../sitemap.html">Sitemap</a><span>© Paragliding Atlas <span data-year>2026</span></span></div>
+  </div>
+  </div>
+<!--/v4f-->
+</footer>
+
+<script>
+/* The transcript is clipped by CSS only. Every word is already in the HTML
+   above, so a crawler that does not run scripts still reads all of it. */
+(function () {
+  var btn = document.querySelector('.cd-more');
+  var body = document.getElementById('transcript-body');
+  if (!btn || !body) return;
+  btn.addEventListener('click', function () {
+    var open = body.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (!open) body.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
+})();
+/* Scrollspy: highlight the chapter you are currently reading. */
+(function () {
+  var chaps = [].slice.call(document.querySelectorAll('.cd-chap'));
+  var blocks = [].slice.call(document.querySelectorAll('.cd-block'));
+  if (!chaps.length || !blocks.length) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      // while the video plays, the rail follows the video (episode-sync.js)
+      if (!e.isIntersecting || document.body.classList.contains('cd-playing')) return;
+      var id = e.target.id;
+      chaps.forEach(function (a) {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+      });
+    });
+  }, { rootMargin: '-20% 0px -70% 0px' });
+  blocks.forEach(function (b) { io.observe(b); });
+})();
+</script>
+<script defer src="episode-sync.js?v=9eba1e10"></script>
+<!-- site-script -->
+<script defer src="../script.js?v=f322c4be"></script>
+<!-- /site-script -->
+<!-- nav-menu -->
+<script defer src="../nav-menu.js?v=001fbbf6"></script>
+<!-- /nav-menu -->
+</body>
+</html>

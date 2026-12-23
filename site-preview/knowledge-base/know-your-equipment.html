@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<!--v4ld--><style>.v4ld{position:fixed;inset:0;z-index:2147483000;color:#f6f4f4;opacity:0;transition:opacity .3s cubic-bezier(.16,1,.3,1)}.v4ld.on{opacity:1}.v4ld svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.v4ld-a,.v4ld-b{position:absolute;left:0;right:0;background:#141519;transition:transform .75s cubic-bezier(.16,1,.3,1)}.v4ld-a{top:0}.v4ld-b{bottom:0}.v4ld.open .v4ld-a{transform:translateY(-101%)}.v4ld.open .v4ld-b{transform:translateY(101%)}.v4ld svg,.v4ld-n,.v4ld-p,.v4ld-w{transition:opacity .35s}.v4ld.open svg,.v4ld.open .v4ld-n,.v4ld.open .v4ld-p,.v4ld.open .v4ld-w{opacity:0}.v4ld-n{position:absolute;left:0;right:0;top:27%;text-align:center;padding:0 16px;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.5em;text-indent:.5em;text-transform:uppercase}.v4ld-n small{display:block;margin-top:1.1em;font-size:10px;letter-spacing:.32em;text-indent:.32em;color:#8d8c92}.v4ld-p{position:absolute;font:11px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;color:#c9c7cc;transform:translate(10px,-170%);font-variant-numeric:tabular-nums;white-space:nowrap}.v4ld-p i{font-style:normal;color:#8d8c92}.v4ld-w{position:absolute;left:0;right:0;top:12%;text-align:center;font:800 min(25vw,23rem)/1 Poppins,system-ui,sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(246,244,244,.32);white-space:nowrap}.v4ld-n{text-wrap:balance}@media (max-width:700px){.v4ld-w{top:18%}.v4ld-n{letter-spacing:.3em;text-indent:.3em}.v4ld-n small{letter-spacing:.2em;text-indent:.2em}}</style><script type="application/json" id="v4ld-c">{"k":"page","n":"What Your Gear Can and Cannot Do"}</script><script>(function(){var d=document,w=window,C=JSON.parse(d.getElementById("v4ld-c").textContent);
+try{if(sessionStorage.getItem("v4ld"))return}catch(e){}
+var ready=false,tR=0,fi=null,el,t0,tl,raf=0,P=0,Pr=-1,reduce=w.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function go(){if(!ready){ready=true;tR=performance.now()}}
+function first(){var a=d.body?d.body.querySelectorAll("img,video[poster]"):[];for(var i=0;i<a.length;i++){var x=a[i];if(x.closest("nav")||(x.tagName=="IMG"&&x.loading=="lazy"))continue;return x}return null}
+function watch(){if(watch.on||d.readyState=="loading")return;watch.on=1;var x=first();if(!x){go();return}
+ if(x.tagName=="VIDEO"){fi=new Image();fi.src=x.poster}else fi=x;
+ if(fi.decode)fi.decode().then(go,go);else if(fi.complete)go();else{fi.addEventListener("load",go);fi.addEventListener("error",go)}}
+d.addEventListener("readystatechange",watch);w.addEventListener("load",go);watch();
+function share(){var im=d.images,n=0,k=0;for(var i=0;i<im.length;i++){if(im[i].loading=="lazy")continue;n++;if(im[i].complete)k++}
+ var f=d.fonts&&d.fonts.status=="loaded"?1:0;return Math.min(.9,(k+f+(d.readyState!="loading"?1:0))/(n+2))}
+function ns(t,a){var e=d.createElementNS("http://www.w3.org/2000/svg",t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function show(){if(ready)return;try{sessionStorage.setItem("v4ld","1")}catch(e){}
+ el=d.createElement("div");el.className="v4ld";el.setAttribute("role","status");el.setAttribute("aria-label","Loading");
+ var W=1000,H=600,s=ns("svg",{viewBox:"0 0 1000 600",preserveAspectRatio:"none","aria-hidden":"true"}),line,len=0,cols=[],tipY=360,x0=0,x1=1000;
+ if(C.k=="trip"){var pts=C.r||[],dd="";if(pts.length){for(var i=0;i<pts.length;i++)dd+=(i?"L":"M")+(i/(pts.length-1)*1000).toFixed(1)+" "+(400-pts[i]*150).toFixed(1)}else dd="M0 360L1000 360";
+  line=ns("path",{d:dd,fill:"none",stroke:"#ff7517","stroke-width":"1.2","stroke-linejoin":"round"});s.appendChild(line)}
+ else if(C.k=="home"){tipY=560;x0=50;x1=950;s.appendChild(ns("line",{x1:50,y1:560,x2:950,y2:560,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  line=ns("line",{x1:50,y1:560,x2:50,y2:560,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ else if(C.k=="listen"){tipY=520;x0=60;x1=940;s.appendChild(ns("line",{x1:60,y1:520,x2:940,y2:520,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  (C.c||[]).forEach(function(c){var l=ns("line",{x1:60+c[0]*880,x2:60+c[0]*880,y1:520,y2:520,stroke:"#ff7517","stroke-width":"1.2","vector-effect":"non-scaling-stroke"});l._h=c[1];l._x=60+c[0]*880;s.appendChild(l);cols.push(l)})}
+ else{tipY=360;x0=300;x1=700;line=ns("line",{x1:300,y1:360,x2:300,y2:360,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ var cut=(C.k=="trip"?400:tipY)/6,A=d.createElement("div"),B=d.createElement("div");A.className="v4ld-a";B.className="v4ld-b";A.style.height=cut+"%";B.style.height=(100-cut)+"%";el.appendChild(A);el.appendChild(B);
+ el.appendChild(s);
+ if(C.k=="home"&&C.w){var wd=d.createElement("div");wd.className="v4ld-w";wd.setAttribute("aria-hidden","true");wd.textContent=C.w;el.appendChild(wd)}
+ var nm=d.createElement("div");nm.className="v4ld-n";nm.textContent=C.n;if(C.f){var sm=d.createElement("small");sm.textContent=C.f;nm.appendChild(sm)}if(C.k!="home")el.appendChild(nm);
+ var pc=d.createElement("div");pc.className="v4ld-p";pc.setAttribute("aria-hidden","true");el.appendChild(pc);
+ (d.body||d.documentElement).appendChild(el);if(line&&line.getTotalLength&&C.k=="trip"){len=line.getTotalLength();line.style.strokeDasharray=len;line.style.strokeDashoffset=len}
+ el.addEventListener("click",out);requestAnimationFrame(function(){el.classList.add("on")});t0=tl=performance.now();
+ function frame(now){var t=now-t0,k=0,x;
+  if(!ready&&fi&&fi.complete&&fi.naturalWidth)go();
+  if(!ready){var a=Math.max(share(),.9*(1-Math.exp(-t/700)));P=reduce?a:P+(a-P)*(1-Math.exp(-Math.max(0,now-tl)/120))}
+  else{if(Pr<0)Pr=P;k=Math.min(1,Math.max(0,(now-tR)/300));P=reduce||k>=1?1:Pr+(1-Pr)*(1-Math.pow(1-k,3))}
+  tl=now;
+  if(C.k=="trip"){line.style.strokeDashoffset=(len*(1-P)).toFixed(1);var pt=line.getPointAtLength(len*P);x=pt.x;tipY=pt.y}
+  else if(C.k=="listen"){x=x0+(x1-x0)*P;cols.forEach(function(l){var k=Math.max(0,Math.min(1,(x-l._x)/80));l.setAttribute("y2",(520-l._h*170*(1-Math.pow(1-k,3))).toFixed(1))})}
+  else{x=x0+(x1-x0)*P;line.setAttribute("x2",x.toFixed(1))}
+  pc.style.left="min("+(x/10)+"%,calc(100% - 3.5rem))";pc.style.top=(tipY/6)+"%";pc.innerHTML=Math.round(P*100)+"<i>%</i>";
+  if((ready&&k>=1)||t>1500){out();return}raf=requestAnimationFrame(frame)}
+ raf=requestAnimationFrame(frame)}
+function out(){if(!el||el._out)return;el._out=1;cancelAnimationFrame(raf);
+ if(reduce)el.classList.remove("on");else el.classList.add("open");setTimeout(function(){if(el&&el.parentNode)el.parentNode.removeChild(el)},reduce?350:850)}
+setTimeout(show,500)})();</script><!--/v4ld-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paragliding Gear: Reserves, Harnesses, Helmets | Paragliding Atlas</title>
+<meta name="description" content="What paragliding gear really does: reserve size and deployment, harness protectors and jerk, EN 966 helmets, carabiner fatigue and line trim, from those who test it.">
+<link rel="canonical" href="https://paraglidingatlas.com/knowledge-base/know-your-equipment.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="What Your Gear Can and Cannot Do">
+<meta property="og:description" content="What paragliding gear really does: reserve size and deployment, harness protectors and jerk, EN 966 helmets, carabiner fatigue and line trim, from those who test it.">
+<meta property="og:image" content="https://paraglidingatlas.com/assets/images/kb-know-your-equipment.jpg">
+<meta property="og:url" content="https://paraglidingatlas.com/knowledge-base/know-your-equipment.html">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://paraglidingatlas.com/knowledge-base/know-your-equipment.html#webpage",
+  "name": "What Your Gear Can and Cannot Do",
+  "url": "https://paraglidingatlas.com/knowledge-base/know-your-equipment.html",
+  "description": "What paragliding gear really does: reserve size and deployment, harness protectors and jerk, EN 966 helmets, carabiner fatigue and line trim, from those who test it.",
+  "image": "https://paraglidingatlas.com/assets/images/kb-know-your-equipment.jpg",
+  "isPartOf": {
+    "@id": "https://paraglidingatlas.com/#website"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "url": "https://paraglidingatlas.com/episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html",
+        "name": "Urs Haari: The Real Truth About Reserve Parachutes : A Paragliding Survival Guide"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "url": "https://paraglidingatlas.com/episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html",
+        "name": "Watch this Before you Buy a Paragliding Harness | A Talk with Zsolt Ero"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "url": "https://paraglidingatlas.com/episodes/snippet-a-reserve-parachute-trick-every-pilot-should-know.html",
+        "name": "Snippet: A Reserve Parachute Trick Every Pilot Should Know, by Urs Haari"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "url": "https://paraglidingatlas.com/episodes/helmet-safety-christian-ciech-icaro-2000.html",
+        "name": "Helmet Safety : Christian Ciech : ICARO 2000"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "url": "https://paraglidingatlas.com/episodes/carabiner-fatigue-finsterwalder-charly.html",
+        "name": "Carabiner Fatigue : Finsterwalder & Charly (whitepaper)"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "url": "https://paraglidingatlas.com/episodes/a-note-of-thanks.html",
+        "name": "A Note of Thanks"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "url": "https://paraglidingatlas.com/episodes/technical-masterclass-by-brett-janaway-science-of.html",
+        "name": "Technical Masterclass by Brett Janaway | Science of Paraglider Trimming,Performance & New Legalities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "url": "https://paraglidingatlas.com/episodes/can-we-steer-a-round-reserve-parachute-urs-haari-answers.html",
+        "name": "Can we Steer a Round Reserve Parachute? Urs Haari Answers!"
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+  },
+  "inLanguage": "en",
+  "dateModified": "2026-09-25"
+}
+</script>
+<link rel="icon" type="image/png" href="../assets/v4/img/favicon-96.png">
+<link rel="apple-touch-icon" href="../assets/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#141519">
+<link rel="alternate" type="application/rss+xml" title="Paragliding Atlas Podcast" href="https://anchor.fm/s/ed1344d8/podcast/rss">
+<link rel="preload" href="../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts.css?v=1f73ef11">
+<link rel="stylesheet" href="../styles.css?v=0f20df0d">
+<link rel="stylesheet" href="../assets/v4/v2.css?v=bc2f01e8"><!--v4u-css--><style>@media (max-width:760px){html [data-v2="kb"] #episodes{padding-top:var(--sp-4);padding-bottom:var(--sp-4)}html [data-v2="kb"] #episodes .k-head{margin-bottom:var(--sp-3)}html [data-v2="kb"] #episodes .ep-grid{display:flex;gap:.75rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0 calc(-1 * clamp(1.5rem,5vw,4rem));padding:0 clamp(1.5rem,5vw,4rem) .25rem;scroll-padding-inline:clamp(1.5rem,5vw,4rem)}html [data-v2="kb"] #episodes .ep-grid::-webkit-scrollbar{display:none}html [data-v2="kb"] #episodes .ep-tile{flex:0 0 min(78vw,20rem);scroll-snap-align:start;grid-template-columns:7.5rem minmax(0,1fr);grid-template-rows:auto 1fr auto;padding:.6rem;row-gap:.25rem}html [data-v2="kb"] #episodes .ep-tile .ep-th{grid-row:1 / 4}html [data-v2="kb"] #episodes .ep-tile :is(.ep-stamp,.ep-foot){padding:0;min-height:0;border:0}html [data-v2="kb"] #episodes .ep-tile .ep-tile-body{padding:0}html [data-v2="kb"] #episodes .ep-tile .ep-tile-title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden}html [data-v2="kb"] #episodes .ep-tile .ep-tile-guest{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}html .v4u-jump{position:sticky;top:0;z-index:15;background:rgba(20,21,25,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}html .v4u-jump .dst-jump-in{display:flex;align-items:center;gap:.2rem;overflow-x:auto;padding:0 var(--edge-x);scrollbar-width:none;-webkit-overflow-scrolling:touch}html .v4u-jump .dst-jump-in::-webkit-scrollbar{display:none}html .v4u-jump a{white-space:nowrap;color:var(--gray-light);text-decoration:none;font-size:.86rem;padding:1rem .95rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}html .v4u-jump a:first-child{padding-left:0}html .v4u-jump a:hover,html .v4u-jump a:focus-visible{color:var(--white);border-bottom-color:var(--orange)}@media (pointer:coarse){html .v4u-jump a{min-height:44px;display:inline-flex;align-items:center}}html [data-v2="kb"] :is(.k-sec,.band-fig){scroll-margin-top:3.75rem}html [data-v2="kb"] :is(.faq-r details p,.k-more p,.band .short,.check p,.k-hero p){font-size:var(--fs-body);max-width:31rem}html [data-v2="kb"] .bd-src{max-width:28rem}@media (max-width:760px){html body :is(.band .chips a,.band .chips .lab,.bf-q .cap,.ep-tile .ep-foot,.cardx .n,.ep-audio){font-size:var(--fs-micro)}}</style><!--/v4u-css-->
+<style> and body,
+  and replaces the episode grid with the freshly generated one so episodes stay current.
+-->
+<style>
+
+  .cat-hero{padding:clamp(3.5rem,8vw,5.5rem) clamp(1.5rem,5vw,4rem) clamp(2.5rem,6vw,3.5rem);background:var(--bg);}
+  .breadcrumb{color:var(--gray);font-size:0.8rem;margin-bottom:1.2rem;}
+  .breadcrumb a{color:var(--gray-light);text-decoration:none;}
+  .breadcrumb a:hover{color:var(--orange);}
+  .cat-hero h1{font-family:var(--font-display);font-weight:800;font-size:clamp(1.9rem,4vw,2.8rem);color:var(--white);margin-bottom:1rem;}
+  .cat-hero p{color:var(--gray-light);line-height:1.7;max-width:700px;margin-bottom:1.5rem;}
+  .point-row{display:flex;flex-wrap:wrap;gap:1.5rem;}
+  .point-row span{color:var(--gray-light);font-size:0.82rem;position:relative;padding-left:1rem;}
+  .point-row span::before{content:"▸";position:absolute;left:0;color:var(--orange);}
+  .ep-body{padding:0 clamp(1.5rem,5vw,4rem) clamp(4rem,9vw,6rem);background:var(--bg);}
+  /* Series page figures. Real counts, computed at build time from the episodes
+     actually on the page, so they cannot drift from what is shown below them. */
+  .ep-stats{display:flex;gap:2rem;flex-wrap:wrap;padding:0.85rem 0;margin:0 0 1.2rem;
+    border-top:1px solid rgba(180,180,180,0.16);border-bottom:1px solid rgba(180,180,180,0.16);}
+  .ep-stats span{color:var(--gray);font-size:0.78rem;}
+  .ep-stats b{color:var(--white);font-family:var(--font-display);font-weight:600;
+    font-size:0.95rem;margin-right:0.35rem;font-variant-numeric:tabular-nums;}
+
+  /* The tile. It replaced a flat #8a1c1c gradient box that carried a title and a
+     guest and nothing else, while the data behind it held a still, a runtime and
+     a chapter count. The red was not in the palette either. */
+  .ep-grid{display:grid;grid-template-columns:repeat(auto-fill, minmax(278px, 1fr));gap:1.3rem;max-width:1300px;margin:0 auto;}
+  .ep-tile{
+    display:flex;flex-direction:column;position:relative;cursor:pointer;text-decoration:none;
+    background:var(--card);border:1px solid rgba(180,180,180,0.22);
+    transition:border-color 0.2s ease, var(--t-press);
+  }
+  /* The rise and the brackets are shared: see Feedback in styles.css. */
+  .ep-tile:hover{border-color:rgba(255,117,23,0.45);}
+  .ep-tile::before{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;z-index:4;
+    border-top:2px solid var(--orange);border-left:2px solid var(--orange);}
+  .ep-stamp{display:flex;justify-content:space-between;padding:0.42rem 1rem;font-size:0.6rem;
+    letter-spacing:0.11em;text-transform:uppercase;color:var(--gray);font-variant-numeric:tabular-nums;}
+  .ep-stamp i{font-style:normal;}
+  .ep-th{display:block;position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;
+    border-top:1px solid rgba(180,180,180,0.16);border-bottom:1px solid rgba(180,180,180,0.16);}
+  .ep-th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+  /* Eight episodes were never filmed and carry the placeholder artwork. Labelling
+     them stops that placeholder reading as an image that failed to load. */
+  .ep-audio{position:absolute;z-index:3;top:0.6rem;right:0.6rem;font-size:0.55rem;letter-spacing:0.11em;
+    text-transform:uppercase;color:var(--gray-light);background:rgba(12,13,16,0.8);
+    border:1px solid rgba(180,180,180,0.16);padding:0.16rem 0.4rem;}
+  .ep-tile-body{display:block;padding:0.85rem 1rem 0.7rem;flex:1;}
+  /* Clamped to two lines: titles on this site run from 30 to 133 characters, and
+     without this one card in a row is twice the height of its neighbour. */
+  .ep-tile-title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+    font-family:var(--font-display);font-weight:600;font-size:0.88rem;color:var(--white);line-height:1.32;}
+  .ep-tile-guest{display:block;color:var(--gray-light);font-size:0.78rem;margin-top:0.3rem;}
+  .ep-foot{display:flex;justify-content:space-between;align-items:center;padding:0.5rem 1rem 0.8rem;
+    color:var(--gray);font-size:0.72rem;margin-top:auto;}
+  .ep-foot .dim{opacity:0.55;}
+  .ep-foot i{font-style:normal;color:var(--orange);display:inline-flex;transition:transform 0.18s ease;}
+  .ep-foot i svg{width:14px;height:14px;}
+  .ep-tile:hover .ep-foot i{transform:scale(1.15);}
+  .ep-empty{background:var(--card);border:1px solid rgba(255,117,23,0.2);border-left:3px solid var(--orange);padding:2rem;max-width:1300px;margin:0 auto;color:var(--gray-light);font-size:0.92rem;}
+
+  .cat-hero .kicker{display:block;font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:0.9rem;}
+  .kb-ed,.kb-take,.kb-faq{padding:0 clamp(1.5rem,5vw,4rem);background:var(--bg);}
+  .kb-ed{padding-bottom:clamp(2rem,5vw,3rem);}
+  .kb-ed h2,.kb-take h2,.kb-faq h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.25rem,2.4vw,1.6rem);
+    color:var(--white);max-width:760px;margin:0 0 1rem;}
+  .kb-ed p{color:var(--gray-light);line-height:1.75;font-size:0.98rem;max-width:760px;margin:0 0 1.1rem;}
+  .kb-take{padding-bottom:clamp(3rem,7vw,4.5rem);}
+  .kb-take ol{list-style:none;counter-reset:take;max-width:760px;margin:0;padding:0;}
+  .kb-take li{counter-increment:take;position:relative;padding:1rem 0 1rem 3rem;border-top:1px solid var(--line);}
+  .kb-take li:last-child{border-bottom:1px solid var(--line);}
+  .kb-take li::before{content:counter(take,decimal-leading-zero);position:absolute;left:0;top:1.05rem;
+    font-family:var(--font-display);font-weight:600;font-size:0.8rem;color:var(--orange);font-variant-numeric:tabular-nums;}
+  .kb-take li p{color:var(--gray-light);line-height:1.65;font-size:0.95rem;margin:0 0 0.45rem;}
+  .kb-src{display:inline-block;color:var(--gray);font-size:0.78rem;text-decoration:none;}
+  .kb-src span{color:var(--orange);}
+  .kb-src span::before{content:"\2192  ";}
+
+  .kb-faq{padding-top:clamp(3rem,7vw,4.5rem);padding-bottom:clamp(4rem,9vw,6rem);}
+  .kb-faq h2{margin-bottom:1.5rem;}
+  .kb-qa{max-width:760px;margin:0;padding:1.1rem 0 1.2rem;border-top:1px solid var(--line);}
+  .kb-qa:last-child{border-bottom:1px solid var(--line);}
+  .kb-qa h3{font-family:var(--font-display);font-weight:600;font-size:1.02rem;color:var(--white);margin:0 0 0.5rem;}
+  .kb-qa p{color:var(--gray-light);line-height:1.7;font-size:0.95rem;margin:0 0 0.45rem;}
+  .ep-body .kb-grid-head{max-width:1300px;margin:0 auto 1rem;font-family:var(--font-display);font-weight:700;
+    font-size:clamp(1.25rem,2.4vw,1.6rem);color:var(--white);}
+
+
+  .src{display:inline-block;color:var(--gray);font-size:0.76rem;text-decoration:none;margin-top:.5rem;}
+  .src span{color:var(--orange);} .src span::before{content:"\2192  ";}
+  .k-hero{position:relative;min-height:62vh;display:flex;align-items:flex-end;}
+  .k-hero-media{position:absolute;inset:0;z-index:-2;} .k-hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;}
+  .k-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,21,25,.25) 0%,rgba(20,21,25,1) 100%);}
+  .k-hero-copy{padding:0 clamp(1.5rem,5vw,4rem) 2.4rem;max-width:860px;}
+  .k-hero-copy .breadcrumb{margin-bottom:1.6rem;}
+  .k-hero-copy .kicker{display:block;color:var(--orange);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:.9rem;}
+  .k-hero-copy h1{font-family:var(--font-display);font-weight:800;font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.08;color:var(--white);margin-bottom:1rem;}
+  .k-hero-copy p.lead{color:var(--gray-light);font-size:1.02rem;line-height:1.7;max-width:640px;margin-bottom:1.4rem;}
+  .k-stats{display:flex;gap:2.2rem;flex-wrap:wrap;padding:.9rem 0 0;border-top:1px solid rgba(180,180,180,.16);}
+  .k-stats span{color:var(--gray);font-size:.76rem;} .k-stats b{color:var(--white);font-family:var(--font-display);font-weight:600;font-size:1rem;margin-right:.35rem;font-variant-numeric:tabular-nums;}
+  .k-sec{padding:clamp(3rem,7vw,5rem) clamp(1.5rem,5vw,4rem);} .k-sec.card{background:var(--card);} .k-sec.bg{background:var(--bg);}
+  .k-sec + .k-sec{border-top:1px solid var(--rule);}
+  .k-head{display:flex;align-items:baseline;justify-content:space-between;gap:2rem;max-width:1300px;margin:0 auto 1.6rem;}
+  .k-head h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--white);margin:0;}
+  .k-head .kicker{color:var(--gray);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:1.2rem;max-width:1300px;margin:0 auto;}
+  .cardx{position:relative;background:var(--card);border:1px solid var(--edge);padding:1.5rem 1.4rem 1.3rem;display:flex;flex-direction:column;}
+  .k-sec.card .cardx{background:var(--bg);}
+  .cardx::before{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;border-top:2px solid var(--orange);border-left:2px solid var(--orange);}
+  .cardx .n{font-family:var(--font-display);font-weight:600;font-size:.72rem;color:var(--orange);letter-spacing:.12em;margin-bottom:.8rem;font-variant-numeric:tabular-nums;}
+  .cardx p{color:var(--gray-light);line-height:1.62;font-size:.93rem;margin:0 0 .4rem;flex:1;}
+  .faq{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,2.2fr);gap:3rem;}
+  .faq-l h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--white);margin:0 0 .8rem;position:sticky;top:6rem;}
+  .faq-l p{color:var(--gray);font-size:.85rem;line-height:1.6;}
+  details{border-top:1px solid var(--line);} details:last-child{border-bottom:1px solid var(--line);}
+  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;font-family:var(--font-display);font-weight:600;font-size:1rem;color:var(--white);}
+  summary::-webkit-details-marker{display:none;} summary::after{content:"+";color:var(--orange);font-weight:400;font-size:1.3rem;line-height:1;}
+  details[open] summary::after{content:"\2212";}
+  details p{color:var(--gray-light);line-height:1.7;font-size:.95rem;margin:0 0 .3rem;} details .src{margin:0 0 1.1rem;}
+  @media(max-width:820px){.faq{grid-template-columns:1fr;gap:1rem;} .faq-l h2{position:static;}}
+
+  .band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(2rem,6vw,5rem);max-width:1300px;margin:0 auto;align-items:start;}
+  .band .kicker{display:block;color:var(--orange);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:.8rem;}
+  .band h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.15;color:var(--white);margin:0;}
+  .band p{color:var(--gray-light);line-height:1.78;font-size:1rem;margin:0;}
+  .band-img{position:relative;min-height:46vh;background:#000;}
+  .band-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85;}
+  .band-img .cap{position:absolute;left:clamp(1.5rem,5vw,4rem);bottom:1.6rem;color:var(--gray-light);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;background:rgba(20,21,25,.7);padding:.4rem .7rem;}
+  @media(max-width:820px){.band{grid-template-columns:1fr;gap:1rem;}}
+
+  .k-hero::after{background:linear-gradient(180deg,rgba(20,21,25,.15) 0%,rgba(20,21,25,.55) 45%,rgba(20,21,25,1) 100%),
+    radial-gradient(60% 55% at 12% 100%,rgba(255,117,23,.22) 0%,rgba(255,117,23,0) 70%);}
+  .k-hero-copy h1{font-size:clamp(2.2rem,5.2vw,3.8rem);max-width:820px;}
+  .k-hero-copy p.lead{font-size:1.08rem;color:var(--white);opacity:.9;}
+  .k-hero-copy .sub{color:var(--gray-light);font-size:.95rem;max-width:600px;margin:-.6rem 0 1.4rem;}
+  .k-sec.card{position:relative;overflow:hidden;}
+  .k-sec.card::before{content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(50% 60% at 100% 0%,rgba(255,117,23,.07) 0%,rgba(255,117,23,0) 70%);}
+  .band{position:relative;}
+  .band .num{position:absolute;left:-.1em;top:-.55em;font-family:var(--font-display);font-weight:800;font-size:7rem;line-height:1;
+    color:transparent;-webkit-text-stroke:1px rgba(180,180,180,.13);pointer-events:none;user-select:none;}
+  .band .l{position:relative;padding-top:1.6rem;}
+  .band .kicker{color:var(--orange);}
+  .band .short{color:var(--white);font-size:1.02rem;line-height:1.6;margin:1.1rem 0 0;font-weight:500;max-width:30rem;}
+  .band .r p{color:var(--gray-light);line-height:1.8;font-size:1.02rem;margin:0 0 1.1rem;max-width:44rem;}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.4rem;}
+  .chips a{font-size:.74rem;letter-spacing:.04em;color:var(--gray-light);text-decoration:none;border:1px solid var(--edge);padding:.32rem .7rem;transition:border-color .2s,color .2s,var(--t-press);}
+  .chips a:hover{border-color:var(--live);color:var(--white);}
+  .chips .lab{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);align-self:center;margin-right:.3rem;}
+  .band-img{min-height:52vh;}
+  .band-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,21,25,.65) 0%,rgba(20,21,25,0) 60%);}
+  .band-img .q{position:absolute;left:clamp(1.5rem,5vw,4rem);bottom:2.4rem;z-index:1;max-width:520px;color:var(--white);font-family:var(--font-display);font-weight:600;font-size:clamp(1.1rem,2.2vw,1.55rem);line-height:1.3;}
+  .band-img .q small{display:block;color:var(--orange);font-family:var(--font-body);font-weight:500;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;margin-top:.7rem;}
+  .cardx h3{font-family:var(--font-display);font-weight:600;font-size:1rem;color:var(--white);margin:0 0 .5rem;line-height:1.3;}
+  .cardx{transition:border-color .2s,var(--t-press);} .cardx:hover{border-color:var(--live);}
+  .cardx .n{margin-bottom:.6rem;}
+  details[open]{border-left:2px solid var(--orange);padding-left:1rem;margin-left:-1.15rem;}
+  details[open] summary{color:var(--orange);}
+  @media(max-width:820px){.band .num{font-size:5rem;} .band-img .q{font-size:1.1rem;bottom:1.4rem;}}
+
+  .band-fig{position:relative;margin:0;background:var(--bg);border-top:1px solid var(--rule);overflow:hidden;}
+  .bf-media{position:relative;aspect-ratio:12/5;max-height:640px;width:100%;}
+  .bf-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center;}
+  .bf-q{position:absolute;left:clamp(1.5rem,5vw,4rem);top:50%;transform:translateY(-50%);width:min(34%,440px);}
+  .bf-q .kicker{display:block;color:var(--orange);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:1rem;}
+  .bf-q .qt{font-family:var(--font-display);font-weight:600;font-size:clamp(1.15rem,1.9vw,1.6rem);line-height:1.32;color:var(--white);margin:0 0 1rem;}
+  .bf-q .qt::before{content:"\201C";color:var(--orange);margin-right:.08em;} .bf-q .qt::after{content:"\201D";color:var(--orange);margin-left:.04em;}
+  .bf-q .who{color:var(--gray-light);font-size:.85rem;margin:0 0 1.2rem;} .bf-q .who a{color:var(--orange);text-decoration:none;display:block;width:fit-content;margin-top:.2rem;font-size:.78rem;}
+  .bf-q .cap{color:var(--gray);font-size:.74rem;line-height:1.55;border-top:1px solid var(--line);padding-top:.8rem;margin:0;}
+  @media(max-width:900px){.bf-media{aspect-ratio:auto;height:62vw;} .bf-media img{object-fit:cover;object-position:80% center;} .bf-q{position:static;transform:none;width:auto;padding:1.4rem clamp(1.5rem,5vw,4rem) 2.4rem;}}
+
+  .band .r strong{color:var(--white);font-weight:600;}
+  .band-draw{max-width:1300px;margin:clamp(2rem,4vw,3rem) auto 0;}
+  .band-draw img{display:block;width:100%;height:auto;}
+  .bd-caps{display:grid;gap:1.4rem;margin-top:.4rem;}
+  .bd-caps.c3{grid-template-columns:repeat(3,1fr);} .bd-caps.c2{grid-template-columns:repeat(2,1fr);}
+  .bd-caps div{color:var(--gray-light);font-size:.9rem;line-height:1.6;padding-right:1rem;}
+  .bd-caps div span{display:block;font-family:var(--font-display);font-weight:600;color:var(--white);font-size:.95rem;margin-bottom:.3rem;}
+  .bd-caps div span::before{content:"";display:inline-block;width:18px;height:2px;background:var(--orange);vertical-align:middle;margin-right:.6rem;}
+  .bd-src{grid-column:1/-1;color:var(--gray);font-size:.76rem;margin:.2rem 0 0;border-top:1px solid var(--line);padding-top:.8rem;}
+  .bd-src a{color:var(--orange);text-decoration:none;}
+  .check{max-width:1300px;margin:0 auto 2.6rem;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:2rem;align-items:center;
+    position:relative;background:linear-gradient(120deg,rgba(255,117,23,.12) 0%,rgba(255,117,23,.03) 55%,rgba(255,117,23,0) 100%),var(--card);
+    border:1px solid rgba(255,117,23,.35);border-left:3px solid var(--orange);padding:1.8rem 2rem;}
+  .check h3{font-family:var(--font-display);font-weight:700;font-size:clamp(1.25rem,2.2vw,1.6rem);color:var(--white);margin:.4rem 0 .6rem;}
+  .check .kicker{color:var(--orange);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;}
+  .check p{color:var(--gray-light);line-height:1.65;font-size:.95rem;margin:0 0 .4rem;max-width:36rem;}
+  .ck-n{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;}
+  .ck-n div{border-left:1px solid var(--edge);padding-left:1.2rem;}
+  .ck-n b{display:block;font-family:var(--font-display);font-weight:800;font-size:clamp(2.6rem,5vw,3.8rem);line-height:1;color:var(--white);font-variant-numeric:tabular-nums;}
+  .ck-n b small{font-size:.38em;font-weight:600;color:var(--orange);margin-left:.15em;}
+  .ck-n span{display:block;color:var(--gray-light);font-size:.82rem;line-height:1.5;margin-top:.5rem;}
+  .tk-row{max-width:1300px;margin:0 auto 1.4rem;display:grid;grid-template-columns:170px minmax(0,1fr);gap:1.6rem;align-items:start;}
+  .tk-lab{padding-top:1.3rem;border-top:1px solid var(--edge-hi);}
+  .tk-lab .kicker{color:var(--orange);font-size:.7rem;letter-spacing:.14em;}
+  .tk-lab h3{font-family:var(--font-display);font-weight:700;font-size:1.1rem;color:var(--white);margin:.3rem 0 0;}
+  .tk-row .cards{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .faq-l h2{position:static;}
+  .fq-in{position:sticky;top:6rem;}
+  .fq-n{display:flex;gap:2rem;margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid var(--line);}
+  .fq-n b{display:block;font-family:var(--font-display);font-weight:800;font-size:2.2rem;line-height:1;color:var(--white);}
+  .fq-n span{color:var(--gray);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;}
+  .k-next{padding-top:clamp(3rem,6vw,4.5rem);padding-bottom:clamp(3rem,6vw,4.5rem);}
+  .nx{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem;} .nx-main{grid-column:span 2;}
+  .nx a{position:relative;display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--edge);background:var(--card);padding:1.6rem 1.5rem;transition:border-color .2s,var(--t-press);}
+  .nx a:hover{border-color:var(--live);}
+  .nx a::before{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;border-top:2px solid var(--orange);border-left:2px solid var(--orange);}
+  .nx .kicker{color:var(--gray);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.8rem;}
+  .nx strong{font-family:var(--font-display);font-weight:700;color:var(--white);font-size:1.15rem;line-height:1.25;margin-bottom:.5rem;}
+  .nx em{font-style:normal;color:var(--gray-light);font-size:.88rem;line-height:1.55;}
+  .nx-main{background:linear-gradient(135deg,rgba(255,117,23,.14) 0%,rgba(255,117,23,0) 60%),var(--card)!important;}
+  .nx-main strong{font-size:clamp(1.5rem,2.8vw,2.1rem);}
+  .nx-main .kicker{color:var(--orange);}
+  .nx-main i{font-style:normal;color:var(--orange);font-weight:600;font-size:.9rem;margin-top:auto;padding-top:1.2rem;}
+  @media(max-width:980px){.check{grid-template-columns:1fr;} .tk-row{grid-template-columns:1fr;gap:.8rem;} .tk-row .cards{grid-template-columns:1fr;} .nx{grid-template-columns:1fr 1fr;} .nx-main{grid-column:1/-1;}} @media(max-width:600px){.nx{grid-template-columns:1fr;}}
+  @media(max-width:760px){.bd-caps.c3,.bd-caps.c2{grid-template-columns:1fr;gap:1rem;} .band-draw{overflow-x:auto;} .band-draw picture{display:block;min-width:720px;}}
+.k-hero{min-height:clamp(470px,37.5vw,680px);align-items:center;}
+ .k-hero-media{background:var(--bg);} .k-hero-media img{object-fit:contain;object-position:right center;}
+ .k-hero-copy{padding-top:2rem;padding-bottom:2rem;max-width:640px;} .k-hero-copy p.lead,.k-hero-copy .sub{max-width:470px;}
+ .k-hero-copy h1{font-size:clamp(2rem,3.5vw,3.3rem);max-width:520px;}
+ .k-hero::after{background:linear-gradient(90deg,rgba(20,21,25,.95) 0%,rgba(20,21,25,.75) 30%,rgba(20,21,25,0) 46%),linear-gradient(180deg,rgba(20,21,25,0) 80%,rgba(20,21,25,1) 100%);}
+ @media(max-width:980px){.k-hero{align-items:flex-end;min-height:78vh;} .k-hero-media img{object-fit:cover;object-position:62% center;} .k-hero::after{background:linear-gradient(180deg,rgba(20,21,25,.5) 0%,rgba(20,21,25,.82) 45%,rgba(20,21,25,1) 100%);}}
+  summary h3{font:inherit;color:inherit;margin:0;display:inline;}
+
+  /* ===================== immersive pass ===================== */
+  /* One continuous canvas: no section switches colour; depth comes from a fixed
+     blueprint grid and slow ambient light that drift as you read. */
+  .kb-atmos{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;}
+  .kb-atmos::before{content:"";position:absolute;inset:-60px;
+    background-image:linear-gradient(rgba(180,180,180,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(180,180,180,.045) 1px,transparent 1px);
+    background-size:60px 60px;transform:translate3d(0,var(--gy,0px),0);
+    -webkit-mask-image:radial-gradient(ellipse 80% 75% at 62% 45%,#000 15%,transparent 78%);mask-image:radial-gradient(ellipse 80% 75% at 62% 45%,#000 15%,transparent 78%);}
+  .kb-atmos i{position:absolute;border-radius:50%;will-change:transform;}
+  .kb-atmos .g1{width:80vmax;height:80vmax;left:-38vmax;top:18vh;background:radial-gradient(circle,rgba(255,117,23,.11) 0%,rgba(255,117,23,.03) 35%,rgba(255,117,23,0) 62%);transform:translate3d(0,var(--g1,0px),0);}
+  .kb-atmos .g2{width:70vmax;height:70vmax;right:-34vmax;top:-10vh;background:radial-gradient(circle,rgba(255,154,82,.07) 0%,rgba(255,154,82,0) 60%);transform:translate3d(0,var(--g2,0px),0);}
+  .kb-atmos .g3{width:60vmax;height:60vmax;left:35vw;top:55vh;background:radial-gradient(circle,rgba(170,185,210,.045) 0%,rgba(170,185,210,0) 60%);transform:translate3d(var(--g3,0px),0,0);}
+  .k-sec,.k-sec.bg,.k-sec.card,.band-fig{background:transparent!important;border-top:0!important;}
+  .k-sec{position:relative;}
+  .k-sec.card::before{background:radial-gradient(ellipse 70% 60% at 50% 50%,rgba(255,255,255,.022) 0%,rgba(255,255,255,0) 72%)!important;}
+  .k-sec.card .cardx{background:var(--card);}
+  /* sections are separated by a soft hairline that fades out at both ends */
+  .k-sec + .k-sec::after,.band-fig + .k-sec::after,.k-sec + .band-fig::after{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);
+    width:min(1100px,86%);height:1px;background:linear-gradient(90deg,rgba(180,180,180,0),rgba(180,180,180,.13) 50%,rgba(180,180,180,0));pointer-events:none;}
+  /* the hero hands off into the canvas instead of ending on an edge */
+  #episodes{position:relative;}
+  #episodes::before{content:"";position:absolute;left:0;right:0;top:0;height:240px;background:linear-gradient(180deg,var(--bg) 0%,rgba(20,21,25,0) 100%);pointer-events:none;}
+  #episodes > *{position:relative;}
+  .k-next{position:relative;}
+  /* .k-next::before, a 220px fade to the solid ground, is gone: it ended in a straight line across the page's glow, above the footer's ridge (audit 22 Dec 2026, 1.10, knowledge-1) */
+  .k-next .nx{position:relative;}
+  /* diagrams dissolve into the canvas: the grid shows through their background */
+  .bf-media img,.band-draw img{mix-blend-mode:lighten;}
+  .bf-media{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);}
+  /* reading progress */
+  .kb-progress{position:fixed;top:0;left:0;right:0;height:2px;transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:9999;pointer-events:none;
+    background:linear-gradient(90deg,var(--orange),var(--orange-lite));box-shadow:0 0 12px rgba(255,117,23,.55);}
+  /* reveal on scroll (only when JS is running, so nothing is hidden without it) */
+  .kr-on .kr{opacity:0;transform:translate3d(0,26px,0);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s);}
+  .kr-on .kr.in{opacity:1;transform:none;}
+  .kr-on .kr-wipe img{clip-path:inset(0 100% 0 0);transition:clip-path 1.8s cubic-bezier(.65,0,.2,1) .15s;}
+  .kr-on .kr-wipe.in img{clip-path:inset(0 0 0 0);}
+  .band .l .kicker::before{content:"";display:inline-block;vertical-align:middle;height:1px;width:22px;margin-right:.6rem;background:var(--orange);transition:width .8s ease .35s,margin .8s ease .35s;}
+  .kr-on .band .l.kr:not(.in) .kicker::before{width:0;margin-right:0;}
+  /* depth: ghost numerals and the hero drawing move at their own pace */
+  .band .num{transform:translate3d(0,var(--py,0px),0);will-change:transform;}
+  .k-hero{overflow:hidden;}
+  .k-hero-media img{transform:translate3d(0,var(--hy,0px),0) scale(var(--hs,1));transform-origin:70% 50%;will-change:transform;}
+  /* a soft light follows the pointer across cards */
+  .cardx,.nx a,.check{background-image:radial-gradient(280px circle at var(--mx,50%) var(--my,-60%),rgba(255,117,23,.10),rgba(255,117,23,0) 65%);}
+  .check{background-image:radial-gradient(360px circle at var(--mx,20%) var(--my,-60%),rgba(255,117,23,.12),rgba(255,117,23,0) 65%),linear-gradient(120deg,rgba(255,117,23,.12) 0%,rgba(255,117,23,.03) 55%,rgba(255,117,23,0) 100%);}
+  @media(prefers-reduced-motion:reduce){
+    .kr-on .kr{opacity:1;transform:none;transition:none;} .kr-on .kr-wipe img{clip-path:none;transition:none;}
+    .band .num,.k-hero-media img,.kb-atmos::before,.kb-atmos i{transform:none!important;}
+  }
+
+  /* ===== Horizon (PROJECT_HANDOFF.md 68, 75) ================================
+     Light is never cut, lines fade at their ends, panels are lit rather than
+     boxed. A lighter section fades in and out instead of being a grey slab
+     with two cut edges; section rules fade; cards are lit from the bracket
+     corner; the "check" box is lit from its orange edge with no drawn frame. */
+  .k-sec.card{background:linear-gradient(180deg,transparent 0%,var(--card) 16%,var(--card) 84%,transparent 100%);}
+  .k-sec + .k-sec,.band-fig{border-image:linear-gradient(90deg,transparent,var(--rule) 12%,var(--rule) 88%,transparent) 1;}
+  .kb-take li,.kb-qa,details{border-image:linear-gradient(90deg,var(--line),var(--line) 70%,transparent) 1;}
+  .cardx,.k-sec.card .cardx,.nx a{
+    background:radial-gradient(120% 120% at 0% 0%,rgba(180,180,180,.075) 0%,rgba(180,180,180,.025) 45%,transparent 78%);
+    border:0;border-top:1px solid;border-image:linear-gradient(90deg,var(--edge-hi),var(--line) 55%,transparent) 1;}
+  .nx a:hover{background:radial-gradient(120% 120% at 0% 0%,rgba(255,117,23,.09) 0%,rgba(180,180,180,.03) 45%,transparent 78%);}
+  .check{background:radial-gradient(90% 160% at 0% 50%,rgba(255,117,23,.13) 0%,rgba(255,117,23,.04) 50%,transparent 85%);
+    border:0;border-left:3px solid var(--orange);}
+</style>
+<!--v4p:polish--><style>html body .k-hero{overflow:hidden}@media (min-width:1200px){html body .k-hero-media:not(:has(text)){transform:scale(1.28);transform-origin:88% 50%}html body .k-hero-copy h1{font-size:clamp(2.6rem,4.6vw,4.4rem);max-width:15ch}}@media (min-width:761px) and (max-width:1199px){html body .k-hero-media{transform:scale(.72);transform-origin:100% 50%}}@media (min-width:1200px) and (max-width:1439px){html body .k-hero-media:has(text){transform:scale(.86);transform-origin:100% 50%}}html body .faq-r summary{padding:1.35rem 0;font-size:clamp(1.08rem,1.5vw,1.3rem);line-height:1.35}html body .faq-r details[open]{padding-left:1.5rem;margin-left:-1.625rem}html body[data-v2] .faq .faq-r details p{font-size:clamp(1.08rem,1.5vw,1.3rem);line-height:1.7;max-width:46rem}html body .faq-r details .src{font-size:var(--fs-body)}html body .faq-r details .src span{font-size:inherit}html body .faq-r details .src{display:inline-block;margin-bottom:1.3rem}html body .faq .faq-l p{font-size:var(--fs-body);line-height:1.65;color:var(--gray-light)}@media (max-width:760px){html body .faq-r details[open]{margin-left:0;padding-left:1rem}html body .faq-r details .src{display:block;margin:0 0 .5rem}html body .faq-r details .src + .src{margin-left:0}html body .faq-r details .src:last-of-type{margin-bottom:1.3rem}}html.v4-kbc .k-hero-media{perspective:1200px}html.v4-kbc .k-hero-media>:is(svg,canvas){transform:translate3d(0,var(--py,0px),0) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .9s var(--ease);will-change:transform}html.v4-kbc .faq-r details{overflow:hidden}</style><script>(function () {
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var html = document.documentElement; html.classList.add('v4-kbc');
+  function ready(f) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', f); else f(); }
+  ready(function () {
+    /* the hero drawing (or the encyclopedia's moving wing): drifts slower than the page, and on a desktop leans towards the mouse */
+    var media = document.querySelector('.k-hero-media'), art = media && media.querySelector(':scope > svg, :scope > canvas'), raf = 0;
+    function tick() {
+      raf = 0; if (!art) return;
+      var y = Math.min(window.scrollY, window.innerHeight);
+      art.style.setProperty('--py', (y * 0.25).toFixed(1) + 'px');
+    }
+    if (art) {
+      window.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
+      if (window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        var hero = document.querySelector('.k-hero');
+        hero.addEventListener('pointermove', function (e) {
+          if (e.pointerType !== 'mouse') return;
+          var r = hero.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, yy = (e.clientY - r.top) / r.height - 0.5;
+          art.style.setProperty('--ry', (x * 6).toFixed(2) + 'deg'); art.style.setProperty('--rx', (-yy * 4).toFixed(2) + 'deg');
+        });
+        hero.addEventListener('pointerleave', function () { art.style.removeProperty('--rx'); art.style.removeProperty('--ry'); });
+      }
+    }
+    /* the questions glide open and closed */
+    var EASE = 'cubic-bezier(.2,.8,.2,1)';
+    document.querySelectorAll('.faq-r details').forEach(function (d) {
+      var sum = d.querySelector('summary'); if (!sum || !d.animate) return;
+      var anim = null;
+      sum.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (anim) anim.cancel();
+        var start = d.offsetHeight;
+        if (d.open) {
+          var end = sum.offsetHeight;
+          anim = d.animate({ height: [start + 'px', end + 'px'] }, { duration: 380, easing: EASE });
+          anim.onfinish = function () { d.open = false; anim = null; d.style.height = ''; };
+        } else {
+          d.style.height = start + 'px'; d.open = true;
+          var full = d.scrollHeight; d.style.height = '';
+          anim = d.animate({ height: [start + 'px', full + 'px'] }, { duration: 460, easing: EASE });
+          anim.onfinish = function () { anim = null; };
+          var kids = [].slice.call(d.children).filter(function (k) { return k !== sum; });
+          kids.forEach(function (k, i) { k.animate({ opacity: [0, 1], transform: ['translateY(6px)', 'none'] }, { duration: 420, delay: 80 + i * 40, easing: EASE, fill: 'backwards' }); });
+        }
+      });
+    });
+  });
+})();</script><!--/v4p:polish-->
+<!-- site-schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://paraglidingatlas.com/#organization",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "email": "aninder@paraglidingatlas.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://paraglidingatlas.com/assets/logo/atlas-logo-white.png"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Aninder Singh"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Olav Troviks Vei M 68",
+    "postalCode": "0864",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+   },
+   "identifier": "937116934",
+   "sameAs": [
+    "https://www.youtube.com/@ParaglidingAtlas",
+    "https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803",
+    "https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec",
+    "https://www.patreon.com/cw/ParaglidingAtlas",
+    "https://www.instagram.com/anindersingh13",
+    "https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445",
+    "https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://paraglidingatlas.com/#website",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://paraglidingatlas.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Knowledge Base",
+     "item": "https://paraglidingatlas.com/knowledge-base.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Technical Focus & Flight Safety",
+     "item": "https://paraglidingatlas.com/knowledge-base/technical.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Know Your Equipment",
+     "item": "https://paraglidingatlas.com/knowledge-base/know-your-equipment.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How big should my reserve parachute be?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Bigger than the marketing suggests. Urs Haari's test is whether the reserve dominates the paraglider whatever the paraglider does, and he says a 20 square metre canopy for an 80 kg pilot will not. Certification allows a 1:1 glide, so small reserves pass by gliding, which becomes a downplane once a wing is attached. Buy surface, and if you insist on small, carry two."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Round, square or Rogallo: which reserve is safest?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "All of them, and none of them, according to Haari, who has tested nearly everything on the market. There are good and bad rounds, squares and Rogallos. What separates them is whether the design has been tested hundreds of times in real openings or only described in a brochure. A steerable reserve only helps if you have practised steering it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What do I do if my reserve does not open?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Get active. Haari says the pilots who throw and then wait are the ones who never see an opening; there are ways to help a hesitating canopy, and they need to be learned before the day. As it inflates, neutralise the paraglider with a B-stall or C-stall so the two stop fighting. Only after that, if there is height, steer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I steer a non-steerable reserve?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A little, and it can be enough. Pull in the lines on one side of a round or square canopy and it will drift the other way; Haari uses it to avoid a power line, a house or a river, not to pick a landing. It works better with some wind. Try it over water first, because the first time is not the time to find out."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I air my reserve on the grass before repacking?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Light reserve fabric can be ruined in two or three moves on freshly cut grass, and the damage does not show until the canopy is hung under strong light. Haari's method: pull it in a simulator to check it comes out, avoid any sharp edge, and hang it on its lines indoors for 48 hours before packing it the way the manual says."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a thin crumple protector as safe as foam?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not in the way that matters, argues Zsolt Ero. It can pass the peak-G drop test, but a honeycomb does nothing until its threshold and then collapses at once, delivering the load as a step. The ejection-seat research the standard leans on links that rate of rise, the jerk, to fractured vertebrae. Foam and airbags compress progressively, and the older race harnesses came in under the limit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I read a harness test report?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Every certified harness has a published drop-test graph of G against time. Most pilots look up the peak and stop. Ero says to look at the shape of the first rise: a smooth curve means a spring-like protector, a near-vertical corner means a crumple structure that did nothing until it gave way. The peak matters less than how suddenly it arrives."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I fly with a climbing or cycling helmet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can, but it is not a flying helmet. Christian Ciech says the vents that make them cool to hike in fail the EN 966 penetration test outright, and their sharp edges can catch lines. A motorcycle helmet fails for the opposite reasons: too heavy for hours of flying, and its visor and vents protrude beyond the 5 mm the standard allows."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How often should I replace my helmet and carabiners?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Helmet: after any real crash, and otherwise the five-year rule is a recommendation for helmets that get dropped and forgotten, not a law for one that is looked after. Carabiners: aluminium fatigues from cyclic loads with no visible sign, so five years is the guidance, sooner for acro, and steel is not immune. Rinse after salt air, store dry."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does a paraglider need trimming, and when?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Lines shrink with use and the cascade knots tighten, so a new wing that inflates 10 to 15 mm fast settles to zero over its first hours and then drifts slow. A slow competition wing climbs badly and recovers worse. Brett Janaway trims after about 20 to 30 hours, checks again as it stabilises, and never spirals a trimmed comp wing down. If it flies nicely, do not touch it."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- /site-schema --><script src="../assets/v4/v2.js?v=65d2113c"></script>
+<script src="../assets/v4/v2-immersive.js?v=edb42602"></script>
+<!-- app --><link rel="manifest" href="../assets/v4/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/v4/img/app-180.png">
+<script defer src="../assets/v4/pwa.js?v=7c836a4a"></script><!-- /app -->
+</head>
+<body data-v2="kb">
+
+<div class="page-wrap">
+
+<nav>
+  <span class="nav-corner-l"></span>
+  <span class="nav-corner-r"></span>
+  <span class="nav-coords">59.9139°N · 10.7522°E</span>
+  <a href="../index.html" class="wordmark"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100"></a>
+  <div class="nav-links v4-nav">
+    <a href="../expeditions.html">Expeditions</a>
+    <span class="nav-sep">|</span>
+    <a href="../podcast.html">Podcast</a>
+    <span class="nav-sep">|</span>
+    <a href="../knowledge-base.html" aria-current="page" class="is-here">Knowledge Base</a>
+    <span class="nav-sep">|</span>
+    <a href="../about.html">About</a>
+    <span class="nav-sep">|</span>
+    <a class="v4-wr" href="../record-attempt.html" title="Speed Record"><svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M6 1.5h9"/><path d="M2 5h13"/><path d="M8 8.5h7"/></svg>Speed Record</a>
+    <!-- v4:live --><span class="nav-sep">|</span>
+    <a class="v4-live v4-cal" href="../srs-2027-calendar.html" title="SRS 2027 Calendar"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">SRS 2027 Calendar</span><span class="v4-live-s" aria-hidden="true">Calendar</span></a><!-- /v4:live -->
+  </div>
+  <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Search</span></button><!-- /v4:search -->
+  <a href="../enquire.html" class="nav-cta" data-hover><span>Enquire Now</span></a>
+</nav>
+<div class="nav-chevron"></div>
+<main id="v4-main">
+
+<header class="k-hero"><div class="k-hero-media"><svg data-kb="kb-know-your-equipment" class="kbd kbd-hero dk dk-rs-kye" viewBox="0 0 1600 600" preserveAspectRatio="xMaxYMid meet" role="img" aria-labelledby="dk-rs-kye-t dk-rs-kye-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-rs-kye-t">A reserve in use, and the 1:1 glide</title><desc id="dk-rs-kye-d">A reserve in use: a round canopy above, the pilot under it, the neutralised paraglider hanging alongside, and the two speeds that certification allows to be equal: 5.5 m/s down and 5.5 m/s forward, a 1:1 glide. Big enough to dominate the wing, or it does not work.</desc><defs><radialGradient id="rs-kye-g" gradientUnits="userSpaceOnUse" cx="1040" cy="173.3" r="300"><stop offset="0" stop-color="#ff7517" stop-opacity="0.12"/><stop offset="0.4" stop-color="#ff7517" stop-opacity="0.041999999999999996"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient><linearGradient id="rs-kye-fl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#141519" stop-opacity="1"/><stop offset="1" stop-color="#141519" stop-opacity="0"/></linearGradient></defs><circle cx="1040" cy="173.3" r="300" fill="url(#rs-kye-g)"/><path class="f" d="M822.1 197.3l-.4-5.2 .2-5.3 .7-5.4 1.4-5.4 2-5.4 2.5-5.4 3.1-5.4 3.7-5.4 4.3-5.4 4.8-5.3 5.3-5.3 5.9-5.2 6.3-5.1 6.9-4.9 7.3-4.9 7.8-4.7 8.2-4.6 8.6-4.5 9-4.2 9.3-4.1 9.7-3.9 10-3.6 10.2-3.5 10.5-3.3 10.8-3 10.9-2.7 11.1-2.6 11.2-2.2 11.3-2 11.4-1.8 11.4-1.4 11.4-1.2 11.4-.9 11.4-.7 11.2-.3 11.2-.1 11 .2 10.8 .5 10.6 .8 10.4 1.1 10.1 1.3 9.8 1.7 9.5 1.8 9.1 2.2 8.8 2.4 8.4 2.7 7.9 2.9 7.6 3.1 7 3.4 6.6 3.5 6.1 3.8 5.6 4 5 4.2 4.5 4.3 3.9 4.6 3.4 4.6 2.8 4.8 2.2 5 1.6 5 1.1 5.1 0 0-.3 .1-.9 .3-1.5 .4-2 .7-2.6 .7-3.2 1-3.7 1.1-4.3 1.2-4.8 1.4-5.3 1.5-5.9 1.7-6.3 1.7-6.8 1.9-7.3 1.9-7.7 2-8.2 2.1-8.5 2.1-9 2.1-9.2 2.2-9.7 2.1-9.9 2.2-10.2 2.1-10.4 2.2-10.7 2-10.9 2.1-11 1.9-11.2 1.9-11.2 1.8-11.4 1.8-11.4 1.6-11.4 1.6-11.4 1.4-11.3 1.4-11.3 1.3-11.1 1.1-11 1.1-10.9 .9-10.6 .8-10.4 .8-10.1 .6-9.9 .6-9.5 .5-9.1 .4-8.8 .3-8.4 .3-8 .2-7.6 .2-7 .1-6.6 0-6.1 .1-5.5 0-5 0-4.5 0-3.9-.1-3.3 0-2.7 0-2.1-.1-1.5 0-1 0-.3 0z"/><path class="o" d="M822.1 197.3l-.4-5.2 .2-5.3 .7-5.4 1.4-5.4 2-5.4 2.5-5.4 3.1-5.4 3.7-5.4 4.3-5.4 4.8-5.3 5.3-5.3 5.9-5.2 6.3-5.1 6.9-4.9 7.3-4.9 7.8-4.7 8.2-4.6 8.6-4.5 9-4.2 9.3-4.1 9.7-3.9 10-3.6 10.2-3.5 10.5-3.3 10.8-3 10.9-2.7 11.1-2.6 11.2-2.2 11.3-2 11.4-1.8 11.4-1.4 11.4-1.2 11.4-.9 11.4-.7 11.2-.3 11.2-.1 11 .2 10.8 .5 10.6 .8 10.4 1.1 10.1 1.3 9.8 1.7 9.5 1.8 9.1 2.2 8.8 2.4 8.4 2.7 7.9 2.9 7.6 3.1 7 3.4 6.6 3.5 6.1 3.8 5.6 4 5 4.2 4.5 4.3 3.9 4.6 3.4 4.6 2.8 4.8 2.2 5 1.6 5 1.1 5.1 0 0-.3 .1-.9 .3-1.5 .4-2 .7-2.6 .7-3.2 1-3.7 1.1-4.3 1.2-4.8 1.4-5.3 1.5-5.9 1.7-6.3 1.7-6.8 1.9-7.3 1.9-7.7 2-8.2 2.1-8.5 2.1-9 2.1-9.2 2.2-9.7 2.1-9.9 2.2-10.2 2.1-10.4 2.2-10.7 2-10.9 2.1-11 1.9-11.2 1.9-11.2 1.8-11.4 1.8-11.4 1.6-11.4 1.6-11.4 1.4-11.3 1.4-11.3 1.3-11.1 1.1-11 1.1-10.9 .9-10.6 .8-10.4 .8-10.1 .6-9.9 .6-9.5 .5-9.1 .4-8.8 .3-8.4 .3-8 .2-7.6 .2-7 .1-6.6 0-6.1 .1-5.5 0-5 0-4.5 0-3.9-.1-3.3 0-2.7 0-2.1-.1-1.5 0-1 0-.3 0z"/><path class="g" d="M822.1 197.3l0 0"/><path class="g" d="M858.5 192.2l-7.7-54.8"/><path class="g" d="M894.8 187.1l-10.4-73.8"/><path class="g" d="M931.1,182 L919,96.2"/><path class="g" d="M967.4 176.9l-13.1-93.4"/><path class="g" d="M1003.7,171.8 L990,74.1"/><path class="g" d="M1040 166.7l-13.9-99.1"/><path class="g" d="M1076.3 161.6l-13.7-97.7"/><path class="g" d="M1112.6 156.5l-13.1-93.4"/><path class="g" d="M1148.9 151.4l-12-85.8"/><path class="g" d="M1185.2 146.3l-10.3-73.9"/><path class="g" d="M1221.5 141.2l-7.6-54.8"/><path class="g" d="M1257.9 136l0 0"/><path class="d" d="M822.1 197.3l.3 0 1 0 1.5 0 2.1 .1 2.7 0 3.3 0 3.9 .1 4.5 0 5 0 5.5 0 6.1-.1 6.6 0 7-.1 7.6-.2 8-.2 8.4-.3 8.8-.3 9.1-.4 9.5-.5 9.9-.6 10.1-.6 10.4-.8 10.6-.8 10.9-.9 11-1.1 11.1-1.1 11.3-1.3 11.3-1.4 11.4-1.4 11.4-1.6 11.4-1.6 11.4-1.8 11.2-1.8 11.2-1.9 11-1.9 10.9-2.1 10.7-2 10.4-2.2 10.2-2.1 9.9-2.2 9.7-2.1 9.2-2.2 9-2.1 8.5-2.1 8.2-2.1 7.7-2 7.3-1.9 6.8-1.9 6.3-1.7 5.9-1.7 5.3-1.5 4.8-1.4 4.3-1.2 3.7-1.1 3.2-1 2.6-.7 2-.7 1.5-.4 .9-.3 .3-.1"/><path class="g" d="M822.1 197.3l157.9 204"/><path class="g" d="M853.3,192.9 L980,401.3"/><path class="g" d="M884.4,188.5 L980,401.3"/><path class="g" d="M915.5,184.2 L980,401.3"/><path class="g" d="M946.6,179.8 L980,401.3"/><path class="g" d="M977.8 175.4l2.2 225.9"/><path class="g" d="M1008.9,171 L980,401.3"/><path class="g" d="M1040 166.7l-60 234.6"/><path class="g" d="M1071.1 162.3l-91.1 239"/><path class="g" d="M1102.2,157.9 L980,401.3"/><path class="g" d="M1133.4,153.5 L980,401.3"/><path class="g" d="M1164.5,149.2 L980,401.3"/><path class="g" d="M1195.6,144.8 L980,401.3"/><path class="g" d="M1226.7,140.4 L980,401.3"/><path class="g" d="M1257.9,136 L980,401.3"/><path class="f" d="M972,378.7 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0"/><path class="o" d="M972,378.7 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0"/><path class="f" d="M969.3 388l24 2.7 9.4 26.6-21.4 12-21.3-8z"/><path class="o" d="M969.3 388l24 2.7 9.4 26.6-21.4 12-21.3-8z"/><path class="f" d="M845.5 279.7l-.3-3.2-.7-3.1-1.2-3-1.7-3-2.3-2.9-2.7-2.7-3.2-2.7-3.6-2.5-4.1-2.4-4.5-2.2-4.8-2.1-5.1-1.9-5.4-1.7-5.5-1.5-5.7-1.3-5.7-1.1-5.8-.9-5.7-.7-5.7-.5-5.5-.3-5.4 0-5.2 .2-5 .4-4.8 .6-4.6 .9-4.4 1-4.2 1.3-3.9 1.4-3.8 1.7-3.6 1.8-3.5 2-3.3 2.2-3.1 2.3-3 2.5-2.9 2.6-2.8 2.7-2.5 2.9-2.5 2.9-2.2 3-2 3.1 0 14.7 2-3.1 2.2-3 2.5-3 2.5-2.8 2.8-2.7 2.9-2.7 3-2.4 3.1-2.4 3.3-2.1 3.5-2.1 3.6-1.8 3.8-1.6 3.9-1.5 4.2-1.2 4.4-1.1 4.6-.8 4.8-.6 5-.4 5.2-.2 5.4 0 5.5 .3 5.7 .4 5.7 .7 5.8 .9 5.7 1.2 5.7 1.3 5.5 1.5 5.4 1.7 5.1 1.9 4.8 2.1 4.5 2.2 4.1 2.4 3.6 2.5 3.2 2.6 2.7 2.8 2.3 2.9 1.7 3 1.2 3 .7 3.1 .3 3.2z"/><path class="d" d="M845.5 279.7l-.3-3.2-.7-3.1-1.2-3-1.7-3-2.3-2.9-2.7-2.7-3.2-2.7-3.6-2.5-4.1-2.4-4.5-2.2-4.8-2.1-5.1-1.9-5.4-1.7-5.5-1.5-5.7-1.3-5.7-1.1-5.8-.9-5.7-.7-5.7-.5-5.5-.3-5.4 0-5.2 .2-5 .4-4.8 .6-4.6 .9-4.4 1-4.2 1.3-3.9 1.4-3.8 1.7-3.6 1.8-3.5 2-3.3 2.2-3.1 2.3-3 2.5-2.9 2.6-2.8 2.7-2.5 2.9-2.5 2.9-2.2 3-2 3.1 0 14.7 2-3.1 2.2-3 2.5-3 2.5-2.8 2.8-2.7 2.9-2.7 3-2.4 3.1-2.4 3.3-2.1 3.5-2.1 3.6-1.8 3.8-1.6 3.9-1.5 4.2-1.2 4.4-1.1 4.6-.8 4.8-.6 5-.4 5.2-.2 5.4 0 5.5 .3 5.7 .4 5.7 .7 5.8 .9 5.7 1.2 5.7 1.3 5.5 1.5 5.4 1.7 5.1 1.9 4.8 2.1 4.5 2.2 4.1 2.4 3.6 2.5 3.2 2.6 2.7 2.8 2.3 2.9 1.7 3 1.2 3 .7 3.1 .3 3.2z"/><path class="g" d="M844.5 288.1l47.8 102.6 78.4 9.3"/><path class="g" d="M829.8 271.3l55.1 111 85.8 17.7"/><path class="g" d="M800.4 259.5l69.8 116.9 100.5 23.6"/><path class="g" d="M766.3 254.7l86.8 119.3 117.6 26"/><path class="g" d="M736.9 257.8l101.5 117.8 132.3 24.4"/><path class="g" d="M714.6 268.1l112.7 112.6 143.4 19.3"/><path class="g" d="M697.8 284.1l121.1 104.6 151.8 11.3"/><text x="766.7" y="328" class="sub" text-anchor="middle">the paraglider, neutralised</text><path class="fa" style="fill-opacity:.08" d="M1320 220l200 0 0 200z"/><path class="a" d="M1320 220l0 193"/><path class="fa" d="M1320 420l-3.2-10 6.4 0z"/><path class="a" d="M1320 220l193 0"/><path class="fa" d="M1520 220l-10 3.2 0-6.4z"/><path class="a" d="M1320 220l200 200" style="stroke-dasharray:6 5"/><path class="fl" d="M1320 220l200 200" fill="none" stroke="#f6f4f4" stroke-opacity="0.6" stroke-width="1.4" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path class="a" d="M1366,220 A46,46 0 0,1 1352.5,252.5"/><text x="1373.6" y="246.2" class="val">45°</text><text x="1310" y="320" class="val" text-anchor="end">5.5 m/s down</text><text x="1420" y="208" class="val" text-anchor="middle">5.5 m/s forward</text><text x="1520" y="440" class="tv" text-anchor="end">a 1:1 glide is allowed</text><text x="1520" y="456" class="sub" text-anchor="end">certified, and still gliding</text><text x="1286.7" y="120" class="sub">big enough to dominate the wing,</text><text x="1286.7" y="134.7" class="sub">or it does not work</text><path class="h" d="M640 546.7l960 0"/><rect x="638" y="0" width="120" height="600" fill="url(#rs-kye-fl)"/><rect x="0" y="0" width="639" height="600" fill="#141519"/></svg><!--/kb--></div><div class="k-hero-copy"><p class="breadcrumb"><a href="../knowledge-base.html">Knowledge Base</a> / <a href="technical.html">Technical Focus &amp; Flight Safety</a> / Know Your Equipment</p><span class="kicker">Know Your Equipment</span><h1>What Your Gear Can And Cannot Do</h1><p class="lead">Reserves, harness protectors, helmets, carabiners and lines, from the people who design, test and repack them, with what the certification stamp does and does not promise.</p><p class="sub">Six conversations. A reserve designer with 400 openings, a pilot who reverse-engineered the harness standard, the helmet maker who was also a world champion, a competition trimmer, and a whitepaper on why a carabiner that looks fine can still fail.</p><div class="k-stats"><span><b>8</b>conversations</span><span><b>6h 39m</b></span><span><b>57</b>chapters</span><span><b>61,893</b>words transcribed</span></div></div></header>
+<div class="dst-jump v4u-jump" role="navigation" aria-label="On this page">
+  <div class="dst-jump-in">
+    <a href="#episodes">The Eight Conversations</a>
+    <a href="#k-reserves">Reserves</a>
+    <a href="#k-deploying">Deploying</a>
+    <a href="#k-wear">Wear</a>
+    <a href="#k-harness">Harness</a>
+    <a href="#k-helmet">Helmet</a>
+    <a href="#takeaways">Worth Remembering</a>
+    <a href="#questions">FAQ</a>
+  </div>
+</div>
+<section class="k-sec bg" id="episodes"><div class="k-head"><h2>The Eight Conversations</h2><span class="kicker">Open any tile for chapters, quotes and links</span></div><div class="ep-grid">
+    <a class="ep-tile" href="../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html" data-ep-index="0" data-title="The Real Truth About Reserve Parachutes: A Paragliding Survival Guide" data-guest="Urs Haari" data-desc="Urs Haari argues the reserve certification process needs new rules, describing a descent where his measured ground speed under a reserve reached 50 kilometres an hour, far beyond what the published limits imply." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">Episode 41<i>166 min</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/EttlenmzWHM/maxresdefault.jpg" alt="Episode still: The Real Truth About Reserve Parachutes: A Paragliding Survival Guide" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/EttlenmzWHM/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">The Real Truth About Reserve Parachutes: A Paragliding Survival Guide</span><span class="ep-tile-guest">Urs Haari</span></span><span class="ep-foot">13 chapters<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html" data-ep-index="1" data-title="Watch This Before You Buy a Paragliding Harness" data-guest="Zsolt Ero" data-desc="Zsolt Ero argues that harness certification tests the wrong thing, because a perfect vertical drop does not represent a real impact, and the standard coming next leaves the weight limit, the spine protection and the…" data-readmore="../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html" data-yt-id="kSoFk23TuX0"><span class="ep-stamp">Episode 62<i>67 min</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/kSoFk23TuX0/maxresdefault.jpg" alt="Episode still: Watch this Before you Buy a Paragliding Harness | A Talk with Zsolt Ero" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/kSoFk23TuX0/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">Watch this Before you Buy a Paragliding Harness | A Talk with Zsolt Ero</span></span><span class="ep-foot">12 chapters<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../episodes/snippet-a-reserve-parachute-trick-every-pilot-should-know.html" data-ep-index="2" data-title="Snippet: A Reserve Parachute Trick Every Pilot Should Know" data-guest="Urs Haari" data-desc="There is much more to reserve parachutes than just getting them repacked periodically and in a correct way!" data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">Episode 63<i>5 min</i></span><span class="ep-th"><picture><source media="(max-width: 760px)" srcset="../assets/v4/img/art/snippet-a-reserve-parachute-trick-every-pilot-should-know-s.webp" type="image/webp"><source srcset="../assets/podcast/artwork/snippet-a-reserve-parachute-trick-every-pilot-should-know.webp" type="image/webp"><img loading="lazy" width="1280" height="720" src="../assets/podcast/artwork/snippet-a-reserve-parachute-trick-every-pilot-should-know.jpg" alt="Episode still: Snippet: A Reserve Parachute Trick Every Pilot Should Know, by Urs Haari"></picture><span class="ep-audio">Audio only</span></span><span class="ep-tile-body"><span class="ep-tile-title">Snippet: A Reserve Parachute Trick Every Pilot Should Know, by Urs Haari</span></span><span class="ep-foot">1 chapter<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../episodes/helmet-safety-christian-ciech-icaro-2000.html" data-ep-index="3" data-title="Helmet Safety: ICARO 2000 [1st Anniversary Edition]" data-guest="Christian Ciech" data-desc="Christian Ciech of ICARO 2000 explains what actually goes into a flying helmet, from design and materials through to how certification works in practice." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">Episode 25<i>47 min</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/fKWV5YR8MRE/maxresdefault.jpg" alt="Episode still: Helmet Safety : ICARO 2000" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/fKWV5YR8MRE/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">Helmet Safety : ICARO 2000</span><span class="ep-tile-guest">Christian Ciech</span></span><span class="ep-foot">11 chapters<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../episodes/carabiner-fatigue-finsterwalder-charly.html" data-ep-index="4" data-title="Carabiner Fatigue (Whitepaper)" data-guest="Finsterwalder &amp; Charly" data-desc="A solo episode built on a whitepaper from Finsterwalder and Charly, about the carabiners connecting a pilot to the wing and why metal that looks perfectly fine can already be fatigued." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">Episode 22<i>17 min</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/QPkIlI2qG5A/maxresdefault.jpg" alt="Episode still: Carabiner Fatigue : Finsterwalder &amp; Charly (whitepaper)" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/QPkIlI2qG5A/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">Carabiner Fatigue : Finsterwalder &amp; Charly (whitepaper)</span></span><span class="ep-foot">4 chapters<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../episodes/a-note-of-thanks.html" data-ep-index="5" data-title="A Note of Thanks" data-guest="" data-desc="A short opening to 2025 in which the host thanks listeners for the first stretch of the show and sets out what is planned for the year ahead." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">Episode 31<i>8 min</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/B9mx2zGLk0I/maxresdefault.jpg" alt="Episode still: A Note of Thanks" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/B9mx2zGLk0I/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">A Note of Thanks</span><span class="ep-tile-guest">Aninder Singh</span></span><span class="ep-foot">3 chapters<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../episodes/technical-masterclass-by-brett-janaway-science-of.html" data-ep-index="6" data-title="Technical Masterclass: Science of Paragliding" data-guest="Brett Janaway" data-desc="Recorded on a non flying day at SRS Piedrahita, Brett Janaway explains why line trim has become a competition level concern, with three wings now checked daily at events like the European Championships and the PWC." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">Episode 78<i>89 min</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/zzcktKfMcUI/maxresdefault.jpg" alt="Episode still: Technical Masterclass by Brett Janaway | Science of Paraglider Trimming,Performance &amp; New Legalities" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/zzcktKfMcUI/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">Technical Masterclass by Brett Janaway | Science of Paraglider Trimming,Performance &amp; New Legalities</span></span><span class="ep-foot">13 chapters<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../episodes/can-we-steer-a-round-reserve-parachute-urs-haari-answers.html" data-ep-index="7" data-title="Can we Steer a Round Reserve Parachute?" data-guest="Urs Haari" data-desc="" data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">&nbsp;<i></i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/wvJWd8lVZzc/maxresdefault.jpg" alt="Episode still: Can we Steer a Round Reserve Parachute? Urs Haari Answers!" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/wvJWd8lVZzc/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">Can we Steer a Round Reserve Parachute? Urs Haari Answers!</span></span><span class="ep-foot"><span class="dim">No chapters yet</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+  </div>
+  <script type="application/json" id="kbEpisodes">[{"audio": {"url": "https://anchor.fm/s/ed1344d8/podcast/play/101740078/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-24%2F399031304-44100-2-0904033f9788f.m4a", "mb": 154, "fmt": "M4A"}, "slug": "urs-haari-the-real-truth-about-reserve-parachutes-a", "page": "../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html", "title": "Urs Haari: The Real Truth About Reserve Parachutes : A Paragliding Survival Guide", "guest": "Urs Haari", "quote": "Your body should know where the handle is, of your reserve parachute. With closed eyes, without thinking, those procedures, they need to be in your blood, in your memory, in your cells, in your unconscious", "summary": "Urs Haari argues the reserve certification process needs new rules, describing a descent where his measured ground speed under a reserve reached 50 kilometres an hour, far beyond what the published limits imply. He also warns that ground handling a reserve can wreck the fabric within minutes, leaving damage that stays invisible to the naked eye until it is lit properly.", "video": "EttlenmzWHM", "epno": "Episode 41", "date": "24 April 2025", "dur": "166 min", "series": "Know Your Equipment", "seriesPage": "know-your-equipment.html", "pos": 5, "nser": 8, "nchapters": 13, "chapters": [{"at": "00:00:00", "title": "Introduction", "anchor": null}, {"at": "00:15:12", "title": "Getting back to a calm mind, and finding options", "anchor": "c2"}, {"at": "00:18:47", "title": "Flying somewhere new, and staying in flow", "anchor": "c3"}, {"at": "00:25:40", "title": "Starting Beamer after his own accident", "anchor": "c4"}, {"at": "00:33:43", "title": "Why the procedure has to be in your unconscious", "anchor": "c5"}], "tags": [{"name": "Reserves", "page": "tags/reserves.html"}, {"name": "Safety Training", "page": "tags/safety-training.html"}, {"name": "Muscle Memory", "page": null}, {"name": "Unconscious Reaction", "page": null}, {"name": "Survival Skills", "page": null}], "lon": 8.2, "lat": 46.8, "shareUrl": "https://paraglidingatlas.com/episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html", "spotify": "", "artwork": ""}, {"audio": {"url": "https://anchor.fm/s/ed1344d8/podcast/play/112132209/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-4%2F413747085-44100-2-915c547310118.mp3", "mb": 61, "fmt": "MP3"}, "slug": "watch-this-before-you-buy-a-paragliding-harness-a-talk", "page": "../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html", "title": "Watch this Before you Buy a Paragliding Harness | A Talk with Zsolt Ero", "guest": "Zsolt Ero", "quote": "I found out I could never really test a harness hanging in a shop. The only way to figure it out is to have a test flight.", "summary": "Zsolt Ero argues that harness certification tests the wrong thing, because a perfect vertical drop does not represent a real impact, and the standard coming next leaves the weight limit, the spine protection and the horizontal component untouched. He describes the argument for measuring jerk as well as peak G, and why he thinks the current test misleads light and heavy pilots alike.", "video": "kSoFk23TuX0", "epno": "Episode 62", "date": "4 December 2025", "dur": "67 min", "series": "Know Your Equipment", "seriesPage": "know-your-equipment.html", "pos": 6, "nser": 8, "nchapters": 12, "chapters": [{"at": "00:02:29", "title": "How Zsolt ended up studying harnesses", "anchor": "c2"}, {"at": "00:13:46", "title": "Foam, and choosing a protector responsibly", "anchor": "c3"}, {"at": "00:19:22", "title": "Where Origami came from", "anchor": "c4"}, {"at": "00:24:08", "title": "How Origami rates against the alternatives", "anchor": "c5"}, {"at": "00:29:05", "title": "Volunteers, norms, and who writes the standard", "anchor": "c6"}], "tags": [{"name": "Harnesses", "page": "tags/harnesses.html"}, {"name": "Certification", "page": "tags/certification.html"}, {"name": "Protectors", "page": null}, {"name": "Origami", "page": null}, {"name": "Jerk Value", "page": null}, {"name": "Standards", "page": null}], "lon": null, "lat": null, "shareUrl": "https://paraglidingatlas.com/episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html", "spotify": "", "artwork": ""}, {"audio": {"url": "https://anchor.fm/s/ed1344d8/podcast/play/112474299/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-11%2F414182108-44100-2-42f13f7e23cf1.mp3", "mb": 5, "fmt": "MP3"}, "slug": "snippet-a-reserve-parachute-trick-every-pilot-should-know", "page": "../episodes/snippet-a-reserve-parachute-trick-every-pilot-should-know.html", "title": "Snippet: A Reserve Parachute Trick Every Pilot Should Know, by Urs Haari", "guest": "Urs Haari", "quote": "No matter where you are, it's your last chance and you have to go for it. If nothing happens, you have to get active.", "summary": "There is much more to reserve parachutes than just getting them repacked periodically and in a correct way! This talk is a snippet from one of our most replayed moments from an episode where we ended up revealing The Real Truth about Reserve Parachutes. for more cool stuff about Paragliding, It's free", "video": "", "epno": "Episode 63", "date": "11 December 2025", "dur": "5 min", "series": "Know Your Equipment", "seriesPage": "know-your-equipment.html", "pos": 7, "nser": 8, "nchapters": 1, "chapters": [{"at": "00:03:53", "title": "Why lucky, and whether there is a sure way", "anchor": "c2"}], "tags": [{"name": "Reserves", "page": "tags/reserves.html"}, {"name": "Deployment", "page": null}, {"name": "Training", "page": "tags/training.html"}, {"name": "Muscle Memory", "page": null}, {"name": "Emergency", "page": null}, {"name": "Snippet", "page": null}], "lon": null, "lat": null, "shareUrl": "https://paraglidingatlas.com/episodes/snippet-a-reserve-parachute-trick-every-pilot-should-know.html", "spotify": "https://creators.spotify.com/pod/profile/paragliding-atlas/episodes/Snippet-A-Reserve-Parachute-Trick-Every-Pilot-Should-Know--by-Urs-Haari-e3c6unr", "artwork": "../assets/podcast/artwork/snippet-a-reserve-parachute-trick-every-pilot-should-know.jpg"}, {"audio": {"url": "https://anchor.fm/s/ed1344d8/podcast/play/94478911/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-15%2F389885040-44100-2-8f8b901fa72b4.m4a", "mb": 43, "fmt": "M4A"}, "slug": "helmet-safety-christian-ciech-icaro-2000", "page": "../episodes/helmet-safety-christian-ciech-icaro-2000.html", "title": "Helmet Safety : Christian Ciech : ICARO 2000", "guest": "Christian Ciech", "quote": "The five-year replacement of the helmet is not mandatory. If you keep your helmet in a very good condition, you don't let the helmet fall on the ground, you don't have any crash, then you can keep the helmet longer", "summary": "Christian Ciech of ICARO 2000 explains what actually goes into a flying helmet, from design and materials through to how certification works in practice. It is one of the few conversations in the sport with someone who flew at the very top and also builds the equipment.", "video": "fKWV5YR8MRE", "epno": "Episode 25", "date": "15 November 2024", "dur": "47 min", "series": "Know Your Equipment", "seriesPage": "know-your-equipment.html", "pos": 3, "nser": 8, "nchapters": 11, "chapters": [{"at": "00:00:00", "title": "Introduction", "anchor": null}, {"at": "00:00:06", "title": "Welcome, and a year of the show", "anchor": null}, {"at": "00:04:18", "title": "Why so few competitors enter the market", "anchor": "c2"}, {"at": "00:09:34", "title": "Norms, and what certification means today", "anchor": "c3"}, {"at": "00:13:13", "title": "Why not simply use a motorcycle helmet", "anchor": "c4"}], "tags": [{"name": "Impact Protection", "page": "tags/impact-protection.html"}, {"name": "Paragliding", "page": "tags/paragliding.html"}, {"name": "Certification", "page": "tags/certification.html"}, {"name": "Free Flight", "page": "tags/free-flight.html"}], "lon": 12.5, "lat": 41.9, "shareUrl": "https://paraglidingatlas.com/episodes/helmet-safety-christian-ciech-icaro-2000.html", "spotify": "", "artwork": ""}, {"audio": {"url": "https://anchor.fm/s/ed1344d8/podcast/play/92646049/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-6%2F387614509-44100-2-e5b98e870857.m4a", "mb": 16, "fmt": "M4A"}, "slug": "carabiner-fatigue-finsterwalder-charly", "page": "../episodes/carabiner-fatigue-finsterwalder-charly.html", "title": "Carabiner Fatigue : Finsterwalder & Charly (whitepaper)", "guest": "Finsterwalder & Charly", "quote": "Each stress cycle, even if it's below the carabiner's maximum rating, adds up over time. And this cumulative effect can weaken the carabiner, eventually making it more susceptible to failing", "summary": "A solo episode built on a whitepaper from Finsterwalder and Charly, about the carabiners connecting a pilot to the wing and why metal that looks perfectly fine can already be fatigued. It covers what causes that fatigue and what a pilot should be doing about inspection and replacement.", "video": "QPkIlI2qG5A", "epno": "Episode 22", "date": "6 October 2024", "dur": "17 min", "series": "Know Your Equipment", "seriesPage": "know-your-equipment.html", "pos": 2, "nser": 8, "nchapters": 4, "chapters": [{"at": "00:00:00", "title": "Introduction", "anchor": null}, {"at": "00:02:14", "title": "Acknowledging the incidents that prompted this", "anchor": "c2"}, {"at": "00:08:24", "title": "Dirt, salt water, drying and storage", "anchor": "c3"}, {"at": "00:13:18", "title": "Sharing experience on forums and social media", "anchor": "c4"}], "tags": [{"name": "Materials", "page": "tags/materials.html"}, {"name": "Safety", "page": "tags/safety.html"}, {"name": "Equipment", "page": "tags/equipment.html"}], "lon": 10.4, "lat": 51.2, "shareUrl": "https://paraglidingatlas.com/episodes/carabiner-fatigue-finsterwalder-charly.html", "spotify": "", "artwork": ""}, {"audio": {"url": "https://anchor.fm/s/ed1344d8/podcast/play/96635565/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-5%2F392560883-44100-2-4f2e86cca748e.m4a", "mb": 7, "fmt": "M4A"}, "slug": "a-note-of-thanks", "page": "../episodes/a-note-of-thanks.html", "title": "A Note of Thanks", "guest": "Aninder Singh", "quote": "", "summary": "A short opening to 2025 in which the host thanks listeners for the first stretch of the show and sets out what is planned for the year ahead. It also carries an invitation to make a pact about prioritising safety, both your own and that of the pilots around you.", "video": "B9mx2zGLk0I", "epno": "Episode 31", "date": "5 January 2025", "dur": "8 min", "series": "Know Your Equipment", "seriesPage": "know-your-equipment.html", "pos": 4, "nser": 8, "nchapters": 3, "chapters": [{"at": "00:02:54", "title": "A simple shift, and what it changed", "anchor": "c2"}, {"at": "00:04:53", "title": "Tripling up for the year ahead", "anchor": "c3"}, {"at": "00:05:55", "title": "The doubts about whether it could be done", "anchor": "c4"}], "tags": [{"name": "Paragliding Atlas", "page": null}, {"name": "Listeners", "page": null}, {"name": "Safety", "page": "tags/safety.html"}, {"name": "2025", "page": null}, {"name": "Podcast", "page": null}], "lon": 10.75, "lat": 59.91, "shareUrl": "https://paraglidingatlas.com/episodes/a-note-of-thanks.html", "spotify": "", "artwork": ""}, {"audio": {"url": "https://anchor.fm/s/ed1344d8/podcast/play/124716075/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-25%2F430514374-44100-2-ac5ef16046dc6.mp3", "mb": 82, "fmt": "MP3"}, "slug": "technical-masterclass-by-brett-janaway-science-of", "page": "../episodes/technical-masterclass-by-brett-janaway-science-of.html", "title": "Technical Masterclass by Brett Janaway | Science of Paraglider Trimming,Performance & New Legalities", "guest": "Brett Janaway", "quote": "When you buy it in, the lines have never been loaded, and they will change over the next 20 or 30 hours.", "summary": "Recorded on a non flying day at SRS Piedrahita, Brett Janaway explains why line trim has become a competition level concern, with three wings now checked daily at events like the European Championships and the PWC. He contrasts the old habit of tying risers to a tree with modern trimming, which lets the lines shrink to their natural position first, and shows how the tolerances tighten as you move from three liners to two liners to CCC wings.", "video": "zzcktKfMcUI", "epno": "Episode 78", "date": "25 August 2026", "dur": "89 min", "series": "Know Your Equipment", "seriesPage": "know-your-equipment.html", "pos": 8, "nser": 8, "nchapters": 13, "chapters": [{"at": "00:00:25", "title": "Who in the room trims, and who never has", "anchor": "c2"}, {"at": "00:05:48", "title": "How stable a trim actually is", "anchor": "c3"}, {"at": "00:13:46", "title": "Measuring consistently, and testing the tools", "anchor": "c4"}, {"at": "00:18:59", "title": "Handling the wing while you measure", "anchor": "c5"}, {"at": "00:23:41", "title": "Telling the system which wing you have", "anchor": "c6"}], "tags": [{"name": "Line Trim", "page": null}, {"name": "Trimming", "page": null}, {"name": "Competition", "page": "tags/competition.html"}, {"name": "CCC", "page": "tags/ccc.html"}, {"name": "Three-liners", "page": null}, {"name": "Two Liners", "page": "tags/two-liners.html"}], "lon": -5.28, "lat": 40.46, "shareUrl": "https://paraglidingatlas.com/episodes/technical-masterclass-by-brett-janaway-science-of.html", "spotify": "", "artwork": ""}, {"audio": null, "slug": "can-we-steer-a-round-reserve-parachute-urs-haari-answers", "page": "../episodes/can-we-steer-a-round-reserve-parachute-urs-haari-answers.html", "title": "Can we Steer a Round Reserve Parachute? Urs Haari Answers!", "guest": "Urs Haari", "quote": "", "summary": "", "video": "wvJWd8lVZzc", "epno": "", "date": "", "dur": "", "series": "Know Your Equipment", "seriesPage": "know-your-equipment.html", "pos": 1, "nser": 8, "nchapters": 0, "chapters": [], "tags": [{"name": "Reserves", "page": "tags/reserves.html"}, {"name": "Steering", "page": null}, {"name": "Safety", "page": "tags/safety.html"}, {"name": "Equipment", "page": "tags/equipment.html"}], "lon": null, "lat": null, "shareUrl": "https://paraglidingatlas.com/episodes/can-we-steer-a-round-reserve-parachute-urs-haari-answers.html", "spotify": "", "artwork": ""}]</script></section><section class="k-sec bg" id="k-reserves"><div class="band"><div class="l"><span class="num">01</span><span class="kicker">Reserves</span><h2>The Reserve Must Dominate The Wing</h2><p class="short">A small, light reserve passes certification because it is tested without a paraglider attached. Connected to one, it has to win a fight, and at 20 square metres it often does not.</p></div><div class="r"><details class="v4-fold k-more"><summary>Read more</summary><p>Urs Haari has designed reserves for decades and has close to 400 openings, most of them above ground. His first rule is size. The current standard allows a certified reserve to <strong>glide at up to 1:1</strong>, so a canopy sinking at 5.5 metres a second may also be moving forward at 5.5, around 18 km/h. Small, light designs only reach the sink rate by gliding, and gliding is harmless right up until the moment a paraglider is connected to it. Then forward speed becomes a downplane, and in safety clinics he now sees more downplanes than ever. Testing a certified reserve over water with a tandem passenger in front of him, his instrument read <strong>50 km/h over the ground</strong>.</p><p>So his advice is to buy surface, not the lightest thing in the magazine: whatever the paraglider does, <strong>the reserve must dominate it</strong>, and at 20 square metres for an 80 kg pilot it will not. If you fly a hot wing and want a small reserve, <strong>carry two</strong>, because a reserve that ends up in the rotating paraglider&#x27;s lines is game over if you are not high enough for a plan B. Round, square or Rogallo, his one-word answer to which is safest is all of them: there are good and bad designs of each, and the difference is whether it has been tested hundreds of times or only advertised.</p></details><div class="chips"><span class="lab">From</span><a href="../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html">Urs Haari</a></div></div></div></section><figure class="band-fig"><div class="bf-media"><svg data-kb="kb-know-your-equipment-section" class="kbd dk dk-rs-kyes" viewBox="0 0 1600 667" preserveAspectRatio="xMaxYMid slice" role="img" aria-labelledby="dk-rs-kyes-t dk-rs-kyes-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-rs-kyes-t">Reserve size against the wing</title><desc id="dk-rs-kyes-d">Reserve size against the wing it has to dominate: three reserves drawn as circles of equal area to one scale, 20 m² (passes certification), 30 m² (starts to dominate) and 40 m² (or carry two), beside a 25 m² paraglider planform.</desc><defs><radialGradient id="rs-kyes-g" gradientUnits="userSpaceOnUse" cx="1000" cy="400" r="330"><stop offset="0" stop-color="#ff7517" stop-opacity="0.12"/><stop offset="0.4" stop-color="#ff7517" stop-opacity="0.041999999999999996"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="1000" cy="400" r="330" fill="url(#rs-kyes-g)"/><path class="f" d="M909.7 206.7l2.2-7.5 2.1-2.6 2.2-2 2.2-1.6 2.2-1.4 2.2-1.3 2.2-1.2 2.2-1 2.2-1 2.2-.9 2.2-.9 2.2-.8 2.1-.8 2.2-.7 2.2-.7 2.2-.7 2.2-.6 2.2-.6 2.2-.6 2.2-.6 2.2-.5 2.2-.5 2.1-.5 2.2-.5 2.2-.4 2.2-.4 2.2-.5 2.2-.4 2.2-.4 2.2-.3 2.2-.4 2.2-.3 2.2-.3 2.1-.3 2.2-.3 2.2-.3 2.2-.3 2.2-.2 2.2-.3 2.2-.2 2.2-.2 2.2-.2 2.2-.2 2.1-.2 2.2-.2 2.2-.1 2.2-.2 2.2-.1 2.2-.1 2.2-.1 2.2-.1 2.2-.1 2.2-.1 2.2-.1 2.1 0 2.2-.1 2.2 0 2.2 0 2.2 0 2.2 0 2.2 0 2.2 0 2.2 0 2.2 .1 2.1 0 2.2 .1 2.2 .1 2.2 .1 2.2 .1 2.2 .1 2.2 .1 2.2 .1 2.2 .2 2.2 .1 2.2 .2 2.1 .2 2.2 .2 2.2 .2 2.2 .2 2.2 .2 2.2 .3 2.2 .2 2.2 .3 2.2 .3 2.2 .3 2.1 .3 2.2 .3 2.2 .3 2.2 .4 2.2 .3 2.2 .4 2.2 .4 2.2 .5 2.2 .4 2.2 .4 2.2 .5 2.1 .5 2.2 .5 2.2 .5 2.2 .6 2.2 .6 2.2 .6 2.2 .6 2.2 .7 2.2 .7 2.2 .7 2.1 .8 2.2 .8 2.2 .9 2.2 .9 2.2 1 2.2 1 2.2 1.2 2.2 1.3 2.2 1.4 2.2 1.6 2.2 2 2.1 2.6 2.2 7.5 0 0-2.2 5-2.1 1.5-2.2 1.1-2.2 .8-2.2 .7-2.2 .5-2.2 .5-2.2 .4-2.2 .4-2.2 .4-2.2 .3-2.2 .2-2.1 .3-2.2 .2-2.2 .2-2.2 .2-2.2 .2-2.2 .2-2.2 .1-2.2 .2-2.2 .1-2.2 .2-2.1 .1-2.2 .1-2.2 .1-2.2 .1-2.2 .1-2.2 0-2.2 .1-2.2 .1-2.2 .1-2.2 0-2.2 .1-2.1 0-2.2 .1-2.2 0-2.2 .1-2.2 0-2.2 .1-2.2 0-2.2 0-2.2 .1-2.2 0-2.1 0-2.2 0-2.2 .1-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 .1-2.2 0-2.2 0-2.1 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.1 0-2.2 0-2.2 0-2.2-.1-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2-.1-2.2 0-2.1 0-2.2 0-2.2-.1-2.2 0-2.2 0-2.2-.1-2.2 0-2.2-.1-2.2 0-2.2-.1-2.1 0-2.2-.1-2.2 0-2.2-.1-2.2-.1-2.2-.1-2.2 0-2.2-.1-2.2-.1-2.2-.1-2.2-.1-2.1-.1-2.2-.2-2.2-.1-2.2-.2-2.2-.1-2.2-.2-2.2-.2-2.2-.2-2.2-.2-2.2-.2-2.1-.3-2.2-.2-2.2-.3-2.2-.4-2.2-.4-2.2-.4-2.2-.5-2.2-.5-2.2-.7-2.2-.8-2.2-1.1-2.1-1.5-2.2-5z"/><path class="d" d="M909.7 206.7l2.2-7.5 2.1-2.6 2.2-2 2.2-1.6 2.2-1.4 2.2-1.3 2.2-1.2 2.2-1 2.2-1 2.2-.9 2.2-.9 2.2-.8 2.1-.8 2.2-.7 2.2-.7 2.2-.7 2.2-.6 2.2-.6 2.2-.6 2.2-.6 2.2-.5 2.2-.5 2.1-.5 2.2-.5 2.2-.4 2.2-.4 2.2-.5 2.2-.4 2.2-.4 2.2-.3 2.2-.4 2.2-.3 2.2-.3 2.1-.3 2.2-.3 2.2-.3 2.2-.3 2.2-.2 2.2-.3 2.2-.2 2.2-.2 2.2-.2 2.2-.2 2.1-.2 2.2-.2 2.2-.1 2.2-.2 2.2-.1 2.2-.1 2.2-.1 2.2-.1 2.2-.1 2.2-.1 2.2-.1 2.1 0 2.2-.1 2.2 0 2.2 0 2.2 0 2.2 0 2.2 0 2.2 0 2.2 0 2.2 .1 2.1 0 2.2 .1 2.2 .1 2.2 .1 2.2 .1 2.2 .1 2.2 .1 2.2 .1 2.2 .2 2.2 .1 2.2 .2 2.1 .2 2.2 .2 2.2 .2 2.2 .2 2.2 .2 2.2 .3 2.2 .2 2.2 .3 2.2 .3 2.2 .3 2.1 .3 2.2 .3 2.2 .3 2.2 .4 2.2 .3 2.2 .4 2.2 .4 2.2 .5 2.2 .4 2.2 .4 2.2 .5 2.1 .5 2.2 .5 2.2 .5 2.2 .6 2.2 .6 2.2 .6 2.2 .6 2.2 .7 2.2 .7 2.2 .7 2.1 .8 2.2 .8 2.2 .9 2.2 .9 2.2 1 2.2 1 2.2 1.2 2.2 1.3 2.2 1.4 2.2 1.6 2.2 2 2.1 2.6 2.2 7.5 0 0-2.2 5-2.1 1.5-2.2 1.1-2.2 .8-2.2 .7-2.2 .5-2.2 .5-2.2 .4-2.2 .4-2.2 .4-2.2 .3-2.2 .2-2.1 .3-2.2 .2-2.2 .2-2.2 .2-2.2 .2-2.2 .2-2.2 .1-2.2 .2-2.2 .1-2.2 .2-2.1 .1-2.2 .1-2.2 .1-2.2 .1-2.2 .1-2.2 0-2.2 .1-2.2 .1-2.2 .1-2.2 0-2.2 .1-2.1 0-2.2 .1-2.2 0-2.2 .1-2.2 0-2.2 .1-2.2 0-2.2 0-2.2 .1-2.2 0-2.1 0-2.2 0-2.2 .1-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 .1-2.2 0-2.2 0-2.1 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.1 0-2.2 0-2.2 0-2.2-.1-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2-.1-2.2 0-2.1 0-2.2 0-2.2-.1-2.2 0-2.2 0-2.2-.1-2.2 0-2.2-.1-2.2 0-2.2-.1-2.1 0-2.2-.1-2.2 0-2.2-.1-2.2-.1-2.2-.1-2.2 0-2.2-.1-2.2-.1-2.2-.1-2.2-.1-2.1-.1-2.2-.2-2.2-.1-2.2-.2-2.2-.1-2.2-.2-2.2-.2-2.2-.2-2.2-.2-2.2-.2-2.1-.3-2.2-.2-2.2-.3-2.2-.4-2.2-.4-2.2-.4-2.2-.5-2.2-.5-2.2-.7-2.2-.8-2.2-1.1-2.1-1.5-2.2-5z"/><path class="g" d="M909.7 206.7l0 0"/><path class="g" d="M922.8 190.3l0 26"/><path class="g" d="M936 184.5l0 34"/><path class="g" d="M949.1 180.4l0 39.4"/><path class="g" d="M962.2 177.2l0 43.4"/><path class="g" d="M975.4 174.8l0 46.3"/><path class="g" d="M988.5 172.9l0 48.5"/><path class="g" d="M1001.7 171.5l0 50.2"/><path class="g" d="M1014.8 170.5l0 51.3"/><path class="g" d="M1028 169.9l0 52"/><path class="g" d="M1041.1 169.8l0 52.1"/><path class="g" d="M1054.2 170l0 51.9"/><path class="g" d="M1067.4 170.6l0 51.2"/><path class="g" d="M1080.5 171.7l0 49.9"/><path class="g" d="M1093.7 173.2l0 48.2"/><path class="g" d="M1106.8 175.1l0 45.9"/><path class="g" d="M1120 177.7l0 42.8"/><path class="g" d="M1133.1 181l0 38.6"/><path class="g" d="M1146.2 185.3l0 33"/><path class="g" d="M1159.4 191.6l0 24.2"/><text x="1040" y="256.7" class="sub" text-anchor="middle">the wing it has to dominate: 25 m²</text><circle class="fa" cx="860" cy="426.7" r="57.2" style="fill-opacity:0.06"/><path class="o" d="M802.8,426.7 a57.2,57.2 0 1,0 114.4,0 a57.2,57.2 0 1,0 -114.4,0"/><text x="860" y="503.9" class="lab" text-anchor="middle">20 m²</text><text x="860" y="519.9" class="sub" text-anchor="middle">passes certification</text><circle class="fa" cx="1060" cy="426.7" r="70" style="fill-opacity:0.14"/><path class="a" d="M990,426.7 a70,70 0 1,0 140.1,0 a70,70 0 1,0 -140.1,0"/><text x="1060" y="516.7" class="lab" text-anchor="middle">30 m²</text><text x="1060" y="532.7" class="sub" text-anchor="middle">starts to dominate</text><circle class="fa" cx="1260" cy="426.7" r="80.9" style="fill-opacity:0.22"/><path class="a" d="M1179.1,426.7 a80.9,80.9 0 1,0 161.8,0 a80.9,80.9 0 1,0 -161.8,0"/><text x="1260" y="527.5" class="lab" text-anchor="middle">40 m²</text><text x="1260" y="543.5" class="sub" text-anchor="middle">or carry two</text><text x="860" y="326.7" class="sub">reserves, same scale</text></svg><!--/kb--></div><figcaption class="bf-q"><span class="kicker">Size</span><p class="qt">Opening time is not the question any more; they all open fast. The question is whether your reserve dominates your paraglider, whatever the paraglider does. At twenty square metres, it will not.</p><p class="who">Urs Haari, reserve designer <a href="../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c11">Episode 41, paraphrased</a></p><p class="cap">Drawn to scale: a 25 m² wing and three reserve canopies. Reserve hook-in weights are quoted without the paraglider attached.</p></figcaption></figure><section class="k-sec card" id="k-deploying"><div class="band"><div class="l"><span class="num">02</span><span class="kicker">Deploying</span><h2>The Throw Is A Procedure, Not A Reflex</h2><p class="short">Throw, wait for the opening, act if it does not come, then neutralise the paraglider. Only after that do you steer. The order is the same for a steerable and a non-steerable reserve.</p></div><div class="r"><details class="v4-fold k-more"><summary>Read more</summary><p>Haari runs clinics because the usual approach, a big collapse at the end of an SIV and throw it to see what happens, teaches nothing that lasts. The night before, pilots pull their reserve in a simulator, and <strong>30 percent</strong> cannot get it out of the harness. Then the sequence: throw; wait for the opening; if nothing happens, <strong>get active</strong>, because pilots who wait and wait are the ones who never open it; and as it inflates, start neutralising the paraglider with a B-stall or C-stall so the two canopies stop fighting. Only then, if there is height, take a brake line of a steerable reserve in the free hand and turn away from the power line or the river.</p><p>Two things most pilots do not know. A non-steerable square or round canopy can <strong>still be nudged</strong>: pull the lines on one side and it will drift the other way, enough to miss an obstacle. And a reserve opening at <strong>30 or 40 metres</strong> still works; even one that ends up in a tree with you hanging in the lines is a success, because you did not hit the ground. He also carries a proper hook knife, having once had to cut lines on a prototype with a twisted riser, and points out that the toy-shop knives most pilots fly with will not cut a loaded riser.</p></details><div class="chips"><span class="lab">From</span><a href="../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html">Urs Haari</a><a href="../episodes/snippet-a-reserve-parachute-trick-every-pilot-should-know.html">Urs Haari</a></div></div></div></section><section class="k-sec bg" id="k-wear"><div class="band"><div class="l"><span class="num">03</span><span class="kicker">Wear</span><h2>Fabric, Metal And Line All Fail Quietly</h2><p class="short">A reserve can be ruined in three moves on cut grass, a carabiner can be fatigued and look perfect, and a competition wing can drift 18 millimetres slow without the pilot noticing. None of it shows.</p></div><div class="r"><details class="v4-fold k-more"><summary>Read more</summary><p>Do not ground-handle your reserve. Haari watches acro pilots dry Rogallos on the grass at Garda and says light fabric can be destroyed in <strong>two or three moves</strong> on a freshly cut slope; the damage is invisible until the canopy is hung under strong light. To air it before a repack, pull it in a simulator to check it comes out, avoid every sharp edge, and hang it on its lines indoors for <strong>48 hours</strong> in normal humidity. Pack it the way the manufacturer says: trash packing works for acro pilots with a second reserve, but a careful pack opens cleaner and with fewer twists. Skydivers will not board a plane with a reserve packed more than <strong>four months</strong> ago. Paragliding has no such rule.</p><p>Carabiners fail the same silent way. A 20 kN rating is a static number; the loads that matter are the <strong>cyclic ones</strong>, every launch and every reopening, which grow microscopic cracks in aluminium long before anything is visible. Finsterwalder and Charly&#x27;s guidance is five years for aluminium, sooner for acro, rinsed after salt air and stored dry. And lines: Brett Janaway trims competition wings for a living, and the World Cup now checks three wings a day. A new wing inflates <strong>10 to 15 mm fast</strong>, settles toward zero over its first hours as the cascade knots bed in, then drifts slow; on the British team he found one pilot 18 mm slow who had never trimmed in a year. The limit for competition trim came down from 20 mm fast to 10 because pilots were using the tolerance as a speed setting. His own rule for everyone else: <strong>if it flies nicely, leave it alone</strong>.</p></details><div class="chips"><span class="lab">From</span><a href="../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html">Urs Haari</a><a href="../episodes/carabiner-fatigue-finsterwalder-charly.html">Finsterwalder &amp; Charly</a><a href="../episodes/technical-masterclass-by-brett-janaway-science-of.html">Brett Janaway</a></div></div></div></section><section class="k-sec card" id="k-harness"><div class="band"><div class="l"><span class="num">04</span><span class="kicker">Harness</span><h2>The Number On The Test Report Is The Wrong Number</h2><p class="short">The standard measures peak G in a vertical drop. What breaks vertebrae is how suddenly that G arrives, and a crumple protector delivers it as a step.</p></div><div class="r"><details class="v4-fold k-more"><summary>Read more</summary><p>Zsolt Ero sat on the harness standard&#x27;s working group as one of its independent pilots and came away convinced it tests the wrong thing. The drop is perfectly vertical, which no real impact is, and the pass mark is a <strong>peak G</strong> value. But the NASA ejection-seat studies the industry cites also set a limit on <strong>jerk</strong>, the rate at which G rises, because it was the pilots with a fast rise who fractured vertebrae, not the ones with the highest peak. Foam and airbags compress progressively, so the curve rises smoothly. A crumple honeycomb does nothing until the load exceeds its threshold, then collapses all at once: <strong>a corner in the graph</strong>, and in his measurements a jerk several times what the previous generation of race harnesses produced.</p><p>His numbers from reading the published test files: the older race harnesses came in under the NASA limit without anyone having designed for it. Measuring <strong>jerk</strong> properly would push protectors from <strong>about 7 cm back to about 13</strong>, which is why the manufacturers&#x27; group has resisted it, and why he argues safety-critical gear should be governed independently of the people who sell it, as helmets are in motorsport. For the rest of us, the report on the test database shows the G curve for every harness; look at <strong>the shape of the rise</strong>, not just the peak. And once glide starts to matter, at around 50 hours, a stable pod is safer to progress in than a chair you are tiring of.</p></details><div class="chips"><span class="lab">From</span><a href="../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html">Zsolt Ero</a></div></div></div><figure class="band-draw"><svg data-kb="kb-know-your-equipment-jerk" class="kbd has-p dk dk-cp-jerk" viewBox="0 0 1200 360" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="dk-cp-jerk-t dk-cp-jerk-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-cp-jerk-t">Same peak G, very different jerk</title><desc id="dk-cp-jerk-d">Two impact curves from a harness drop test. Left: foam or airbag, a smooth rise to the peak. Right: a crumple protector, flat until it yields, then a step. Same peak G; very different jerk. Under each, its jerk: the rate at which G changes, worked out from the curve above it.</desc><defs><radialGradient id="dk-cp-jerk-glow"><stop offset="0" stop-color="#ff7517" stop-opacity=".16"/><stop offset=".45" stop-color="#ff7517" stop-opacity=".05"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="880" cy="220" r="260" fill="url(#dk-cp-jerk-glow)"/><text x="110" y="40" class="lab">Foam or airbag</text><text x="110" y="58" class="sub">the rise is gradual: low jerk</text><path class="h" d="M110 200l420 0"/><path class="h" d="M110 200l0-120"/><text x="104" y="84" class="tb" text-anchor="end">G</text><path class="a" d="M110 200l1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8-.1 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7-.1 1.8 0 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7-.1 1.8 0 1.7-.1 1.8-.1 1.7 0 1.8-.1 1.8-.1 1.7-.1 1.8-.1 1.7-.1 1.8-.1 1.7-.1 1.8-.2 1.8-.1 1.7-.2 1.8-.2 1.7-.2 1.8-.2 1.8-.2 1.7-.3 1.8-.3 1.7-.3 1.8-.3 1.7-.4 1.8-.4 1.8-.4 1.7-.4 1.8-.5 1.7-.5 1.8-.6 1.7-.6 1.8-.6 1.8-.6 1.7-.8 1.8-.7 1.7-.8 1.8-.9 1.7-.9 1.8-.9 1.8-1 1.7-1.1 1.8-1.1 1.7-1.2 1.8-1.2 1.7-1.3 1.8-1.4 1.8-1.4 1.7-1.4 1.8-1.6 1.7-1.5 1.8-1.7 1.7-1.7 1.8-1.7 1.8-1.9 1.7-1.8 1.8-2 1.7-1.9 1.8-2 1.7-2.1 1.8-2.1 1.8-2.2 1.7-2.2 1.8-2.2 1.7-2.2 1.8-2.3 1.7-2.3 1.8-2.3 1.8-2.3 1.7-2.4 1.8-2.3 1.7-2.3 1.8-2.3 1.7-2.3 1.8-2.2 1.8-2.2 1.7-2.2 1.8-2.2 1.7-2.1 1.8-2 1.7-2 1.8-1.9 1.8-1.8 1.7-1.7 1.8-1.7 1.7-1.6 1.8-1.4 1.7-1.4 1.8-1.2 1.8-1.2 1.7-1 1.8-.9 1.7-.8 1.8-.7 1.7-.5 1.8-.4 1.8-.3 1.7-.1 1.8 0 1.7 .1 1.8 .3 1.8 .4 1.7 .5 1.8 .7 1.7 .8 1.8 .9 1.7 1 1.8 1.2 1.8 1.2 1.7 1.4 1.8 1.4 1.7 1.6 1.8 1.7 1.7 1.7 1.8 1.8 1.8 1.9 1.7 2 1.8 2 1.7 2.1 1.8 2.2 1.7 2.2 1.8 2.2 1.8 2.2 1.7 2.3 1.8 2.3 1.7 2.3 1.8 2.3 1.7 2.4 1.8 2.3 1.8 2.3 1.7 2.3 1.8 2.3 1.7 2.2 1.8 2.2 1.7 2.2 1.8 2.2 1.8 2.1 1.7 2.1 1.8 2 1.7 1.9 1.8 2 1.7 1.8 1.8 1.9 1.8 1.7 1.7 1.7 1.8 1.7 1.7 1.5 1.8 1.6 1.7 1.4 1.8 1.4 1.8 1.4 1.7 1.3 1.8 1.2 1.7 1.2 1.8 1.1 1.7 1.1 1.8 1 1.8 .9 1.7 .9 1.8 .9 1.7 .8 1.8 .7 1.7 .8 1.8 .6 1.8 .6 1.7 .6 1.8 .6 1.7 .5 1.8 .5 1.7 .4 1.8 .4 1.8 .4 1.7 .4 1.8 .3 1.7 .3 1.8 .3 1.7 .3 1.8 .2 1.8 .2 1.7 .2 1.8 .2 1.7 .2 1.8 .1 1.8 .2 1.7 .1 1.8 .1 1.7 .1 1.8 .1 1.7 .1 1.8 .1 1.8 .1 1.7 0 1.8 .1 1.7 .1 1.8 0 1.7 .1 1.8 0 1.8 0 1.7 .1 1.8 0 1.7 0 1.8 0 1.7 .1 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 .1 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0"/><path class="g" d="M110 90l420 0"/><text x="530" y="84" class="tb" text-anchor="end">same peak</text><path class="h" d="M110 280l420 0"/><text x="104" y="240" class="tb" text-anchor="end">jerk</text><path class="d" d="M110 280l1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7-.1 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8-.1 1.8 0 1.7 0 1.8 0 1.7-.1 1.8 0 1.7 0 1.8 0 1.8-.1 1.7 0 1.8-.1 1.7 0 1.8-.1 1.7 0 1.8-.1 1.8 0 1.7-.1 1.8-.1 1.7 0 1.8-.1 1.8-.1 1.7-.1 1.8-.1 1.7-.1 1.8-.1 1.7-.2 1.8-.1 1.8-.1 1.7-.2 1.8-.1 1.7-.2 1.8-.1 1.7-.2 1.8-.2 1.8-.2 1.7-.2 1.8-.2 1.7-.2 1.8-.2 1.7-.3 1.8-.2 1.8-.2 1.7-.3 1.8-.2 1.7-.3 1.8-.2 1.7-.3 1.8-.3 1.8-.2 1.7-.3 1.8-.3 1.7-.2 1.8-.3 1.7-.2 1.8-.3 1.8-.2 1.7-.3 1.8-.2 1.7-.2 1.8-.3 1.7-.2 1.8-.1 1.8-.2 1.7-.2 1.8-.1 1.7-.1 1.8-.1 1.7-.1 1.8 0 1.8-.1 1.7 0 1.8 0 1.7 .1 1.8 0 1.7 .1 1.8 .2 1.8 .1 1.7 .2 1.8 .2 1.7 .3 1.8 .2 1.7 .3 1.8 .4 1.8 .3 1.7 .4 1.8 .4 1.7 .4 1.8 .5 1.7 .4 1.8 .5 1.8 .6 1.7 .5 1.8 .5 1.7 .6 1.8 .6 1.7 .5 1.8 .6 1.8 .6 1.7 .6 1.8 .3 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0"/><text x="530" y="296" class="tb" text-anchor="end">time</text><text x="680" y="40" class="lab">Crumple honeycomb</text><text x="680" y="58" class="sub">nothing, then a step: high jerk</text><path class="h" d="M680 200l420 0"/><path class="h" d="M680 200l0-120"/><text x="674" y="84" class="tb" text-anchor="end">G</text><path class="o" d="M680 197.8l1.8 0 1.7-.1 1.8 0 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7 0 1.8-.1 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7 0 1.8-.1 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7 0 1.8-.1 1.7 0 1.8 0 1.7 0 1.8-.1 1.8 0 1.7 0 1.8-.1 1.7 0 1.8 0 1.7 0 1.8-.1 1.8 0 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7-.1 1.8 0 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7-.1 1.8 0 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7 0 1.8-.1 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7 0 1.8-.1 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7 0 1.8-.1 1.7 0 1.8 0 1.7 0 1.8-.1 1.8 0 1.7 0 1.8-.1 1.7 0 1.8 0 1.7 0 1.8-.1 1.8 0 1.7 0 1.8 0 1.7-.1 1.8-11.4 1.7-10.9 1.8-11 1.8-10.9 1.7-10.9 1.8-10.9 1.7-11 1.8-10.9 1.7-10.9 1.8-6.6 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 .2 1.8 .4 1.7 .4 1.8 .7 1.8 .7 1.7 .9 1.8 1.1 1.7 1.2 1.8 1.3 1.7 1.4 1.8 1.6 1.8 1.6 1.7 1.8 1.8 1.8 1.7 2 1.8 2 1.7 2.2 1.8 2.1 1.8 2.3 1.7 2.3 1.8 2.3 1.7 2.4 1.8 2.4 1.7 2.5 1.8 2.4 1.8 2.5 1.7 2.5 1.8 2.4 1.7 2.5 1.8 2.4 1.7 2.4 1.8 2.4 1.8 2.4 1.7 2.3 1.8 2.2 1.7 2.3 1.8 2.1 1.7 2.1 1.8 2.1 1.8 2 1.7 1.9 1.8 1.9 1.7 1.8 1.8 1.8 1.7 1.7 1.8 1.6 1.8 1.5 1.7 1.5 1.8 1.4 1.7 1.4 1.8 1.2 1.7 1.3 1.8 1.1 1.8 1.1 1.7 1 1.8 1 1.7 .9 1.8 .9 1.7 .8 1.8 .8 1.8 .7 1.7 .6 1.8 .7 1.7 .5 1.8 .6 1.7 .5 1.8 .4 1.8 .4 1.7 .4 1.8 .4 1.7 .3 1.8 .3 1.7 .3 1.8 .3 1.8 .2 1.7 .2 1.8 .2 1.7 .2 1.8 .2 1.8 .1 1.7 .2 1.8 .1 1.7 .1 1.8 .1 1.7 .1 1.8 .1 1.8 0 1.7 .1 1.8 .1 1.7 0 1.8 .1 1.7 0 1.8 0 1.8 .1 1.7 0 1.8 0 1.7 0 1.8 .1 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 .1 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0"/><path class="g" d="M680 90l420 0"/><text x="1100" y="84" class="tb" text-anchor="end">same peak</text><path class="h" d="M680 280l420 0"/><text x="674" y="240" class="tb" text-anchor="end">jerk</text><path class="a" d="M680 280l1.8-.1 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7-25.5 1.8-24.4 1.7 1.1 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 9.8 1.8 24.4 1.8 14.7 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0"/><text x="1100" y="296" class="tb" text-anchor="end">time</text><path class="h" d="M838.9 230l54-8 10 0"/><text x="908.9" y="226" class="val">the corner that breaks vertebrae</text><text x="1180" y="350" class="tb" text-anchor="end">schematic curves · jerk worked out from each G curve</text></svg><svg data-kbp="kb-know-your-equipment-jerk" class="kbd kbd-p dk dk-cp-jerk-p" viewBox="0 0 360 620" role="img" aria-labelledby="dk-cp-jerk-p-t dk-cp-jerk-p-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-cp-jerk-p-t">Same peak G, very different jerk</title><desc id="dk-cp-jerk-p-d">Two impact curves from a harness drop test. Left: foam or airbag, a smooth rise to the peak. Right: a crumple protector, flat until it yields, then a step. Same peak G; very different jerk. Under each, its jerk: the rate at which G changes, worked out from the curve above it.</desc><text x="44" y="24" class="lab">Foam or airbag</text><text x="44" y="42" class="sub">the rise is gradual: low jerk</text><path class="h" d="M44 184l290 0"/><path class="h" d="M44 184l0-120"/><text x="38" y="68" class="tb" text-anchor="end">G</text><path class="a" d="M44 184l1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.3 0 1.2-.1 1.2 0 1.2 0 1.2-.1 1.2 0 1.2-.1 1.2-.1 1.3 0 1.2-.1 1.2-.1 1.2-.1 1.2-.1 1.2-.1 1.2-.1 1.3-.1 1.2-.2 1.2-.1 1.2-.2 1.2-.2 1.2-.2 1.2-.2 1.2-.2 1.3-.3 1.2-.3 1.2-.3 1.2-.3 1.2-.4 1.2-.4 1.2-.4 1.3-.4 1.2-.5 1.2-.5 1.2-.6 1.2-.6 1.2-.6 1.2-.6 1.2-.8 1.3-.7 1.2-.8 1.2-.9 1.2-.9 1.2-.9 1.2-1 1.2-1.1 1.3-1.1 1.2-1.2 1.2-1.2 1.2-1.3 1.2-1.4 1.2-1.4 1.2-1.4 1.3-1.6 1.2-1.5 1.2-1.7 1.2-1.7 1.2-1.7 1.2-1.9 1.2-1.8 1.2-2 1.3-1.9 1.2-2 1.2-2.1 1.2-2.1 1.2-2.2 1.2-2.2 1.2-2.2 1.3-2.2 1.2-2.3 1.2-2.3 1.2-2.3 1.2-2.3 1.2-2.4 1.2-2.3 1.2-2.3 1.3-2.3 1.2-2.3 1.2-2.2 1.2-2.2 1.2-2.2 1.2-2.2 1.2-2.1 1.3-2 1.2-2 1.2-1.9 1.2-1.8 1.2-1.7 1.2-1.7 1.2-1.6 1.2-1.4 1.3-1.4 1.2-1.2 1.2-1.2 1.2-1 1.2-.9 1.2-.8 1.2-.7 1.3-.5 1.2-.4 1.2-.3 1.2-.1 1.2 0 1.2 .1 1.2 .3 1.2 .4 1.3 .5 1.2 .7 1.2 .8 1.2 .9 1.2 1 1.2 1.2 1.2 1.2 1.3 1.4 1.2 1.4 1.2 1.6 1.2 1.7 1.2 1.7 1.2 1.8 1.2 1.9 1.2 2 1.3 2 1.2 2.1 1.2 2.2 1.2 2.2 1.2 2.2 1.2 2.2 1.2 2.3 1.3 2.3 1.2 2.3 1.2 2.3 1.2 2.4 1.2 2.3 1.2 2.3 1.2 2.3 1.2 2.3 1.3 2.2 1.2 2.2 1.2 2.2 1.2 2.2 1.2 2.1 1.2 2.1 1.2 2 1.3 1.9 1.2 2 1.2 1.8 1.2 1.9 1.2 1.7 1.2 1.7 1.2 1.7 1.2 1.5 1.3 1.6 1.2 1.4 1.2 1.4 1.2 1.4 1.2 1.3 1.2 1.2 1.2 1.2 1.3 1.1 1.2 1.1 1.2 1 1.2 .9 1.2 .9 1.2 .9 1.2 .8 1.3 .7 1.2 .8 1.2 .6 1.2 .6 1.2 .6 1.2 .6 1.2 .5 1.2 .5 1.3 .4 1.2 .4 1.2 .4 1.2 .4 1.2 .3 1.2 .3 1.2 .3 1.3 .3 1.2 .2 1.2 .2 1.2 .2 1.2 .2 1.2 .2 1.2 .1 1.2 .2 1.3 .1 1.2 .1 1.2 .1 1.2 .1 1.2 .1 1.2 .1 1.2 .1 1.3 0 1.2 .1 1.2 .1 1.2 0 1.2 .1 1.2 0 1.2 0 1.2 .1 1.3 0 1.2 0 1.2 0 1.2 .1 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 .1 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0"/><path class="g" d="M44 74l290 0"/><text x="334" y="68" class="tb" text-anchor="end">same peak</text><path class="h" d="M44 264l290 0"/><text x="38" y="224" class="tb" text-anchor="end">jerk</text><path class="d" d="M44 264l1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2-.1 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.3 0 1.2 0 1.2-.1 1.2 0 1.2-.1 1.2 0 1.2-.1 1.3 0 1.2-.1 1.2 0 1.2-.1 1.2-.1 1.2 0 1.2-.1 1.2-.1 1.3-.1 1.2-.1 1.2-.1 1.2-.1 1.2-.2 1.2-.1 1.2-.1 1.3-.2 1.2-.1 1.2-.2 1.2-.1 1.2-.2 1.2-.2 1.2-.2 1.2-.2 1.3-.2 1.2-.2 1.2-.2 1.2-.3 1.2-.2 1.2-.2 1.2-.3 1.3-.2 1.2-.3 1.2-.2 1.2-.3 1.2-.3 1.2-.2 1.2-.3 1.3-.3 1.2-.2 1.2-.3 1.2-.2 1.2-.3 1.2-.2 1.2-.3 1.2-.2 1.3-.2 1.2-.3 1.2-.2 1.2-.1 1.2-.2 1.2-.2 1.2-.1 1.3-.1 1.2-.1 1.2-.1 1.2 0 1.2-.1 1.2 0 1.2 0 1.2 .1 1.3 0 1.2 .1 1.2 .2 1.2 .1 1.2 .2 1.2 .2 1.2 .3 1.3 .2 1.2 .3 1.2 .4 1.2 .3 1.2 .4 1.2 .4 1.2 .4 1.2 .5 1.3 .4 1.2 .5 1.2 .6 1.2 .5 1.2 .5 1.2 .6 1.2 .6 1.3 .5 1.2 .6 1.2 .6 1.2 .6 1.2 .3 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0"/><text x="334" y="280" class="tb" text-anchor="end">time</text><text x="44" y="314" class="lab">Crumple honeycomb</text><text x="44" y="332" class="sub">nothing, then a step: high jerk</text><path class="h" d="M44 474l290 0"/><path class="h" d="M44 474l0-120"/><text x="38" y="358" class="tb" text-anchor="end">G</text><path class="o" d="M44 471.8l1.2 0 1.2-.1 1.2 0 1.3 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.3 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.3 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.3 0 1.2-.1 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.3 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.3-.1 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.3-.1 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.3-.1 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.3-.1 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.3-.1 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.2-.1 1.3 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.3-.1 1.2-11.4 1.2-10.9 1.2-11 1.2-10.9 1.2-10.9 1.2-10.9 1.2-11 1.3-10.9 1.2-10.9 1.2-6.6 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 .2 1.2 .4 1.2 .4 1.2 .7 1.2 .7 1.3 .9 1.2 1.1 1.2 1.2 1.2 1.3 1.2 1.4 1.2 1.6 1.2 1.6 1.2 1.8 1.3 1.8 1.2 2 1.2 2 1.2 2.2 1.2 2.1 1.2 2.3 1.2 2.3 1.3 2.3 1.2 2.4 1.2 2.4 1.2 2.5 1.2 2.4 1.2 2.5 1.2 2.5 1.2 2.4 1.3 2.5 1.2 2.4 1.2 2.4 1.2 2.4 1.2 2.4 1.2 2.3 1.2 2.2 1.3 2.3 1.2 2.1 1.2 2.1 1.2 2.1 1.2 2 1.2 1.9 1.2 1.9 1.2 1.8 1.3 1.8 1.2 1.7 1.2 1.6 1.2 1.5 1.2 1.5 1.2 1.4 1.2 1.4 1.3 1.2 1.2 1.3 1.2 1.1 1.2 1.1 1.2 1 1.2 1 1.2 .9 1.3 .9 1.2 .8 1.2 .8 1.2 .7 1.2 .6 1.2 .7 1.2 .5 1.2 .6 1.3 .5 1.2 .4 1.2 .4 1.2 .4 1.2 .4 1.2 .3 1.2 .3 1.3 .3 1.2 .3 1.2 .2 1.2 .2 1.2 .2 1.2 .2 1.2 .2 1.2 .1 1.3 .2 1.2 .1 1.2 .1 1.2 .1 1.2 .1 1.2 .1 1.2 0 1.3 .1 1.2 .1 1.2 0 1.2 .1 1.2 0 1.2 0 1.2 .1 1.2 0 1.3 0 1.2 0 1.2 .1 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 .1 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0"/><path class="g" d="M44 364l290 0"/><text x="334" y="358" class="tb" text-anchor="end">same peak</text><path class="h" d="M44 554l290 0"/><text x="38" y="514" class="tb" text-anchor="end">jerk</text><path class="a" d="M44 554l1.2-.1 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3-25.5 1.2-24.4 1.2 1.1 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 9.8 1.2 24.4 1.2 14.7 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0"/><text x="334" y="570" class="tb" text-anchor="end">time</text><text x="159.6" y="508" class="val">the corner that</text><text x="159.6" y="524" class="val">breaks vertebrae</text><text x="344" y="612" class="tb" text-anchor="end">schematic · jerk worked out from G</text></svg><!--/kb--><figcaption class="bd-caps c2"><div><span>Foam or airbag</span>Compresses progressively, so G rises smoothly. The peak can be the same as the other curve, but the body has time to load.</div><div><span>Crumple honeycomb</span>Solid until its threshold, then it gives all at once. The step is the jerk, and it is what the ejection-seat research linked to fractured vertebrae.</div><p class="bd-src">After Zsolt Ero, <a href="../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html#c10">Episode 62, chapters 10</a> and <a href="../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html#c11">11</a>. Schematic, not measured data. Under each curve, its jerk: the rate at which G changes, worked out from it.</p></figcaption></figure></section><section class="k-sec bg" id="k-helmet"><div class="band"><div class="l"><span class="num">05</span><span class="kicker">Helmet</span><h2>What EN 966 Tests, And What A Bike Helmet Fails</h2><p class="short">A flying helmet is dropped from 1.5 metres and must keep the head under 250 G, must stop a falling point 5 mm short of the skull, and may have nothing sticking out that a line could catch.</p></div><div class="r"><details class="v4-fold k-more"><summary>Read more</summary><p>Christian Ciech competed at the top of hang gliding and now runs ICARO 2000, so he has both flown at the limit and built what protects you at it. EN 966 is the standard: a <strong>1.5 metre drop</strong> with the head form registering <strong>under 250 G</strong>, a penetration test with a pointed weight that must stop at least <strong>5 mm</strong> from the head, a chin strap that keeps the helmet on, and all of it repeated after conditioning at minus 20, plus 50, in UV and in water. A good new helmet passes at 170 to 180 G, and the softer, thicker liner that achieves that will <strong>dent under your fingertip</strong>. That is a feature.</p><p>A motorcycle helmet protects more but fails the flying test in two ways: it is too heavy for hours under a wing, and its visor and vents protrude beyond the <strong>5 mm</strong> the standard allows, so a line can catch. Vented bike and climbing helmets fail the <strong>penetration test outright</strong>. Full-face is more protective; open-face gives more vision. Neither is wrong, and he flies open-face himself. Replace after any crash of substance, and treat the five-year rule as a recommendation for helmets that get dropped and forgotten, not a law for one that has been looked after. Camera mounts are untested territory, and a line around one is the obvious way they go wrong.</p></details><div class="chips"><span class="lab">From</span><a href="../episodes/helmet-safety-christian-ciech-icaro-2000.html">Christian Ciech</a></div></div></div><figure class="band-draw"><svg data-kb="kb-know-your-equipment-helmet" class="kbd has-p dk dk-cp-helmet" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="dk-cp-helmet-t dk-cp-helmet-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-cp-helmet-t">What EN 966 tests</title><desc id="dk-cp-helmet-d">What EN 966 tests, in three panels: the 1.5 m drop, where the head form must see under 250 G (a good new helmet: 170 to 180 G); the penetration test, where a falling point must stop 5 mm short of the head; and the 5 mm rule for anything on the shell.</desc><defs><radialGradient id="dk-cp-helmet-glow"><stop offset="0" stop-color="#ff7517" stop-opacity=".16"/><stop offset=".45" stop-color="#ff7517" stop-opacity=".05"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="600" cy="150" r="300" fill="url(#dk-cp-helmet-glow)"/><path class="f" d="M165.1 166.8l.5-4 .8-4.1 1.1-3.9 1.6-3.9 1.8-3.7 2.2-3.6 2.4-3.4 2.8-3.2 3-3 3.3-2.7 3.5-2.5 3.8-2.3 3.9-1.9 4-1.7 4.2-1.3 4.3-1 4.4-.8 4.5-.3 4.4-.1 4.4 .3 4.4 .6 4.4 1 4.2 1.2 4.1 1.6 4 1.8 3.7 2.2 3.6 2.4 3.4 2.7 3.1 3 2.8 3.1 2.6 3.4 2.2 3.5 2 3.7 1.6 3.8 1.2 3.9 .9 4 .6 4.1 .2 4.1-.2 4.1-.5 4z"/><path class="o" d="M165.1 166.8l.5-4 .8-4.1 1.1-3.9 1.6-3.9 1.8-3.7 2.2-3.6 2.4-3.4 2.8-3.2 3-3 3.3-2.7 3.5-2.5 3.8-2.3 3.9-1.9 4-1.7 4.2-1.3 4.3-1 4.4-.8 4.5-.3 4.4-.1 4.4 .3 4.4 .6 4.4 1 4.2 1.2 4.1 1.6 4 1.8 3.7 2.2 3.6 2.4 3.4 2.7 3.1 3 2.8 3.1 2.6 3.4 2.2 3.5 2 3.7 1.6 3.8 1.2 3.9 .9 4 .6 4.1 .2 4.1-.2 4.1-.5 4z"/><path class="g" d="M176.8 162.4l1-3.9 1.4-3.7 1.8-3.6 2.2-3.5 2.6-3.2 2.9-2.9 3.2-2.7 3.4-2.4 3.7-2.1 3.9-1.7 4.1-1.4 4.2-1 4.3-.6 4.3-.2 4.3 .2 4.3 .6 4.2 .9 4.1 1.4 3.9 1.6 3.7 2.1 3.5 2.3 3.2 2.7 3 3 2.5 3.2 2.3 3.4 1.8 3.6 1.5 3.7 1.1 3.9 .6 3.9 .2 4"/><path class="h" d="M187,173.8 a33,33 0 1,0 66,0 a33,33 0 1,0 -66,0"/><path class="a" d="M126.5 54.5l0 54.2"/><path class="fa" d="M126.5 115l-2.9-9 5.8 0z"/><path class="h" d="M112.8 54.5l27.4 0"/><path class="h" d="M112.8 126l27.4 0"/><text x="110" y="90.2" class="val" text-anchor="end">1.5 m</text><text x="220" y="226" class="lab" text-anchor="middle">Drop test</text><text x="220" y="244" class="tv" text-anchor="middle">head form must see under 250 G</text><text x="220" y="260" class="sub" text-anchor="middle">a good new helmet: 170 to 180 G</text><path class="f" d="M555.1 166.8l.5-4 .8-4.1 1.1-3.9 1.6-3.9 1.8-3.7 2.2-3.6 2.4-3.4 2.8-3.2 3-3 3.3-2.7 3.5-2.5 3.8-2.3 3.9-1.9 4-1.7 4.2-1.3 4.3-1 4.4-.8 4.5-.3 4.4-.1 4.4 .3 4.4 .6 4.4 1 4.2 1.2 4.1 1.6 4 1.8 3.7 2.2 3.6 2.4 3.4 2.7 3.1 3 2.8 3.1 2.6 3.4 2.2 3.5 2 3.7 1.6 3.8 1.2 3.9 .9 4 .6 4.1 .2 4.1-.2 4.1-.5 4z"/><path class="o" d="M555.1 166.8l.5-4 .8-4.1 1.1-3.9 1.6-3.9 1.8-3.7 2.2-3.6 2.4-3.4 2.8-3.2 3-3 3.3-2.7 3.5-2.5 3.8-2.3 3.9-1.9 4-1.7 4.2-1.3 4.3-1 4.4-.8 4.5-.3 4.4-.1 4.4 .3 4.4 .6 4.4 1 4.2 1.2 4.1 1.6 4 1.8 3.7 2.2 3.6 2.4 3.4 2.7 3.1 3 2.8 3.1 2.6 3.4 2.2 3.5 2 3.7 1.6 3.8 1.2 3.9 .9 4 .6 4.1 .2 4.1-.2 4.1-.5 4z"/><path class="g" d="M566.8 162.4l1-3.9 1.4-3.7 1.8-3.6 2.2-3.5 2.6-3.2 2.9-2.9 3.2-2.7 3.4-2.4 3.7-2.1 3.9-1.7 4.1-1.4 4.2-1 4.3-.6 4.3-.2 4.3 .2 4.3 .6 4.2 .9 4.1 1.4 3.9 1.6 3.7 2.1 3.5 2.3 3.2 2.7 3 3 2.5 3.2 2.3 3.4 1.8 3.6 1.5 3.7 1.1 3.9 .6 3.9 .2 4"/><path class="h" d="M577,173.8 a33,33 0 1,0 66,0 a33,33 0 1,0 -66,0"/><path class="a" d="M610 117.8l-7.7-33 15.4 0z"/><path class="a" d="M610 46.2l0 24.7"/><path class="fa" d="M610 76.5l-2.6-8 5.2 0z"/><path class="a" d="M673.2 120.5l0 6.6"/><text x="678.8" y="126" class="val">5 mm gap</text><text x="610" y="226" class="lab" text-anchor="middle">Penetration</text><text x="610" y="244" class="tv" text-anchor="middle">a falling point must stop 5 mm short of the head</text><text x="610" y="260" class="sub" text-anchor="middle">vented bike and climbing shells fail here</text><path class="f" d="M945.1 166.8l.5-4 .8-4.1 1.1-3.9 1.6-3.9 1.8-3.7 2.2-3.6 2.4-3.4 2.8-3.2 3-3 3.3-2.7 3.5-2.5 3.8-2.3 3.9-1.9 4-1.7 4.2-1.3 4.3-1 4.4-.8 4.5-.3 4.4-.1 4.4 .3 4.4 .6 4.4 1 4.2 1.2 4.1 1.6 4 1.8 3.7 2.2 3.6 2.4 3.4 2.7 3.1 3 2.8 3.1 2.6 3.4 2.2 3.5 2 3.7 1.6 3.8 1.2 3.9 .9 4 .6 4.1 .2 4.1-.2 4.1-.5 4z"/><path class="o" d="M945.1 166.8l.5-4 .8-4.1 1.1-3.9 1.6-3.9 1.8-3.7 2.2-3.6 2.4-3.4 2.8-3.2 3-3 3.3-2.7 3.5-2.5 3.8-2.3 3.9-1.9 4-1.7 4.2-1.3 4.3-1 4.4-.8 4.5-.3 4.4-.1 4.4 .3 4.4 .6 4.4 1 4.2 1.2 4.1 1.6 4 1.8 3.7 2.2 3.6 2.4 3.4 2.7 3.1 3 2.8 3.1 2.6 3.4 2.2 3.5 2 3.7 1.6 3.8 1.2 3.9 .9 4 .6 4.1 .2 4.1-.2 4.1-.5 4z"/><path class="g" d="M956.8 162.4l1-3.9 1.4-3.7 1.8-3.6 2.2-3.5 2.6-3.2 2.9-2.9 3.2-2.7 3.4-2.4 3.7-2.1 3.9-1.7 4.1-1.4 4.2-1 4.3-.6 4.3-.2 4.3 .2 4.3 .6 4.2 .9 4.1 1.4 3.9 1.6 3.7 2.1 3.5 2.3 3.2 2.7 3 3 2.5 3.2 2.3 3.4 1.8 3.6 1.5 3.7 1.1 3.9 .6 3.9 .2 4"/><path class="h" d="M967,173.8 a33,33 0 1,0 66,0 a33,33 0 1,0 -66,0"/><path class="f" d="M992.9 111.7h14.3v12.1h-14.3z"/><path class="a" d="M992.9 111.7h14.3v12.1h-14.3z"/><text x="1022" y="119.4" class="val">5 mm max</text><path class="g" d="M868 71l121 42.9"/><text x="1000" y="226" class="lab" text-anchor="middle">Nothing to snag</text><text x="1000" y="244" class="tv" text-anchor="middle">shell parts, mounts and cameras: 5 mm or less</text><text x="1000" y="260" class="sub" text-anchor="middle">a line round a camera is the failure mode</text></svg><svg data-kbp="kb-know-your-equipment-helmet" class="kbd kbd-p dk dk-cp-helmet-p" viewBox="0 0 360 620" role="img" aria-labelledby="dk-cp-helmet-p-t dk-cp-helmet-p-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-cp-helmet-p-t">What EN 966 tests</title><desc id="dk-cp-helmet-p-d">What EN 966 tests, in three panels: the 1.5 m drop, where the head form must see under 250 G (a good new helmet: 170 to 180 G); the penetration test, where a falling point must stop 5 mm short of the head; and the 5 mm rule for anything on the shell.</desc><path class="f" d="M198.1 127.8l.3-2.8 .6-2.8 .8-2.7 1-2.7 1.3-2.5 1.5-2.5 1.7-2.4 1.9-2.2 2.1-2.1 2.2-1.9 2.5-1.7 2.6-1.5 2.7-1.4 2.8-1.1 2.9-1 2.9-.7 3.1-.5 3-.2 3.1 0 3.1 .2 3 .4 3 .6 2.9 .9 2.9 1.1 2.7 1.3 2.6 1.5 2.5 1.6 2.3 1.9 2.1 2 2 2.2 1.8 2.3 1.5 2.4 1.4 2.6 1.1 2.6 .8 2.7 .7 2.8 .4 2.8 .1 2.8-.1 2.9-.4 2.8z"/><path class="o" d="M198.1 127.8l.3-2.8 .6-2.8 .8-2.7 1-2.7 1.3-2.5 1.5-2.5 1.7-2.4 1.9-2.2 2.1-2.1 2.2-1.9 2.5-1.7 2.6-1.5 2.7-1.4 2.8-1.1 2.9-1 2.9-.7 3.1-.5 3-.2 3.1 0 3.1 .2 3 .4 3 .6 2.9 .9 2.9 1.1 2.7 1.3 2.6 1.5 2.5 1.6 2.3 1.9 2.1 2 2 2.2 1.8 2.3 1.5 2.4 1.4 2.6 1.1 2.6 .8 2.7 .7 2.8 .4 2.8 .1 2.8-.1 2.9-.4 2.8z"/><path class="g" d="M206.1 124.8l.7-2.7 1-2.6 1.3-2.5 1.5-2.4 1.8-2.2 2-2.1 2.2-1.8 2.4-1.7 2.5-1.4 2.7-1.2 2.8-.9 2.9-.7 3-.4 3-.2 3 .2 2.9 .3 2.9 .7 2.8 .9 2.8 1.2 2.5 1.4 2.4 1.6 2.3 1.9 2 2 1.8 2.2 1.5 2.4 1.3 2.5 1 2.6 .7 2.6 .5 2.8 .1 2.7"/><path class="h" d="M213.2,132.7 a22.8,22.8 0 1,0 45.6,0 a22.8,22.8 0 1,0 -45.6,0"/><path class="a" d="M171.4 50.2l0 35.5"/><path class="fa" d="M171.4 92l-2.9-9 5.8 0z"/><path class="h" d="M161.9 50.2l19 0"/><path class="h" d="M161.9 99.6l19 0"/><text x="160" y="74.9" class="val" text-anchor="end">1.5 m</text><text x="16" y="38" class="lab">Drop test</text><text x="16" y="58" class="tv">head form must see</text><text x="16" y="73" class="tv">under 250 G</text><text x="16" y="92" class="sub">a good new helmet: 170</text><text x="16" y="106" class="sub">to 180 G</text><path class="f" d="M198.1 327.8l.3-2.8 .6-2.8 .8-2.7 1-2.7 1.3-2.5 1.5-2.5 1.7-2.4 1.9-2.2 2.1-2.1 2.2-1.9 2.5-1.7 2.6-1.5 2.7-1.4 2.8-1.1 2.9-1 2.9-.7 3.1-.5 3-.2 3.1 0 3.1 .2 3 .4 3 .6 2.9 .9 2.9 1.1 2.7 1.3 2.6 1.5 2.5 1.6 2.3 1.9 2.1 2 2 2.2 1.8 2.3 1.5 2.4 1.4 2.6 1.1 2.6 .8 2.7 .7 2.8 .4 2.8 .1 2.8-.1 2.9-.4 2.8z"/><path class="o" d="M198.1 327.8l.3-2.8 .6-2.8 .8-2.7 1-2.7 1.3-2.5 1.5-2.5 1.7-2.4 1.9-2.2 2.1-2.1 2.2-1.9 2.5-1.7 2.6-1.5 2.7-1.4 2.8-1.1 2.9-1 2.9-.7 3.1-.5 3-.2 3.1 0 3.1 .2 3 .4 3 .6 2.9 .9 2.9 1.1 2.7 1.3 2.6 1.5 2.5 1.6 2.3 1.9 2.1 2 2 2.2 1.8 2.3 1.5 2.4 1.4 2.6 1.1 2.6 .8 2.7 .7 2.8 .4 2.8 .1 2.8-.1 2.9-.4 2.8z"/><path class="g" d="M206.1 324.8l.7-2.7 1-2.6 1.3-2.5 1.5-2.4 1.8-2.2 2-2.1 2.2-1.8 2.4-1.7 2.5-1.4 2.7-1.2 2.8-.9 2.9-.7 3-.4 3-.2 3 .2 2.9 .3 2.9 .7 2.8 .9 2.8 1.2 2.5 1.4 2.4 1.6 2.3 1.9 2 2 1.8 2.2 1.5 2.4 1.3 2.5 1 2.6 .7 2.6 .5 2.8 .1 2.7"/><path class="h" d="M213.2,332.7 a22.8,22.8 0 1,0 45.6,0 a22.8,22.8 0 1,0 -45.6,0"/><path class="a" d="M236 293.9l-5.3-22.8 10.6 0z"/><path class="a" d="M236 244.5l0 15.3"/><path class="fa" d="M236 265.4l-2.6-8 5.2 0z"/><path class="a" d="M279.7 295.8l0 4.6"/><text x="283.5" y="299.6" class="val">5 mm gap</text><text x="16" y="238" class="lab">Penetration</text><text x="16" y="258" class="tv">a falling point must</text><text x="16" y="273" class="tv">stop 5 mm short of the</text><text x="16" y="288" class="tv">head</text><text x="16" y="307" class="sub">vented bike and</text><text x="16" y="321" class="sub">climbing shells fail</text><text x="16" y="335" class="sub">here</text><path class="f" d="M198.1 527.8l.3-2.8 .6-2.8 .8-2.7 1-2.7 1.3-2.5 1.5-2.5 1.7-2.4 1.9-2.2 2.1-2.1 2.2-1.9 2.5-1.7 2.6-1.5 2.7-1.4 2.8-1.1 2.9-1 2.9-.7 3.1-.5 3-.2 3.1 0 3.1 .2 3 .4 3 .6 2.9 .9 2.9 1.1 2.7 1.3 2.6 1.5 2.5 1.6 2.3 1.9 2.1 2 2 2.2 1.8 2.3 1.5 2.4 1.4 2.6 1.1 2.6 .8 2.7 .7 2.8 .4 2.8 .1 2.8-.1 2.9-.4 2.8z"/><path class="o" d="M198.1 527.8l.3-2.8 .6-2.8 .8-2.7 1-2.7 1.3-2.5 1.5-2.5 1.7-2.4 1.9-2.2 2.1-2.1 2.2-1.9 2.5-1.7 2.6-1.5 2.7-1.4 2.8-1.1 2.9-1 2.9-.7 3.1-.5 3-.2 3.1 0 3.1 .2 3 .4 3 .6 2.9 .9 2.9 1.1 2.7 1.3 2.6 1.5 2.5 1.6 2.3 1.9 2.1 2 2 2.2 1.8 2.3 1.5 2.4 1.4 2.6 1.1 2.6 .8 2.7 .7 2.8 .4 2.8 .1 2.8-.1 2.9-.4 2.8z"/><path class="g" d="M206.1 524.8l.7-2.7 1-2.6 1.3-2.5 1.5-2.4 1.8-2.2 2-2.1 2.2-1.8 2.4-1.7 2.5-1.4 2.7-1.2 2.8-.9 2.9-.7 3-.4 3-.2 3 .2 2.9 .3 2.9 .7 2.8 .9 2.8 1.2 2.5 1.4 2.4 1.6 2.3 1.9 2 2 1.8 2.2 1.5 2.4 1.3 2.5 1 2.6 .7 2.6 .5 2.8 .1 2.7"/><path class="h" d="M213.2,532.7 a22.8,22.8 0 1,0 45.6,0 a22.8,22.8 0 1,0 -45.6,0"/><path class="f" d="M231.1 489.7h9.9v8.4h-9.9z"/><path class="a" d="M231.1 489.7h9.9v8.4h-9.9z"/><text x="251.2" y="495" class="val">5 mm max</text><path class="g" d="M144.8 461.6l83.6 29.6"/><text x="16" y="438" class="lab">Nothing to snag</text><text x="16" y="458" class="tv">shell parts, mounts</text><text x="16" y="473" class="tv">and cameras: 5 mm or</text><text x="16" y="488" class="tv">less</text><text x="16" y="507" class="sub">a line round a camera</text><text x="16" y="521" class="sub">is the failure mode</text></svg><!--/kb--><figcaption class="bd-caps c3"><div><span>Drop</span>1.5 metres onto a head form, under 250 G. Repeated hot, cold, wet and after UV.</div><div><span>Penetration</span>A pointed weight must stop 5 mm short. Big vents fail here, which is why bike and climbing helmets are not flying helmets.</div><div><span>Nothing to snag</span>Anything on the shell within 5 mm. Motorcycle visors, and most camera mounts, are outside it.</div><p class="bd-src">After Christian Ciech, <a href="../episodes/helmet-safety-christian-ciech-icaro-2000.html#c3">Episode 25, chapters 3</a>, <a href="../episodes/helmet-safety-christian-ciech-icaro-2000.html#c4">4</a> and <a href="../episodes/helmet-safety-christian-ciech-icaro-2000.html#c5">5</a>.</p></figcaption></figure></section><section class="k-sec bg" id="takeaways"><div class="k-head"><h2>Worth Remembering</h2><span class="kicker">Each one links to the chapter where it is said</span></div><div class="check"><div class="ck-l"><span class="kicker">Before you need it</span><h3>Pull it out in a simulator</h3><p>In Urs Haari&#x27;s clinics, pilots hang in a simulator the night before and throw. Three in ten cannot get the reserve out of their harness. That is the cheapest, most decisive equipment test in the sport, and the one almost nobody does. Then, if you can, throw it for real over water.</p><a class="src" href="../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c7">Urs Haari <span>Analysing a deployment that went wrong</span></a></div><div class="ck-n"><div><b>30<small>%</small></b><span>of pilots could not get their reserve out of the harness in the simulator</span></div><div><b>4<small>mo</small></b><span>the repack age past which a skydiver is refused a seat on the plane</span></div></div></div><div class="tk-row"><div class="tk-lab"><span class="kicker">01</span><h3>Reserve</h3></div><div class="cards"><div class="cardx"><span class="n">01</span><h3>Buy surface, not weight</h3><p>Certified reserves are allowed to glide 1:1. Connected to a paraglider that becomes a downplane. Go big, or go two.</p><a class="src" href="../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c6">Urs Haari <span>How skydiving handles repacking, and we do not</span></a></div><div class="cardx"><span class="n">02</span><h3>If it does not open, act</h3><p>Pilots who throw and wait are the ones who never open it. Get active, then neutralise the paraglider.</p><a class="src" href="../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c7">Urs Haari <span>Analysing a deployment that went wrong</span></a></div><div class="cardx"><span class="n">03</span><h3>You can steer a round one</h3><p>Pull the lines on one side and it drifts the other. Not a spot landing, just enough to miss the power line.</p><a class="src" href="../episodes/snippet-a-reserve-parachute-trick-every-pilot-should-know.html#c1">Urs Haari <span>Introduction</span></a></div></div></div><div class="tk-row"><div class="tk-lab"><span class="kicker">02</span><h3>Protection</h3></div><div class="cards"><div class="cardx"><span class="n">04</span><h3>Read the curve, not the peak</h3><p>Every harness report shows G against time. A smooth rise is what the body tolerates. A step is jerk.</p><a class="src" href="../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html#c11">Zsolt Ero <span>Reading a harness test report</span></a></div><div class="cardx"><span class="n">05</span><h3>A soft liner is a good sign</h3><p>The new helmets that pass at 170 G have thicker, softer polystyrene. If it dents under your fingertip, it is working.</p><a class="src" href="../episodes/helmet-safety-christian-ciech-icaro-2000.html#c8">Christian Ciech <span>Telling when a helmet needs replacing</span></a></div><div class="cardx"><span class="n">06</span><h3>Bike helmets are not flying helmets</h3><p>Vents fail the penetration test and sharp edges catch lines. EN 966 or it is improvisation.</p><a class="src" href="../episodes/helmet-safety-christian-ciech-icaro-2000.html#c5">Christian Ciech <span>Climbing helmets in hike and fly</span></a></div></div></div><div class="tk-row"><div class="tk-lab"><span class="kicker">03</span><h3>Wear</h3></div><div class="cards"><div class="cardx"><span class="n">07</span><h3>Never ground-handle a reserve</h3><p>Two or three moves on cut grass can ruin light fabric, invisibly. Hang it indoors for 48 hours instead.</p><a class="src" href="../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c13">Urs Haari <span>Where the federations need to step in</span></a></div><div class="cardx"><span class="n">08</span><h3>Aluminium fatigues in silence</h3><p>Five years for carabiners, less for acro. A 20 kN rating says nothing about cyclic loads or cracks you cannot see.</p><a class="src" href="../episodes/carabiner-fatigue-finsterwalder-charly.html#c3">Finsterwalder &amp; Charly <span>Dirt, salt water, drying and storage</span></a></div><div class="cardx"><span class="n">09</span><h3>A new wing is fast, then slow</h3><p>10 to 15 mm fast on first inflation, zero after the knots bed in, then drifting slow. If it flies nicely, leave it.</p><a class="src" href="../episodes/technical-masterclass-by-brett-janaway-science-of.html#c8">Brett Janaway <span>Judging trim in the field</span></a></div></div></div></section><section class="k-sec card" id="questions"><div class="faq"><div class="faq-l"><div class="fq-in"><span class="kicker">FAQ</span><h2>Questions These Conversations Answer</h2><p>Each answer links to the chapter of the episode where the guest says it.</p><div class="fq-n"><div><b>10</b><span>questions</span></div><div><b>8</b><span>episodes</span></div></div></div></div><div class="faq-r"><details id="q-how-big-should-my-reserve-parachute-be" open><summary><h3>How big should my reserve parachute be?</h3></summary><p>Bigger than the marketing suggests. Urs Haari&#x27;s test is whether the reserve dominates the paraglider whatever the paraglider does, and he says a 20 square metre canopy for an 80 kg pilot will not. Certification allows a 1:1 glide, so small reserves pass by gliding, which becomes a downplane once a wing is attached. Buy surface, and if you insist on small, carry two.</p><a class="src" href="../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c11">Urs Haari <span>Fifty kilometres an hour under a reserve</span></a></details><details id="q-round-square-or-rogallo-which-reserve-is-safest"None><summary><h3>Round, square or Rogallo: which reserve is safest?</h3></summary><p>All of them, and none of them, according to Haari, who has tested nearly everything on the market. There are good and bad rounds, squares and Rogallos. What separates them is whether the design has been tested hundreds of times in real openings or only described in a brochure. A steerable reserve only helps if you have practised steering it.</p><a class="src" href="../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c9">Urs Haari <span>A collapse, a broken back, and a system unused</span></a></details><details id="q-what-do-i-do-if-my-reserve-does-not-open"None><summary><h3>What do I do if my reserve does not open?</h3></summary><p>Get active. Haari says the pilots who throw and then wait are the ones who never see an opening; there are ways to help a hesitating canopy, and they need to be learned before the day. As it inflates, neutralise the paraglider with a B-stall or C-stall so the two stop fighting. Only after that, if there is height, steer.</p><a class="src" href="../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c7">Urs Haari <span>Analysing a deployment that went wrong</span></a></details><details id="q-can-i-steer-a-non-steerable-reserve"None><summary><h3>Can I steer a non-steerable reserve?</h3></summary><p>A little, and it can be enough. Pull in the lines on one side of a round or square canopy and it will drift the other way; Haari uses it to avoid a power line, a house or a river, not to pick a landing. It works better with some wind. Try it over water first, because the first time is not the time to find out.</p><a class="src" href="../episodes/snippet-a-reserve-parachute-trick-every-pilot-should-know.html#c1">Urs Haari <span>Introduction</span></a></details><details id="q-can-i-air-my-reserve-on-the-grass-before-repacking"None><summary><h3>Can I air my reserve on the grass before repacking?</h3></summary><p>No. Light reserve fabric can be ruined in two or three moves on freshly cut grass, and the damage does not show until the canopy is hung under strong light. Haari&#x27;s method: pull it in a simulator to check it comes out, avoid any sharp edge, and hang it on its lines indoors for 48 hours before packing it the way the manual says.</p><a class="src" href="../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c13">Urs Haari <span>Where the federations need to step in</span></a></details><details id="q-is-a-thin-crumple-protector-as-safe-as-foam"None><summary><h3>Is a thin crumple protector as safe as foam?</h3></summary><p>Not in the way that matters, argues Zsolt Ero. It can pass the peak-G drop test, but a honeycomb does nothing until its threshold and then collapses at once, delivering the load as a step. The ejection-seat research the standard leans on links that rate of rise, the jerk, to fractured vertebrae. Foam and airbags compress progressively, and the older race harnesses came in under the limit.</p><a class="src" href="../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html#c10">Zsolt Ero <span>Why a smooth stop matters more than a strong one</span></a></details><details id="q-how-do-i-read-a-harness-test-report"None><summary><h3>How do I read a harness test report?</h3></summary><p>Every certified harness has a published drop-test graph of G against time. Most pilots look up the peak and stop. Ero says to look at the shape of the first rise: a smooth curve means a spring-like protector, a near-vertical corner means a crumple structure that did nothing until it gave way. The peak matters less than how suddenly it arrives.</p><a class="src" href="../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html#c11">Zsolt Ero <span>Reading a harness test report</span></a></details><details id="q-can-i-fly-with-a-climbing-or-cycling-helmet"None><summary><h3>Can I fly with a climbing or cycling helmet?</h3></summary><p>You can, but it is not a flying helmet. Christian Ciech says the vents that make them cool to hike in fail the EN 966 penetration test outright, and their sharp edges can catch lines. A motorcycle helmet fails for the opposite reasons: too heavy for hours of flying, and its visor and vents protrude beyond the 5 mm the standard allows.</p><a class="src" href="../episodes/helmet-safety-christian-ciech-icaro-2000.html#c5">Christian Ciech <span>Climbing helmets in hike and fly</span></a></details><details id="q-how-often-should-i-replace-my-helmet-and-carabiners"None><summary><h3>How often should I replace my helmet and carabiners?</h3></summary><p>Helmet: after any real crash, and otherwise the five-year rule is a recommendation for helmets that get dropped and forgotten, not a law for one that is looked after. Carabiners: aluminium fatigues from cyclic loads with no visible sign, so five years is the guidance, sooner for acro, and steel is not immune. Rinse after salt air, store dry.</p><a class="src" href="../episodes/carabiner-fatigue-finsterwalder-charly.html#c3">Finsterwalder &amp; Charly and Christian Ciech <span>Dirt, salt water, drying and storage</span></a></details><details id="q-why-does-a-paraglider-need-trimming-and-when"None><summary><h3>Why does a paraglider need trimming, and when?</h3></summary><p>Lines shrink with use and the cascade knots tighten, so a new wing that inflates 10 to 15 mm fast settles to zero over its first hours and then drifts slow. A slow competition wing climbs badly and recovers worse. Brett Janaway trims after about 20 to 30 hours, checks again as it stabilises, and never spirals a trimmed comp wing down. If it flies nicely, do not touch it.</p><a class="src" href="../episodes/technical-masterclass-by-brett-janaway-science-of.html#c8">Brett Janaway <span>Judging trim in the field</span></a></details></div></div></section><section class="k-sec bg k-next"><div class="nx"><a class="nx-main" href="meteorology.html"><span class="kicker">Next in the Knowledge Base</span><strong>Meteorology</strong><em>How pilots read the sky before and during the flight: fronts, inversions, valley winds and the day&#x27;s timing.</em><i>Read it &rarr;</i></a><a class="nx-card" href="../library.html#s=Know%20Your%20Equipment"><span class="kicker">Listen</span><strong>The full Know Your Equipment series</strong><em>8 episodes, 6h 39m, every one transcribed</em></a><a class="nx-card" href="risk-vs-reward.html"><span class="kicker">Related</span><strong>Risk vs Reward</strong><em>When to throw the reserve, and why earlier than you think</em></a><a class="nx-card" href="flight-mechanics.html"><span class="kicker">Related</span><strong>Flight Mechanics</strong><em>What the lines and the trim actually do to the wing</em></a><a class="nx-card" href="mailto:aninder@paraglidingatlas.com?subject=Equipment%20question"><span class="kicker">Ask</span><strong>A question we did not answer?</strong><em>Send it in for the next AMA episode</em></a></div></section>
+<script>
+/* Flight Mechanics: immersive layer. Ambient canvas, reading progress, reveal on
+   scroll, gentle parallax and a pointer light. Transform and opacity only, one
+   rAF per scroll, and it all stands down for prefers-reduced-motion. */
+(function () {
+  var d = document, root = d.documentElement;
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var atm = d.createElement("div"); atm.className = "kb-atmos"; atm.setAttribute("aria-hidden", "true");
+  atm.innerHTML = '<i class="g1"></i><i class="g2"></i><i class="g3"></i>'; d.body.insertBefore(atm, d.body.firstChild);
+  var bar = d.createElement("div"); bar.className = "kb-progress"; bar.setAttribute("aria-hidden", "true"); d.body.appendChild(bar);
+
+  if ("IntersectionObserver" in window && !reduce) {
+    root.classList.add("kr-on");
+    var groups = [".k-head", ".band .l", ".band .r", ".bf-q", ".band-draw", ".check", ".tk-lab", ".tk-row .cardx",
+                  ".faq-l", ".faq-r details", ".nx a", "#episodes .ep-tile"];
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var el = e.target; el.classList.add("in"); io.unobserve(el);
+        /* hand the element back to its own hover transforms once it has arrived */
+        setTimeout(function () { el.classList.remove("kr"); el.style.removeProperty("--d"); }, 1900);
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+    groups.forEach(function (sel) {
+      var list = d.querySelectorAll(sel), parents = [];
+      Array.prototype.forEach.call(list, function (el) {
+        var p = el.parentNode, i = parents.indexOf(p); if (i < 0) { parents.push(p); p._kri = 0; }
+        el.classList.add("kr"); el.style.setProperty("--d", Math.min(p._kri++ * 0.07, 0.42) + "s"); io.observe(el);
+      });
+    });
+    Array.prototype.forEach.call(d.querySelectorAll(".bf-media, .band-draw"), function (el) { el.classList.add("kr-wipe"); if (!el.classList.contains("kr")) { el.classList.add("kr"); io.observe(el); } });
+  }
+
+  var nums = Array.prototype.slice.call(d.querySelectorAll(".band .num")), ticking = false;
+  function frame() {
+    ticking = false;
+    var y = window.scrollY || root.scrollTop, vh = window.innerHeight, h = root.scrollHeight - vh;
+    root.style.setProperty("--p", h > 0 ? Math.min(1, y / h).toFixed(4) : 0);
+    if (reduce) return;
+    atm.style.setProperty("--gy", (-(y * 0.08) % 60).toFixed(1) + "px");
+    atm.style.setProperty("--g1", (Math.sin(y / 1300) * 22 * vh / 100).toFixed(1) + "px");
+    atm.style.setProperty("--g2", (Math.cos(y / 1700) * 18 * vh / 100 + y * 0.02 % 1).toFixed(1) + "px");
+    atm.style.setProperty("--g3", (Math.sin(y / 2100) * 12 * window.innerWidth / 100).toFixed(1) + "px");
+    if (y < vh * 1.2) { root.style.setProperty("--hy", (y * 0.16).toFixed(1) + "px"); root.style.setProperty("--hs", (1 + y * 0.00007).toFixed(4)); }
+    for (var i = 0; i < nums.length; i++) {
+      var r = nums[i].parentNode.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) continue;
+      nums[i].style.setProperty("--py", ((r.top - vh * 0.5) * -0.09).toFixed(1) + "px");
+    }
+  }
+  window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, { passive: true });
+  window.addEventListener("resize", frame, { passive: true }); frame();
+
+  d.addEventListener("pointermove", function (e) {
+    var c = e.target.closest && e.target.closest(".cardx, .nx a, .check"); if (!c) return;
+    var r = c.getBoundingClientRect(); c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px");
+  }, { passive: true });
+})();
+</script>
+
+</main>
+</div><!-- /.page-wrap -->
+
+<footer><!--v4f-->
+  <div class="footer-content v4f-on">
+  <div class="footer-top">
+    <div class="footer-col footer-brand">
+      <a href="../index.html" class="wordmark" aria-label="Paragliding Atlas, home"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100" loading="lazy"></a>
+      <p class="footer-tagline">Touch The Sky With Glory</p>
+      <p class="footer-addr">Paragliding Atlas · Org. nr 937116934<br>Olav Troviks Vei M 68, 0864 Oslo, Norway</p>
+    </div>
+    <div class="footer-col">
+      <h2>Listen</h2>
+      <a href="../podcast.html">Podcast</a>
+      <a href="../library.html">Episode Library</a>
+      <a href="../tags.html">Topics</a>
+      <a href="../knowledge-base.html">Knowledge Base</a>
+    </div>
+    <div class="footer-col">
+      <h2>Fly With Us</h2>
+      <a href="../destinations/kenya.html">Kenya</a>
+      <a href="../destinations/india.html">India</a>
+      <a href="../destinations/panchgani.html">Panchgani</a>
+      <a href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a Call</a>
+    </div>
+    <div class="footer-col">
+      <h2>Atlas</h2>
+      <a href="../about.html">About</a>
+      <a href="../mission.html">Mission</a>
+      <a href="../partners.html">Partner With Me</a>
+      <a href="../media.html">Media</a>
+      <a href="../safety-and-disclosure.html">Safety &amp; Disclosure</a>
+    </div>
+    <div class="footer-col">
+      <h2>Legal</h2>
+      <a href="../terms.html">Terms</a>
+      <a href="../privacy-policy.html">Privacy</a>
+      <a href="../participant-agreement.html">Participant Agreement</a>
+      <a href="../corrections.html">Corrections</a>
+    </div>
+  </div>
+  <div class="v4f-k"><span class="footer-listen-label">Listen on</span></div>
+  <div class="footer-bottom v4f">
+    <div class="v4f-ls"><a href="https://www.youtube.com/@ParaglidingAtlas" target="_blank" rel="noopener">YouTube</a><a href="https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec" target="_blank" rel="noopener">Spotify</a><a href="https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445" target="_blank" rel="noopener">Castbox</a><a href="https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast" target="_blank" rel="noopener">Podbean</a><a href="https://www.patreon.com/cw/ParaglidingAtlas" target="_blank" rel="noopener">Patreon</a></div>
+    <div class="v4f-lg"><a href="../cookie-policy.html">Cookies</a><a href="../sitemap.html">Sitemap</a><span>© Paragliding Atlas <span data-year>2026</span></span></div>
+  </div>
+  </div>
+<!--/v4f-->
+</footer>
+
+<script src="../script.js?v=f322c4be"></script>
+<script src="../episode-modal.js?v=686edaca"></script>
+<!-- nav-menu -->
+<script defer src="../nav-menu.js?v=001fbbf6"></script>
+<!-- /nav-menu -->
+<!--v4e:open--><script>(function(){function open(){var id=decodeURIComponent(location.hash.slice(1)),el=id&&document.getElementById(id);if(el&&el.tagName==="DETAILS")el.open=true;}open();window.addEventListener("hashchange",open);})();</script><!--/v4e:open-->
+</body>
+</html>

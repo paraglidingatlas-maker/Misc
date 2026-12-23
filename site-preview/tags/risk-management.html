@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<!--v4ld--><style>.v4ld{position:fixed;inset:0;z-index:2147483000;color:#f6f4f4;opacity:0;transition:opacity .3s cubic-bezier(.16,1,.3,1)}.v4ld.on{opacity:1}.v4ld svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.v4ld-a,.v4ld-b{position:absolute;left:0;right:0;background:#141519;transition:transform .75s cubic-bezier(.16,1,.3,1)}.v4ld-a{top:0}.v4ld-b{bottom:0}.v4ld.open .v4ld-a{transform:translateY(-101%)}.v4ld.open .v4ld-b{transform:translateY(101%)}.v4ld svg,.v4ld-n,.v4ld-p,.v4ld-w{transition:opacity .35s}.v4ld.open svg,.v4ld.open .v4ld-n,.v4ld.open .v4ld-p,.v4ld.open .v4ld-w{opacity:0}.v4ld-n{position:absolute;left:0;right:0;top:27%;text-align:center;padding:0 16px;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.5em;text-indent:.5em;text-transform:uppercase}.v4ld-n small{display:block;margin-top:1.1em;font-size:10px;letter-spacing:.32em;text-indent:.32em;color:#8d8c92}.v4ld-p{position:absolute;font:11px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;color:#c9c7cc;transform:translate(10px,-170%);font-variant-numeric:tabular-nums;white-space:nowrap}.v4ld-p i{font-style:normal;color:#8d8c92}.v4ld-w{position:absolute;left:0;right:0;top:12%;text-align:center;font:800 min(25vw,23rem)/1 Poppins,system-ui,sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(246,244,244,.32);white-space:nowrap}.v4ld-n{text-wrap:balance}@media (max-width:700px){.v4ld-w{top:18%}.v4ld-n{letter-spacing:.3em;text-indent:.3em}.v4ld-n small{letter-spacing:.2em;text-indent:.2em}}</style><script type="application/json" id="v4ld-c">{"k":"page","n":"Risk Management"}</script><script>(function(){var d=document,w=window,C=JSON.parse(d.getElementById("v4ld-c").textContent);
+try{if(sessionStorage.getItem("v4ld"))return}catch(e){}
+var ready=false,tR=0,fi=null,el,t0,tl,raf=0,P=0,Pr=-1,reduce=w.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function go(){if(!ready){ready=true;tR=performance.now()}}
+function first(){var a=d.body?d.body.querySelectorAll("img,video[poster]"):[];for(var i=0;i<a.length;i++){var x=a[i];if(x.closest("nav")||(x.tagName=="IMG"&&x.loading=="lazy"))continue;return x}return null}
+function watch(){if(watch.on||d.readyState=="loading")return;watch.on=1;var x=first();if(!x){go();return}
+ if(x.tagName=="VIDEO"){fi=new Image();fi.src=x.poster}else fi=x;
+ if(fi.decode)fi.decode().then(go,go);else if(fi.complete)go();else{fi.addEventListener("load",go);fi.addEventListener("error",go)}}
+d.addEventListener("readystatechange",watch);w.addEventListener("load",go);watch();
+function share(){var im=d.images,n=0,k=0;for(var i=0;i<im.length;i++){if(im[i].loading=="lazy")continue;n++;if(im[i].complete)k++}
+ var f=d.fonts&&d.fonts.status=="loaded"?1:0;return Math.min(.9,(k+f+(d.readyState!="loading"?1:0))/(n+2))}
+function ns(t,a){var e=d.createElementNS("http://www.w3.org/2000/svg",t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function show(){if(ready)return;try{sessionStorage.setItem("v4ld","1")}catch(e){}
+ el=d.createElement("div");el.className="v4ld";el.setAttribute("role","status");el.setAttribute("aria-label","Loading");
+ var W=1000,H=600,s=ns("svg",{viewBox:"0 0 1000 600",preserveAspectRatio:"none","aria-hidden":"true"}),line,len=0,cols=[],tipY=360,x0=0,x1=1000;
+ if(C.k=="trip"){var pts=C.r||[],dd="";if(pts.length){for(var i=0;i<pts.length;i++)dd+=(i?"L":"M")+(i/(pts.length-1)*1000).toFixed(1)+" "+(400-pts[i]*150).toFixed(1)}else dd="M0 360L1000 360";
+  line=ns("path",{d:dd,fill:"none",stroke:"#ff7517","stroke-width":"1.2","stroke-linejoin":"round"});s.appendChild(line)}
+ else if(C.k=="home"){tipY=560;x0=50;x1=950;s.appendChild(ns("line",{x1:50,y1:560,x2:950,y2:560,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  line=ns("line",{x1:50,y1:560,x2:50,y2:560,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ else if(C.k=="listen"){tipY=520;x0=60;x1=940;s.appendChild(ns("line",{x1:60,y1:520,x2:940,y2:520,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  (C.c||[]).forEach(function(c){var l=ns("line",{x1:60+c[0]*880,x2:60+c[0]*880,y1:520,y2:520,stroke:"#ff7517","stroke-width":"1.2","vector-effect":"non-scaling-stroke"});l._h=c[1];l._x=60+c[0]*880;s.appendChild(l);cols.push(l)})}
+ else{tipY=360;x0=300;x1=700;line=ns("line",{x1:300,y1:360,x2:300,y2:360,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ var cut=(C.k=="trip"?400:tipY)/6,A=d.createElement("div"),B=d.createElement("div");A.className="v4ld-a";B.className="v4ld-b";A.style.height=cut+"%";B.style.height=(100-cut)+"%";el.appendChild(A);el.appendChild(B);
+ el.appendChild(s);
+ if(C.k=="home"&&C.w){var wd=d.createElement("div");wd.className="v4ld-w";wd.setAttribute("aria-hidden","true");wd.textContent=C.w;el.appendChild(wd)}
+ var nm=d.createElement("div");nm.className="v4ld-n";nm.textContent=C.n;if(C.f){var sm=d.createElement("small");sm.textContent=C.f;nm.appendChild(sm)}if(C.k!="home")el.appendChild(nm);
+ var pc=d.createElement("div");pc.className="v4ld-p";pc.setAttribute("aria-hidden","true");el.appendChild(pc);
+ (d.body||d.documentElement).appendChild(el);if(line&&line.getTotalLength&&C.k=="trip"){len=line.getTotalLength();line.style.strokeDasharray=len;line.style.strokeDashoffset=len}
+ el.addEventListener("click",out);requestAnimationFrame(function(){el.classList.add("on")});t0=tl=performance.now();
+ function frame(now){var t=now-t0,k=0,x;
+  if(!ready&&fi&&fi.complete&&fi.naturalWidth)go();
+  if(!ready){var a=Math.max(share(),.9*(1-Math.exp(-t/700)));P=reduce?a:P+(a-P)*(1-Math.exp(-Math.max(0,now-tl)/120))}
+  else{if(Pr<0)Pr=P;k=Math.min(1,Math.max(0,(now-tR)/300));P=reduce||k>=1?1:Pr+(1-Pr)*(1-Math.pow(1-k,3))}
+  tl=now;
+  if(C.k=="trip"){line.style.strokeDashoffset=(len*(1-P)).toFixed(1);var pt=line.getPointAtLength(len*P);x=pt.x;tipY=pt.y}
+  else if(C.k=="listen"){x=x0+(x1-x0)*P;cols.forEach(function(l){var k=Math.max(0,Math.min(1,(x-l._x)/80));l.setAttribute("y2",(520-l._h*170*(1-Math.pow(1-k,3))).toFixed(1))})}
+  else{x=x0+(x1-x0)*P;line.setAttribute("x2",x.toFixed(1))}
+  pc.style.left="min("+(x/10)+"%,calc(100% - 3.5rem))";pc.style.top=(tipY/6)+"%";pc.innerHTML=Math.round(P*100)+"<i>%</i>";
+  if((ready&&k>=1)||t>1500){out();return}raf=requestAnimationFrame(frame)}
+ raf=requestAnimationFrame(frame)}
+function out(){if(!el||el._out)return;el._out=1;cancelAnimationFrame(raf);
+ if(reduce)el.classList.remove("on");else el.classList.add("open");setTimeout(function(){if(el&&el.parentNode)el.parentNode.removeChild(el)},reduce?350:850)}
+setTimeout(show,500)})();</script><!--/v4ld-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Risk Management | Paragliding Atlas episodes</title>
+<meta name="description" content="13 Paragliding Atlas conversations about risk management, each with a full transcript.">
+<link rel="canonical" href="https://paraglidingatlas.com/tags/risk-management.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Risk Management">
+<meta property="og:description" content="13 Paragliding Atlas conversations about risk management, each with a full transcript.">
+<meta property="og:image" content="https://paraglidingatlas.com/assets/images/hero.jpg">
+<meta property="og:url" content="https://paraglidingatlas.com/tags/risk-management.html">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://paraglidingatlas.com/tags/risk-management.html#webpage",
+  "name": "Risk Management episodes",
+  "url": "https://paraglidingatlas.com/tags/risk-management.html",
+  "description": "13 Paragliding Atlas conversations about risk management, each with a full transcript.",
+  "isPartOf": {
+    "@id": "https://paraglidingatlas.com/#website"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 13,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Insights From The Gaggle with Tilen Ceglar & Stan Radzikowski",
+        "url": "https://paraglidingatlas.com/episodes/insights-from-the-gaggle-with-tilen-ceglar-stan.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Pal Takats on Challenges, Change & The Future of Paragliding ",
+        "url": "https://paraglidingatlas.com/episodes/pal-takats-on-challenges-change-the-future-of-paragliding.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Anatomy of a Dream with Damien Lacaze: A Lifestyle Full of Grit, Grace and Vertical Freedom",
+        "url": "https://paraglidingatlas.com/episodes/anatomy-of-a-dream-with-damien-lacaze.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Consequence Over Probability: Will Gadd on Why True Safety Lies in Clarity",
+        "url": "https://paraglidingatlas.com/episodes/consequence-over-probability-will-gadd-on-why-true-safety.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Eddie Colfox : Storytime : Chasing Adventure With the Real OG John Silvester & 3 Decades of Making Memories Across The Globe",
+        "url": "https://paraglidingatlas.com/episodes/eddie-colfox-storytime-chasing-adventure-with-the-real-og.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Flying & Filming 3 : Andreas Lattner (hochzwei.media)",
+        "url": "https://paraglidingatlas.com/episodes/flying-filming-3-andreas-lattner.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "Flying & Filming 2 : Benjamin Kellet",
+        "url": "https://paraglidingatlas.com/episodes/flying-filming-2-benjamin-kellet.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "Risk Vs Reward 5 : Gabriel Orsini (partytillimpact)",
+        "url": "https://paraglidingatlas.com/episodes/risk-vs-reward-5-gabriel-orsini.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "name": "Risk Vs Reward 4 : Raúl Rodríguez",
+        "url": "https://paraglidingatlas.com/episodes/risk-vs-reward-4-raul-rodriguez.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "name": "Risk Vs Reward 3 : Manfred Ruhmer",
+        "url": "https://paraglidingatlas.com/episodes/risk-vs-reward-3-manfred-ruhmer.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "name": "Risk Vs Reward 2 : Subir Sidhu",
+        "url": "https://paraglidingatlas.com/episodes/risk-vs-reward-2-subir-sidhu.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 12,
+        "name": "Risk Vs Reward 1 : Philipp Zellner",
+        "url": "https://paraglidingatlas.com/episodes/risk-vs-reward-1-philipp-zellner.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 13,
+        "name": "PWC Lifestyle: Klaudia Bulgakow",
+        "url": "https://paraglidingatlas.com/episodes/pwc-lifestyle-klaudia-bulgakow.html"
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+  },
+  "inLanguage": "en",
+  "dateModified": "2026-09-25"
+}
+</script>
+<link rel="icon" type="image/png" href="../assets/v4/img/favicon-96.png">
+<link rel="apple-touch-icon" href="../assets/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#141519">
+<link rel="alternate" type="application/rss+xml" title="Paragliding Atlas Podcast" href="https://anchor.fm/s/ed1344d8/podcast/rss">
+<link rel="preload" href="../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts.css?v=1f73ef11">
+<link rel="stylesheet" href="../styles.css?v=0f20df0d">
+<link rel="stylesheet" href="../assets/v4/v2.css?v=bc2f01e8">
+<link rel="stylesheet" href="../tags.css?v=71f8244d">
+<!--v4p:polish--><style>html body .tg-v2 .tg-ep{container-type:inline-size}html body .tg-v2 .tg-ep-link{grid-template-columns:15rem minmax(0,1fr);column-gap:1.4rem}@container (max-width:36rem){html body .tg-v2 .tg-ep-link{grid-template-columns:12rem minmax(0,1fr);column-gap:1.1rem}}@container (max-width:30rem){html body .tg-v2 .tg-ep-link{grid-template-columns:minmax(0,1fr)}html body .tg-v2 .tg-thumb{grid-row:auto;grid-column:1/-1;margin-bottom:1rem}html body .tg-v2 .tg-ep p{grid-column:1/-1;margin-top:0}}html body .tg-v2 .tg-thumb{border-radius:8px}html body .tg-v2 .tg-thumb img{opacity:1;filter:grayscale(1) brightness(.68);transition:filter .5s var(--ease),transform .9s var(--ease)}html body .tg-v2 .tg-ep:is(:hover,:focus-within,.v4-lit) .tg-thumb img{filter:none;transform:scale(1.04)}html body .tg-v2 .tg-ep p{font-size:1rem;line-height:1.65}html body .tg-v2 .tg-ep h2{font-size:1.12rem;line-height:1.35}@media (prefers-reduced-motion:reduce){html body .tg-v2 .tg-ep .tg-thumb img{transform:none}}@media (max-width:600px){html body .dk.v4-tg-log :is(.sub,.val){font-size:21px}}</style><script>(function () {
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var EASE = 'cubic-bezier(.2,.8,.2,1)';
+  function ready(f) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', f); else f(); }
+  ready(function () {
+    var list = document.querySelector('.tg-list'); if (!list) return;
+    /* a touch screen has no pointer to rest on a card: the card mid-screen shows its picture in colour */
+    if (window.matchMedia && matchMedia('(hover: none)').matches && window.IntersectionObserver) {
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { e.target.classList.toggle('v4-lit', e.isIntersecting); });
+      }, { rootMargin: '-40% 0px -40% 0px' });
+      list.querySelectorAll('.tg-ep').forEach(function (li) { io.observe(li); });
+    }
+    if (reduce || !list.animate) return;
+    /* sorting (the live tags-sort.js reorders the cards): each card on screen glides from where it was to
+       where it is now, on top of its own rise; one from far away fades in on its way */
+    var first = null;
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest || !e.target.closest('.tg-sort button')) return;
+      first = new Map();
+      list.querySelectorAll('.tg-ep').forEach(function (li) { first.set(li, li.getBoundingClientRect()); });
+      requestAnimationFrame(glide);
+    }, true);
+    function glide() {
+      var f = first, vh = window.innerHeight, k = 0; first = null; if (!f) return;
+      list.querySelectorAll('.tg-ep').forEach(function (li) {
+        var o = f.get(li), r = li.getBoundingClientRect();
+        if (!o || r.bottom < -80 || r.top > vh + 80) return;
+        var dx = o.left - r.left, dy = o.top - r.top, far = Math.abs(dy) > vh * 0.9;
+        if (Math.abs(dx) < 1 && Math.abs(dy) < 1) return;
+        if (far) dy = (dy < 0 ? -1 : 1) * vh * 0.35;
+        if (li.v4g) li.v4g.cancel();
+        var kf = { transform: ['translate(' + dx.toFixed(1) + 'px,' + dy.toFixed(1) + 'px)', 'translate(0,0)'] };
+        if (far) kf.opacity = [0, 1];
+        li.v4g = li.animate(kf, { duration: 720, delay: Math.min(k++, 8) * 28, easing: EASE, fill: 'backwards', composite: 'add' });
+      });
+    }
+  });
+})();</script><!--/v4p:polish-->
+<!-- site-schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://paraglidingatlas.com/#organization",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "email": "aninder@paraglidingatlas.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://paraglidingatlas.com/assets/logo/atlas-logo-white.png"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Aninder Singh"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Olav Troviks Vei M 68",
+    "postalCode": "0864",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+   },
+   "identifier": "937116934",
+   "sameAs": [
+    "https://www.youtube.com/@ParaglidingAtlas",
+    "https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803",
+    "https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec",
+    "https://www.patreon.com/cw/ParaglidingAtlas",
+    "https://www.instagram.com/anindersingh13",
+    "https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445",
+    "https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://paraglidingatlas.com/#website",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://paraglidingatlas.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Topics",
+     "item": "https://paraglidingatlas.com/tags.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Risk Management",
+     "item": "https://paraglidingatlas.com/tags/risk-management.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- /site-schema --><script src="../assets/v4/v2.js?v=65d2113c"></script>
+<script src="../assets/v4/v2-immersive.js?v=edb42602"></script>
+<!-- app --><link rel="manifest" href="../assets/v4/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/v4/img/app-180.png">
+<script defer src="../assets/v4/pwa.js?v=7c836a4a"></script><!-- /app -->
+</head>
+<body data-v2="tg">
+
+<div class="page-wrap">
+
+<nav>
+  <span class="nav-corner-l"></span>
+  <span class="nav-corner-r"></span>
+  <span class="nav-coords">59.9139&deg;N &middot; 10.7522&deg;E</span>
+  <a href="../index.html" class="wordmark"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100"></a>
+  <div class="nav-links v4-nav">
+    <a href="../expeditions.html">Expeditions</a>
+    <span class="nav-sep">|</span>
+    <a href="../podcast.html" aria-current="page" class="is-here">Podcast</a>
+    <span class="nav-sep">|</span>
+    <a href="../knowledge-base.html">Knowledge Base</a>
+    <span class="nav-sep">|</span>
+    <a href="../about.html">About</a>
+    <span class="nav-sep">|</span>
+    <a class="v4-wr" href="../record-attempt.html" title="Speed Record"><svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M6 1.5h9"/><path d="M2 5h13"/><path d="M8 8.5h7"/></svg>Speed Record</a>
+    <!-- v4:live --><span class="nav-sep">|</span>
+    <a class="v4-live v4-cal" href="../srs-2027-calendar.html" title="SRS 2027 Calendar"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">SRS 2027 Calendar</span><span class="v4-live-s" aria-hidden="true">Calendar</span></a><!-- /v4:live -->
+  </div>
+  <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Search</span></button><!-- /v4:search -->
+  <a href="../enquire.html" class="nav-cta" data-hover><span>Enquire Now</span></a>
+</nav>
+<div class="nav-chevron"></div>
+<main id="v4-main">
+
+<header class="kit-hero is-sky v2-tg-hero v4-tg-top">
+  <div class="kit-hero-copy">
+  <p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../tags.html">Topics</a> / Risk Management</p>
+  <span class="kit-kicker">Topic</span>
+  <h1><span class="tg-hash">#</span>Risk Management</h1>
+  <p class="kit-intro">13 conversations, every one with a full transcript.</p>
+  <dl class="v4-stats"><div><dt>Conversations</dt><dd>13</dd></div><div><dt>Listening</dt><dd>14h 57m</dd></div><div><dt>Chapters</dt><dd>138</dd></div><div><dt>Series</dt><dd>7</dd></div></dl>
+  </div>
+  <figure class="v4-tg-fig"><svg class="dk dk-tg-risk-management v4-tg-log" viewBox="0 0 640 300" role="img" aria-labelledby="dk-tg-risk-management-t dk-tg-risk-management-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-tg-risk-management-t">The Risk Management conversations by date and length</title><desc id="dk-tg-risk-management-d">Each bar is one of the 13 conversations tagged Risk Management, placed by the date it was published and as tall as it is long; the longest is 101 minutes.</desc><defs><radialGradient id="dk-tg-risk-management-glow"><stop offset="0" stop-color="#ff7517" stop-opacity=".16"/><stop offset=".45" stop-color="#ff7517" stop-opacity=".05"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="325" cy="166" r="200" fill="url(#dk-tg-risk-management-glow)"/><path class="o" d="M40 236l570 0"/><path class="h" d="M40 236l0 8"/><text x="44" y="258" class="sub">2024</text><path class="h" d="M111 236l0 4"/><path class="h" d="M181.9 236l0 4"/><path class="h" d="M253.7 236l0 4"/><path class="h" d="M325.4 236l0 8"/><text x="329.4" y="258" class="sub">2025</text><path class="h" d="M395.6 236l0 4"/><path class="h" d="M466.5 236l0 4"/><path class="h" d="M538.3 236l0 4"/><path class="h" d="M610 236l0 8"/><path class="d" d="M90.7 236V100.6M227.9 236V113.7M234.2 236V130.7M240.4 236V125M282.5 236V128.8M305.9 236V117.5M311.4 236V93M348 236V115.6M463.4 236V117.5M513.3 236V117.5M540.6 236V108.1M545.3 236V66.7"/><path d="M90.7 100.6h0M227.9 113.7h0M234.2 130.7h0M240.4 125h0M282.5 128.8h0M305.9 117.5h0M311.4 93h0M348 115.6h0M463.4 117.5h0M513.3 117.5h0M540.6 108.1h0M545.3 66.7h0" stroke="#f6f4f4" stroke-width="4.4" stroke-linecap="round" fill="none"/><path class="a" d="M294.2 236l0-190"/><circle class="fa" cx="294.2" cy="46" r="2.2"/><path class="g" d="M32 46l256.2 0"/><text x="32" y="40" class="val">101 min</text><text x="610" y="24" class="sub" text-anchor="end">Minutes</text></svg></figure>
+</header>
+
+
+<section class="v4-feat-row" aria-label="Newest"><div class="kit-in"><span class="kit-kicker">Newest</span><div class="v4-feat-grid"><a class="v4-feat" href="../episodes/insights-from-the-gaggle-with-tilen-ceglar-stan.html"><span class="v4-feat-art"><img src="https://i.ytimg.com/vi/jdiYdzJ9U5w/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span><span class="v4-feat-s">The Dark Side</span><span class="v4-feat-t">Insights From The Gaggle with Tilen Ceglar &amp; Stan Radzikowski</span></a><a class="v4-feat" href="../episodes/pal-takats-on-challenges-change-the-future-of-paragliding.html"><span class="v4-feat-art"><img src="https://i.ytimg.com/vi/FvIZpqydhyo/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span><span class="v4-feat-s">Brand Stories</span><span class="v4-feat-t">Pal Takats on Challenges, Change &amp; The Future of Paragliding </span></a><a class="v4-feat" href="../episodes/anatomy-of-a-dream-with-damien-lacaze.html"><span class="v4-feat-art"></span><span class="v4-feat-s">Living the Dream</span><span class="v4-feat-t">Anatomy of a Dream with Damien Lacaze: A Lifestyle Full of Grit, Grace and Vertical Freedom</span></a></div></div></section>
+<p class="tg-answer">Paragliding Atlas has 13 conversations tagged risk management, 13 of them with a complete transcript you can read and search on the page. Guests include Tilen Ceglar &amp; Stan Radzikowski, Pal Takats, Damien Lacaze and Will Gadd. The subject runs alongside paragliding, safety, competition.</p>
+
+<ul class="tg-list tg-v2">
+    <li class="tg-ep" data-date="2025-10-10" data-title="insights from the gaggle with tilen ceglar stan radzikowski" data-series="The Dark Side">
+      <a class="tg-ep-link" href="../episodes/insights-from-the-gaggle-with-tilen-ceglar-stan.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/jdiYdzJ9U5w/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">The Dark Side</span>
+        <h2>Insights From The Gaggle with Tilen Ceglar &amp; Stan Radzikowski</h2>
+        <p>Tilen Ceglar and Stan Radzikowski give the view from inside the World Cup gaggle on the debate that had been running across the community.</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="paragliding.html">Paragliding</a><a class="tg-chip" href="safety.html">Safety</a><a class="tg-chip" href="governance.html">Governance</a></div>
+    </li>
+    <li class="tg-ep" data-date="2025-10-04" data-title="pal takats on challenges change the future of paragliding" data-series="Brand Stories">
+      <a class="tg-ep-link" href="../episodes/pal-takats-on-challenges-change-the-future-of-paragliding.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/FvIZpqydhyo/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Brand Stories</span>
+        <h2>Pal Takats on Challenges, Change &amp; The Future of Paragliding </h2>
+        <p>Pal Takats says he is no longer willing to accept air that can collapse a wing no matter how good the pilot is, and argues that competition should reward the best pilot rather than the one prepared…</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="safety.html">Safety</a><a class="tg-chip" href="competition.html">Competition</a><a class="tg-chip" href="community.html">Community</a></div>
+    </li>
+    <li class="tg-ep" data-date="2025-08-30" data-title="anatomy of a dream with damien lacaze a lifestyle full of grit grace and vertical freedom" data-series="Living the Dream">
+      <a class="tg-ep-link" href="../episodes/anatomy-of-a-dream-with-damien-lacaze.html">
+        <span class="tg-thumb tg-thumb-none" aria-hidden="true"><i>Living the Dream</i></span>
+        <span class="tg-ep-series">Living the Dream</span>
+        <h2>Anatomy of a Dream with Damien Lacaze: A Lifestyle Full of Grit, Grace and Vertical Freedom</h2>
+        <p>An episode uncovering alchemy of adventure.</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="paragliding.html">Paragliding</a><a class="tg-chip" href="mountaineering.html">Mountaineering</a><a class="tg-chip" href="mental-game.html">Mental Game</a></div>
+    </li>
+    <li class="tg-ep" data-date="2025-06-27" data-title="consequence over probability will gadd on why true safety lies in clarity" data-series="Risk vs Reward">
+      <a class="tg-ep-link" href="../episodes/consequence-over-probability-will-gadd-on-why-true-safety.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/VqkYy6YhXcY/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Risk vs Reward</span>
+        <h2>Consequence Over Probability: Will Gadd on Why True Safety Lies in Clarity</h2>
+        <p>Will Gadd argues that the people who show up determined to overcome their fear are the ones who do not last, and that the useful move is to accept the fear and build real capacity behind it.</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="fear.html">Fear</a></div>
+    </li>
+    <li class="tg-ep" data-date="2025-01-30" data-title="eddie colfox storytime chasing adventure with the real og john silvester 3 decades of making memories across the globe" data-series="Storytellers">
+      <a class="tg-ep-link" href="../episodes/eddie-colfox-storytime-chasing-adventure-with-the-real-og.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/ebwdsVgopnU/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Storytellers</span>
+        <h2>Eddie Colfox : Storytime : Chasing Adventure With the Real OG John Silvester &amp; 3 Decades of Making Memories Across The Globe</h2>
+        <p>Eddie Colfox was one of the early explorers of vol biv flying, and this is three decades of stories from expeditions alongside John Silvester.</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="paragliding.html">Paragliding</a><a class="tg-chip" href="adventure.html">Adventure</a></div>
+    </li>
+    <li class="tg-ep" data-date="2024-12-14" data-title="flying filming 3 andreas lattner hochzwei media" data-series="Resources, Tools and Tips">
+      <a class="tg-ep-link" href="../episodes/flying-filming-3-andreas-lattner.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/yUsfGCfI_30/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Resources, Tools and Tips</span>
+        <h2>Flying &amp; Filming 3 : Andreas Lattner (hochzwei.media)</h2>
+        <p>Andreas Lattner of hochzwei.media describes leaving a salaried job to build a living out of flying and filming, in one of the most expensive economies in the world.</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="paragliding.html">Paragliding</a><a class="tg-chip" href="storytelling.html">Storytelling</a></div>
+    </li>
+    <li class="tg-ep" data-date="2024-12-07" data-title="flying filming 2 benjamin kellet" data-series="Resources, Tools and Tips">
+      <a class="tg-ep-link" href="../episodes/flying-filming-2-benjamin-kellet.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/OiertfSq-6o/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Resources, Tools and Tips</span>
+        <h2>Flying &amp; Filming 2 : Benjamin Kellet</h2>
+        <p>Benjamin Kellet is one of the most followed paraglider pilots on Instagram, and this is a straight look at how he makes short form films that actually travel.</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="paragliding.html">Paragliding</a><a class="tg-chip" href="storytelling.html">Storytelling</a><a class="tg-chip" href="community.html">Community</a></div>
+    </li>
+    <li class="tg-ep" data-date="2024-11-22" data-title="risk vs reward 5 gabriel orsini partytillimpact" data-series="Risk vs Reward">
+      <a class="tg-ep-link" href="../episodes/risk-vs-reward-5-gabriel-orsini.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/DmyYSA6NeMw/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Risk vs Reward</span>
+        <h2>Risk Vs Reward 5 : Gabriel Orsini (partytillimpact)</h2>
+        <p>Gabriel Orsini, who flies under the name partytillimpact, talks about safety, gear rigs and how transparent manufacturers really are about their equipment.</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="reserves.html">Reserves</a><a class="tg-chip" href="safety-training.html">Safety Training</a><a class="tg-chip" href="equipment.html">Equipment</a></div>
+    </li>
+    <li class="tg-ep" data-date="2024-11-07" data-title="risk vs reward 4 ra l rodr guez" data-series="Risk vs Reward">
+      <a class="tg-ep-link" href="../episodes/risk-vs-reward-4-raul-rodriguez.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/MFYb9KmT15s/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Risk vs Reward</span>
+        <h2>Risk Vs Reward 4 : Raúl Rodríguez</h2>
+        <p>Raul Rodriguez invented many of the manoeuvres that acro is built on, and the conversation covers how a pilot should come into the discipline, starting with SIV on an ordinary wing to learn what it…</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="acro.html">Acro</a><a class="tg-chip" href="competition.html">Competition</a><a class="tg-chip" href="safety.html">Safety</a></div>
+    </li>
+    <li class="tg-ep" data-date="2024-09-14" data-title="risk vs reward 3 manfred ruhmer" data-series="Risk vs Reward">
+      <a class="tg-ep-link" href="../episodes/risk-vs-reward-3-manfred-ruhmer.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/njoPDwe457w/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Risk vs Reward</span>
+        <h2>Risk Vs Reward 3 : Manfred Ruhmer</h2>
+        <p>Manfred Ruhmer has flown fixed, flexible and collapsible wings across more than three decades, and this conversation is about what a career that long does to your relationship with risk.</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="paragliding.html">Paragliding</a><a class="tg-chip" href="competition.html">Competition</a></div>
+    </li>
+    <li class="tg-ep" data-date="2024-09-06" data-title="risk vs reward 2 subir sidhu" data-series="Risk vs Reward">
+      <a class="tg-ep-link" href="../episodes/risk-vs-reward-2-subir-sidhu.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/J8visA4lxys/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Risk vs Reward</span>
+        <h2>Risk Vs Reward 2 : Subir Sidhu</h2>
+        <p>Subir Sidhu rose through the sport quickly, and the conversation is about how to do that without outrunning your own margin, pushing where he wanted to and holding back where he had to.</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="paragliding.html">Paragliding</a><a class="tg-chip" href="training.html">Training</a></div>
+    </li>
+    <li class="tg-ep" data-date="2024-08-29" data-title="risk vs reward 1 philipp zellner" data-series="Risk vs Reward">
+      <a class="tg-ep-link" href="../episodes/risk-vs-reward-1-philipp-zellner.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/md9ls8OtBiA/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Risk vs Reward</span>
+        <h2>Risk Vs Reward 1 : Philipp Zellner</h2>
+        <p>Philipp Zellner has spent more than a decade flying at altitude in the Himalayas, and this first Risk vs Reward episode is about how he weighs that against the consequences.</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="paragliding.html">Paragliding</a><a class="tg-chip" href="adventure.html">Adventure</a></div>
+    </li>
+    <li class="tg-ep" data-date="2024-03-06" data-title="pwc lifestyle klaudia bulgakow" data-series="World Cups">
+      <a class="tg-ep-link" href="../episodes/pwc-lifestyle-klaudia-bulgakow.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/ZjSojM_Ao0U/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">World Cups</span>
+        <h2>PWC Lifestyle: Klaudia Bulgakow</h2>
+        <p>Klaudia Bulgakow describes what competition flying actually teaches, and why pilots who turn up expecting to learn from the back of the field come away frustrated when the real learning sits in…</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="paragliding.html">Paragliding</a><a class="tg-chip" href="competition.html">Competition</a><a class="tg-chip" href="mentorship.html">Mentorship</a></div>
+    </li>
+</ul>
+
+<div class="tg-back v4-next v4-next-tg" role="navigation" aria-label="Next"><a href="../tags.html">All topics</a> &middot; <a class="is-next" href="../library.html">Full episode library</a></div>
+
+
+</main>
+</div><!-- /.page-wrap -->
+
+<footer><!--v4f-->
+  <div class="footer-content v4f-on">
+  <div class="footer-top">
+    <div class="footer-col footer-brand">
+      <a href="../index.html" class="wordmark" aria-label="Paragliding Atlas, home"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100" loading="lazy"></a>
+      <p class="footer-tagline">Touch The Sky With Glory</p>
+      <p class="footer-addr">Paragliding Atlas · Org. nr 937116934<br>Olav Troviks Vei M 68, 0864 Oslo, Norway</p>
+    </div>
+    <div class="footer-col">
+      <h2>Listen</h2>
+      <a href="../podcast.html">Podcast</a>
+      <a href="../library.html">Episode Library</a>
+      <a href="../tags.html">Topics</a>
+      <a href="../knowledge-base.html">Knowledge Base</a>
+    </div>
+    <div class="footer-col">
+      <h2>Fly With Us</h2>
+      <a href="../destinations/kenya.html">Kenya</a>
+      <a href="../destinations/india.html">India</a>
+      <a href="../destinations/panchgani.html">Panchgani</a>
+      <a href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a Call</a>
+    </div>
+    <div class="footer-col">
+      <h2>Atlas</h2>
+      <a href="../about.html">About</a>
+      <a href="../mission.html">Mission</a>
+      <a href="../partners.html">Partner With Me</a>
+      <a href="../media.html">Media</a>
+      <a href="../safety-and-disclosure.html">Safety &amp; Disclosure</a>
+    </div>
+    <div class="footer-col">
+      <h2>Legal</h2>
+      <a href="../terms.html">Terms</a>
+      <a href="../privacy-policy.html">Privacy</a>
+      <a href="../participant-agreement.html">Participant Agreement</a>
+      <a href="../corrections.html">Corrections</a>
+    </div>
+  </div>
+  <div class="v4f-k"><span class="footer-listen-label">Listen on</span></div>
+  <div class="footer-bottom v4f">
+    <div class="v4f-ls"><a href="https://www.youtube.com/@ParaglidingAtlas" target="_blank" rel="noopener">YouTube</a><a href="https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec" target="_blank" rel="noopener">Spotify</a><a href="https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445" target="_blank" rel="noopener">Castbox</a><a href="https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast" target="_blank" rel="noopener">Podbean</a><a href="https://www.patreon.com/cw/ParaglidingAtlas" target="_blank" rel="noopener">Patreon</a></div>
+    <div class="v4f-lg"><a href="../cookie-policy.html">Cookies</a><a href="../sitemap.html">Sitemap</a><span>© Paragliding Atlas <span data-year>2026</span></span></div>
+  </div>
+  </div>
+<!--/v4f-->
+</footer>
+
+<script src="../script.js?v=f322c4be"></script>
+<script src="../tags-sort.js?v=d43b8b23" defer></script>
+<!-- nav-menu -->
+<script defer src="../nav-menu.js?v=001fbbf6"></script>
+<!-- /nav-menu -->
+</body>
+</html>

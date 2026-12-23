@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<!--v4ld--><style>.v4ld{position:fixed;inset:0;z-index:2147483000;color:#f6f4f4;opacity:0;transition:opacity .3s cubic-bezier(.16,1,.3,1)}.v4ld.on{opacity:1}.v4ld svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.v4ld-a,.v4ld-b{position:absolute;left:0;right:0;background:#141519;transition:transform .75s cubic-bezier(.16,1,.3,1)}.v4ld-a{top:0}.v4ld-b{bottom:0}.v4ld.open .v4ld-a{transform:translateY(-101%)}.v4ld.open .v4ld-b{transform:translateY(101%)}.v4ld svg,.v4ld-n,.v4ld-p,.v4ld-w{transition:opacity .35s}.v4ld.open svg,.v4ld.open .v4ld-n,.v4ld.open .v4ld-p,.v4ld.open .v4ld-w{opacity:0}.v4ld-n{position:absolute;left:0;right:0;top:27%;text-align:center;padding:0 16px;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.5em;text-indent:.5em;text-transform:uppercase}.v4ld-n small{display:block;margin-top:1.1em;font-size:10px;letter-spacing:.32em;text-indent:.32em;color:#8d8c92}.v4ld-p{position:absolute;font:11px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;color:#c9c7cc;transform:translate(10px,-170%);font-variant-numeric:tabular-nums;white-space:nowrap}.v4ld-p i{font-style:normal;color:#8d8c92}.v4ld-w{position:absolute;left:0;right:0;top:12%;text-align:center;font:800 min(25vw,23rem)/1 Poppins,system-ui,sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(246,244,244,.32);white-space:nowrap}.v4ld-n{text-wrap:balance}@media (max-width:700px){.v4ld-w{top:18%}.v4ld-n{letter-spacing:.3em;text-indent:.3em}.v4ld-n small{letter-spacing:.2em;text-indent:.2em}}</style><script type="application/json" id="v4ld-c">{"k":"listen","n":"The Paragliding Atlas Podcast","f":"92 conversations","c":[[0.0,0.012],[0.0044,0.422],[0.0098,0.301],[0.0151,0.208],[0.0222,0.387],[0.0285,0.624],[0.0347,0.474],[0.0436,0.087],[0.0472,0.312],[0.0792,0.301],[0.0907,0.561],[0.0996,0.416],[0.1032,0.497],[0.1753,0.474],[0.2438,0.474],[0.25,0.341],[0.2562,0.376],[0.2633,0.324],[0.2705,0.341],[0.2802,0.283],[0.2856,0.283],[0.29,0.098],[0.2963,0.364],[0.3185,0.329],[0.3256,0.272],[0.3319,0.584],[0.3452,0.364],[0.3514,0.439],[0.3585,0.474],[0.3648,0.324],[0.371,0.046],[0.3754,0.462],[0.3817,0.584],[0.3879,0.37],[0.3932,0.37],[0.4155,0.295],[0.4279,0.555],[0.452,0.249],[0.4564,0.543],[0.4617,0.306],[0.468,0.96],[0.4742,0.41],[0.5116,0.59],[0.5196,0.451],[0.5249,0.364],[0.5338,0.116],[0.5365,0.231],[0.54,0.092],[0.5427,0.416],[0.5552,0.595],[0.5614,0.329],[0.5756,0.329],[0.5819,0.364],[0.6059,0.168],[0.613,0.393],[0.6183,0.52],[0.6263,0.231],[0.6299,0.162],[0.6352,0.439],[0.6468,0.497],[0.6548,0.434],[0.6673,0.387],[0.6735,0.029],[0.6779,0.428],[0.6868,0.376],[0.6975,0.532],[0.7171,0.445],[0.7482,0.422],[0.7571,0.283],[0.7616,0.289],[0.7678,0.393],[0.7802,0.052],[0.7874,0.052],[0.7954,0.48],[0.8514,0.763],[0.8879,0.63],[0.8968,0.653],[0.9021,0.514],[0.9084,0.121],[0.9146,0.422],[0.9217,0.497],[0.927,1.0],[0.9706,0.306],[0.9742,0.208],[0.9929,0.653],[1.0,0.514]]}</script><script>(function(){var d=document,w=window,C=JSON.parse(d.getElementById("v4ld-c").textContent);
+try{if(sessionStorage.getItem("v4ld"))return}catch(e){}
+var ready=false,tR=0,fi=null,el,t0,tl,raf=0,P=0,Pr=-1,reduce=w.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function go(){if(!ready){ready=true;tR=performance.now()}}
+function first(){var a=d.body?d.body.querySelectorAll("img,video[poster]"):[];for(var i=0;i<a.length;i++){var x=a[i];if(x.closest("nav")||(x.tagName=="IMG"&&x.loading=="lazy"))continue;return x}return null}
+function watch(){if(watch.on||d.readyState=="loading")return;watch.on=1;var x=first();if(!x){go();return}
+ if(x.tagName=="VIDEO"){fi=new Image();fi.src=x.poster}else fi=x;
+ if(fi.decode)fi.decode().then(go,go);else if(fi.complete)go();else{fi.addEventListener("load",go);fi.addEventListener("error",go)}}
+d.addEventListener("readystatechange",watch);w.addEventListener("load",go);watch();
+function share(){var im=d.images,n=0,k=0;for(var i=0;i<im.length;i++){if(im[i].loading=="lazy")continue;n++;if(im[i].complete)k++}
+ var f=d.fonts&&d.fonts.status=="loaded"?1:0;return Math.min(.9,(k+f+(d.readyState!="loading"?1:0))/(n+2))}
+function ns(t,a){var e=d.createElementNS("http://www.w3.org/2000/svg",t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function show(){if(ready)return;try{sessionStorage.setItem("v4ld","1")}catch(e){}
+ el=d.createElement("div");el.className="v4ld";el.setAttribute("role","status");el.setAttribute("aria-label","Loading");
+ var W=1000,H=600,s=ns("svg",{viewBox:"0 0 1000 600",preserveAspectRatio:"none","aria-hidden":"true"}),line,len=0,cols=[],tipY=360,x0=0,x1=1000;
+ if(C.k=="trip"){var pts=C.r||[],dd="";if(pts.length){for(var i=0;i<pts.length;i++)dd+=(i?"L":"M")+(i/(pts.length-1)*1000).toFixed(1)+" "+(400-pts[i]*150).toFixed(1)}else dd="M0 360L1000 360";
+  line=ns("path",{d:dd,fill:"none",stroke:"#ff7517","stroke-width":"1.2","stroke-linejoin":"round"});s.appendChild(line)}
+ else if(C.k=="home"){tipY=560;x0=50;x1=950;s.appendChild(ns("line",{x1:50,y1:560,x2:950,y2:560,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  line=ns("line",{x1:50,y1:560,x2:50,y2:560,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ else if(C.k=="listen"){tipY=520;x0=60;x1=940;s.appendChild(ns("line",{x1:60,y1:520,x2:940,y2:520,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  (C.c||[]).forEach(function(c){var l=ns("line",{x1:60+c[0]*880,x2:60+c[0]*880,y1:520,y2:520,stroke:"#ff7517","stroke-width":"1.2","vector-effect":"non-scaling-stroke"});l._h=c[1];l._x=60+c[0]*880;s.appendChild(l);cols.push(l)})}
+ else{tipY=360;x0=300;x1=700;line=ns("line",{x1:300,y1:360,x2:300,y2:360,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ var cut=(C.k=="trip"?400:tipY)/6,A=d.createElement("div"),B=d.createElement("div");A.className="v4ld-a";B.className="v4ld-b";A.style.height=cut+"%";B.style.height=(100-cut)+"%";el.appendChild(A);el.appendChild(B);
+ el.appendChild(s);
+ if(C.k=="home"&&C.w){var wd=d.createElement("div");wd.className="v4ld-w";wd.setAttribute("aria-hidden","true");wd.textContent=C.w;el.appendChild(wd)}
+ var nm=d.createElement("div");nm.className="v4ld-n";nm.textContent=C.n;if(C.f){var sm=d.createElement("small");sm.textContent=C.f;nm.appendChild(sm)}if(C.k!="home")el.appendChild(nm);
+ var pc=d.createElement("div");pc.className="v4ld-p";pc.setAttribute("aria-hidden","true");el.appendChild(pc);
+ (d.body||d.documentElement).appendChild(el);if(line&&line.getTotalLength&&C.k=="trip"){len=line.getTotalLength();line.style.strokeDasharray=len;line.style.strokeDashoffset=len}
+ el.addEventListener("click",out);requestAnimationFrame(function(){el.classList.add("on")});t0=tl=performance.now();
+ function frame(now){var t=now-t0,k=0,x;
+  if(!ready&&fi&&fi.complete&&fi.naturalWidth)go();
+  if(!ready){var a=Math.max(share(),.9*(1-Math.exp(-t/700)));P=reduce?a:P+(a-P)*(1-Math.exp(-Math.max(0,now-tl)/120))}
+  else{if(Pr<0)Pr=P;k=Math.min(1,Math.max(0,(now-tR)/300));P=reduce||k>=1?1:Pr+(1-Pr)*(1-Math.pow(1-k,3))}
+  tl=now;
+  if(C.k=="trip"){line.style.strokeDashoffset=(len*(1-P)).toFixed(1);var pt=line.getPointAtLength(len*P);x=pt.x;tipY=pt.y}
+  else if(C.k=="listen"){x=x0+(x1-x0)*P;cols.forEach(function(l){var k=Math.max(0,Math.min(1,(x-l._x)/80));l.setAttribute("y2",(520-l._h*170*(1-Math.pow(1-k,3))).toFixed(1))})}
+  else{x=x0+(x1-x0)*P;line.setAttribute("x2",x.toFixed(1))}
+  pc.style.left="min("+(x/10)+"%,calc(100% - 3.5rem))";pc.style.top=(tipY/6)+"%";pc.innerHTML=Math.round(P*100)+"<i>%</i>";
+  if((ready&&k>=1)||t>1500){out();return}raf=requestAnimationFrame(frame)}
+ raf=requestAnimationFrame(frame)}
+function out(){if(!el||el._out)return;el._out=1;cancelAnimationFrame(raf);
+ if(reduce)el.classList.remove("on");else el.classList.add("open");setTimeout(function(){if(el&&el.parentNode)el.parentNode.removeChild(el)},reduce?350:850)}
+setTimeout(show,500)})();</script><!--/v4ld-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navigating India: Eddie Colfox | Paragliding Atlas</title>
+<meta name="description" content="Eddie Colfox decodes flying at Bir Billing and the routes north through the Himalayas, including the run to Manali, with a warning to be careful of the…">
+<link rel="canonical" href="https://paraglidingatlas.com/episodes/navigating-india-eddie-colfox.html">
+<link rel="icon" type="image/png" href="../assets/v4/img/favicon-96.png">
+<link rel="apple-touch-icon" href="../assets/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#141519">
+<link rel="alternate" type="application/rss+xml" title="Paragliding Atlas Podcast" href="https://anchor.fm/s/ed1344d8/podcast/rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Navigating India: Eddie Colfox">
+<meta property="og:description" content="Eddie Colfox decodes flying at Bir Billing and the routes north through the Himalayas, including the run to Manali, with a warning to be careful of the…">
+<meta property="og:image" content="https://i.ytimg.com/vi/TO6gW69d7YE/maxresdefault.jpg">
+<meta property="og:url" content="https://paraglidingatlas.com/episodes/navigating-india-eddie-colfox.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts.css?v=1f73ef11">
+<link rel="stylesheet" href="../styles.css?v=0f20df0d">
+<link rel="stylesheet" href="../assets/v4/v2.css?v=bc2f01e8"><!--v4u-css--><style>@media (max-width:820px){html .cd-v2 .cd-line{display:block}html .cd-v2 .cd-line .cd-ts{display:inline-block;padding:0;margin:0 0 .2rem}html .cd-v2 .cd-line::before{left:-.7rem}}@media (max-width:820px){html .cd-v2 .cd-rail{display:block;overflow:visible;margin:0;padding:0;-webkit-mask-image:none;mask-image:none}html .cd-v2 .cd-rail-title{margin:0 0 var(--sp-2)}html .cd-v2 .cd-rail .cd-chap{width:auto;display:flex;justify-content:space-between;align-items:baseline;gap:var(--sp-3);background:none;border:0;border-left:2px solid var(--line);padding:.7rem 0 .7rem .9rem;min-height:44px}html .cd-v2 .cd-rail .cd-chap.active{border-left-color:var(--orange)}html .cd-v2 .cd-rail .cd-chap time{flex:none;margin:0}}.ep2-share{margin:.6rem 0 0}@media (max-width:820px){.ep2-share{order:3;grid-column:1 / -1;margin:0}}@media (max-width:760px){html body :is(.cd-ts,.cd-block-time,.cd-chap time,.band .chips .lab){font-size:var(--fs-micro)}}</style><!--/v4u-css-->
+<link rel="stylesheet" href="../tags.css?v=71f8244d">
+<link rel="stylesheet" href="episode.css?v=97846b63">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PodcastEpisode",
+  "name": "Navigating India: Eddie Colfox",
+  "datePublished": "2023-11-26",
+  "description": "Eddie Colfox decodes flying at Bir Billing and the routes north through the Himalayas, including the run to Manali, with a warning to be careful of the cloud and of assuming that the pilot ahead of you knows what they are doing. He also tells the story of what he believes was the first landing at Barabangal, flown with a group that included Jim Mallinson and John Silvester.",
+  "partOfSeries": {
+    "@type": "PodcastSeries",
+    "name": "Paragliding Atlas"
+  },
+  "url": "https://paraglidingatlas.com/episodes/navigating-india-eddie-colfox.html",
+  "duration": "PT52M",
+  "video": {
+    "@type": "VideoObject",
+    "name": "Navigating India: Eddie Colfox",
+    "description": "Eddie Colfox decodes flying at Bir Billing and the routes north through the Himalayas, including the run to Manali, with a warning to be careful of the cloud and of assuming that the pilot ahead of you knows what they are doing. He also tells the story of what he believes was the first landing at Barabangal, flown with a group that included Jim Mallinson and John Silvester.",
+    "thumbnailUrl": "https://i.ytimg.com/vi/TO6gW69d7YE/maxresdefault.jpg",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/TO6gW69d7YE",
+    "url": "https://www.youtube.com/watch?v=TO6gW69d7YE"
+  },
+  "actor": {
+    "@type": "Person",
+    "name": "Eddie Colfox"
+  },
+  "abstract": "The most important thing is to survive the day. It's not to go as far as you can. It's to be able to do it again tomorrow",
+  "keywords": "Himalayas, Paragliding, Climate Change, Safety, Navigation, Back Ridge, Front Ridge"
+}
+</script>
+<!-- site-schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://paraglidingatlas.com/#organization",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "email": "aninder@paraglidingatlas.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://paraglidingatlas.com/assets/logo/atlas-logo-white.png"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Aninder Singh"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Olav Troviks Vei M 68",
+    "postalCode": "0864",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+   },
+   "identifier": "937116934",
+   "sameAs": [
+    "https://www.youtube.com/@ParaglidingAtlas",
+    "https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803",
+    "https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec",
+    "https://www.patreon.com/cw/ParaglidingAtlas",
+    "https://www.instagram.com/anindersingh13",
+    "https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445",
+    "https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://paraglidingatlas.com/#website",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://paraglidingatlas.com/episodes/navigating-india-eddie-colfox.html#webpage",
+   "url": "https://paraglidingatlas.com/episodes/navigating-india-eddie-colfox.html",
+   "isPartOf": {
+    "@id": "https://paraglidingatlas.com/#website"
+   },
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   },
+   "inLanguage": "en",
+   "dateModified": "2026-09-25",
+   "name": "Navigating India: Eddie Colfox | Paragliding Atlas"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://paraglidingatlas.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Library",
+     "item": "https://paraglidingatlas.com/library.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Navigators",
+     "item": "https://paraglidingatlas.com/library.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- /site-schema --><script src="../assets/v4/v2.js?v=65d2113c"></script>
+<script src="../assets/v4/v2-immersive.js?v=edb42602"></script>
+<!--v4u-share--><link rel="stylesheet" href="../assets/v4/v4-share.css?v=ab503a6a"><script defer src="../assets/v4/v4-share.js?v=16cf5afc"></script><!--/v4u-share-->
+<!-- app --><link rel="manifest" href="../assets/v4/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/v4/img/app-180.png">
+<script defer src="../assets/v4/pwa.js?v=7c836a4a"></script><!-- /app -->
+</head>
+<body data-v2="ep">
+
+<div class="page-wrap">
+
+<nav>
+  <span class="nav-corner-l"></span>
+  <span class="nav-corner-r"></span>
+  <span class="nav-coords">59.9139&deg;N &middot; 10.7522&deg;E</span>
+  <a href="../index.html" class="wordmark"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100"></a>
+  <div class="nav-links v4-nav">
+    <a href="../expeditions.html">Expeditions</a>
+    <span class="nav-sep">|</span>
+    <a href="../podcast.html" aria-current="page" class="is-here">Podcast</a>
+    <span class="nav-sep">|</span>
+    <a href="../knowledge-base.html">Knowledge Base</a>
+    <span class="nav-sep">|</span>
+    <a href="../about.html">About</a>
+    <span class="nav-sep">|</span>
+    <a class="v4-wr" href="../record-attempt.html" title="Speed Record"><svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M6 1.5h9"/><path d="M2 5h13"/><path d="M8 8.5h7"/></svg>Speed Record</a>
+    <!-- v4:live --><span class="nav-sep">|</span>
+    <a class="v4-live v4-cal" href="../srs-2027-calendar.html" title="SRS 2027 Calendar"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">SRS 2027 Calendar</span><span class="v4-live-s" aria-hidden="true">Calendar</span></a><!-- /v4:live -->
+  </div>
+  <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Search</span></button><!-- /v4:search -->
+  <a href="../enquire.html" class="nav-cta" data-hover><span>Enquire Now</span></a>
+</nav>
+<div class="nav-chevron"></div>
+
+<main id="v4-main" class="cd-wrap cd-v2 ep2" style="--cd-art:url('https://i.ytimg.com/vi/TO6gW69d7YE/hqdefault.jpg')">
+
+  <header class="cd-head v4-has-globe">
+  <div class="v4-globe-wrap"><svg class="v4-globe gl-navigating-india-eddie-c" viewBox="0 0 420 420" role="img" aria-labelledby="gl-navigating-india-eddie-c-t gl-navigating-india-eddie-c-d" xmlns="http://www.w3.org/2000/svg"><title id="gl-navigating-india-eddie-c-t">A globe turned to 32.04°N 76.72°E, where this episode is from</title><desc id="gl-navigating-india-eddie-c-d">The episode&#x27;s pin on the podcast globe, 32.04°N 76.72°E, 5,648 km E of Oslo.</desc><defs><radialGradient id="gl-navigating-india-eddie-c-sea" cx="42%" cy="36%" r="70%"><stop offset="0" stop-color="#23252d"/><stop offset="1" stop-color="#15161b"/></radialGradient><radialGradient id="gl-navigating-india-eddie-c-glow"><stop offset="0" stop-color="#ff7517" stop-opacity=".35"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="210" cy="210" r="176" fill="url(#gl-navigating-india-eddie-c-sea)"/><path class="gl-land" d="M174 383l2 0 3 0 4 1 3 0 3 1 4 0 3 0 4 1 2 0 3 0 4 0 3 0 3 0 3 0 4-1 3 0 4 0 2 0 3-1 4 0 4-1 3 0 4-1 2-1 2 0-11 3-14 1-14 1-13 0-14-1zM197 373l-3 0 4-1zM334 335l2-2-2 2-2 3-2 1 2-2 2-2zM133 297l1 3 1 3-1 2-1 3 0 3-1 3-1 4 0 3 0 3-4 1-3-2-2-4-1-2-1-3 1-3-1-3-1-4 1-3 3 0 2-1 2-2 1-1 2-2 0-3 2 3zM368 271l1 2-1 3-1 3-1 3 1 3-1 4-1 2-1 4-2 3-2 4-2 4-2 3-2 3-1 1-2 2-2 4-3 3-1 2-2 2-2 2-3 2-2 2 1-3 1-3-2 2 1-2 3-3-3 3-3 3 1-3-2-1-3 1-3 2-2 1-4 2-3 2-3 2-2 1-3 1-2 1-3 2-2 1-3-1 2-2 2-3 0-3 1-2 0-3-1-3 2-2 0-2 1-3 1-3 2-2 3-1 3-3 4-1 1-2 5-2 1-1 3-3 0-3 2-2 2-2 2-2 1-1 2-2 2-2 3 1 2-1 1-4 2-3 2-2 2-2 3 0 2-2 0 3-1 3-1 3 1 1 2 1 3-2 1-3 1-2 1-4 1-2 1-3 0-3 1 3 0 4zM331 278l-4 0 2-1 2 1zM383 243l1-3-1 3zM338 276l-1 1 1-3 2-2 2-2 2-1-2 3-2 1-2 3zM325 274l3 1-3 2-3 1 2-3zM336 271l-4 4-3 0 2-2 3 0 2-2zM303 276l4-1 6-1 4 1 3 1-3 2-3 0-2 0-2 1-6-1-3 1-4 0-3-1 2-3 3-1 3 1zM359 257l-1 2 0-3zM382 240l0-3 0 2zM380 240l-1 3-2 1 1-2 1-2 1-4 0 4zM346 255l-2 1 1-2zM352 251l-2 2-3 1 3-3zM381 236l-1-3 1 3zM359 243l0 4 3-3 2-2 2-1 5 1 3 1 0 2 2 2-1 3 1 3 1 3-3 1 0-2-2-2-2 3-1 3-3-1-2 2-2 1 1-3 1-4-3-3-3-1-2 2-1-3 2-2-2-1-3-1 3-2 3-1zM342 242l-1 3-4 2-4 1-2 1 2 4 1-1 4-3-2 4-2 1 2 3 1 4-1 3 1-3-3 2-1-3 0-3-2 1 0 3 0 4-1-2 0-3-2-1 1-2 2-8 2-4 4 0 3-1 2-3zM349 240l-1 3 0 3-2-4 1-3 2 1zM295 275l-3 0-2-2-3-2-3-3-2-2-2-4-2-2-1-3-1-2-3-1-1-3-3-1-3-3 2-2 4 1 3 2 2 2 4 4 3-1 3 2 1 2 2 1-1 3 3 1 1 3 3 1 0 4-1 5zM326 246l3 2-3 1-1 2-2 5 0 3-1 5-3 1-3-1-4 1-3-1-2-4-3-3 0-2 0-3 2-2 4 0 0-3 4-2 2-3 1-2 3-4 2-2 1-3 2 1 2 2 1 2-1 1-1 2-1 3 1 2zM343 220l1 4-1 3-1-3 0 4-3 1 0-4-3 1-1 2 0-4 2-2 3-2 1-3 2 2zM224 246l-3 1-1-3-1-4 1-5 3 2 1 2 1 3 0 3zM337 217l-1 3-1-2 0-3 2-1 0 3zM326 223l-3 4 1-3 2-2 1-2 0-4 1 3-1 2-1 2zM332 213l3 0-1 3-1-2zM340 210l1 3-1 2-2-1 1-3-2-1 3 0zM331 210l0 3-3-4 3 1zM327 194l3 1 1 2-1 4 1 5 5 0 1 2-3-1-4 1-1-1-2-2-1-4 0-4 0-3zM303 199l-2 2-3-3 3-3 3 1-1 3zM324 181l0 3-2-3-1-2 0-3 1-3 2 3 0 5zM334 140l0 3-1 2-2-2 1-2zM114 145l-2 1-2 1 1-2 3 0zM96 139l1 1 2 1-3 1-1-2zM89 127l-2 2-2 2-1-5 4 1zM87 115l0 2-3 4 1-4 2-2zM337 128l1 2 1 3-1 3-2 1 0 4-2-3-2 2-1 2 0 2 2 5-3-1-3-2 1-4 1-4 2-2 1-6 1-3-1-5-2-2 0-3 3 3 1 2 1 3 2 3zM89 113l-1 2 1-3 2-1-2 2zM327 108l3 1 0 5-3-1 2 3-3-1-1-2-2-5-1-2 3 2zM313 94l4 3 1 4 3 1 1 2-2-1 1 2-1-2-2-2-3-2-1-2-3-3-3-2-2-3-2-2 4 3 2 2 3 2zM103 81l1-2 2-2 4-2-1 3-4 2-2 1zM120 85l-2 1 2-2zM120 72l-3 1-2 2-2 1-3 4-2 3-3 3-2 2-3-1-2-1 3-1 1-2 3-2 3-1 1-1 2-3 2-1 4-3 2-1zM140 56l-4 2-4 0 2-3 2-1 3-1 1 2zM277 49l-3-1 4 1 3 1 2 3-11-4 3 0zM286 51l2 1-2-1-3-1-3-1-3-2-2-1 2 1-3 0-3-1-2-1-3-1-4-1-2-1-2-1-3 0-2-2-3 0-2-1-2-1-4-1-3 0-4-1-17-1-16 0 11 0 13 0 12 2 13 2 12 4 12 4zM220 34l-4 0-3 0 11 0-4 0zM187 35l2 0-2 0zM195 34l-3 1-3 0-4 1-3 0-3 0-2 1-4 1-2 0-5 1-2 1 16-4 17-2zM207 34l-2 0 2 0zM201 34l3 0-3 0zM227 34l3 1-5 0-3-1 4 0zM254 52l-3 0 3 0zM251 53l2 1-4 1-2-2 4 0zM207 34l2 0-2 0zM214 34l3 0 3 0-3 0-3 0zM191 69l-4-1 0-2 2-1 2-2 2-1 3-2 3 0 4-1-2 2-3 0-3 2-2 1-2 2 0 3zM204 34l-3 0-4 1-3 0 2-1 3 0 3 0 3 0zM218 35l4 0-3 0zM230 57l3 0 3 1 0 3 3 0 2 0 3 0 3 0 3-2 3 2 2 1 2-1 2-1-2-2 2-2 3-1 4 1 1-2 4 1 1-2-2-2 1-2 12 4 1 1 4 1 2 1 3 3 2 2 2 1 2 3 1 3 3 2 5 3 2 2 2 2 3 3 3 3 1 3-1-2-4-2-6-4-3-3-2-2-4-4-2-2-2-2-4-3 3 2 2 3-3-1 4 5 1 2-3 0-1 3-1 2 2 5 2 7 3 0 2-2 4 2 2 2 1 2 3 3 3 4 1 4 1 2 1 3 1 4-1 4-2-1-1 3 0 3 1 2 0 3 0 2 2 2 3 2 1 2 2 3-1 3-2 2-2-3-2-3-1-3-3 0-1-4-2 0-2 1-2 3-1-2-1-4-2 4-2 3 2 3 2 1 3-2 3 0-1 3-1 4 2 3 2 3 2 2 2 2 1 2 2 3 0 2 0 3-1 4 0 4-1 4-2 4-2 3-3 1-2 1-4 4-2 1 0 3-3-1-3-2-4 4-1 3 2 5 3 4 3 1 2 2 1 6 1 5-2 3-3 2-2 3-3 3-1-1-2-4-3-1-2-3-2-1-3-2-2 3-1 5-1 3 2 2 2 2 0 3 2 1 3 2 3 2 1 1 0 4 0 3 2 3-1 1-3-2-3-1-2-4-1-2-1-4-2-2-2-3-2-1 1-5 0-5-1-5-3-5-1-3-1-3-2 2-3 2-3 0 1-4-1-3-3-3-1-2-2-2-2-3-2-3-2 1-2 1-2 2-6 1-1 4-4 2-3 4-2 2-3 2-1 2-3 1-2 3 0 4-1 5 0 6-2 2-2 2-1 2-4-2-2-4-1-3-3-5 0-4-3-6-2-6 0-4 0-3-1-3-4 1-5-4 0-2-3-3-2-1-1-2-2-2-5 0-4 0-4 0-5-2-3-1-3 0 0-4-3-1-3 2-3-2-2-3-2-1-1-3-1-4-3-1-2 1 0 4 0 3 1 2 2 1-1 4 1 2 1-3 1 2 0 3 2 1 4 0 2-1 2-2 2-2 0 4 1 2 4 2 2 2 2 2-2 2-1 2-2 2-2 2-2 2-2 3-3 1-2 2-3 0-4 0-1 3-2 1-5 0-2 2-4 1-4 0-2 1-3 0-2-2 0-5 0-3 0-3 0-2-2-5-1-5-2-4 0-3 0-4-2-2 0-5 0-3-1-3-1-2 1-3-1 2-2 2-1-3 0-5 0 4 0 3 0 5 0 4 1 4-1 2 2 3 0 4-1 4 0 4 2 2 1 4 0 3 1 1 3 4 1 2 1 2 2 2-2 3 2 2 2 3 3 0 3 0 3-1 3 0 4 0 2-1 0 3-1 2-1 4-1 3-2 3-3 4-2 3-4 4-2 2-4 2-3 2-2 3-1 2-3 1-1 2-1 3-2 4 2 3 0 3 1 4 1 2 2 3 0 2 0 3 1 4 0 3-1 3-5 1-1 2-2 2 1 4 1 2 1 3 1 2-2 1-3 1 2 3 1 3-1 2-1 3-1 2-3 1-3-1-4-1-2-1-1-1-2-2-1-2-1-2-2-2-2-3-3-3-2-2-1-2-1-3-2-2-2-4-1-3-2-3-1-2-2-4-3-5-1-2-1-4 0-3 0-4 0-2 0-3-2-4 0-2-1-4-1-4-1-4-1-4-2-4-1-3 0-3 0-4 1-5 0-5-1-2-2-2-2-3 0-5-2-1-2-1-2-1-1-3-1-2 0-3 0-5 0-4 1-4 0-4 1-2 0-4 1-2 1-3 1-4 0-3 1-3 2-4 1-3 1-2 1-3 1-3 1-2 1-3 2-3 1-2 2-2 2-1 1-2 2-3 2-2 2-2 4-3 1 3 4-1 2 1 2 2 2 1 3 1-1 2-1 2-1 2-2 3 1 4 2 4-1 2 2 4 1 2 3-2 0-2 3-2 3 2 1 2 1 2 3 1 2 3 4-1 3 1 2 2 2 1 2-3 1-2 2-2 2-2 1-2 1-3-2-2-1 1-3 0-3-3-2 1-1-2-1-3 1-4 3-4 2 1 2-2 3 2 3-2 5 1 2 3 2 1 4 1 3-1 1-3-1-2-2-3-1-2 3-4 3-1-3-1-3 0-3 3 2 1-3 0-3 1-1-3 3-1-2-2-5 2-4 3-3 3-1 3-2 1-3 1-1-2-2 1-1-1-2 2-1 3 0 3-3 3-2-3 1-2 1-3 1-3 0-3 2-2 1-2-1-3-1-2 1-2 1-3 0-2-3 1-1 2-1 5 0 2 0 3 1 3-2-1-2 1 0 3-3 2 1-2 1-2 1-4-1-2 0-4 2-5-2-1-2 1-1-2-3 1-3 2-3 2-2 1-2 3-2 1-2 1-2-1 1-3 1-3 1-2 2-3 2-1 2-2 1-2 2-2 2-1 0 3 3 1 4-5 2-3 1-3 2-2 1 2 2-2 3 1 2-1 2-1 4-2 3 0 3-1 2-2 2-2 3-1-2 3-2 1-2 2 2 1 1 2 4 0 1 2 3-1 2-2 1-1 2-2 2 2 2-1 0-2 3-1 3 0 3 0-2-2-5 0 1-2 2-2 2-2 4-1 4-2 2-2-4 1-5 2-3 1-4 2-2 3-3 2-5 3-3 2-3 0 1-2 2-3 3-3-3 0 2-4 5-4 6-1 3-1 5-1 6-3 3 0 5-1 3 0 3-1 2 1-1 2 2 2 1 1 2 3-1 2-5 1-2-2-4 4 2 1 2-1 1 1 2-2 4-1 3 0 1-2 3 1-3 1 3 1 4-2 4-1 3 1 3 1 2-2 3-1 5 4-2-3 1-3 2-2 2-2 2 1-1 2 0 5 1 2-3 3 4-1 1-2-1-2 1-3 0-3 2 2 1-2 4 1-2-4 4 0 1-2 2-1 4-1 3-1 2-2zM208 35l3 0-3 0zM227 55l-3 2 3-2zM183 50l-3 1-2 1-3 1 2-1 2-2 2-1 3 1zM187 50l-2 1-1-1 2-1zM197 53l-2 0 2-1zM223 55l-3 0-2-1 2-1 2 1zM201 36l3-1 2 0-3 1zM198 38l-3 0-2-1 3-2 3 0 2 1 3 0-2 1-3 1zM191 42l-3 1-3-1-2 2-3 0-2 0-6 1-2 0-5 1-2 1-3 0-2 0-3 1-3 1 3-2-3 1-3 1-2-1-3 0-4 1-3 1-3 1 4-2 4-2 2-1 5-1 3-2 4-1 2 0 4-1 3-1 3-1 4 0 5-1 5-1 2 0 3-1 3 0 3 1-2 2-3 1 3 0z"/><circle class="gl-rim" cx="210" cy="210" r="176"/><path class="gl-arc" d="M129 76l1 1 1 1 1 1 1 0 1 1 1 1 1 1 2 1 1 1 1 1 1 2 1 1 1 1 1 1 2 1 1 1 1 2 1 1 2 1 1 2 1 1 2 1 1 2 1 1 1 2 2 1 1 2 2 1 1 2 1 1 2 2 1 1 2 2 1 2 1 1 2 2 1 2 2 1 1 2 2 2 1 2 2 2 1 1 2 2 1 2 2 2 1 2 2 2 1 2 2 1 1 2 2 2 1 2 2 2 1 2 2 2 1 2 2 2 1 2 2 2"/><circle class="gl-home" cx="129" cy="76" r="2.6"/><circle cx="210" cy="167" r="46" fill="url(#gl-navigating-india-eddie-c-glow)"/><circle class="gl-ring" cx="210" cy="167" r="9"/><circle class="gl-pin" cx="210" cy="167" r="4"/></svg></div>
+    <p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../library.html">Library</a> / <a href="../library.html#s=Navigators">Navigators</a></p>
+    <div class="v4-epline"><a class="v4-series" href="../library.html#s=Navigators" aria-label="All of the Navigators series"><svg class="kbd dk si2" viewBox="0 0 200 138" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gl-navigators-ln" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="200" y2="0"><stop offset="0" stop-color="#f6f4f4"/><stop offset="1" stop-color="#ffb35c"/></linearGradient><linearGradient id="gl-navigators-ac" gradientUnits="userSpaceOnUse" x1="0" y1="138" x2="200" y2="0"><stop offset="0" stop-color="#ff7517"/><stop offset="1" stop-color="#ffd27a"/></linearGradient></defs><rect width="200" height="138" fill="#121318"/><circle cx="100" cy="69" r="58" fill="none" stroke="#ffffff" stroke-opacity=".05" vector-effect="non-scaling-stroke"/><path d="M174 66l-.4 4.6-1.2 4.5-2 4.5-2.8 4.3-3.5 4.1-4.2 3.9-4.9 3.5-5.5 3.3-6 2.9-6.5 2.5-6.9 2.1-7.2 1.6-7.5 1.2-7.7 .8-7.7 .2-7.7-.2-7.7-.8-7.5-1.2-7.2-1.6-6.9-2.1-6.5-2.5-6-2.9-5.5-3.3-4.9-3.5-4.2-3.9-3.5-4.1-2.8-4.3-2-4.5-1.2-4.5-.4-4.6 .4-4.6 1.2-4.5 2-4.5 2.8-4.3 3.5-4.1 4.2-3.9 4.9-3.5 5.5-3.3 6-2.9 6.5-2.5 6.9-2.1 7.2-1.6 7.5-1.2 7.7-.8 7.7-.2 7.7 .2 7.7 .8 7.5 1.2 7.2 1.6 6.9 2.1 6.5 2.5 6 2.9 5.5 3.3 4.9 3.5 4.2 3.9 3.5 4.1 2.8 4.3 2 4.5 1.2 4.5 .4 4.6" fill="none" stroke="url(#gl-navigators-ln)" stroke-width="1.2" stroke-opacity="0.9" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M124.4 66l-.1 4.6-.4 4.5-.7 4.5-.9 4.3-1.2 4.1-1.3 3.9-1.7 3.5-1.8 3.3-1.9 2.9-2.2 2.5-2.3 2.1-2.4 1.6-2.4 1.2-2.5 .8-2.6 .2-2.6-.2-2.5-.8-2.4-1.2-2.4-1.6-2.3-2.1-2.2-2.5-1.9-2.9-1.8-3.3-1.7-3.5-1.3-3.9-1.2-4.1-.9-4.3-.7-4.5-.4-4.5-.1-4.6 .1-4.6 .4-4.5 .7-4.5 .9-4.3 1.2-4.1 1.3-3.9 1.7-3.5 1.8-3.3 1.9-2.9 2.2-2.5 2.3-2.1 2.4-1.6 2.4-1.2 2.5-.8 2.6-.2 2.6 .2 2.5 .8 2.4 1.2 2.4 1.6 2.3 2.1 2.2 2.5 1.9 2.9 1.8 3.3 1.7 3.5 1.3 3.9 1.2 4.1 .9 4.3 .7 4.5 .4 4.5 .1 4.6" fill="none" stroke="url(#gl-navigators-ln)" stroke-width="0.7" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M148.8 66l-.2 4.6-.8 4.5-1.4 4.5-1.8 4.3-2.3 4.1-2.8 3.9-3.2 3.5-3.6 3.3-4 2.9-4.3 2.5-4.5 2.1-4.8 1.6-4.9 1.2-5.1 .8-5.1 .2-5.1-.2-5.1-.8-4.9-1.2-4.8-1.6-4.5-2.1-4.3-2.5-4-2.9-3.6-3.3-3.2-3.5-2.8-3.9-2.3-4.1-1.8-4.3-1.4-4.5-.8-4.5-.2-4.6 .2-4.6 .8-4.5 1.4-4.5 1.8-4.3 2.3-4.1 2.8-3.9 3.2-3.5 3.6-3.3 4-2.9 4.3-2.5 4.5-2.1 4.8-1.6 4.9-1.2 5.1-.8 5.1-.2 5.1 .2 5.1 .8 4.9 1.2 4.8 1.6 4.5 2.1 4.3 2.5 4 2.9 3.6 3.3 3.2 3.5 2.8 3.9 2.3 4.1 1.8 4.3 1.4 4.5 .8 4.5 .2 4.6" fill="none" stroke="url(#gl-navigators-ln)" stroke-width="0.7" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M35.9 44l128.2 0" fill="none" stroke="url(#gl-navigators-ln)" stroke-width="0.7" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M26 66l148 0" fill="none" stroke="url(#gl-navigators-ln)" stroke-width="0.7" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M35.9 88l128.2 0" fill="none" stroke="url(#gl-navigators-ln)" stroke-width="0.7" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><g><path d="M52 70l28-18 32 22 28-26" fill="none" stroke="url(#gl-navigators-ac)" stroke-width="1.2" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="52" cy="70" r="2.6" fill="url(#gl-navigators-ac)"/><circle cx="112" cy="74" r="2.6" fill="url(#gl-navigators-ac)"/><circle cx="140" cy="48" r="2.6" fill="url(#gl-navigators-ac)"/><circle cx="138" cy="58" r="2.6" fill="url(#gl-navigators-ac)"/><circle cx="166" cy="92" r="2.6" fill="url(#gl-navigators-ac)"/></g></svg></a><p class="cd-epno">Episode 3 &middot; Navigators</p></div>
+    <p class="v4-coord"><span>32.04°N 76.72°E</span><span>5,648 km E of Oslo</span></p>
+    <a class="v4-bridge" href="../destinations/india.html"><span>Fly it yourself</span> Bir Billing, 15 to 24 Mar 2027 <i aria-hidden="true">&rarr;</i></a>
+    <div class="ep2-hero is-media">
+      <div class="ep2-hero-copy">
+        <h1><span class="ep2-with">with <strong>Eddie Colfox</strong></span> <span class="ep2-h1">Navigating India</span></h1>
+        <div class="cd-submeta"><span><strong>Eddie Colfox</strong></span><span class="cd-dot"></span><span>26 November 2023</span><span class="cd-dot"></span><span>52 min</span><span class="cd-dot"></span><span>Full transcript</span></div>
+
+      <div class="cd-listen ep2-listen">
+        <a class="cd-lbtn" href="https://www.youtube.com/watch?v=TO6gW69d7YE" target="_blank" rel="noopener"><span><i class="ep2-lw">Watch on </i>YouTube</span></a>
+        <a class="cd-lbtn" href="https://creators.spotify.com/pod/profile/paragliding-atlas/episodes/Navigating-India-Eddie-Colfox-e2ccdq6" target="_blank" rel="noopener"><span><i class="ep2-lw">Listen on </i>Spotify</span></a>
+        <a class="cd-lbtn" href="https://podcasts.apple.com/us/podcast/navigating-india-eddie-colfox/id1735782803?i=1000649096665&amp;uo=4" target="_blank" rel="noopener"><span><i class="ep2-lw">Listen on </i>Apple</span></a>
+      </div>
+      <div class="ep2-share"><button type="button" data-share data-share-url="https://www.youtube.com/watch?v=TO6gW69d7YE" data-share-title="Navigating India"></button></div>
+      </div>
+      <div class="ep2-hero-media">
+      <div class="cd-player" style="view-transition-name:ep-navigating-india-eddie-colfox;--cd-poster:url(https://i.ytimg.com/vi/TO6gW69d7YE/mqdefault.jpg)">
+        <span class="cd-player-corner cd-pc-tl"></span>
+        <span class="cd-player-corner cd-pc-br"></span>
+        <iframe src="https://www.youtube-nocookie.com/embed/TO6gW69d7YE?enablejsapi=1&amp;rel=0" title="Navigating India: Eddie Colfox"
+          loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+        <nav class="ep2-timeline" aria-label="Chapters on a timeline"><div class="ep2-track"><a class="ep2-tick" href="#c1" data-c="1" style="--a:0.000;--w:1.474"><span class="ep2-tick-t">Introduction</span><time>00:00</time></a><a class="ep2-tick" href="#c2" data-c="2" style="--a:1.474;--w:21.891"><span class="ep2-tick-t">A cold open: the first landing at Barabangal</span><time>00:46</time></a><a class="ep2-tick" href="#c3" data-c="3" style="--a:23.365;--w:8.974"><span class="ep2-tick-t">Being brave enough to go out and do it</span><time>12:09</time></a><a class="ep2-tick" href="#c4" data-c="4" style="--a:32.340;--w:38.462"><span class="ep2-tick-t">A short season, and a changing climate</span><time>16:49</time></a><a class="ep2-tick" href="#c5" data-c="5" style="--a:70.801;--w:10.577"><span class="ep2-tick-t">The balance you have to strike</span><time>36:49</time></a><a class="ep2-tick" href="#c6" data-c="6" style="--a:81.378;--w:10.417"><span class="ep2-tick-t">Reading what is likely to happen next</span><time>42:19</time></a><a class="ep2-tick" href="#c7" data-c="7" style="--a:91.795;--w:8.205"><span class="ep2-tick-t">The Barabangal flight, told properly</span><time>47:44</time></a></div></nav>
+        <button type="button" class="v4-ls-open" data-audio="https://anchor.fm/s/ed1344d8/podcast/play/79099142/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-25%2F357141536-44100-2-4df1464a5961.m4a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.2"/><rect x="17" y="14" width="4" height="7" rx="1.2"/></svg><span>Listening mode</span></button>
+      </div>
+    </div>
+  </header>
+
+
+  <div class="ep2-stage is-side">
+    <div class="ep2-stage-side">
+      <figure class="cd-quote ep2-quote">
+        <blockquote><p>The most important thing is to survive the day. It&#x27;s not to go as far as you can. It&#x27;s to be able to do it again tomorrow</p></blockquote>
+        <cite>Eddie Colfox</cite>
+      </figure>
+        <div class="ep2-guest kit-panel"><span class="ep2-k">The guest</span><p class="ep2-guest-name">Eddie Colfox</p><p class="ep2-guest-more">Also with Eddie</p><a class="cd-link" href="eddie-colfox-storytime-chasing-adventure-with-the-real-og.html">Eddie Colfox</a></div>
+    </div>
+  </div>
+
+  <div class="cd-main">
+
+    <aside class="cd-rail" aria-label="Episode chapters">
+      <p class="cd-rail-title">Chapters</p>
+      <a class="cd-chap active" href="#c1">Introduction<time>00:00</time></a>
+      <a class="cd-chap" href="#c2">A cold open: the first landing at Barabangal<time>00:46</time></a>
+      <a class="cd-chap" href="#c3">Being brave enough to go out and do it<time>12:09</time></a>
+      <a class="cd-chap" href="#c4">A short season, and a changing climate<time>16:49</time></a>
+      <a class="cd-chap" href="#c5">The balance you have to strike<time>36:49</time></a>
+      <a class="cd-chap" href="#c6">Reading what is likely to happen next<time>42:19</time></a>
+      <a class="cd-chap" href="#c7">The Barabangal flight, told properly<time>47:44</time></a>
+    </aside>
+
+    <div class="cd-center">
+
+
+
+      <p class="cd-summary">Eddie Colfox decodes flying at Bir Billing and the routes north through the Himalayas, including the run to Manali, with a warning to be careful of the cloud and of assuming that the pilot ahead of you knows what they are doing. He also tells the story of what he believes was the first landing at Barabangal, flown with a group that included Jim Mallinson and John Silvester.</p>
+
+      <p class="cd-sec-head">Full Transcript</p>
+      <p class="cd-tnote">Automatic captions by Autotekst using OpenAI Whisper V3. May contain recognition errors.</p>
+      <div class="cd-clip" id="transcript-body">
+      <div class="cd-block" id="c1">
+        <h2>Introduction</h2>
+        <p class="cd-block-time">00:00</p>
+        <div class="cd-line">
+          <span class="cd-ts">00:05</span>
+          <p><span class="cd-spk">Aninder:</span> But when we arrived, the first year we arrived, we all started doing that kind of thing. And Jim and I flew to Manali pretty much the first day I arrived. Jim was raring to go, but he was wanting to go with someone else. Be very careful of the cloud. If you see someone else there, don&#x27;t necessarily follow them. There are some amazing pilots in there, and there&#x27;s some idiots. Well, there&#x27;s some people that just don&#x27;t know what they&#x27;re doing, is what I mean. I don&#x27;t mean it rudely. Well, there was one time I can pick up John in this one as well, which is nice. There was</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">00:38</span>
+          <p>one time, I think it was the first time that anyone had ever landed in Barabangal. And it was me and John and a load of other very good pilots, Jim Mallinson, Mike Blubb, Mike Langle, Manny Langle, Antoine Lorenz. Who else was there? There are a load of very good pilots and I hope I haven&#x27;t missed anyone out. And we all set off to go to Barabangal.</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c2">
+        <h2>A cold open: the first landing at Barabangal</h2>
+        <p class="cd-block-time">00:46</p>
+        <div class="cd-line">
+          <span class="cd-ts">01:06</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> In the north of India, you&#x27;ll find an unusual quirk of geology.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">01:12</span>
+          <p>A mountainous plateau pushed up by the continental crash of tectonic plates that created the grandest mountain range in the world. It is noteworthy to mention that you have missed out on one of the most incredible places to fly that our planet has to offer until you have taken the pilgrimage to this mecca of paragliding. The flying site in focus today is a part of the mountain range which is about 2,300 km long and it has an average elevation of more than 6,100 meters. Let that sink in.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">01:46</span>
+          <p>It extends in south-eastwards direction across the northern regions of India and Pakistan before purely turning east, where it is flanked by Nepal and the southern Tibetan Autonomous Region of China at various points of mergers.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">02:02</span>
+          <p>It&#x27;s a land of griffon vultures, Hindu temples, mouth- watering and sometimes belly-altering vegetarian delicacies. And not to forget, the occasional cumulo nimba is surrounded by breathtaking ranges of all shapes and sizes. ranging from a humble 500 meter altitude foothills to gigantic six to seven thousand meter peaks. And twice a year these majestic lands open up their weather systems to allow us to open up our canopies and soar along to great heights as we practice the art of flight through one of the biggest playgrounds that our planet has to offer for our sport of paragliding. The mighty Himalayas. Their name quite literally means the adobe of snow. It is the last frontier, the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">02:54</span>
+          <p>king of all mountains. Here species have thrived and gone extinct. Civilizations came and then destroyed. But these mountains, they have seen it all. As air flows over northern India&#x27;s hot steaming plains, it&#x27;s like they&#x27;re passing through a sauna. The clouds soak up the steaming moisture as it hits the steep slopes, where they&#x27;re squeezed through narrow gaps in the hills until last bit of hot air climbs up to the cloud base. And this is what makes it such a perfect place to touch the sky with glory. So strap in securely, check your reserve handles and tune your radio frequencies for we are going to soar high and far as I, along with my guests for the day, take you across an audio guide through all</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">03:41</span>
+          <p>that you need to know to navigate the skies of Northern India as we begin our quest to touch the sky with glory in Birbilling.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">03:51</span>
+          <p>So, when B was starting to attract flyers from across the globe in its early days, there was a small group of men hungry to chase some great adventures over these wondrous lands, pushing the limits of altitudes and distances while pioneering world-be-back flying, much before the hike-and-fly genre as we know it today was ever invented. They roamed and soared across the mountain ranges all the way to Nepal and back with their record-breaking journeys in the Himalayan skies. And today, to help us navigate the skies of beer, we have one of them with us, Eddie Colfox. So let&#x27;s dive right in and listen to Eddie&#x27;s perspective for when it comes to touching the sky with glory and beer.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">04:34</span>
+          <p>Well, so Eddie, one thing which I&#x27;m pretty sure all our listeners will be super curious about is that what does beer mean for you? Like for someone who has seen it grow since day number one, when the word beer comes to your mind, what rings a bell? Well, Birya has been in my life a lot since about</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">04:53</span>
+          <p><span class="cd-spk">Aninder:</span> 2006. But it&#x27;s always been there because I did a lot of paragliding in the 90s in India. in Maharashtra, and we were always talking about beer. I met Bruce Mills and Debbie Chowdhury and Gilles Monnier. They were all flying a lot, and I met them down in Maharashtra in Goa in 96. So it&#x27;s always been, I was being there for a long time. I started flying in 92, so quite early on in my flying career, I was flying in India, and beer was always a really well-known place. Although not that frequented, but I know that Xavier Ramon did something there in the very early 90s, I</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">05:33</span>
+          <p>think. And there were hang gliding competitions there in the late 80s and stuff. And I knew some people who competed in those hang gliding competitions. So it was on my radar. And then, of course, I knew John and Bob Drury when they did their long trip from Darumsala. They went towards Nepal back in 96 or 97. So I knew about it, but I hadn&#x27;t been there. So it was very exciting to finally go there and fly there in 96. Not 96, 2006. And Bob wrote some amazing articles, which you probably can dig out of Cross Country magazine back then. They definitely put it on the map for me. And then I&#x27;ve got a great friend, Jim Mallinson, who I do a lot of flying with and was part of Himalayan Sky Safaris. He&#x27;s a Sanskrit</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">06:26</span>
+          <p>scholar and a paraglider pilot. He&#x27;d been going to India and flying in India. And we are great friends. I&#x27;m really old friends with his wife. And so we&#x27;ve known each other a long time. And so that, of course, the conversation was always out there. And John Sylvester, he&#x27;s a great mate. Unfortunately, he was a great mate. And we used to go to competitions together. John and I went to try and fly the Nanda Devi area in 2006. And we went there in September and found the conditions very unmanageable at that time. And I&#x27;ve always been a bit more chicken than John. John was always much braver than me. And so I did 10 days or something in and around Josimut. you know in that area trying to fly and</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">07:12</span>
+          <p>after climbing out of two gorges i thought stuff this i&#x27;d had enough you know it&#x27;s two very scary landings and so on so i so i headed back i headed over to beer and had a fantastic time and realized that it was very accessible very good flying and so i started running trips there from from the following year from 2007 with jim and john</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">07:37</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> So basically, when we talk about early 2000s and when manufacturers were still experimenting with the canopies and the equipment was still not as streamlined as it is today, or what is available to the newbie pilots who are learning, spreading their wings in beer in first 50 or 100 hours. I mean, John and Bob had been exploring this for quite a while. How exactly was it to logistically to go ahead and fly this place and take it from there on? Well, I think the thing is, I mean, John and I had been flying in the Karakoram as well, preceding going to beer. And the thing</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">08:13</span>
+          <p><span class="cd-spk">Aninder:</span> about the Karakoram was it was, you know, it was a much bigger expedition and it was, the conditions were much stronger. And it wasn&#x27;t so easy to get to, et cetera, et cetera. In terms of the wings, the wings are always improving. And back then, Xavier Raymond had the world return record. He did an 80-kilometer. I think he did Dharamsala Bir and back. Robin and Bir, Dharamsala and back. You know, he did that. I think he did that, you know, back in 88. So the... The winds haven&#x27;t held us back. It&#x27;s been the mind that&#x27;s held you back. As I say, John and I had just returned from</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">08:52</span>
+          <p>Pakistan, where we&#x27;d done some great big flights, you know. I&#x27;d done a couple of 200-kilometer flights following the highway, and John had done a 180-kilometer flight not going miles and miles and miles away from the highway. I think what I&#x27;m trying to say without sounding arrogant, but not meaning to be so, is that we arrived with a different headset. You know, John had already done his Vogue paperwork along with Bob Jory, along the Indian Himalayan chain. And we&#x27;d both come back from the Karakoram having done some big stuff there. Whereas the guys, the pilots who were regularly flying beer at that time, had sensibly just kept to the front ridge and done some lovely flights, but not really</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">09:42</span>
+          <p>dipped back. I think two people had flown to Manali. But when we arrived, the first year we arrived, we all started doing that kind of thing. And Jim and I flew to Manali pretty much the first day I arrived. So Jim was raring to go, but he was wanting to go with someone else. And I think the attitude was that there weren&#x27;t that many people who were prepared to. They were having a great time flying beer and flying the front range. They weren&#x27;t dipping into the back. So Jim and I pretty much the first day we arrived arrived. We landed in Kulu. Jim had landed in Kulu before.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">10:18</span>
+          <p>Yeah, and he&#x27;d had a nightmare. One of the people that he&#x27;d done it with had hurt himself and so on. And yeah, so I think we just helped people open their eyes as to what was possible. I think I was the first person to land at Parasa. I don&#x27;t want to claim too many firsts and I don&#x27;t want to claim them for other people because it suddenly burgeoned around that date. You know, we all go around 2007. Yeah. Just to backtrack a little bit,</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">10:50</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> there&#x27;s a very fascinating story which comes to my mind that you guys had already been exploring Karakoram, which is like kind of more exposed terrain than what Himalayas are offering, at least in the front range in Birr. And how developed was the sport at that point of time, where it was possible for two pilots like you to just come up from Europe, bring in all your expertise and enthusiasm to this side of the world without any logistical support, and just go out there and chase these crazy adventures in big mountains? How was it doing all of these by yourself back then? The equipment was nothing like as good as it is now. You know, the glide on the wings in 94 was sort of 1 to 6, 1 to that kind of thing, 1 to 7</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">11:38</span>
+          <p><span class="cd-spk">Aninder:</span> maybe. We were already in the UK, a tiny little wet, windy country, surrounded by sea. We&#x27;d already done almost a 100-kilometer flight. And as I say, Xavier Ramond had done an 85-kilometer out and return at Birr itself. So it wasn&#x27;t the equipment holding us back, it was our heads. And it was just about going out there and being brave enough to do it. Brave, stupid enough or whatever adjective you put in front of it. I see. You know, it was just about opening our eyes and knowing what was possible and being prepared to give it a go. And how was it to do that? Yeah, it was brave. Brave and foolish or, you know, it was just exciting. I&#x27;ve done it, you know, I&#x27;ve done it as a pioneer pilot. but I&#x27;ve always</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c3">
+        <h2>Being brave enough to go out and do it</h2>
+        <p class="cd-block-time">12:09</p>
+        <div class="cd-line">
+          <span class="cd-ts">12:32</span>
+          <p><span class="cd-spk">Aninder:</span> kept some basic principles around me of knowing you know knowing where I can run to basically having some idea where I might be able to escape and I took that kind of principle to the Himalaya and of course I made sure I tried to always do it with some brilliant people and I was very lucky in that I did it a lot with John and Jim and and others Debu and Antoine and Mike and the great, you know, there&#x27;s a list of fantastic pilots that I was lucky enough to fly with. And I still do. That&#x27;s good to hear. So I think if there&#x27;s a budding pilot listening to this, the key is to</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">13:12</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> basically surround yourself with people that you look up to and that are pushing the boundaries within the safety envelope and still trying to chase the dreams by going outside the comfort zone, surrounded by the ones who have been doing it for a while. The main things I would tell to</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">13:39</span>
+          <p><span class="cd-spk">Aninder:</span> young pilots flying in an area like that is to always let your friends know what your plans are. Use the equipment that you have available. I know India&#x27;s tricky with some of these satellite communicators and stuff, but if you have some form of tracking device, try and buddy fly if you can. Try and fly with a mate. Let people know, you know, let people know your plans in the day. Let someone know that, you know, group up with people. Let people know that you&#x27;ve landed in the evening. Yeah. You know, don&#x27;t be arrogant. You don&#x27;t need a great wing out there. Remember, people have flown there for 30 years and they&#x27;ve done big flights there since, you know, since 1988, which is ages ago. So you</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">14:29</span>
+          <p>don&#x27;t need the best equipment. You need good equipment that you feel comfortable on. you can relax with enjoy it take a photograph don&#x27;t fly a wing you&#x27;re too scared to take a photo on It&#x27;s that kind of thing that I would advise people. And be aware of where you are. Be very careful of the cloud. If you see someone else there, don&#x27;t necessarily follow them. There are some amazing pilots in there, and there&#x27;s some idiots. Well, there&#x27;s some people that just don&#x27;t know what they&#x27;re doing, is what I mean. I don&#x27;t mean it rudely. But, you know, because someone else is there doesn&#x27;t mean it&#x27;s the right place to be necessarily. Yeah. Fly with a radio, if you can, and a transmitter, you know, so that you can get</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">15:15</span>
+          <p>rescued. Yeah, indeed. And I think you made a very important point that fly a wing that you can take a photo on. If that feels secure, then the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">15:23</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> flying should come naturally and easily after that. And do be very careful of the cloud. Many of the accidents happen because of the cloud. Indeed. Just to touch up a bit further on the flying conditions in Be Ready, have you seen any change or any evolution in the way the weather systems have been coming or the flying conditions have been evolving over the past period of 20 years, like what you looked at? in the beginning, how it was back in 2000s and what is it now after a couple of decades? Yeah, I do genuinely think that the seasons are getting later.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">16:05</span>
+          <p><span class="cd-spk">Aninder:</span> And I would say, yeah, the rainy season has been pushed back. When I first came, late September was good. And now it seems to be more like from the 10th of October. I see. When it comes to glider handling or any of those things in the condition, has that evolved over a period of time that now</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">16:27</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> you need to handle it a bit more or the air is a bit more rougher and the systems have to work a bit more harder than what you used to earlier with the change in climate and weather systems? Well, no, my experience, but this is very anecdotal. I haven&#x27;t sort of looked at this statistically.</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c4">
+        <h2>A short season, and a changing climate</h2>
+        <p class="cd-block-time">16:49</p>
+        <div class="cd-line">
+          <span class="cd-ts">16:49</span>
+          <p><span class="cd-spk">Aninder:</span> Beer, you know, it&#x27;s a short season, isn&#x27;t it? Between the too much stability of the instability in the monsoon to then it becoming too stable in the winter. And that used to happen in my experience in late September that the monsoon would recede enough that you had a good flying day there. But then by... By the end of October, it was getting too stable to get above about 2,800 meters. But my experience is that everything has stepped back. And in fact, the monsoon hasn&#x27;t properly gone away until the first week or so of October. And actually, it&#x27;s unstable enough to get up well over 3,000 meters right the way into November now. Indeed. You know, I left this year, I left on about the 15th</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">17:45</span>
+          <p>of November and I was at 3,600 meters on the front ridge and 5,800 meters deep in the back. That wouldn&#x27;t have happened. You wouldn&#x27;t have got to 5,800 meters deep in the back in mid-November. In the mid- 2000s, you know, in 2008. As far as I remember, that wasn&#x27;t being done at that time in the season at all. it was often far too hard to even get to 2,600, 700. I see. So definitely we are noticing a bit of a climate change pattern</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">18:19</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> here, which also brings us to a point that it&#x27;s even more important to think about climate change and how we are having an impact on the planet as a whole. Yeah, there seems to be an effect of climate change, definitely. I think the inversions are thicker and blacker than they</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">18:35</span>
+          <p><span class="cd-spk">Aninder:</span> normally are. You know, I remember there was one PWC where we camped over the back. And the following day, the PWC people were flying in the smog. And we were flying in the back and it was beautifully blue. But we could see like a... It was like something off a film set. You know, we could see this sort of... murk which was stopped by the dayadar and it literally was standing a couple hundred meters above the dayadar and was trickling over the front you know trickling over the dayadar into the back and the back was beautifully blue and crisp and the front was hot wet sticky and smoggy I think that the scene that you&#x27;re narrating right now is a pretty common scene over here. I fully agree that inversions are</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">19:26</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> thicker, grayer, and darker. Especially in the evenings, when everything starts to settle down, it&#x27;s a very thick blanket of cloud. Yeah, true. Well, when we talk about flying conditions between front ridge and back ridge, Eddie, let&#x27;s say you&#x27;re a pilot coming into India, and this is one of your first flights, although you, Bob and John, have been smashing it since day one, ever since you arrived, because you had a bit of a skill set. What is the safe yet adventurous way to navigate your first few days? I mean, let&#x27;s call them acclimatization days, right? So while you&#x27;re still trying to get to know the terrain, while you&#x27;re still trying to find your footing, how do you recommend a pilot coming in? With</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">20:20</span>
+          <p>about 100 to 300 hours under its belt, intermediate pilot flying a beehive wing comes in on the takeoff. What should be the game plan usually, which is a safe yet adventurous one? Well, ideally be fit and healthy. Make sure you&#x27;ve slept well. Make sure you&#x27;ve had a day or two to</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">20:39</span>
+          <p><span class="cd-spk">Aninder:</span> acclimatize. Go for a long walk high up. Make sure you&#x27;re really good at the launch. You know that you&#x27;ve got to... It&#x27;s a very light wind launch normally. So you&#x27;ve got to be good at doing either an alpine or a moving reverse launch. You&#x27;ve got to keep yourself... You don&#x27;t want the wing to tuck just before you launch because then you roll down the face. And if you&#x27;re using the lower launch, that&#x27;s really quite dangerous. So you&#x27;ve got to get the airspeed over... You&#x27;ve got to get the wing... flying. So you&#x27;ve got to be prepared to run off quickly. It&#x27;s a crucial, crucial thing. You&#x27;ve got to be prepared to move forward during the launch so that the wing doesn&#x27;t overfly you. And you&#x27;ve got to be in it. So</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">21:21</span>
+          <p>you&#x27;ve got to make sure, you&#x27;ve got to make sure that you&#x27;re very good on checking everything can beam and being confident enough to do that SNAP launch. Because it is a tricky launch, particularly on the Lower West launch. So other things to recommend, you know, talk to people. Find out what&#x27;s done. Look at XC Contest. See the track logs that people have put up. Take note of what time of day the clouds form. If they formed very early in the day, the chances are it&#x27;s going to get very big at some stage. You know, be aware of that. The forecast in saying that is also getting</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">21:53</span>
+          <p>much, much better. I would recommend, to be frank, you know, I&#x27;m going to say this. If you&#x27;re someone that&#x27;s involved in the sport, you&#x27;ve probably got some spare cash. Pay an experienced guide. Be part of a group. Not only do you learn to fly a lot more, you get... You know, you get more bang for your buck, you know, in terms of all the time and energy you put into flying. If you take an experienced person with you, he will ensure or she will ensure that you get five hours a day instead of two. And those five hours will mean that, you know, you&#x27;ll cover more ground.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">22:26</span>
+          <p>You&#x27;ll learn a lot more and you&#x27;ll experience more flight. So, you know, it&#x27;s, it&#x27;s usually worth, it&#x27;s worth the money. It&#x27;s also much safer because you&#x27;re part of a group. So that&#x27;s, you know, that&#x27;s my main thing I&#x27;d say to us, you know, that&#x27;s a low airtime pilot as far as I&#x27;m concerned, a hundred to 300 hour pilot is he&#x27;s, he&#x27;s, he&#x27;s only a beginner really. Um, and so I&#x27;d suggest that he gets himself involved in a big, in a group with lots of experience and share and, and use that as a resource to share all the experience of all the other pilots. And low airtime people, they do have a lot to say as well. You can listen to their experiences and gain from that as well. Indeed. Right now, we&#x27;ve talked</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">23:10</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> about launch and trying to navigate safely the overall perspective. But let&#x27;s say if a pilot wants to try and head towards, like there are a number of lines which can be flown to the right of the takeoff, to the left of the takeoff, and of course the magnificent back mountains and the way to Kulu and everything. But when you&#x27;re looking at a two, three-hour day with an average cloud base of, let&#x27;s say, somewhere around 3,500, What&#x27;s the most safest route to possibly navigate with a lot of landing options and which kind of gets you high and keeps you high kind of a thing that you would recommend from your experience of flying in this region? Okay, with a 3,500-meter base, I mean, I&#x27;m assuming you&#x27;re saying</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">24:02</span>
+          <p><span class="cd-spk">Aninder:</span> that&#x27;s the base on the front range, on the Dayadar themselves. That is correct, yeah. That&#x27;s a bit too low, unfortunately, to do the high dayada, although you could probably do the start of it. But basically, in that kind of day, if you&#x27;re the kind of pilot you&#x27;ve just suggested, I would fly westward and I would try and go to Dharamsala and back. And if I managed to go to Dharamsala and back, I would try to go to Dharamsala and 360 and back. We&#x27;re a bit short of 360, a bit, you know, a little bit to the west of 360. So, you know, to, to sort of Jiginda now going back. That way</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">24:44</span>
+          <p>you&#x27;ve always got some decent landings in mind. You&#x27;ve got, you&#x27;ve got enough elevation to get away from any big clouds. If the clouds are big, you can make sure that there aren&#x27;t mountains around them. If you don&#x27;t, I mean, you can run out to the south, which will keep you away from the mountains. You don&#x27;t want to have 3000 meter clouds in a, you know, in a, in a, in a valley system because you can get trapped. Yeah. I would essentially head to the west and you&#x27;ve got huge bomb outs and easy retrieves. Yeah. I&#x27;d be very, the other thing, low airtime pilots, cautious of terraces. You know, get your landings right. Know that you can land in a small area. Indeed. You know, people do some crazy thing</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">25:30</span>
+          <p>with how they land on terraces. Indeed. Sometimes you get people landing upslope on a terrace, which of course is terribly dangerous. And sometimes if you land downslope on a terrace, you never actually come down because there&#x27;s so much lift around. So you have to treat a terrace slightly like a slope landing if you want to be confident of not hitting the power lines, which of course you need to keep a great lookout when you&#x27;re coming in to land anywhere. The main dangers for landing are terraces and power lines. Indeed, and I think I can agree on that because</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">26:04</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> one thing we should mention for our listeners is that this whole front ridge of Dalazar is infested with power lines everywhere. Primarily because there&#x27;s a lot of inhabitation in this side of India and all of these landings will have power lines around them. So make sure, I think it&#x27;s very wise to pick out your landing well in advance at least 300, 400 meters above ground level, while you might still be sniffing out the lost terminals and hoping to make your way back to the main LZ. But a terrace landing, power lines, and some trees are essential to be kept in mind, I believe. Well done. I agree with you entirely. I mean, for European pilots, you bring out a good point. Choose early to make your</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">26:54</span>
+          <p><span class="cd-spk">Aninder:</span> decision to land in a country like India for the reasons that you just described. You know, being confident. It&#x27;s a different being confident of finding a safe landing zone where there aren&#x27;t terraces and pylons. Keep looking until your feet are literally on the ground, because small ones appear last minute that you haven&#x27;t seen, sometimes strung between buildings and things. Don&#x27;t choose to land too close to the main settlements, because as you say, there are power lines everywhere. Be prepared to land a little bit away from everything. Walking, there&#x27;s nothing wrong with walking. For a UK pilot or for lots of European pilots, we will struggle trying to get low saves. All the way</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">27:37</span>
+          <p>to the ground, we&#x27;ll be trying to get back up again. Whereas a pilot in India has to make a conscious decision quite early on to choose somewhere safe to land, as you said. Right. Well, I mean, now we have discussed a bit of a front ridge flying and what average decent day we&#x27;ll</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">27:55</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> look at with the possibility of coming to and fro from Dharamshala and going a bit eastwards as well if the day permits. In your opinion, and from all these years where you&#x27;ve seen, you&#x27;ve flown these lines yourself, when exactly do you think is a time for a pilot to jump back and try and start scratching the surface of what back has to offer? Well, I think that depends a huge amount on the pilot and who he&#x27;s flying with,</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">28:25</span>
+          <p><span class="cd-spk">Aninder:</span> which group he is flying with, whether he&#x27;s on a good guided trip or whether he&#x27;s just acting alone. Also, what type of background they come from, whether they&#x27;re mountain people, whether they understand the mountains. etc etc so it&#x27;s hard to give a categorical answer for that but what i would say is that everything steps up by at least 30 percent when you go over the back so the altitude steps up thermal strength sets up and and so does the perceived roughness and the temperature as well it gets blooming cold and that&#x27;s you know by more or less 30 percent you know by a third I mean, thermal strain probably doubles, to be honest. But I wouldn&#x27;t do anything big for a while. If you are going to go over the back,</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">29:12</span>
+          <p>make sure you know where you&#x27;re heading. Make sure you&#x27;ve got the right theory on where the thermals will trigger so you know you&#x27;ve got a confident climb. And then just get up to 4,000 or so and then fly back. But I mean, this sort of thing, I can&#x27;t really describe exactly where the climb would be or where the... I&#x27;d like to do that in person using diagrams on a tour, ideally, on a book trip. But essentially, be confident of where your thermal trigger is, the height that you need after your first climb, the height that you need to set off, what the day&#x27;s lapse rates are predicted to be, whether it&#x27;s going to overdevelop and what time of day that you are that you&#x27;re setting over to</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">29:56</span>
+          <p>glide over there and knowing the height at which you can glide back from and which the ideal routes are to glide back. And when people refer to the back, but the back is vast. It&#x27;s all the way to K long and beyond if you really want to. summarize what someone with that kind of airtime should do before they go into the back. Well, if they&#x27;re not on a guided trip, they should get themselves high enough on the front that they can confidently get the climb on the back. And then get to high enough on the back that they can confidently get back to the front. And not to go beyond</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">30:30</span>
+          <p>that until they&#x27;ve experienced that once or twice so that they know how rough it can be. But not to be too intimidated at the same time. Indeed, I think there is a retreat from the valley behind. Yeah, because there are bomb outlandings there now. There always have been. And now there&#x27;s a road there as well. But the curious thing is that as soon as you jump out from the front ridge, there is a massive valley wind system that comes</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">30:58</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> into play as well, which has to be taken into account, which is pretty much non-existent in the front one, I believe. Yeah, well, it&#x27;s not true</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">31:05</span>
+          <p><span class="cd-spk">Aninder:</span> to say that it&#x27;s totally non-existent in the front. But yeah, you&#x27;re right. There&#x27;s a significant difference between the valley winds in the back and the valley winds in the front. You do get valley winds in the front around Big Face and around Chamunda and around some of the ranges near Dharamsala. But in the back, yeah, the Bharat Valley, all of them have valley winds. They&#x27;re not usually too strong, mind. You can get nasty shear levels in the back, depending on where you are as well. You can get changing wind directions. with altitude or with the air mixes with the various value systems. I&#x27;m sorry, I keep repeating this, but I do think it&#x27;s worth paying for Guy. Or, you know, you&#x27;re just doing</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">31:50</span>
+          <p>things within your own parameters. You know, be confident of at least 80% of the things that you&#x27;re doing. You know, if you don&#x27;t know the area, you don&#x27;t know the weather, and you don&#x27;t know your equipment, you&#x27;re 100% unconfident. You&#x27;ve got to know enough of the things. So you&#x27;re only stretching yourself a little bit each time. Indeed, indeed. Now, just very quickly, I wanted to backtrack on the fact where you said that</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">32:14</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> everything intensifies by about 30%. So let&#x27;s say the glider handling or the requirement to handle the glider will go up by 30%. the oxygen and the air is getting thinner, so the energy that the body is spending to put in the work is obviously higher than what it was in the front. Is it safe to say that have some kind of supplemental oxygen just in case, or even if not required, it&#x27;s still an asset which you would love to have once you&#x27;re exposed to something as massive and to those elements, basically. Well, I don&#x27;t fly there with oxygen. I&#x27;m not a medic, but I</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">33:03</span>
+          <p><span class="cd-spk">Aninder:</span> think that officially, if you&#x27;re over 3,000 meters, you should be having supplemental oxygen. But personally, I don&#x27;t think that&#x27;s the case. I think that might be the case if you&#x27;re doing hardcore climbing and exerting lots and lots of physical exercise. Paragliding isn&#x27;t that physical, but it can be if it&#x27;s your first time experience because you get so gripped. You know, that you breathe fast and your body&#x27;s tense and so on. So I would say try to relax. Try to keep calm. Try to do it gentle. Try not to stress yourself out. Try not to push too hard too fast, as I was saying a moment ago. Take the time when you&#x27;re doing the glide over to make sure that you&#x27;re keeping yourself warm. You&#x27;re zipping</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">33:41</span>
+          <p>everything up. You&#x27;re putting on whichever gloves that you want to use when you&#x27;re higher in the back. um make sure that you&#x27;ve tested those gloves somewhere in nice easy conditions so that you&#x27;re confident to wear them in your brake handles etc etc try and do all those tests in a situation where you don&#x27;t actually need them um so that it&#x27;s easy and it&#x27;s not stressy keep yeah keep the stress low keep the exposure as low low as you can so your body can cope by keeping yourself warm Have some water nearby so that if you&#x27;re a little stressed, you can just take a little sip. If you&#x27;re someone that needs to have lots of wheeze, to pee, make sure that you&#x27;re set up so that that&#x27;s easy. It&#x27;s those sorts of</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">34:33</span>
+          <p>little comfort things that make the bigger thing easier. Indeed. And I think I just want to point in that while you might have your camelback up</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">34:43</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> and functional, it often freezes as soon as you go back because the temperature is dipped so low that your water is almost frozen. So do take into account that you might need some insulation on your supplies and keep them accessible. That is a very important part. Yes. You don&#x27;t want</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">34:59</span>
+          <p><span class="cd-spk">Aninder:</span> to push your parameters too fast. You want to be aware of what size the clouds are in the valley system next door to you. If that valley system, if that cloud system is going to come into your valley and create a strong katabatic gust front. You know, katabatic gust fronts do happen. If there&#x27;s a storm going off in the neighboring valley, a katabatic gust front might come down. You need to be aware of that. Theoretically, you should always have enough altitude to glide Out to a roadhead. Be prepared to land up high and walk down. The most important thing is to survive the day. It&#x27;s not to go as far as you can. It&#x27;s to be able to do it again tomorrow. Indeed, as we say, live to fly another day. And I think</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">35:44</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> that is most important when you plan to go back or you plan to experience what these mountains have offered. That makes sure you are able to come back and do it again rather than just doing it once. Yeah, that&#x27;s right. When we&#x27;re talking about landings or basically option B, in the front there are plenty of option Bs. They don&#x27;t come with any strings attached. You can just land, take a retrieve back home. It&#x27;s fairly easy and simple. But once you&#x27;re back in those massive back-of- the-back mountains, The options are very limited and the speeds are much higher because the density is lower, the temperatures. I mean, the elements are just a lot more harsher. But usually, what can a person expect if</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">36:33</span>
+          <p>worst comes to worst and then you have to improvise and basically survival skills have to come into play? Can you describe a bit of a scenario that what you need to be up for and prepared for against if that happens?</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c5">
+        <h2>The balance you have to strike</h2>
+        <p class="cd-block-time">36:49</p>
+        <div class="cd-line">
+          <span class="cd-ts">36:49</span>
+          <p><span class="cd-spk">Aninder:</span> It does come back to the same sort of balance, doesn&#x27;t it? It&#x27;s about the risks that you are prepared to take and what you enjoy and what your ambitions are. I don&#x27;t want to take a risk. I want to always come back. I want to be able to do it again tomorrow. I always fly with a reserve. In a place like that, I always try and fly with some sort of transmitter. I know they&#x27;re not technically legal, some of them in India. So that&#x27;s an essential piece of safety equipment as far as I&#x27;m concerned. My glider, why not have a lightweight wing? As we said earlier in the interview,</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">37:28</span>
+          <p>make sure you&#x27;re flying something you&#x27;re really comfortable on. Something that you&#x27;ve done an SIV on. And don&#x27;t push yourself always to go too hard. Make sure you&#x27;ve always got a couple of spare options. Yeah. Just talking about the kitting with respect to harness, I mean, I, of</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">37:47</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> course, understand gliders. Anyone flies whatever they fly in front. There&#x27;s not much of a big difference, and that is what you fly all around the world. But, I mean, these days we have equipment which is becoming lighter and ridiculously, like, thin, and, you know, protections are, I mean, although the certifications are still justifying it, but we almost see people flying with paper-thin harnesses. Is there any supposed recommendation that once you jump over to those kind of terrain, have basic minimum this kind of protection? I mean, I love to fly with a comp harness just because they&#x27;re so comfortable and they&#x27;re so well padded at least. I mean, that&#x27;s what it looks like. But usually,</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">38:33</span>
+          <p>what kind of equipment should you be comfortable in, considering that you might have to walk back as well but i mean is is landing safely a</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">38:42</span>
+          <p><span class="cd-spk">Aninder:</span> priority or is walking back easily a priority kind of a thing so if you can throw some light on this uh you can always leave your kit behind so i don&#x27;t suppose you have to go as light as possible if it compromises the above you can always leave your kit behind stash it somewhere get someone to help you There&#x27;s still normally someone around pretty soon. You&#x27;ll find someone. You can just carry what you can carry and then you can find someone and go back and collect the other bit. Bring a bit of money with you so that that sort of situation can be dealt with. I fly with boots that</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">39:17</span>
+          <p>I can walk in that keep my feet warm when I&#x27;m flying and offer some ankle protection. I always fly with a helmet. It keeps my head warm. It protects me from a stupid landing. And I try to choose a good landing. My thing is all about flying again tomorrow. I see. That&#x27;s a great</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">39:40</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> takeaway. That bottom line is that you should be having a good time rather than just chasing the adventure for the sake of it and be kitted in something that you&#x27;re more comfortable in, being in your own skin, rather than just doing it for the sake of it. Yeah. Before we proceed forward, is there any kind of takeaways from the Bir Manali route, which is on the bucket list of a lot of pilots? I mean, I think everyone who&#x27;s landing in India has two main things to kind of check off. The first one is, of course, the more... more humble yet still incredibly beautiful and adventurous one, which is Bir Dharamshala, which everyone has been doing since ages, and then Bir Manali. And the reason why I&#x27;m asking you</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">40:25</span>
+          <p>this question is because, as you said in the beginning of the show, that you guys were the first one to just go ahead and do it. So, like, I mean, you eventually will have to go ahead and do it as a solo pilot as well. But, like, beards are, inshallah, we have covered up a lot of points and how the ecosystem revolves around this route. But Bir Manali is a more adventurous, more rewarding and supposedly more skillful route as well. So what does one expect and what does one need to be wary of? And how can one make this a success before moving on to something like Hanuman,</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">41:06</span>
+          <p>like the bigger mountains, like the much bigger mountains back in the back? Well, you want to be good enough to bust inversions. You want to be</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">41:16</span>
+          <p><span class="cd-spk">Aninder:</span> comfortable being cold. You want to know your route. You want to be comfortable about choosing an outlanding spot, bearing in mind valley winds. It would be nice to know what the Rotang wind is doing, because that affects where you want to land. So that&#x27;s a valley wind basically</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">41:35</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> coming in from a pass originating from a venturi, is that what you&#x27;re saying? It&#x27;s a downwind. It&#x27;s a katabatic that comes over the Rotang</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">41:44</span>
+          <p><span class="cd-spk">Aninder:</span> pass, and it can create nasty rough air low down. It can make landing difficult and it can take you by surprise because it reverses all the logic. And around Kulu, it can get very windy. You want to have some local knowledge. You want to talk directly to lots of people who&#x27;ve done it themselves and people that fly regularly in Manali. Observation is the key. Once you&#x27;re in the air, it&#x27;s about knowing what to expect. The best information about telling you what to expect in the future is to see what&#x27;s happening in the present and where it&#x27;s happening. And is that likely to then occur where you are going? So you can see what the winds are doing higher up from the clouds, what the winds are doing lower down from</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c6">
+        <h2>Reading what is likely to happen next</h2>
+        <p class="cd-block-time">42:19</p>
+        <div class="cd-line">
+          <span class="cd-ts">42:26</span>
+          <p><span class="cd-spk">Aninder:</span> the smoke on the ground, what&#x27;s going on in the middle ground from the effects on the snow surface, from the effects on other gliders, effects on the birds, the effects on the visibility of the air, whether the inversion, whether the smoggy air is pushing into the valley and cutting the lift off, whether the Whether the clear mountain rotang wind is coming down, pushing the smoggy air away, etc. That kind of thing. You can do your investigation prior to the flight, knowing what the forecasts are, knowing what other people&#x27;s plans are. But then you also want to see what&#x27;s going, what&#x27;s likely to happen. Right. The last minute forecast is the best forecast. So the last minute forecast is</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">43:08</span>
+          <p>when you&#x27;re actually in the sky. Ah, I see. Thanks for clarification, because I was starting to wonder, should you just dish out your phone</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">43:14</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> just before the flight and check what the... No, no. No, it&#x27;s just observation. It&#x27;s just seeing what&#x27;s going on, what other people are</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">43:23</span>
+          <p><span class="cd-spk">Aninder:</span> achieving, what the birds are doing, what the air looks like, what the wind looks like. Indeed. I think just bottom line is it comes down to that</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">43:33</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> make sure you connect with the right people and make sure you connect with people who are like-minded before you embark on adventures by yourself so that at least you have the know-how and knowledge about what to expect and what to put in the work for. Talking about observation, I have been a fierce believer in this and that the more you observe, the more peace you are at with yourself. And I think a lot of it comes down to how comfortable you are in your aircraft and in your harness and everything. And as you said in the beginning of the show, that if you&#x27;re able to take a picture while flying the wing, then that pretty much means that you are very comfortable flying the wing. But just out of</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">44:18</span>
+          <p>curiosity, especially when you go back and everything is more demanding and more extreme and more kind of aggressive, How can you keep yourself more relaxed? Because obviously, when the expectations and the demands are higher from the elements around you, you just have to spend more energy to simply survive. So is there a takeaway or something to keep you more calmed down? I don&#x27;t know. Some people have music. Some people have... extra warm clothing or being full or anything. But usually if you have to take away your mantra from 20 years of flying in this, what has kind of worked for you, which could be a useful takeaway for the other ones who are trying to chase the same dream? We&#x27;ll look</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">45:09</span>
+          <p><span class="cd-spk">Aninder:</span> after the stuff that&#x27;s within your control. Keeping warm, keeping a drink nearby, having some sweets or whatever that makes you comfy. You don&#x27;t have to be concentrating all the time on the bits on the glides where you know that the air is going to be relatively stable. You can let go, shake your hands out, warm yourself up. Have a fiddle, as I said, have a pee if that helps. Indeed. Try not to be tense, basically. Try to let your body relax. I think that pretty much sums up how a pilot should navigate beer safely, yet in a much more fun way, where we have talked</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">45:51</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> about the conditions in the front ridge and what are the possibilities offering to both east and west of takeoff, along with if you want to push the limit a bit, in the back mountains. But I think the takeaway so far from this is that first, know what you&#x27;re doing, define the goals clearly, and B, have some sort of company which is trustworthy, which allows you to do these things in a safer manner and with some feedback, with some constructive feedback at the end of the day so that you&#x27;re able to evaluate what you&#x27;re into. I think that&#x27;s a fair summary, yeah. Just</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">46:34</span>
+          <p><span class="cd-spk">Aninder:</span> add to it, be prepared to change your goals. Don&#x27;t get obsessed by your goals. Have a safe goal. Have a brave goal if you want one. But have another option which you can be happy to take. Don&#x27;t obsess. Yeah. Eddie, just before we close out further, I think a lot of people are</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">46:57</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> fascinated by what you, Bob and Jan have been doing over there over the years. Just for the sake of storytelling, is there an episode or some kind of a flight or some narration that you would like to give to our listeners right now? Because But as I said, it&#x27;s a tale of legends. And unfortunately, with John no longer us, everything is just in the story. So I think if we can give our listeners a perspective of one takeaway or something that is close to your heart, I think we&#x27;ll be very thankful. Well, there was one time I can big up John in this one as well, which is</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">47:36</span>
+          <p><span class="cd-spk">Aninder:</span> nice. There was one time, I think it was the first time that anyone had ever landed in Barra, Bengal. And it was me and John and a load of other very good pilots, Jim Mallinson, Mike Blubb, Mike Langle, Manny Langle, Antoine Lorenz. Who else was there? There were a load of very good pilots, and I hope I haven&#x27;t missed anyone out. And we all set off to go to Barabangal. There was an inversion, and the inversion was low in the front. I think we ended up leaving at sort of 2,000... 900</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c7">
+        <h2>The Barabangal flight, told properly</h2>
+        <p class="cd-block-time">47:44</p>
+        <div class="cd-line">
+          <span class="cd-ts">48:10</span>
+          <p><span class="cd-spk">Aninder:</span> or something like that. It&#x27;s much higher than we&#x27;ve done it before. And then in the back, it was really hard to get over the watershed range, the back wall, they call it, that goes between Tumsa and the head of the Lahadi Valley. You know, the Barabangal Watershed, basically, the Baroque Barabangal Watershed. And we couldn&#x27;t quite get it. We were all up there banging our heads on an inversion. 50 meters below the height of the watershed. And John decided... John managed to do it, basically. John managed to hang in there. He got close enough, but he managed to... You know, the inversion tends... If there&#x27;s a tight inversion, it follows the topography. So it&#x27;s lower out from the ridge than it is tight</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">49:01</span>
+          <p>into the ridge. And John managed to get in tight enough. He was brave enough, confident enough, and obviously good enough close enough to the ridge that he managed to just pop over it. None of the rest of us did. And we were all experts. Everyone was an expert. Wow, that&#x27;s heavy. And John did, and he flew over, and he landed, and he was the first man into Barabangal, as far as I&#x27;m aware. That&#x27;s the story. That&#x27;s what I want to try and say. He was a hero with... I&#x27;m being all glamorous and romantic, but he was a hero with other heroes. He did it. No one resented it.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">49:39</span>
+          <p>Everyone was happy for him. We had a lovely camp. We camped somewhere else. We had a nice time. We flew down the following day. Flew back the following day. John had to walk out through Barabangal, which is ahead of a scary walk. But my point is, the nice part of the story, the thing I wanted to share, which was, it bigs up John, it bigs us up in a way, and hopefully it keeps everyone else safe, is you don&#x27;t have to do it. You can enjoy it without achieving your goals. Indeed, I think that&#x27;s a beautiful takeaway that we all are chasing this beautiful art of flight</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">50:17</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> and we have to celebrate not just our achievements, but also our fellow pilots&#x27; achievements. And as long as we are content with whatever is being given to us, I think we are managing to touch the sky with glory in a very successful manner in our own way. And we&#x27;re going to get the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">50:36</span>
+          <p><span class="cd-spk">Aninder:</span> opportunity to do it the next day too. That&#x27;s the thing. You try too hard and it can go horribly wrong. I agree. I agree fully. So live to fly</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">50:44</span>
+          <p><span class="cd-spk">Eddie Colfox:</span> another day. I think that is something that we can take away from. I think on that note, Eddie, it&#x27;s been a massive, incredible honour to connect with you. We have had a very healthy discussion of giving pilots flying into this territory what to look out for and what to expect. Of course, I think if people want to connect with you, they can look you up on internet. There&#x27;s enough information available as soon as your name is popped in. What was the tour name, Sky Safari, if you may throw some light on that? We&#x27;re called Himalayan Sky Safaris, but I also work with Debbie</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">51:31</span>
+          <p><span class="cd-spk">Aninder:</span> Chowdhury and I work with Sky Summits as well. Great. Perfect. Himalayan Sky Safaris, Debbie Chowdhury and Sky Summits are my medical folks. On that note, Eddie, thank you so much. And until next time, we hope to see you. Yeah, my pleasure. I hope to meet you this year.</p>
+        </div>
+      </div>
+      </div>
+      <button class="cd-more" type="button" aria-expanded="false"
+              aria-controls="transcript-body">
+        <span class="cd-more-open">Continue reading, about 58 more minutes</span>
+        <span class="cd-more-shut">Collapse the transcript</span>
+      </button>
+
+    </div>
+
+    <aside class="cd-side">
+
+      <div class="cd-box ep2-fly">
+        <h2>Fly With Us</h2>
+        <a class="ep2-fly-row" href="../destinations/india.html"><b>India</b><span>15 to 24 Mar 2027 &middot; 10 days &middot; from &euro;1,300</span><i aria-hidden="true">&rarr;</i></a>
+        <a class="ep2-fly-row" href="../destinations/kenya.html"><b>Kenya</b><span>18 to 29 Jan 2028 &middot; 12 days &middot; from US$2,100</span><i aria-hidden="true">&rarr;</i></a>
+        <p class="ep2-fly-note">Small-group guided expeditions, from the people behind the podcast.</p>
+      </div>
+      <div class="cd-box">
+        <h2>Download Audio</h2>
+        <a class="cd-dl" href="https://anchor.fm/s/ed1344d8/podcast/play/79099142/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-25%2F357141536-44100-2-4df1464a5961.m4a" download>
+          <span class="cd-dl-v">M4A, 48 MB</span>
+          <span class="cd-dl-s">Listen offline</span>
+        </a>
+      </div>
+
+      <div class="cd-box">
+        <h2>Related Episodes</h2>
+        <a class="cd-link" href="eddie-colfox-storytime-chasing-adventure-with-the-real-og.html">Eddie Colfox: Chasing Adventure With the Real OG John Silvester &amp; 3 Decades of Making Memories Across The Globe</a>
+        <a class="cd-link" href="navigating-australia-godfrey-wenness.html">Godfrey Wenness: Navigating Australia</a>
+        <a class="cd-link" href="navigating-india-jigish-gohil.html">Jigish Gohil: Navigating India</a>
+      </div>
+
+      <div class="cd-box">
+        <h2>Knowledge Base</h2>
+        <a class="cd-link" href="../knowledge-base/navigators.html">What Should I Know Before a Paragliding Trip Abroad?</a>
+      </div>
+
+
+      <div class="cd-box">
+        <h2>Topics</h2>
+        <div class="cd-tags tag-pulse">
+        <a class="cd-tag" href="../tags/himalayas.html">Himalayas</a>
+        <a class="cd-tag" href="../tags/paragliding.html">Paragliding</a>
+        <span class="cd-tag">Climate Change</span>
+        <a class="cd-tag" href="../tags/safety.html">Safety</a>
+        <span class="cd-tag">Navigation</span>
+        <span class="cd-tag">Back Ridge</span>
+        <span class="cd-tag">Front Ridge</span>
+        </div>
+      </div>
+
+    </aside>
+
+  </div>
+
+  <section class="ep2-next" aria-labelledby="ep2-next-h">
+    <div class="ep2-next-head"><span class="ep2-k">Up next</span><h2 id="ep2-next-h">More From Navigators</h2><a class="ep2-next-all" href="../library.html#s=Navigators">All of the series <i aria-hidden="true">&rarr;</i></a></div>
+    <div class="ep2-next-grid"><a class="ep2-card" href="navigating-colombia-pal-takats.html"><span class="ep2-card-art is-still"><picture class=""><img width="320" height="180" src="https://i.ytimg.com/vi/kOgDYSvfUuo/mqdefault.jpg" alt="" loading="lazy" decoding="async"></picture></span><span class="ep2-card-body"><span class="ep2-card-k">Episode 2</span><span class="ep2-card-t">Navigating Colombia</span><span class="ep2-card-m">Pal Takats &middot; 73 min</span></span></a><a class="ep2-card" href="navigating-india-jigish-gohil.html"><span class="ep2-card-art is-still"><picture class=""><img width="320" height="180" src="https://i.ytimg.com/vi/_apo1PNabZI/mqdefault.jpg" alt="" loading="lazy" decoding="async"></picture></span><span class="ep2-card-body"><span class="ep2-card-k">Episode 4</span><span class="ep2-card-t">Navigating India</span><span class="ep2-card-m">Jigish Gohil &middot; 36 min</span></span></a><a class="ep2-card" href="navigating-australia-godfrey-wenness.html"><span class="ep2-card-art is-still"><picture class=""><img width="320" height="180" src="https://i.ytimg.com/vi/xXSGK8oB4Oc/mqdefault.jpg" alt="" loading="lazy" decoding="async"></picture></span><span class="ep2-card-body"><span class="ep2-card-k">Episode 7</span><span class="ep2-card-t">Navigating Australia</span><span class="ep2-card-m">Godfrey Wenness &middot; 82 min</span></span></a><a class="ep2-card" href="navigating-panchgani-vistasp-kharas.html"><span class="ep2-card-art is-still"><picture class=""><img width="320" height="180" src="https://i.ytimg.com/vi/0VPg7TZ9hK0/mqdefault.jpg" alt="" loading="lazy" decoding="async"></picture></span><span class="ep2-card-body"><span class="ep2-card-k">Episode 9</span><span class="ep2-card-t">Navigating Panchgani (Pre PWC India)</span><span class="ep2-card-m">Vistasp Kharas &middot; 54 min</span></span></a></div>
+  </section>
+</main>
+
+
+<div class="v4-epbar" id="v4Epbar"><button type="button" class="btn-solid v4-play"><span>Play</span></button><a class="btn-lines v4-next" href="navigating-colombia-pal-takats.html"><span class="v4-next-k">Next</span> Pal Takats</a></div>
+</div><!-- /.page-wrap -->
+
+<footer><!--v4f-->
+  <div class="footer-content v4f-on">
+  <div class="footer-top">
+    <div class="footer-col footer-brand">
+      <a href="../index.html" class="wordmark" aria-label="Paragliding Atlas, home"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100" loading="lazy"></a>
+      <p class="footer-tagline">Touch The Sky With Glory</p>
+      <p class="footer-addr">Paragliding Atlas · Org. nr 937116934<br>Olav Troviks Vei M 68, 0864 Oslo, Norway</p>
+    </div>
+    <div class="footer-col">
+      <h2>Listen</h2>
+      <a href="../podcast.html">Podcast</a>
+      <a href="../library.html">Episode Library</a>
+      <a href="../tags.html">Topics</a>
+      <a href="../knowledge-base.html">Knowledge Base</a>
+    </div>
+    <div class="footer-col">
+      <h2>Fly With Us</h2>
+      <a href="../destinations/kenya.html">Kenya</a>
+      <a href="../destinations/india.html">India</a>
+      <a href="../destinations/panchgani.html">Panchgani</a>
+      <a href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a Call</a>
+    </div>
+    <div class="footer-col">
+      <h2>Atlas</h2>
+      <a href="../about.html">About</a>
+      <a href="../mission.html">Mission</a>
+      <a href="../partners.html">Partner With Me</a>
+      <a href="../media.html">Media</a>
+      <a href="../safety-and-disclosure.html">Safety &amp; Disclosure</a>
+    </div>
+    <div class="footer-col">
+      <h2>Legal</h2>
+      <a href="../terms.html">Terms</a>
+      <a href="../privacy-policy.html">Privacy</a>
+      <a href="../participant-agreement.html">Participant Agreement</a>
+      <a href="../corrections.html">Corrections</a>
+    </div>
+  </div>
+  <div class="v4f-k"><span class="footer-listen-label">Listen on</span></div>
+  <div class="footer-bottom v4f">
+    <div class="v4f-ls"><a href="https://www.youtube.com/@ParaglidingAtlas" target="_blank" rel="noopener">YouTube</a><a href="https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec" target="_blank" rel="noopener">Spotify</a><a href="https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445" target="_blank" rel="noopener">Castbox</a><a href="https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast" target="_blank" rel="noopener">Podbean</a><a href="https://www.patreon.com/cw/ParaglidingAtlas" target="_blank" rel="noopener">Patreon</a></div>
+    <div class="v4f-lg"><a href="../cookie-policy.html">Cookies</a><a href="../sitemap.html">Sitemap</a><span>© Paragliding Atlas <span data-year>2026</span></span></div>
+  </div>
+  </div>
+<!--/v4f-->
+</footer>
+
+<script>
+/* The transcript is clipped by CSS only. Every word is already in the HTML
+   above, so a crawler that does not run scripts still reads all of it. */
+(function () {
+  var btn = document.querySelector('.cd-more');
+  var body = document.getElementById('transcript-body');
+  if (!btn || !body) return;
+  btn.addEventListener('click', function () {
+    var open = body.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (!open) body.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
+})();
+/* Scrollspy: highlight the chapter you are currently reading. */
+(function () {
+  var chaps = [].slice.call(document.querySelectorAll('.cd-chap'));
+  var blocks = [].slice.call(document.querySelectorAll('.cd-block'));
+  if (!chaps.length || !blocks.length) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      // while the video plays, the rail follows the video (episode-sync.js)
+      if (!e.isIntersecting || document.body.classList.contains('cd-playing')) return;
+      var id = e.target.id;
+      chaps.forEach(function (a) {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+      });
+    });
+  }, { rootMargin: '-20% 0px -70% 0px' });
+  blocks.forEach(function (b) { io.observe(b); });
+})();
+</script>
+<script defer src="episode-sync.js?v=9eba1e10"></script>
+<!-- site-script -->
+<script defer src="../script.js?v=f322c4be"></script>
+<!-- /site-script -->
+<!-- nav-menu -->
+<script defer src="../nav-menu.js?v=001fbbf6"></script>
+<!-- /nav-menu -->
+</body>
+</html>

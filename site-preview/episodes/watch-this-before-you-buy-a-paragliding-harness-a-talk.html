@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<!--v4ld--><style>.v4ld{position:fixed;inset:0;z-index:2147483000;color:#f6f4f4;opacity:0;transition:opacity .3s cubic-bezier(.16,1,.3,1)}.v4ld.on{opacity:1}.v4ld svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.v4ld-a,.v4ld-b{position:absolute;left:0;right:0;background:#141519;transition:transform .75s cubic-bezier(.16,1,.3,1)}.v4ld-a{top:0}.v4ld-b{bottom:0}.v4ld.open .v4ld-a{transform:translateY(-101%)}.v4ld.open .v4ld-b{transform:translateY(101%)}.v4ld svg,.v4ld-n,.v4ld-p,.v4ld-w{transition:opacity .35s}.v4ld.open svg,.v4ld.open .v4ld-n,.v4ld.open .v4ld-p,.v4ld.open .v4ld-w{opacity:0}.v4ld-n{position:absolute;left:0;right:0;top:27%;text-align:center;padding:0 16px;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.5em;text-indent:.5em;text-transform:uppercase}.v4ld-n small{display:block;margin-top:1.1em;font-size:10px;letter-spacing:.32em;text-indent:.32em;color:#8d8c92}.v4ld-p{position:absolute;font:11px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;color:#c9c7cc;transform:translate(10px,-170%);font-variant-numeric:tabular-nums;white-space:nowrap}.v4ld-p i{font-style:normal;color:#8d8c92}.v4ld-w{position:absolute;left:0;right:0;top:12%;text-align:center;font:800 min(25vw,23rem)/1 Poppins,system-ui,sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(246,244,244,.32);white-space:nowrap}.v4ld-n{text-wrap:balance}@media (max-width:700px){.v4ld-w{top:18%}.v4ld-n{letter-spacing:.3em;text-indent:.3em}.v4ld-n small{letter-spacing:.2em;text-indent:.2em}}</style><script type="application/json" id="v4ld-c">{"k":"listen","n":"The Paragliding Atlas Podcast","f":"92 conversations","c":[[0.0,0.012],[0.0044,0.422],[0.0098,0.301],[0.0151,0.208],[0.0222,0.387],[0.0285,0.624],[0.0347,0.474],[0.0436,0.087],[0.0472,0.312],[0.0792,0.301],[0.0907,0.561],[0.0996,0.416],[0.1032,0.497],[0.1753,0.474],[0.2438,0.474],[0.25,0.341],[0.2562,0.376],[0.2633,0.324],[0.2705,0.341],[0.2802,0.283],[0.2856,0.283],[0.29,0.098],[0.2963,0.364],[0.3185,0.329],[0.3256,0.272],[0.3319,0.584],[0.3452,0.364],[0.3514,0.439],[0.3585,0.474],[0.3648,0.324],[0.371,0.046],[0.3754,0.462],[0.3817,0.584],[0.3879,0.37],[0.3932,0.37],[0.4155,0.295],[0.4279,0.555],[0.452,0.249],[0.4564,0.543],[0.4617,0.306],[0.468,0.96],[0.4742,0.41],[0.5116,0.59],[0.5196,0.451],[0.5249,0.364],[0.5338,0.116],[0.5365,0.231],[0.54,0.092],[0.5427,0.416],[0.5552,0.595],[0.5614,0.329],[0.5756,0.329],[0.5819,0.364],[0.6059,0.168],[0.613,0.393],[0.6183,0.52],[0.6263,0.231],[0.6299,0.162],[0.6352,0.439],[0.6468,0.497],[0.6548,0.434],[0.6673,0.387],[0.6735,0.029],[0.6779,0.428],[0.6868,0.376],[0.6975,0.532],[0.7171,0.445],[0.7482,0.422],[0.7571,0.283],[0.7616,0.289],[0.7678,0.393],[0.7802,0.052],[0.7874,0.052],[0.7954,0.48],[0.8514,0.763],[0.8879,0.63],[0.8968,0.653],[0.9021,0.514],[0.9084,0.121],[0.9146,0.422],[0.9217,0.497],[0.927,1.0],[0.9706,0.306],[0.9742,0.208],[0.9929,0.653],[1.0,0.514]]}</script><script>(function(){var d=document,w=window,C=JSON.parse(d.getElementById("v4ld-c").textContent);
+try{if(sessionStorage.getItem("v4ld"))return}catch(e){}
+var ready=false,tR=0,fi=null,el,t0,tl,raf=0,P=0,Pr=-1,reduce=w.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function go(){if(!ready){ready=true;tR=performance.now()}}
+function first(){var a=d.body?d.body.querySelectorAll("img,video[poster]"):[];for(var i=0;i<a.length;i++){var x=a[i];if(x.closest("nav")||(x.tagName=="IMG"&&x.loading=="lazy"))continue;return x}return null}
+function watch(){if(watch.on||d.readyState=="loading")return;watch.on=1;var x=first();if(!x){go();return}
+ if(x.tagName=="VIDEO"){fi=new Image();fi.src=x.poster}else fi=x;
+ if(fi.decode)fi.decode().then(go,go);else if(fi.complete)go();else{fi.addEventListener("load",go);fi.addEventListener("error",go)}}
+d.addEventListener("readystatechange",watch);w.addEventListener("load",go);watch();
+function share(){var im=d.images,n=0,k=0;for(var i=0;i<im.length;i++){if(im[i].loading=="lazy")continue;n++;if(im[i].complete)k++}
+ var f=d.fonts&&d.fonts.status=="loaded"?1:0;return Math.min(.9,(k+f+(d.readyState!="loading"?1:0))/(n+2))}
+function ns(t,a){var e=d.createElementNS("http://www.w3.org/2000/svg",t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function show(){if(ready)return;try{sessionStorage.setItem("v4ld","1")}catch(e){}
+ el=d.createElement("div");el.className="v4ld";el.setAttribute("role","status");el.setAttribute("aria-label","Loading");
+ var W=1000,H=600,s=ns("svg",{viewBox:"0 0 1000 600",preserveAspectRatio:"none","aria-hidden":"true"}),line,len=0,cols=[],tipY=360,x0=0,x1=1000;
+ if(C.k=="trip"){var pts=C.r||[],dd="";if(pts.length){for(var i=0;i<pts.length;i++)dd+=(i?"L":"M")+(i/(pts.length-1)*1000).toFixed(1)+" "+(400-pts[i]*150).toFixed(1)}else dd="M0 360L1000 360";
+  line=ns("path",{d:dd,fill:"none",stroke:"#ff7517","stroke-width":"1.2","stroke-linejoin":"round"});s.appendChild(line)}
+ else if(C.k=="home"){tipY=560;x0=50;x1=950;s.appendChild(ns("line",{x1:50,y1:560,x2:950,y2:560,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  line=ns("line",{x1:50,y1:560,x2:50,y2:560,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ else if(C.k=="listen"){tipY=520;x0=60;x1=940;s.appendChild(ns("line",{x1:60,y1:520,x2:940,y2:520,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  (C.c||[]).forEach(function(c){var l=ns("line",{x1:60+c[0]*880,x2:60+c[0]*880,y1:520,y2:520,stroke:"#ff7517","stroke-width":"1.2","vector-effect":"non-scaling-stroke"});l._h=c[1];l._x=60+c[0]*880;s.appendChild(l);cols.push(l)})}
+ else{tipY=360;x0=300;x1=700;line=ns("line",{x1:300,y1:360,x2:300,y2:360,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ var cut=(C.k=="trip"?400:tipY)/6,A=d.createElement("div"),B=d.createElement("div");A.className="v4ld-a";B.className="v4ld-b";A.style.height=cut+"%";B.style.height=(100-cut)+"%";el.appendChild(A);el.appendChild(B);
+ el.appendChild(s);
+ if(C.k=="home"&&C.w){var wd=d.createElement("div");wd.className="v4ld-w";wd.setAttribute("aria-hidden","true");wd.textContent=C.w;el.appendChild(wd)}
+ var nm=d.createElement("div");nm.className="v4ld-n";nm.textContent=C.n;if(C.f){var sm=d.createElement("small");sm.textContent=C.f;nm.appendChild(sm)}if(C.k!="home")el.appendChild(nm);
+ var pc=d.createElement("div");pc.className="v4ld-p";pc.setAttribute("aria-hidden","true");el.appendChild(pc);
+ (d.body||d.documentElement).appendChild(el);if(line&&line.getTotalLength&&C.k=="trip"){len=line.getTotalLength();line.style.strokeDasharray=len;line.style.strokeDashoffset=len}
+ el.addEventListener("click",out);requestAnimationFrame(function(){el.classList.add("on")});t0=tl=performance.now();
+ function frame(now){var t=now-t0,k=0,x;
+  if(!ready&&fi&&fi.complete&&fi.naturalWidth)go();
+  if(!ready){var a=Math.max(share(),.9*(1-Math.exp(-t/700)));P=reduce?a:P+(a-P)*(1-Math.exp(-Math.max(0,now-tl)/120))}
+  else{if(Pr<0)Pr=P;k=Math.min(1,Math.max(0,(now-tR)/300));P=reduce||k>=1?1:Pr+(1-Pr)*(1-Math.pow(1-k,3))}
+  tl=now;
+  if(C.k=="trip"){line.style.strokeDashoffset=(len*(1-P)).toFixed(1);var pt=line.getPointAtLength(len*P);x=pt.x;tipY=pt.y}
+  else if(C.k=="listen"){x=x0+(x1-x0)*P;cols.forEach(function(l){var k=Math.max(0,Math.min(1,(x-l._x)/80));l.setAttribute("y2",(520-l._h*170*(1-Math.pow(1-k,3))).toFixed(1))})}
+  else{x=x0+(x1-x0)*P;line.setAttribute("x2",x.toFixed(1))}
+  pc.style.left="min("+(x/10)+"%,calc(100% - 3.5rem))";pc.style.top=(tipY/6)+"%";pc.innerHTML=Math.round(P*100)+"<i>%</i>";
+  if((ready&&k>=1)||t>1500){out();return}raf=requestAnimationFrame(frame)}
+ raf=requestAnimationFrame(frame)}
+function out(){if(!el||el._out)return;el._out=1;cancelAnimationFrame(raf);
+ if(reduce)el.classList.remove("on");else el.classList.add("open");setTimeout(function(){if(el&&el.parentNode)el.parentNode.removeChild(el)},reduce?350:850)}
+setTimeout(show,500)})();</script><!--/v4ld-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Watch this Before you Buy a Paragliding Harness | Paragliding Atlas</title>
+<meta name="description" content="Zsolt Ero argues that harness certification tests the wrong thing, because a perfect vertical drop does not represent a real impact, and the standard…">
+<link rel="canonical" href="https://paraglidingatlas.com/episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html">
+<link rel="icon" type="image/png" href="../assets/v4/img/favicon-96.png">
+<link rel="apple-touch-icon" href="../assets/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#141519">
+<link rel="alternate" type="application/rss+xml" title="Paragliding Atlas Podcast" href="https://anchor.fm/s/ed1344d8/podcast/rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Watch this Before you Buy a Paragliding Harness | A Talk with Zsolt Ero">
+<meta property="og:description" content="Zsolt Ero argues that harness certification tests the wrong thing, because a perfect vertical drop does not represent a real impact, and the standard…">
+<meta property="og:image" content="https://i.ytimg.com/vi/kSoFk23TuX0/maxresdefault.jpg">
+<meta property="og:url" content="https://paraglidingatlas.com/episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts.css?v=1f73ef11">
+<link rel="stylesheet" href="../styles.css?v=0f20df0d">
+<link rel="stylesheet" href="../assets/v4/v2.css?v=bc2f01e8"><!--v4u-css--><style>@media (max-width:820px){html .cd-v2 .cd-line{display:block}html .cd-v2 .cd-line .cd-ts{display:inline-block;padding:0;margin:0 0 .2rem}html .cd-v2 .cd-line::before{left:-.7rem}}@media (max-width:820px){html .cd-v2 .cd-rail{display:block;overflow:visible;margin:0;padding:0;-webkit-mask-image:none;mask-image:none}html .cd-v2 .cd-rail-title{margin:0 0 var(--sp-2)}html .cd-v2 .cd-rail .cd-chap{width:auto;display:flex;justify-content:space-between;align-items:baseline;gap:var(--sp-3);background:none;border:0;border-left:2px solid var(--line);padding:.7rem 0 .7rem .9rem;min-height:44px}html .cd-v2 .cd-rail .cd-chap.active{border-left-color:var(--orange)}html .cd-v2 .cd-rail .cd-chap time{flex:none;margin:0}}.ep2-share{margin:.6rem 0 0}@media (max-width:820px){.ep2-share{order:3;grid-column:1 / -1;margin:0}}@media (max-width:760px){html body :is(.cd-ts,.cd-block-time,.cd-chap time,.band .chips .lab){font-size:var(--fs-micro)}}</style><!--/v4u-css-->
+<link rel="stylesheet" href="../tags.css?v=71f8244d">
+<link rel="stylesheet" href="episode.css?v=97846b63">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PodcastEpisode",
+  "name": "Watch this Before you Buy a Paragliding Harness | A Talk with Zsolt Ero",
+  "datePublished": "2025-12-04",
+  "description": "Zsolt Ero argues that harness certification tests the wrong thing, because a perfect vertical drop does not represent a real impact, and the standard coming next leaves the weight limit, the spine protection and the horizontal component untouched. He describes the argument for measuring jerk as well as peak G, and why he thinks the current test misleads light and heavy pilots alike.",
+  "partOfSeries": {
+    "@type": "PodcastSeries",
+    "name": "Paragliding Atlas"
+  },
+  "url": "https://paraglidingatlas.com/episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html",
+  "duration": "PT67M",
+  "video": {
+    "@type": "VideoObject",
+    "name": "Watch this Before you Buy a Paragliding Harness | A Talk with Zsolt Ero",
+    "description": "Zsolt Ero argues that harness certification tests the wrong thing, because a perfect vertical drop does not represent a real impact, and the standard coming next leaves the weight limit, the spine protection and the horizontal component untouched. He describes the argument for measuring jerk as well as peak G, and why he thinks the current test misleads light and heavy pilots alike.",
+    "thumbnailUrl": "https://i.ytimg.com/vi/kSoFk23TuX0/maxresdefault.jpg",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/kSoFk23TuX0",
+    "url": "https://www.youtube.com/watch?v=kSoFk23TuX0"
+  },
+  "actor": {
+    "@type": "Person",
+    "name": "Zsolt Ero"
+  },
+  "abstract": "I found out I could never really test a harness hanging in a shop. The only way to figure it out is to have a test flight.",
+  "keywords": "Harnesses, Certification, Protectors, Origami, Jerk Value, Standards, Airbag, Testing"
+}
+</script>
+<!-- site-schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://paraglidingatlas.com/#organization",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "email": "aninder@paraglidingatlas.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://paraglidingatlas.com/assets/logo/atlas-logo-white.png"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Aninder Singh"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Olav Troviks Vei M 68",
+    "postalCode": "0864",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+   },
+   "identifier": "937116934",
+   "sameAs": [
+    "https://www.youtube.com/@ParaglidingAtlas",
+    "https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803",
+    "https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec",
+    "https://www.patreon.com/cw/ParaglidingAtlas",
+    "https://www.instagram.com/anindersingh13",
+    "https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445",
+    "https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://paraglidingatlas.com/#website",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://paraglidingatlas.com/episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html#webpage",
+   "url": "https://paraglidingatlas.com/episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html",
+   "isPartOf": {
+    "@id": "https://paraglidingatlas.com/#website"
+   },
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   },
+   "inLanguage": "en",
+   "dateModified": "2026-09-25",
+   "name": "Watch this Before you Buy a Paragliding Harness | Paragliding Atlas"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://paraglidingatlas.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Library",
+     "item": "https://paraglidingatlas.com/library.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Know Your Equipment",
+     "item": "https://paraglidingatlas.com/library.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- /site-schema --><script src="../assets/v4/v2.js?v=65d2113c"></script>
+<script src="../assets/v4/v2-immersive.js?v=edb42602"></script>
+<!--v4u-share--><link rel="stylesheet" href="../assets/v4/v4-share.css?v=ab503a6a"><script defer src="../assets/v4/v4-share.js?v=16cf5afc"></script><!--/v4u-share-->
+<!-- app --><link rel="manifest" href="../assets/v4/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/v4/img/app-180.png">
+<script defer src="../assets/v4/pwa.js?v=7c836a4a"></script><!-- /app -->
+</head>
+<body data-v2="ep">
+
+<div class="page-wrap">
+
+<nav>
+  <span class="nav-corner-l"></span>
+  <span class="nav-corner-r"></span>
+  <span class="nav-coords">59.9139&deg;N &middot; 10.7522&deg;E</span>
+  <a href="../index.html" class="wordmark"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100"></a>
+  <div class="nav-links v4-nav">
+    <a href="../expeditions.html">Expeditions</a>
+    <span class="nav-sep">|</span>
+    <a href="../podcast.html" aria-current="page" class="is-here">Podcast</a>
+    <span class="nav-sep">|</span>
+    <a href="../knowledge-base.html">Knowledge Base</a>
+    <span class="nav-sep">|</span>
+    <a href="../about.html">About</a>
+    <span class="nav-sep">|</span>
+    <a class="v4-wr" href="../record-attempt.html" title="Speed Record"><svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M6 1.5h9"/><path d="M2 5h13"/><path d="M8 8.5h7"/></svg>Speed Record</a>
+    <!-- v4:live --><span class="nav-sep">|</span>
+    <a class="v4-live v4-cal" href="../srs-2027-calendar.html" title="SRS 2027 Calendar"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">SRS 2027 Calendar</span><span class="v4-live-s" aria-hidden="true">Calendar</span></a><!-- /v4:live -->
+  </div>
+  <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Search</span></button><!-- /v4:search -->
+  <a href="../enquire.html" class="nav-cta" data-hover><span>Enquire Now</span></a>
+</nav>
+<div class="nav-chevron"></div>
+
+<main id="v4-main" class="cd-wrap cd-v2 ep2" style="--cd-art:url('https://i.ytimg.com/vi/kSoFk23TuX0/hqdefault.jpg')">
+
+  <header class="cd-head">
+    <p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../library.html">Library</a> / <a href="../library.html#s=Know%20Your%20Equipment">Know Your Equipment</a></p>
+    <div class="v4-epline"><a class="v4-series" href="../library.html#s=Know%20Your%20Equipment" aria-label="All of the Know Your Equipment series"><svg class="kbd dk si2" viewBox="0 0 200 138" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gl-knowyourequipment-ln" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="200" y2="0"><stop offset="0" stop-color="#f6f4f4"/><stop offset="1" stop-color="#ffb35c"/></linearGradient><linearGradient id="gl-knowyourequipment-ac" gradientUnits="userSpaceOnUse" x1="0" y1="138" x2="200" y2="0"><stop offset="0" stop-color="#ff7517"/><stop offset="1" stop-color="#ffd27a"/></linearGradient></defs><rect width="200" height="138" fill="#121318"/><circle cx="100" cy="69" r="58" fill="none" stroke="#ffffff" stroke-opacity=".05" vector-effect="non-scaling-stroke"/><path d="M122 46l-.2-2.7-.8-2.7-1.2-2.6-1.6-2.6-2.1-2.4-2.5-2.3-2.9-2.1-3.3-1.9-3.5-1.7-3.9-1.5-4.1-1.3-4.3-.9-4.5-.7-4.5-.5-4.6-.1-4.6 .1-4.5 .5-4.5 .7-4.3 .9-4.1 1.3-3.9 1.5-3.5 1.7-3.3 1.9-2.9 2.1-2.5 2.3-2.1 2.4-1.6 2.6-1.2 2.6-.8 2.7-.2 2.7z" fill="#ffb35c" fill-opacity="0.05"/><path d="M122 46l-.2-2.7-.8-2.7-1.2-2.6-1.6-2.6-2.1-2.4-2.5-2.3-2.9-2.1-3.3-1.9-3.5-1.7-3.9-1.5-4.1-1.3-4.3-.9-4.5-.7-4.5-.5-4.6-.1-4.6 .1-4.5 .5-4.5 .7-4.3 .9-4.1 1.3-3.9 1.5-3.5 1.7-3.3 1.9-2.9 2.1-2.5 2.3-2.1 2.4-1.6 2.6-1.2 2.6-.8 2.7-.2 2.7z" fill="none" stroke="url(#gl-knowyourequipment-ln)" stroke-width="1.3" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M122 46l-52 62" fill="none" stroke="url(#gl-knowyourequipment-ln)" stroke-width="0.7" stroke-opacity="0.45" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M116.1,33 L70,108" fill="none" stroke="url(#gl-knowyourequipment-ln)" stroke-width="0.7" stroke-opacity="0.45" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M100,23.5 L70,108" fill="none" stroke="url(#gl-knowyourequipment-ln)" stroke-width="0.7" stroke-opacity="0.45" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M78 20l-8 88" fill="none" stroke="url(#gl-knowyourequipment-ln)" stroke-width="0.7" stroke-opacity="0.45" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M56,23.5 L70,108" fill="none" stroke="url(#gl-knowyourequipment-ln)" stroke-width="0.7" stroke-opacity="0.45" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M39.9,33 L70,108" fill="none" stroke="url(#gl-knowyourequipment-ln)" stroke-width="0.7" stroke-opacity="0.45" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M34 46l36 62" fill="none" stroke="url(#gl-knowyourequipment-ln)" stroke-width="0.7" stroke-opacity="0.45" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M136 44l0 48" fill="none" stroke="url(#gl-knowyourequipment-ln)" stroke-width="1.2" stroke-opacity="0.8" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M136 44l48 0" fill="none" stroke="url(#gl-knowyourequipment-ln)" stroke-width="1.2" stroke-opacity="0.8" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><g><circle cx="70" cy="112" r="3.2" fill="url(#gl-knowyourequipment-ln)"/><path d="M136 44l48 48" fill="none" stroke="url(#gl-knowyourequipment-ac)" stroke-width="1.8" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g><path class="fl fl-slow" d="M136 44l48 48" fill="none" stroke="#fff" stroke-opacity="0.7" stroke-width="1.2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></a><p class="cd-epno">Episode 62 &middot; Know Your Equipment</p></div>
+    <div class="ep2-hero is-media">
+      <div class="ep2-hero-copy">
+        <h1><span class="ep2-with">with <strong>Zsolt Ero</strong></span> <span class="ep2-h1">Watch this Before you Buy a Paragliding Harness</span></h1>
+        <div class="cd-submeta"><span><strong>Zsolt Ero</strong></span><span class="cd-dot"></span><span>4 December 2025</span><span class="cd-dot"></span><span>67 min</span><span class="cd-dot"></span><span>Full transcript</span></div>
+
+      <div class="cd-listen ep2-listen">
+        <a class="cd-lbtn" href="https://www.youtube.com/watch?v=kSoFk23TuX0" target="_blank" rel="noopener"><span><i class="ep2-lw">Watch on </i>YouTube</span></a>
+        <a class="cd-lbtn" href="https://creators.spotify.com/pod/profile/paragliding-atlas/episodes/Watch-this-Before-you-Buy-a-Paragliding-Harness--A-Talk-with-Zsolt-Ero-e3bsglh" target="_blank" rel="noopener"><span><i class="ep2-lw">Listen on </i>Spotify</span></a>
+        <a class="cd-lbtn" href="https://podcasts.apple.com/us/podcast/watch-this-before-you-buy-a-paragliding-harness/id1735782803?i=1000739699900&amp;uo=4" target="_blank" rel="noopener"><span><i class="ep2-lw">Listen on </i>Apple</span></a>
+      </div>
+      <div class="ep2-share"><button type="button" data-share data-share-url="https://www.youtube.com/watch?v=kSoFk23TuX0" data-share-title="Watch this Before you Buy a Paragliding Harness"></button></div>
+      </div>
+      <div class="ep2-hero-media">
+      <div class="cd-player" style="view-transition-name:ep-watch-this-before-you-buy-a-paragliding-harness-a-talk;--cd-poster:url(https://i.ytimg.com/vi/kSoFk23TuX0/mqdefault.jpg)">
+        <span class="cd-player-corner cd-pc-tl"></span>
+        <span class="cd-player-corner cd-pc-br"></span>
+        <iframe src="https://www.youtube-nocookie.com/embed/kSoFk23TuX0?enablejsapi=1&amp;rel=0" title="Watch this Before you Buy a Paragliding Harness | A Talk with Zsolt Ero"
+          loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+        <nav class="ep2-timeline" aria-label="Chapters on a timeline"><div class="ep2-track"><a class="ep2-tick" href="#c1" data-c="1" style="--a:0.000;--w:3.706"><span class="ep2-tick-t">Introduction</span><time>00:00</time></a><a class="ep2-tick" href="#c2" data-c="2" style="--a:3.706;--w:16.841"><span class="ep2-tick-t">How Zsolt ended up studying harnesses</span><time>02:29</time></a><a class="ep2-tick" href="#c3" data-c="3" style="--a:20.547;--w:8.358"><span class="ep2-tick-t">Foam, and choosing a protector responsibly</span><time>13:46</time></a><a class="ep2-tick" href="#c4" data-c="4" style="--a:28.905;--w:7.114"><span class="ep2-tick-t">Where Origami came from</span><time>19:22</time></a><a class="ep2-tick" href="#c5" data-c="5" style="--a:36.020;--w:7.388"><span class="ep2-tick-t">How Origami rates against the alternatives</span><time>24:08</time></a><a class="ep2-tick" href="#c6" data-c="6" style="--a:43.408;--w:6.095"><span class="ep2-tick-t">Volunteers, norms, and who writes the standard</span><time>29:05</time></a><a class="ep2-tick" href="#c7" data-c="7" style="--a:49.502;--w:7.338"><span class="ep2-tick-t">How decisions get made in a niche sport</span><time>33:10</time></a><a class="ep2-tick" href="#c8" data-c="8" style="--a:56.841;--w:5.348"><span class="ep2-tick-t">How the standard ended up where it did</span><time>38:05</time></a><a class="ep2-tick" href="#c9" data-c="9" style="--a:62.189;--w:7.786"><span class="ep2-tick-t">Jerk value, and the fight over the next draft</span><time>41:40</time></a><a class="ep2-tick" href="#c10" data-c="10" style="--a:69.975;--w:7.711"><span class="ep2-tick-t">Why a smooth stop matters more than a strong one</span><time>46:53</time></a><a class="ep2-tick" href="#c11" data-c="11" style="--a:77.687;--w:9.254"><span class="ep2-tick-t">Reading a harness test report</span><time>52:03</time></a><a class="ep2-tick" href="#c12" data-c="12" style="--a:86.940;--w:5.323"><span class="ep2-tick-t">Feedback on protectors since they arrived</span><time>58:15</time></a><a class="ep2-tick" href="#c13" data-c="13" style="--a:92.264;--w:7.736"><span class="ep2-tick-t">Flying with more peace of mind</span><time>1:01:49</time></a></div></nav>
+        <button type="button" class="v4-ls-open" data-audio="https://anchor.fm/s/ed1344d8/podcast/play/112132209/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-4%2F413747085-44100-2-915c547310118.mp3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.2"/><rect x="17" y="14" width="4" height="7" rx="1.2"/></svg><span>Listening mode</span></button>
+      </div>
+    </div>
+  </header>
+
+
+  <div class="ep2-stage is-side">
+    <div class="ep2-stage-side">
+      <figure class="cd-quote ep2-quote">
+        <blockquote><p>I found out I could never really test a harness hanging in a shop. The only way to figure it out is to have a test flight.</p></blockquote>
+        <cite>Zsolt Ero</cite>
+      </figure>
+        <div class="ep2-guest kit-panel"><span class="ep2-k">The guest</span><p class="ep2-guest-name">Zsolt Ero</p></div>
+    </div>
+  </div>
+
+  <div class="cd-main">
+
+    <aside class="cd-rail" aria-label="Episode chapters">
+      <p class="cd-rail-title">Chapters</p>
+      <a class="cd-chap active" href="#c1">Introduction<time>00:00</time></a>
+      <a class="cd-chap" href="#c2">How Zsolt ended up studying harnesses<time>02:29</time></a>
+      <a class="cd-chap" href="#c3">Foam, and choosing a protector responsibly<time>13:46</time></a>
+      <a class="cd-chap" href="#c4">Where Origami came from<time>19:22</time></a>
+      <a class="cd-chap" href="#c5">How Origami rates against the alternatives<time>24:08</time></a>
+      <a class="cd-chap" href="#c6">Volunteers, norms, and who writes the standard<time>29:05</time></a>
+      <a class="cd-chap" href="#c7">How decisions get made in a niche sport<time>33:10</time></a>
+      <a class="cd-chap" href="#c8">How the standard ended up where it did<time>38:05</time></a>
+      <a class="cd-chap" href="#c9">Jerk value, and the fight over the next draft<time>41:40</time></a>
+      <a class="cd-chap" href="#c10">Why a smooth stop matters more than a strong one<time>46:53</time></a>
+      <a class="cd-chap" href="#c11">Reading a harness test report<time>52:03</time></a>
+      <a class="cd-chap" href="#c12">Feedback on protectors since they arrived<time>58:15</time></a>
+      <a class="cd-chap" href="#c13">Flying with more peace of mind<time>1:01:49</time></a>
+    </aside>
+
+    <div class="cd-center">
+
+
+
+      <p class="cd-summary">Zsolt Ero argues that harness certification tests the wrong thing, because a perfect vertical drop does not represent a real impact, and the standard coming next leaves the weight limit, the spine protection and the horizontal component untouched. He describes the argument for measuring jerk as well as peak G, and why he thinks the current test misleads light and heavy pilots alike.</p>
+
+      <p class="cd-sec-head">Full Transcript</p>
+      <p class="cd-tnote">Automatic captions from Spotify, which provides no speaker labels, so this transcript is not attributed to a speaker. May contain recognition errors.</p>
+      <div class="cd-clip" id="transcript-body">
+      <div class="cd-block" id="c1">
+        <h2>Introduction</h2>
+        <p class="cd-block-time">00:00</p>
+        <div class="cd-line">
+          <span class="cd-ts">00:00</span>
+          <p>We are lying to both. We are lying to both lightweight pilots and heavier pilots. Current standard is testing the perfect vertical drop and there are loads of problems with this test. There have been a lot of feedback over many years about the limitations of their test and it seems like a new standard is coming out next year which is not addressing any of those limitations which people communicating to them. The weight limit, the spine protection, the horizontal component. So none of those were solved. They addressed something which was really not a critical problem and they just totally avoided answering the hard questions. We had medical researchers on the team and everyone agreed</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">00:46</span>
+          <p>that the human body has upper tolerable limit for GERD. Nevyuk was always sharing the NASA study about the G values acceleration, explaining we need lower G and lower G And I said, look, we are looking at the very same NASA study. The pages say the human body can tolerate this much jerk. If you go over the jerk, you break the vertebra. At the very end of this discussion, there were two reasons why we shouldn&#x27;t do it. They believe that if we go for the jerk value, then the harnesses would be very large. The way it works currently in this sport, we we are in the dark ages. There are pilots on Brazil World</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">01:24</span>
+          <p>Championship who still hasn&#x27;t recovered from vertebral compression. They have so serious injuries from just a normal landing on a coroid, which would have not been a serious issue with the previous generation harnesses. So if we know for sure that it does not work, these coroid protectors, they do not protect the pilots.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">01:58</span>
+          <p>Hello and welcome back to another episode of Paragliding at Us. I&#x27;m your host Aninder Singh, and if you have been liking what&#x27;s coming your way all these weeks, then please do me a favour, go join our Patreon channel because we are coming out with a weekly dose of awesomeness there as well, with a brand new newsletter focused entirely on flight safety. And now for today&#x27;s episode, we have none other than Jolt Arrow with us. Who is going to throw a lot of interesting light on the topic of harnesses? Yo, long time man, how&#x27;s it going? Thank you very much. I&#x27;m good. How are you? Good as well. I&#x27;ve been following your chats</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c2">
+        <h2>How Zsolt ended up studying harnesses</h2>
+        <p class="cd-block-time">02:29</p>
+        <div class="cd-line">
+          <span class="cd-ts">02:38</span>
+          <p>on the pilots union and the base camp and everything and it got me super excited to say the least. Because you know, your content there had a lot of meaning behind it. And I think harnesses is one of those topics which doesn&#x27;t have a lot of attention that it deserves compared to the wings in our industry. So I thought you know who better than you to speak about the topic of harnesses, man. Thank you. What&#x27;s what&#x27;s your background, Joel? How do you know so much about harnesses and what have you been doing in flying so far? So my background is I was always interested in physics and science and did a degree in</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">03:17</span>
+          <p>artificial intelligence, but afterwards I went to software engineering, but I kind of always missed this physical part and competition. So it was always a big love of me which I abandoned. And then this topic of viral lighting harnesses came very actual because it&#x27;s actually right now we are in a safety crisis about harnesses. So I just jumped into it because I found it like it&#x27;s really good. It&#x27;s really good to research and I think I can find places which no one researched before. That is so true. I love your sources and the the formatting and the structure of it. I think we we do have quite a few learned people in</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">03:53</span>
+          <p>paragliding but very few of them are professional or semi professional researchers and their findings and their R&amp;D is a class apart from what any of us and enthusiasts do in this regard I believe. Thank you. I&#x27;m trying to really go deep into the independent parts and I&#x27;m, I&#x27;m trying to connect those dots together because when I started it 2 1/2 years ago, when the CIVL invited me for the working group, I was clueless. Those things which I&#x27;m aiming for like like measuring jerk, the smoothness of the deceleration was I didn&#x27;t even know about. So I learned a lot in those groups. And then I started researching more and more like how can we</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">04:34</span>
+          <p>measure those things? Do we need a new equipment? Do we just calculate the numbers and software like so? I actually learned a lot in those 2 1/2 years since I joined that group. And I think at that point I started going one step further. I was thinking like, OK, this is not go, not good how it went. What do we need to do? So that&#x27;s where I am now. Love it man, and I think the the reason for this episode is to share some of those learnings with the audiences who are tuning in to us every week. Umm, you know, harnesses is a very interesting topic for me</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">05:08</span>
+          <p>because ever since I started paragliding, to me, harness is like you&#x27;re thrown in the sky. Because to me, the place where you&#x27;re supposed to sit and make all the responsible decisions to make sure flight safety remains paramount and the fun remains as it is. You have to be sitting in a comfortable place because you&#x27;re going to be making a lot of important decisions and be physically active as well. So what I&#x27;m wondering is when it comes for the newer generation of pilots who are joining the sport and they have to rely on some other information to make their decisions, can you name few factors which help in deciding what kind of harness</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">05:51</span>
+          <p>you want? For me, that&#x27;s comfort. But according to you who has been having deep dives on this topic, few pointers that a new pilot should look for while picking up a new harness. So at first point, I agree it&#x27;s comfort, but it&#x27;s not just comfort, it&#x27;s actually safety because at one point it it matters if you can control your wing in a turbulent air or not. If you&#x27;re sliding around in a harness, then basically you lose a lot of that control. So, so it&#x27;s not just quite, I would say it fit. So fit is like the number one criteria as you said. In my experience, I found out I could never really test the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">06:25</span>
+          <p>harness hanging in a shop. I always have to actually try it. So sometimes I bought a harness and I had to sell it after a few flights because in the shop it was comfortable, but at flight when pushing the speed bar, I&#x27;m kind of pushed into a different place. So I think the only way to figure out is to have a test flight. It&#x27;s about fitness. But but my research is about the safety. And for safety we are talking mostly about, I mean there are two parts of safety. One is the rescue position. I, I think it&#x27;s very important. Some lightweight harnesses don&#x27;t have the hanging points on the shoulders.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">07:01</span>
+          <p>So I think it&#x27;s super important to use a harness which have the shoulder hanging points because when you&#x27;re coming down under a rescue, that&#x27;s the most important. It puts you in the safest position. Your legs are touching the ground first and you can do this perfect fall. I&#x27;m sorry to interject here. I would like to quote one of our previous guest. I don&#x27;t do not remember if it was Eric Neal or Eric from Neo fly Neo who owns the brand or or Sahari from the the Beamer 3 inventor reserve parachute. I mean he was not like he owns the company which owns Beamer 3. They said shoulder hanging</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">07:36</span>
+          <p>points are like a catastrophical setup in the process of down planning. So if you&#x27;re down planning and if you are being pulled on, on one end, let&#x27;s say this is the pilot and this is the head of the pilot and they are being pulled from here by the reserve and there is a down planning glider coming in. Then the impact that will most likely happen when the pilot touches the ground is flat on his ass and some part of back. Whereas Neil came out with a stand up harness where he says that you probably touch with your feet down 1st and hopefully PLF will absorb the remaining</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">08:21</span>
+          <p>part of it. So I mean those, those are improvements, but that my alternative is that you can find some harnesses where the rescue goes on the carabiners and avoid those. There&#x27;s a usually I think I can fly harnesses or lightweight, but the rescue goes on the and if you are hanging on the carabiners, you&#x27;re just basically hitting the ground with your spine with your back. Yeah. So those ones, those ones you should, you should avoid those ones with the carabiner mounting points. And but the one I actually researched and one I would like to talk more about is there is a bag protector. So I believe right now the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">08:54</span>
+          <p>safest bag protectors are big inflatable airbags, like pre inflatable, not the ones where there was a time when it was very popular that you start with with no air in the airbag and over, I don&#x27;t know, a minute of flying. You hope that it inflates itself. So I&#x27;m not I&#x27;m not saying those ones, I&#x27;m saying the ones which you inflate at this before take off using the bag or using your lung, you inflate it, you close the bag and then you&#x27;re flying the whole flight with a with a closed bag. So those, but not all of them are big. Some of them are tiny, but look for one which is really nice and</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">09:27</span>
+          <p>big and covers your spine. Those ones are really safe. So I believe right now one of the safest harnesses on the market is how I can fly harness from Skywalk the ranging Subs 3. It&#x27;s light and it has a really nice and really big and safe protector. And I did the measurements and it has some of the lowest acceleration values and lowest jerk values. So it&#x27;s a, it&#x27;s a really safe harness which has an airbag. And if an airbag is not an option, then I think the alternative is a good big foam protector. And at that point, basically you will have to trust your own instincts about what&#x27;s a big</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">10:10</span>
+          <p>one. Like you see a few harnesses, some of them have a foam, just a tiny, tiny foam just under the seat plate. Then you can have other harnesses which have like a nice foam nicely protecting around your your back and choose something which is a nice foam harness. If you&#x27;re going for safety. Of course these are not the most aerodynamic ones, but these are nice and safe harnesses. You know what, I&#x27;m going to just share my screen here to compare because to me, foam visually looks more safer. You know, it&#x27;s, it&#x27;s that it&#x27;s more dense, It can, it&#x27;s more rugged and it has been long trusted by humans for various uses and impact absorptions</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">10:54</span>
+          <p>happened to be one of them compared to airbags, which are more or less a one time use. And of course they&#x27;re delicate and they have their own limitations in different ways. But what I want to do is I want to compare Skywalk X Alps range 3 versus Woody Valley XR7. My first harness was a GTO Lite one. The foam protector in the GTO Lite 1 is pretty thick, like I don&#x27;t know how many centimeters, but it&#x27;s a fairly thick protector which is under your ass, so it&#x27;s not behind your back. So what I want to do is I want you to tell me what are the big</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">11:29</span>
+          <p>differences between this one and this one because I am on the official website of Woody Valley right now. XR7 seemed the most robust harness to me that our industry had seen before submarines came. This is the protector of the skywalk, so I think this is a much better image. So I think what everyone can figure out is how much it protects back on your spine because we will spend more time talking about it because a test does not require any protection on your spine. So this previous generation race harnesses, the XR7, the Exo seat and the Carniva too. They they went way over the required limit of the standard.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">12:14</span>
+          <p>The standard requires very, very minimal protectors. Those harnesses were building on the trust of pilots, building on the market forces that pilots want something safe and nice and protective. So they all had huge protectors. I can show you the one in Exosite. So look at that one. It&#x27;s a monster. So they went on like really building safety into their marketing and the trust of pilots that if you land on your ass with this protector, nothing happens. Back then, actually lots of pilots regularly landed on their harness because for them it was a safer option than possibly having a bad step or something bad with with your knee.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">12:59</span>
+          <p>So these protectors were were super reliable and super robust. And this is you had a question about airbag versus foam. I think the difference between the two is how much of that abuse the foam protector can take. But these protectors could take years of abuse. I saw I saw Carneba harnesses with 1000 hours and it was still in one piece. And so these ones took a lot of abuse. The airbag could not take so much abuse. But we are, if we are talking about a single impact, like a single crash. So let&#x27;s say you&#x27;re very careful you don&#x27;t ever end on your bottom unless it&#x27;s a crash, then an airbag I believe is equally</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">13:41</span>
+          <p>good. Can you explain for our audiences a little bit of a difference between airbag and foam? Like what will help them make a more responsible choice when they&#x27;re going out and looking for a protector, And then we&#x27;ll switch over to origami and coir and other offerings in the market. So I wish this was the discussion today in the harness selecting market. Like do you prefer an airbag? Do you prefer a foam protector? Some harnesses can come with both, like the the Woody Valley GTO, the Kanibarres they came up with with an aftermarket protector years after the harness was on the market. Now you can you can replace the</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c3">
+        <h2>Foam, and choosing a protector responsibly</h2>
+        <p class="cd-block-time">13:46</p>
+        <div class="cd-line">
+          <span class="cd-ts">14:20</span>
+          <p>foam protector with an airbag. So those are those are really nice choices. They have their advantages, disadvantages. The airbag is lighter and smaller. The foam can take more abuse. But both of them are really good. The problem is this is not the choice which many pilots are having now. The choice is choroid versus in competition harnesses. Right now there is no alternative. So it&#x27;s choroid versus choroid versus maybe OK come as soon. So we are not even talking about these known safe solutions when it comes to aerodynamic harnesses. OK, we, we, we&#x27;ll get to the aerodynamic ones and, and the Creme Creme de la Creme, I like</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">14:59</span>
+          <p>to call it, because they&#x27;re being flown by some of the fastest racing pilots on this planet in our sport. But let&#x27;s let&#x27;s talk about chair harnesses. Chair versus pod except from the pendulum motion, except from the twisting part that pod can twist easily. The pendulum comes much more easily because your legs are easy, like prone to more swaying. Big major differences. Younger pilots should look out. For when they&#x27;re planning to upgrade, I think more than this is in the harness geometry. And as I understand, they are so complex that if you cannot just explain them and put them in two categories. So I believe there are really</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">15:43</span>
+          <p>nice spots which of course a beginner should ask their their instructor. So beginner should not just take an advice from me or something online, they should ask your instructor. But once they are above, I don&#x27;t know, 50 hours, whatever is the moment when they believe that they should progress and and the glide starts to matter to them then I think today there are loads of very nice safe, stable pod harnesses. So I I would recommend people to go with the pod. I don&#x27;t. At this point I don&#x27;t see the point of going with a chair harness too long. And and that is because it just hampers your progression because like you will just get tired of</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">16:21</span>
+          <p>it pretty quickly. I just I just found flying more enjoyable in port harnesses. Right. It&#x27;s really nice to fly in a port harness. It&#x27;s when it&#x27;s cold you are not freezing. But also the whole experience like turmaling and everything. I mean I was one of the last holdouts because I had 1/4 Kamasutra too, which was which was a legendary chair. Port El Kamasutra. OK, Yeah. Yeah, extremely. It was called Kamasutra because you can modify everything on it and and it was the only one which I could find. I could perfectly set it on my body and I really loved it. But then I went with an XR7 and</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">17:00</span>
+          <p>I fell in love. Yeah, I mean, XR7 is like I I call it the Rolls Royce of the Sky Man. So what I recommend to your viewers is ask around, ask friends, maybe competition friends. You don&#x27;t have to choose the harness they fly, but they will be able to tell you like some nice legendary harnesses. Very nice harnesses. I&#x27;m actually so surprised that Woody Valley hasn&#x27;t discontinued XR7 because it&#x27;s so damn heavy that the target audience is more or less racing pilots and there is not a single racing pilot on this planet that will give up submarine style for the conventional one. But I believe just because of how robust, safe and secure it</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">17:44</span>
+          <p>is, they&#x27;re still having it in their inventory and still offering it to the customers who want like no nonsense, your safety and rugged long term oriented investment where XR7 is answering their questions. I mean. They probably only keep it because people are buying it. So I think I, I, I would, I would guess that people still buy XR Sevens, They still buy cannabis these days. It&#x27;s an interesting segment because they are probably not like super final level pilots, but there is still a segment which might still buy those harnesses. Dude, I I feel like I could have bought XR7 as my very first harness. The only drawback is forward</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">18:22</span>
+          <p>launches in this harness are a bit of a pain in the ass. Like you know, early days, first 10 hours, 1st 20 hours when you have all the butterflies in forward launch. Like I learned in Himalayas where like in beer where the wind is almost negligible. So every launch is a forward launch and running in those Alpine conditions with like 15 kilograms on your back, you know, considering you have your food and everything else in it as well. That is the only drawback that I have. But I, I, I feel like it wouldn&#x27;t have made a big difference had I gone directly to XR7 instead of having a GTO</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">18:54</span>
+          <p>Lite in between. But that&#x27;s me. I request the listeners and viewers to make their own responsible choices. Hopefully this episode can help. And keeping in line with that, I would, I would not know about the other protectors that I&#x27;ve been offering. Let&#x27;s talk about origami and Koryeid. To me, these are two different inventions. Nevil do not invent origami, right? What&#x27;s the history of origami coming into parallel lighting, do you know? I don&#x27;t know too much. I think Nevil did invent it. So I believe they have some in house modeling, some in house 3D analytical software and they designed, I mean the whole topic is called honeycomb protectors.</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c4">
+        <h2>Where Origami came from</h2>
+        <p class="cd-block-time">19:22</p>
+        <div class="cd-line">
+          <span class="cd-ts">19:41</span>
+          <p>So honeycomb is like a geometrical structure and and I think you can call call coroate A honeycomb even though it&#x27;s like parallel tubes then. So these kind of protectors are probably there you have to general name, let&#x27;s call them honeycomb protectors. They are maybe 3D printed, maybe some plastic glue together with this how coroate is made, but. But the important thing is they have some kind of 3D structure, whereas a foam is just just an everyday foam with more dense than the ones we have in our beds. But I believe origami is 3D printed, which has a big advantage. They can perfectly tune those parameters that cell size, the shape, the angles.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">20:23</span>
+          <p>Like they can tune everything to a perfect use case. So they can make an origami for lightweight pilots, for heavy pilots, and they can optimize it for jerk, they can optimize it for G. So it&#x27;s actually looking like a promising, promising new technology from NVU. That is very interesting. I was just about to ask that these two, what do you say new kind of entrants in the market have been coming in from some of the biggest brands in the in the industry. Like, you know, the adoption which started with, I don&#x27;t know if it was Jen who brought in the Courier and then it got into Neo and then Ozone brought it in the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">21:02</span>
+          <p>submarine because of how compact and streamline it is. So these new protectors have challenged the status quo pretty successfully and are seeing being widely adopted by the market when in their lives we can take the measurement of hours, after how many hours do you think a pilot is ready to upgrade to these kind of protectors than the conventional protection technologies that we have? I believe at no point anyone should upgrade to coral it we have a lot of evidence in the last 4-5 years. We even had evidence before submarine came to market. So January&#x27;s 4 was one of the most one of the first mainstream harnesses which use choroid. And I can show you like pilot</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">21:52</span>
+          <p>sharing on paragliding forum cases where the choroid protector did not work for them. So I believe there is no hours when a pilot should ever use choroid. I very much hope that in the future we have standards which do not allow the current version of Choroid to be flown. Maybe Colloid comes up with an update, you know, 4.0 or something, and then they fix those limitations of the current versions. But I think the current versions of Colloid is not not the safe material for harness back protectors. It&#x27;s made for bike hammets. It&#x27;s probably OK for bike hammets for parallel lighting harness back protectors. I believe Colloid should not be</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">22:29</span>
+          <p>used in in today&#x27;s version. Yes, I am OK. Are these are any of these brands using it in the beginner like chair harnesses or intermediate level harnesses as well? Or is it just being applied in the racing circles where streamline and drag and everything is very important? I think Gin is the special one. Gin fell in love with Choroid and they started putting it all around the range. Lightweight harnesses, intermediate harnesses I think Gin has. I&#x27;m not sure but I believe Gin has Choroid all on their range. Other harnesses still prefer forms and airbags for the non competition harnesses. I&#x27;m just thinking that when this was not discovered, like the security or the safety which we</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">23:13</span>
+          <p>had in XO and XR7 was like much more than what was required. So there is a school of thought that says let&#x27;s make it as secure as possible because there&#x27;s no limitation. And then there&#x27;s another school of thought which says that let&#x27;s make it as efficient as possible. This brings me back to the thing that Kriegel Marr said a few weeks ago. He said that we tend to chase performance senselessly until we see something going bad. And then we change, tend to chase safety senselessly until we get bold of it. And then we go back to chasing performance, which is perfect illustration of this. I&#x27;m not sure. Maybe the audience members can</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">23:54</span>
+          <p>come in and let us know in the comments section what they think about this paradigm shift in the mind where the manufacturers have suddenly gone on to making it more efficient. But, you know, like from your end, who has studied these protectors? How do you rate origami? And is it a ray of light? Or, you know, how do you call it? I&#x27;m forgetting the idiom pair. So let me answer the first like you had like 3 questions. I want to answer them in disorder. So first about you said there is like a philosophy of safety versus the philosophy of efficiency. I believe there has only been one force which has been acting</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c5">
+        <h2>How Origami rates against the alternatives</h2>
+        <p class="cd-block-time">24:08</p>
+        <div class="cd-line">
+          <span class="cd-ts">24:30</span>
+          <p>all the way and is acting today is the market force O Back then when every harness was big and bulky, the market force was choose or harness because it&#x27;s the safest on the market. So manufacturers were, you know, beating each other in safer and safer harnesses. Everyone was flying super safe harnesses. As I said, you could see some videos from all the competition. Half of the pilots preferred to land on their bottoms because it was so safe, so nice. You could make a controlled landing a nice flare on the bottom and there&#x27;s like 0 risk of breaking your knees. And so that was that was like an age of safety.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">25:05</span>
+          <p>And until Ozone figured out that the submarine can really do this generational gap in performance, at that point the market forces were like, if I want to win, I have to buy this harness. So it&#x27;s always the market acting. The market acting. When you believe that the performance is similar, then you choose the safe one. When you see that the performance is very much not similar, you choose the one which allows you to win. So it was always market forces. The interesting thing is the EN test was never really strict. The EN test was a very, very minimal test for harnesses. The harnesses for years were</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">25:40</span>
+          <p>very, very, very better than what the test required. Test does not require spine protection. Test does not require a lot of those things which those harnesses were doing. The G limit is very higher in the test than those harnesses. So they were kind of enthusiastically beating and beating and beating their safety values 1 brand over the other one. Like people they were doing this who can get the lower G value on a harness. And people were checking on the forums and they said, wow, Exocit is great. It has, I don&#x27;t know, 36G or something very low value. Even though the test required something over 45 or 50,</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">26:14</span>
+          <p>something extremely high. In practice, there was almost no harness on the market, which was just doing the minimal test criteria until submarine came on the market and turned everything upside down because submarine was like, OK, what&#x27;s the minimum we can get away with? And maybe the philosophy was that, by the way, the test has to be updated. It&#x27;s not our problem if the test is bad. We are making a harness which is just fitting, just very, very minimally passing the test. We are doing the most aerodynamic harness which is passing the test. And if there is a problem, the test should be updated. That&#x27;s what I can imagine was the philosophy of the very, very</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">26:50</span>
+          <p>early years, the prototype years of the submarine. I don&#x27;t think they ever imagined that there was, there would be a time when Sea Sea Glider and SRS compilers are buying these harnesses by the dozens. So I think it was more like an experiment by Luke, more like a prototype experiment, you know, making the next generation of paragliding. And then maybe he hoped it by the time it gets very popular, the standards would improve. So they control what can and what cannot be in the harness. But the harness, the standard did not improve. So that was your first or second one. I totally agree with malware, but we are not so unique in this.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">27:29</span>
+          <p>So what I checked is every sport went through the same phases. Bike helmets were introduced. They became mandatory after high profile accidents and fatal accidents. Skis were slowed down because of fatal accidents. The surfers got like a life, a mandatory life vests, an inflatable life vest. They were upset. They were saying, come on, this is like we are not children. But it improved their safety. So every sport goes through like periods of of, of an unfortunate season. And after that unfortunate season with a lot of safety problems, the community comes together and they say let&#x27;s improve and then they improve. And then, you know, maybe 10</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">28:10</span>
+          <p>year passes and then they realise they have to improve again. So I think it&#x27;s an assurance thing in sports that that is, this is how in every sport it works. You, you, you don&#x27;t over regulate it unless you see some very serious issues, which tells you now we have to regulate our sport. And I believe this is exactly what&#x27;s happening in our lighting right now. OK, let&#x27;s talk a little bit about who is heading this because who is heading the direction And I&#x27;ll, I&#x27;ll, I&#x27;ll simplify it for our viewers. Now we have pilots union, which is a beautiful place to sit and talk and, you know, discuss and brainstorm and propose changes</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">28:51</span>
+          <p>to civil. Then of course we have civil and the Basecamp groups. Basecamp is basically like an application where you can chat. It&#x27;s got a really cool name, but it&#x27;s all about chatting and brainstorming that is being run by volunteers in civil, right? And on top of that, we have European Norms, which is basically a testing laboratory, which has been controlled by a work group and that work group comes under the umbrella of civil and all of this is under FAI. Is there anyone that I&#x27;ve missed who can decide or influence harness and the safety that comes with it? So I believe the working group is not under the umbrella of civil.</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c6">
+        <h2>Volunteers, norms, and who writes the standard</h2>
+        <p class="cd-block-time">29:05</p>
+        <div class="cd-line">
+          <span class="cd-ts">29:31</span>
+          <p>These are independent organizations. So one organization is FAI and CIVL and Total Independent. One is the CEN, which is the EN group. As I understand, it&#x27;s founded by the European Union. It&#x27;s very much connected to European Union. So it&#x27;s very interesting for your international viewer to know that all those rules about the whole global safety of the sport is decided in a European Union group. It&#x27;s a, it&#x27;s a funny, interesting thing. And right now everything related to safety is controlled by this group. So CIVL does not control it. There is one exception, the CCC paragliding standard, which is like, really, it&#x27;s like an exception of the whole picture</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">30:14</span>
+          <p>because at that point it&#x27;s something which CIVL controls and those gliders which we fly on competitions, the CCC gliders actually do not have an EN test. So those ones are certified under a total different test. It&#x27;s very much based on the same, same roots, but this is an open standard. And yeah, an interesting thing about the CEN group is that traditionally they were selling standards like I call hardcover books. And even in 2025, this is how it works. So you cannot just go and read a few pages of how is a harness tested. The way is like you go online and you you can put in Google</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">30:53</span>
+          <p>you want to get this paragliding harness standard and then it tests you. It costs €70 and we can send you a book or we can send you APDF but. It is a lowest group like a hard copy. They were only selling a hard copy, not digital downloads as. I understand this is the historical background of the CEN. For many years they were selling standards and maybe some of those working groups made money. Now in our sport, I&#x27;m 100% sure no manufacturer makes a dollar by selling those standards because who buys those standards? The manufacturers buys, but the manufacturer makes money by selling and choose their product. So it&#x27;s a very strange situation</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">31:31</span>
+          <p>now that no one can read the harness standard because of a funny historical situation with the European funding of the CE and group which controls the paragliding safety. It&#x27;s it&#x27;s, it&#x27;s behind a paywall basically. Like you have to pay to read what the requirement is or what the requirement says. Yes. And the big problem with this is that you cannot just ask independent, you know, medical researchers to please evaluate the safety of our mandatory safety equipment in our sport. I see everything is behind a paywall and it&#x27;s going to have to be like 60-70 euros for few pages of APDF. So people cannot really look at it.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">32:11</span>
+          <p>They are guessing based on, you know, small information shared in online forums. And the DHV publishes something and then you can read something from BH, but the actual standard is never published and it&#x27;s copyrighted. Oh, so if you if you publish it, then you can be, you can have a strike against a copyright strike for that. Exactly. You cannot publish. What I read, which might be a little work around, is that member countries, let&#x27;s say Germany, France can publish explanations. They cannot use the same drawings, but they can make a short summary document, they can make an explanatory document. So maybe we can ask some of the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">32:50</span>
+          <p>member countries, please, could you make a short explanation of the standard, a short summary, and then they could actually share those values and then we can refer to those values. But the whole situation is just very much not 2025. Like why is a mandatory safety equipment standard close behind tables? Sounds weird to hear to be honest, especially in such a niche like ours, you know, where it&#x27;s a handful of people looking after each other. But let&#x27;s talk about standards. What does the standard say that is being so secretly guarded? So the current standard is testing a drop test, which is they take they take like a a</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c7">
+        <h2>How decisions get made in a niche sport</h2>
+        <p class="cd-block-time">33:10</p>
+        <div class="cd-line">
+          <span class="cd-ts">33:38</span>
+          <p>vertical drop machine and they lift the harness to 1 meter, 65 centimeter and they let it fall on its protector. And then they measure the acceleration value using a sensor. And there are loads of problems with this test which have been discussed for years. One of them is it&#x27;s a perfect vertical drop. Now, if anyone saw a video about the paraglider crash or in real life, you saw someone actually thrashing on the protector, one thing is for sure, it&#x27;s not perfectly vertical. Like, yeah, yeah, when you stole a glider, when you are in a lease side, when you something happens, when you are with the rescue parachute and the wind blows, I would say 95% of the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">34:25</span>
+          <p>cases it&#x27;s not a vertical drop. But this is not the biggest problem. The biggest problem, it only tests, I believe the biggest problem is actually the weight. So right now they tested the physical fixed weight of 50 kilograms. So no matter how big the pilot is, the protector has only been tested with the 50 kilogram dummy. And explain it to like 110 kilogram pilots that the protector on their back was tested on a 50 kilogram dummy. OK. I&#x27;m sorry to break a train of thought here.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">35:01</span>
+          <p>EN has standards for paragliders as well. And we have weight classification in paragliders because with different weight, with different size, the canopy behaviour changes substantially. You know the opening of the outward cells on the wing tips and how the kind of cord and the camber behaves and everything could be, could, could be substantially different as we scale up the size and the whole like internal structure of the paraglider. But why are we not considering higher rate in harnesses when I think this is not rocket science. But if I just have to recall the physics class from my, you know, junior high school, it was like vate adds more inertia, more</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">35:42</span>
+          <p>momentum to any object in motion. And if we are having a drop test from 1.6 meters as you explained with A50 kilogram dummy coming directly vertically down versus 120 kilogram dummy coming directly out directly down, I&#x27;m pretty sure the acceleration values will be fairly different. So aren&#x27;t we in a way lying to heavier pilots, but basically getting them to test reports of lighter pilots? We are lying to both pilots. We are lying to both lightweight pilots and heavier pilots. And I believe the the first step in fixing the standard would be introducing weight ranges exactly like liners. The manufacturer tests that this protector is between 80 to 100 kilogram.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">36:30</span>
+          <p>Then they have to do the tests. There is like a constant factor. So an 80, let&#x27;s say 100 kilogram pilot is not being tested for the leg part. So I believe the right number will be something like 80 because you are testing for your hip and up, your ties and up because you say that the legs go on the ground, you don&#x27;t have to put the legs weight on the protector. But you know the we can imagine, I think a good standard which is targeting 100 kilogram pilots would test with an 80 kilogram dummy. So just just as your reference, and so let&#x27;s say the upper</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">37:04</span>
+          <p>weight limit is 100 kilogram, the lower weight limit is 80 kilogram, then it should be tested with calculated dummy weights on both of those points. Just like with the gliders, we should do exactly the same philosophy as to the glider tests. And this should have been done by the CEN committee that has the EN tests like this is this is not air turquoises or DHVS, aerial responsibility or not even civil. This has to come from CEN which has the working group. It should have. It should have came from CEN working group. Yes, there have been a lot of feedback over many years about the limitations of their tests and they have been working on an</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">37:45</span>
+          <p>updated standard and it seems like a new standard is coming out next year which is not addressing any of those limitations which people communicated to them. But yes, they are the 11 owner of the standard and they should fix their standard, yes. There is a new standard coming, but deliberately ignoring what the community has been asking for is is this what you just said? I don&#x27;t know deliberately or not, but at the end of the day they ended up with the standard draft, which does not address any of the criticism. It addresses some points which was not a problem, like the G limits. It was not a problem that the harnesses were already under</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c8">
+        <h2>How the standard ended up where it did</h2>
+        <p class="cd-block-time">38:05</p>
+        <div class="cd-line">
+          <span class="cd-ts">38:24</span>
+          <p>those G limits they proposed. So they address something which was really not a critical problem and they just totally avoided answering the hard questions, the weight limit, the spine protection, the horizontal component and the jerk test. So none of those were solved. I see. I see, before I talk to you about The Who forms working groups, I want to talk to you like, you know, you can consider this if, if this was off the record, like nobody was listening to us. And it&#x27;s up to you if you want to answer this or not. But do you have any idea why such a basic fundamental need for safety is being overlooked</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">39:03</span>
+          <p>and solutions are which are being provided on addressing the concerns anyways? Like why would somebody do this man? It baffles my mind. Like you know, all of us want the skies to be more fun and more safe place to be. I believe most of them are volunteering and most of them in this group. I don&#x27;t know what&#x27;s happening in this group, but I mentioned it&#x27;s also like a mailing list or something where some brands are putting more effort, some brands are putting less effort. And it&#x27;s, it&#x27;s maybe it&#x27;s like base camp just in their version. And I can imagine that most of them are just very, you know,</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">39:36</span>
+          <p>they don&#x27;t put too much effort in fixing the standard. There is no pressure on the group. CIBI puts 0 pressure on them. So they don&#x27;t really have to. And I think at one point it&#x27;s like who is more active? And I can imagine that some members of the group are very active and they push it in a direction which is not what the pilot&#x27;s feedback is. So I can imagine at one point that there are reasons to push it in the direction of not having a jerk test. Because if you don&#x27;t have a jerk test, you can get 7 centimeter protectors, then the solution is choroid or origami. And there is a you know, there</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">40:13</span>
+          <p>is a lot of reasons to push for that direction when only choroid and origami and these kind of honeycomb materials can work. I actually love the way you explained it, that you know, because we&#x27;re not finger pointing here at anyone. We&#x27;re just trying to bring out the information to a larger audience who has been unaware of what&#x27;s going on. But I followed your e-mail trail and I&#x27;m not trying to put you in a spot field. The whole idea is to try and bring out credible information from somebody who has been in the thick of things. Your e-mail trail was fairly long and it basically said that jerk standard which you</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">40:50</span>
+          <p>mentioned, which we will come to more details in the in the next, you know segment. But when you said include jerk or when others had their similar kind of suggestions, what was the answer given when they were ignored out of the final draft that is coming next year like that is, it&#x27;s quite frustrating. I&#x27;m trying to look at it from your point of view. You know, you invest time, energy and money voluntarily. Everyone is volunteer. So we, I think we have to stop coming up with the volunteer example because nobody is professional in these setups except from a handful of people. So everybody is at the same level.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">41:30</span>
+          <p>So you yourself have put in the effort, but what is the excuse maybe is the right word given to you for not including your your suggestions in the final draft that is coming out next year? So we had the back and forth about jerk value services not and as I said before, it&#x27;s interesting, it wasn&#x27;t even my idea. It was Josh, another pilot in the working group who introduced me to the jerk measurement and the the fillers of the definition of jerk. And then also we had medical researchers on the team and everyone agreed that the human body has upper tolerable limit for jerk. It&#x27;s a super important criteria,</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c9">
+        <h2>Jerk value, and the fight over the next draft</h2>
+        <p class="cd-block-time">41:40</p>
+        <div class="cd-line">
+          <span class="cd-ts">42:06</span>
+          <p>just like we have an upper tolerable limit for G values for acceleration. So the the pilots, an independent part of the working group verse 100% agreeing about importance of jerk. And then the manufacturers also looked into it. And at the end there were two reasons. So for us, the we had a big, I personally always had the opposite points with Niveuk. Niveuk was always sharing the NASA study about the G values acceleration and they were sharing it, I don&#x27;t know, dozens of times always explaining we need lower G and lower G and lower G And I said, look, we are looking at the very same NASA</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">42:41</span>
+          <p>study. We are looking at the same pages and then the pages say your human body can tolerate this much G and the human body can tolerate this much jerk. If you go over the jerk, you break the vertebrae. It&#x27;s been tested. It&#x27;s not a philosophical, you know, experiment. It&#x27;s been actually tested in the real bird airplane pilots in the 1960s that they had this rocket ejection seats and the ones which had two high jerk, they broke the vertebrae. They had compression fractures. So it&#x27;s been a very practical, real word tested hard results, hard numbers from the NASA study, and we are looking at the same study and they believe that we only look at the G and at the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">43:21</span>
+          <p>very end of this discussion, there were two reasons why we shouldn&#x27;t do it, Nevyuk said. They looked into it, they run their calculations and they believe that if we go for the jerk for you, then the harnesses would be very large. I mean. What if everybody flies large harnesses? Yes, that&#x27;s the next yes. I think at this point everyone in the competition scene arrived at your conclusion that now we move to submarine, everyone is on submarine, We have zero advantage compared to each other, except everyone has tiny 6 centimeter protectors. So the whole sport relative to each other is still the same, except now we are all not safe because of the lack of proper</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">44:00</span>
+          <p>protectors. So yes, it would bring bigger protectors. So that was one reason. The second one was the measurement is not precise. Now. I looked into it, I spent a year afterwards and this autumn I again invested time and I developed the software and I asked Fred from Ozone. He was very nice and he sent me some measurement files and I can say that you can measure extremely precisely that jerk mesh is not a problem. I I don&#x27;t even know which tangent to go out on Jolt. OK. I think we should sort of what I think is important and I think your question was about is that if we do not measure jerk, then</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">44:43</span>
+          <p>we are down to 7 centimeter protectors. If we do measure jerk, we are about 13 centimeter protectors and at the 7 centimeter range there is no alternative to choroid and or economy. OK, this is this is brand new information for me to process and also probably some of the listeners can think resonate in this guys, please let us know in the comments. What do you think about the discussion so far? I think the only way both like me, you, him and everybody else around us can collectively make this safety thing a norm is by at least speaking about it, at least talking about it. The more we talk, the better</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">45:21</span>
+          <p>possibilities of doing things after talking. But regardless, let&#x27;s talk about G and jerk. Please feel free to share your screen if you want to. I want people to understand how G changes with jerk. OK, so I shared my screen and you can see very similar drawings this trapezoid in the NASA study back from. And so we are talking about some such as in research for decades, for more than half a century. And what you see here is 3 steps going up, then just going horizontal and going down. And let me explain this concept on something we can back to. It&#x27;s a car and a look. So you&#x27;re driving on a highway</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">46:04</span>
+          <p>with 120 kilogram kmh and you realize there is a traffic jam in front of you. So you have to brake. You do a big strong braking, but you don&#x27;t make an emergency braking. So you are not like 100% brake. You have to stop in relatively short distance. So what you do first start pushing the brake pedal smoothly and then at one point you keep the brake pedal on that bane that let&#x27;s say 800 or something of your possible travel without locking the the wheels. And then at the end you let the brake pedal up. So this is exactly the definition of jerk, the the point where you&#x27;re pushing down</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">46:40</span>
+          <p>the brake pedal smoothly. This is just the change of acceleration. This is a smooth acceleration and in the harness we have smooth acceleration, but it&#x27;s the same concept. So you start braking smoothly. What happens if you don&#x27;t brake smoothly? You just slam on the brakes. All of your passengers would have this strong whiplash movement of their of their neck and they could feel uncomfortable and painful. So this is very important to understand what&#x27;s happening in a hardness because the current test is this the current test. The G measurement is just this middle parts, G limit part in a car that would be like staying on. It turns out the human body is not so sensitive to staying on a</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c10">
+        <h2>Why a smooth stop matters more than a strong one</h2>
+        <p class="cd-block-time">46:53</p>
+        <div class="cd-line">
+          <span class="cd-ts">47:19</span>
+          <p>break. You can choose a bigger value, you can choose a lower value. It&#x27;s not so big of a deal. The big deal is the change going from nicely travelling at 120 to going into this breaking. This whole change between the two get very sensitive to that. And the NASA study was showing the same and actually what&#x27;s missing from the two day and test and what&#x27;s the problem with choroid that they don&#x27;t have a smooth deceleration like a foam or an airbag has this very nice and soft and smooth going from nothing happens to being on the ground and being pushed. They have this nice gradual connection between the two. Choroid does not has.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">47:55</span>
+          <p>Choroid is like a plastic which is crumpling which is being destroyed and until it starts being destroyed it&#x27;s solid or almost solid object. Got it. But you know, I do want to come back to Choroid on its importance and future of power lining harnesses. But can we visualize the jerk value versus the G value for any harness out there in the market right now that you might have seen, umm, in your research so far? I wish we would get to a point where everyone could just easily check the harness before purchase. They can check for both the G and the jerk values. In Today Ian test, you go to Barra test and you look for the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">48:35</span>
+          <p>harness. That&#x27;s what a lot of pilots do and you go to that page which shows the G value and you look for the G value. You can already do this for the G value. I believe jerk value is just as important and it should be equally shown on those pages. Did have you had a chance to know jerk value of any current offerings in the market which which can help us you know get an idea about how jerk varies with G? So in theory, everyone could do it. In practice, it&#x27;s a very time consuming thing. But the jerk is exactly the the smoothness or the difference of</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">49:07</span>
+          <p>acceleration. Because the acceleration this this kind of graphs which you see on the screen. Now these are published, you can actually zoom in and you can precisely measure where the points are in time. What am I looking at? I&#x27;m I&#x27;m so confused. There&#x27;s 2.22 point 4 and there&#x27;s a blue line, a red line and a green line. OK. So this is this is when you look at the harness test, you go on para test, you put in the name of the harness and this is what you&#x27;ve, this is like this for many years now. OK. And what happens here, this is exactly the acceleration of the drop test.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">49:37</span>
+          <p>You have like a first a big hit, then it goes to a maximum G value. You can see it goes up to something like 33 or I don&#x27;t know, something like that. So it goes to AG value, then a smaller and a smaller one because it always bounces a bit, but we are concentrating on the first one. So so the yellow line, sorry just just go back to that one again. The yellow line is desirable. GI think I think this was mentioned in the NASA study. No the. NASA study is here, yes, so this is you can also see the trapezoid which I was doing on this visualizer website which I</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">50:06</span>
+          <p>was showing before. So another study is very clear. Human body has a tolerance for G and for jerk. So they have a lot of values here. They say the jerk is 115 preferable 118 preferable 500 tolerable 1000, no permanent injury. One percent 300 is the absolute, absolute tolerable upper limit over multiple studies. And they came up with these numbers. So yeah, what I wanted to say is that you can calculate those jerk. It&#x27;s very difficult, but you can you can download the files, zoom in with some software and you can measure exactly how fast is the acceleration. And then this is what kind of values I came up with. I tested just a few harnesses</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">50:40</span>
+          <p>because it&#x27;s time consuming. So right now let&#x27;s let&#x27;s say. Fuck bro. So oh, let&#x27;s these are the jerks and you know, the NASA had this 1300 and to my biggest surprise, the previous safe previous generation race harnesses like 1/4 Carnival, also an exo seat, they were all less than 1300. They were exactly somehow manufacturers found exactly the safe value, which NASA found the safe value without I&#x27;m sure knowing about jerk or jerk measurement or NASA study just empirically like testing and testing and testing. They came up with the same numbers. So Carnival and the exo seat are both less than 1300. And then we have the choroid based ones multiple times like</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">51:28</span>
+          <p>submarine is 8000. That&#x27;s insane man, that&#x27;s a huge jump. It&#x27;s a huge jump and it&#x27;s way over the safe limit. Of course, I would love to get the actual measurement of these harnesses and we could see if they are precisely what you know, it might be 8000, it might be 6000, but it&#x27;s very clear. It&#x27;s very clear that the measurement cannot be that bad, and very clear if we are talking about multi multiples of the safe value for colorate harnesses. OK. I want you to just go back to that graph where you had put the comparison side by side. Yeah, these these two. So could you please tell our listeners what they&#x27;re looking</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c11">
+        <h2>Reading a harness test report</h2>
+        <p class="cd-block-time">52:03</p>
+        <div class="cd-line">
+          <span class="cd-ts">52:03</span>
+          <p>at? So this is the test, this is the test you download from para test of every harness. Every harness is protected or they have to upload these graphs. Now I call our, I believe it was maybe the Carnival with red and the blue was the submarine. It&#x27;s one of the old harnesses versus the submarine. And what you can see is the red 1, the old test of the carnival, you can see it&#x27;s a smooth curve. So you can see what happens is that the harness is being dropped and then it&#x27;s smoothly, smoothly starts getting compressed and it&#x27;s acting like a spring. The more you compress it, the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">52:33</span>
+          <p>more force it gives you various. And this gives you this this red shape which has has a nice you see a nice little angular smooth start. I would say nicer. It by no means look nice, but. Completely doesn&#x27;t look nice. Yeah, but compared, just compare it to that corner. The corner is the corner is that the choroids are not being crushed. So the pressure is getting more and more and more. And they are not crushed, not crushed, not crushed. And at one point the pressure is so much that they crumple. So this is how choroid works. Choroid has this, this, this huge step in the beginning.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">53:07</span>
+          <p>And the problem with that is that choroid can give you low GS. That&#x27;s not a problem. The the the emoji is the top of it. But no one is talking about this corner. No one is talking about what happens, how smooth is our is our crash. OK, so wait a second. This is choroid when it is supposed to work perfectly. That is what the. That&#x27;s a very good point. That&#x27;s a very good point. Holy shit. So this is a choroid which actually got scrambled because as we will see there are loads of examples when choroid did not crumble and pilots broke a vertebra. So this is like the most optimum case for choroid.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">53:42</span>
+          <p>So if everything goes right, you will still endure a jerk of 8000 or 6000. Exactly if everything. Goes right. Oh my God dude I&#x27;m so sorry I&#x27;m laughing. It was scary to just listen to it. And no one made a test for what happens when the color it is not compressed I. Don&#x27;t want to buy a Colorado? No. The way it first. Currently in the sport, we, we are in the dark ages, we are sending WhatsApp, WhatsApp messages to our friends in hospitals and during recovery stage. They are pilots. They have been pilots on on Brazil where championship who still hasn&#x27;t been started in August and they still hasn&#x27;t</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">54:16</span>
+          <p>recovered from compression, vertebral compression. They have so serious injuries from just a normal landing on a coroid which would have not been a serious issue with the previous generation harnesses. I feel like we should have a database of harness impacts as well. Like we keep on talking about glider accidents being recorded, but nobody talks about RNS. But like, do you know, like, how many people have, like, how many people have successfully saved their assets from Korea? I don&#x27;t know, but what I do know is it&#x27;s very interesting. So I believe let&#x27;s you imagine you have a big accident. Imagine you have a big accident and you maybe you get disabled. So what&#x27;s the chance that you go</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">54:58</span>
+          <p>on paragliding forum and you post your most people at this point, you know, doesn&#x27;t want to look at Parrot Landing anymore. They just want to give up on. So still we have a lot of pilots who publicly shared that what happened with the corrid and basically what happened is that didn&#x27;t compress at all. And I want to show you some photos now. So for example here this is a photo, look at this corrid. That&#x27;s that&#x27;s from a normal like. That&#x27;s how the projector is supposed to look like. So no, this is exactly how it&#x27;s not supposed to look like. It should be compressed because this one is also, this is after</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">55:38</span>
+          <p>impact. This is a crash. And this was one of the earliest reports in Paragraphic Forum before submarine came out, before Genie Race 5. So this was still Genie Race 4. Maybe you&#x27;ve just started using corrids and it was one of the most popular racing at that point. It was only racing Carnot. We should call it. And then a pilot said look at me Sir. Said myself had a serious crash right on the choroid. I fractured 1 vertebrae in my back with paralysis in my pelvic area and legs. The choroid wasn&#x27;t even deformed. Sorry but beware of this protection that is used in multiple harnesses now. So I believe there have been</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">56:13</span>
+          <p>hundreds of accidents where the choroid was not deformed in a choroid state intact. This whole material only works if you it&#x27;s a single use material. It only works if you crash it and you destroy it and how it dissipates the energy. If it looks like this, you can for 100% say that it did not dissipate energy. I do clearly remember Eric from Flynn Neo telling me. I mean, for those of the listeners who are wondering about this episode, you know, just feel free to go down in the Index and you will find Eric from Flynn Neo in the in the catalog there. But he said that courtyard is</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">56:44</span>
+          <p>being scrutinised because it is visible. The damage is visible. But what you are telling me is that the damage doesn&#x27;t even happen. Like the damage is not visible. So it&#x27;s like very conflicting way to understand, you know, how this protector made. It So, yeah, if you are having a crash with a choroid, what you want, you want to look at the protector and say I have to throw this out. It worked. It saved my life. I crumpled it. It&#x27;s destroyed. Now it&#x27;s time for me to replace it. But this is not what happens. What is happening is pilots are finding their choroid protectors intact, which means they did not provide protection.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">57:23</span>
+          <p>And there is a famous case of Nick, half a million views on YouTube, who got disabled, unfortunately after a paragliding accident, but he survived. And then after a while he shared his coroid and you can see that the coroid in his harness looked almost like this. Some of them were rotated, so some of them were on the sides, but none of them had this this official crashed state, which is on the coroid website. You go on the Coroid website and then they show you nice animation and beautiful things about how how a crashed coroid works. And there are so many cases where none of the protectors</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">57:55</span>
+          <p>actually got crashed, but the pilots got disabled or they had very serious long lasting spine injuries. So if you know for sure that it does not work, these scoroid protectors do not fit their requirement. They do not protect the pilots. Did they revise the protection protector from once it was introduced at the beginning? Like have have there been? Because I&#x27;m pretty sure this feedback has been communicated to the people in charge and there are others who must have looked at it with like the same eyes as you. Has there been any sorts of revisions in the design or like what are the efforts that have been made to address correlate problems?</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c12">
+        <h2>Feedback on protectors since they arrived</h2>
+        <p class="cd-block-time">58:15</p>
+        <div class="cd-line">
+          <span class="cd-ts">58:34</span>
+          <p>I can say for sure not adequate the solutions. I mean they put version number score rate 1.22.03.0, those kind of things. But in the latest versions, in the latest June, January 5, the correlate is just as bad as it was before. So we have those pilots from World Championships and many of those who we know unofficially, because officially nothing is communicated with unofficially between each other. We are chatting. Some of them were on the latest gene harness with the latest and the greatest choroid version. It still doesn&#x27;t work. OK, so to make it easier, any dissipation of energy has to be sideways and spread out. Does does that make sense?</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">59:16</span>
+          <p>So it doesn&#x27;t matter. At the end of the world, we don&#x27;t care about what happens with energy. We want something on a harness which somehow protects. It might be an airbag. You know that airbag, the pressure goes higher and it bounces back. Or if you put a valve on it and then it lets the air out, you can have a foam which acts like a spring. So at the end of the day, we don&#x27;t care how it&#x27;s solved. You&#x27;re very open. I believe the new standard should be super open for innovation as long as those criteria of acceleration and jerk is fulfilled. So Coroid does not fulfil the jerk criteria even if.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">59:47</span>
+          <p>I&#x27;m also wondering like the side impacts and the spreading out because when I was at Coroid&#x27;s website, all the impacts were showing it crumpling directly at the point of contact. But let&#x27;s say if we are having a side impact in parallel lining, which is fairly common, like almost, it&#x27;s hypothetical to expect to fall directly down straight up. Coroid does not have side crumpling properties and at the same time. It bottoms out much lower than foam. So are these two. One of the biggest challenges that the technology has that it is covering only one directional impact and it is bottoming out fairly quicker, which eventually is resulting in higher jerk and</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">1:00:28</span>
+          <p>whatever. So there are two 2 problems that correct one. We discussed that even if it works, even if it crumples, it generates such a high jerk that it&#x27;s not in the tolerable a bit of human. But the bigger problem is in most of the cases it doesn&#x27;t work. And why it doesn&#x27;t work, one of the reason is for example, when it has the side horizontal component or an angular hit, it turned out many of these tubes, they don&#x27;t really compress if the hit is arriving like 45° or something. This is what we we know from these pilots. But in the real verge, in the real life crashes with a rescue or without a rescue, the pilot</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">1:01:03</span>
+          <p>is not coming down perfectly vertical because that&#x27;s how the real life is. We have wind, we have rescue parachute, we have maybe a stalled glider. We are in all kind of let&#x27;s say 45°. It&#x27;s probably a much better approximation than a perfect vertical drop. So it turns out that Choroid is testing the vertical drop versus in the real world pilots are having all kind of realistic impacts from all directions and Choroid does not compress when it comes from a direction. So that&#x27;s the two biggest problem. I call, right? I mean, I was, I was going to ask, do you think origami will solve this? But I think the answer to that is only time will tell.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">1:01:36</span>
+          <p>But you&#x27;ll, you know, we can keep going back and forth on this, but I hope we have given enough information to audiences on how to be more responsible. But what is the way forward from yours? Your eyes, you know. How do you see us flying with more Peace of Mind and time to come. So what we have to realize is that the EN working group is doing OK work with the lot of part of the sport. You know our gliders I believe we fly today are safe and nice and it&#x27;s a good direction we are going in. But some aspect necessarily what I mean here is this life critical equipment or safety</p>
+        </div>
+      </div>
+      <div class="cd-block" id="c13">
+        <h2>Flying with more peace of mind</h2>
+        <p class="cd-block-time">1:01:49</p>
+        <div class="cd-line">
+          <span class="cd-ts">1:02:16</span>
+          <p>critical gear like those equipment you&#x27;re not expected to test, you&#x27;re not expected to try out. You hope it works in a car. Analogue I would say is the airbag. No one knows if we don&#x27;t know if the airbag works in a car. The only way you can learn if it works is either you are in an accident or your friend is in an accident and you ask them in the hospital and how was the airbag? So these are the things you&#x27;re not expected to try out. And I believe we have to manage these kind of life critical gear in a totally different way than the rests how we manage the rest</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">1:02:47</span>
+          <p>of the sport. So in our sport it&#x27;s hard, it&#x27;s hardness back protectors. Hardness back protectors should not be just 100% trusted on the manufacturers group because they have shown and shown and shown again they do not address those problems which they got asked about and they got a lot of feedback. I believe a lot of manufacturers have a mini database about choroid accidents. Pilots contact their dealers. The dealers contact the manufacturer directly. They have information that it&#x27;s not working, but they keep it silent and they are not improving it. And I looked into it and in many, many other sports, in Motorsports, in skiing, in biking, in so many sports in American football, this, this</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">1:03:24</span>
+          <p>safety critical equipment is, is handled in a totally different way. It&#x27;s always independent from the manufacturers. Usually they have their, their mother organization, which is FAI or CIBI for us. It&#x27;s almost always controlled on the mother organization level. So for for car drivers and motorbike drivers and bicycle races, the helmet standard is not by the manufacturers. The helmet standard is by the by the organization, independent organization. Same in the car for roll cages in the skis, the skis were slowed down not because the manufacturers wanted to slow it down, because the organization decided that for safety they have to implement new criteria. So a lot of these standards are not controlled by the</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">1:04:04</span>
+          <p>manufacturers. I believe they run the same circles we are running now. Decades ago, decades ago, they realised that manufacturers can be trusted with a lot of things but when it comes to safe, critical equipment, they should not be trusted. We have to control it ourselves. And you&#x27;re talking about EN group is basically filled with the kind of mixture of people out of which some are more active than the others and they are driving it in a certain way, which is more manufacturer oriented than safety oriented. I believe, I don&#x27;t know, someone will tell me, but I believe right now the EM group is 100% manufacturers. I don&#x27;t believe there is a single medical researcher there,</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">1:04:42</span>
+          <p>independent pilots. So it&#x27;s not an independent group. It&#x27;s, it&#x27;s something which consists of manufacturers. Right now, maybe in other sports with much bigger budgets, they actually have researchers and doctors and you know, people with different opposite views in the EM group. I believe in paragliding the EM group is manufacturers. So we and it&#x27;s normal, the normal that the manufacturers are trying to push for the market forces. We shouldn&#x27;t expect them not to. This is how everything works. What&#x27;s not normal is that the CIBL trusts the safety critical gear on the EN group. Safety critical gear standard should not be on the EN group. It should be. Ideally it should be a standard</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">1:05:16</span>
+          <p>of the CIBL or something independent. And shouldn&#x27;t take €70 to have access to this, for fuck&#x27;s sake. Of course it should. Be an open standard and any medical researcher and any pilot can should be able to go on a website and understand what harness back protector standard means, exactly how it has those brake protectors. I don&#x27;t mean everything should be opened up. I would glider testing and whatever. I&#x27;m just saying that it&#x27;s very much exactly the the precisely the back protector standard should be an open and independent standard. I think that&#x27;s the only way forward in our sport. You know what this is seeming like seemingly like a never ending topic, Uh, but I&#x27;m pretty</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">1:05:55</span>
+          <p>sure listeners who have stuck with us so far have gotten plausible takeaways from our talk to date. And all I can say is that, yeah, man, I hope things become more transparent and the paragliding Atlas is here to bring your voice or anybody else&#x27;s voice out to the masses if it matters. So to anybody who&#x27;s listening to this, feel free to reach out with your thoughts. Drop in your comments or if you feel like you can throw some more light on the topic and would like to be a guest on the show, shoot me an e-mail and hopefully keep our fingers crossed that working group goes</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">1:06:26</span>
+          <p>in the right direction after the next upcoming the region.</p>
+        </div>
+        <div class="cd-line">
+          <span class="cd-ts">1:06:32</span>
+          <p>Thank you very much. It was wonderful to be on your show.</p>
+        </div>
+      </div>
+      </div>
+      <button class="cd-more" type="button" aria-expanded="false"
+              aria-controls="transcript-body">
+        <span class="cd-more-open">Continue reading, about 80 more minutes</span>
+        <span class="cd-more-shut">Collapse the transcript</span>
+      </button>
+
+    </div>
+
+    <aside class="cd-side">
+
+      <div class="cd-box ep2-fly">
+        <h2>Fly With Us</h2>
+        <a class="ep2-fly-row" href="../destinations/india.html"><b>India</b><span>15 to 24 Mar 2027 &middot; 10 days &middot; from &euro;1,300</span><i aria-hidden="true">&rarr;</i></a>
+        <a class="ep2-fly-row" href="../destinations/kenya.html"><b>Kenya</b><span>18 to 29 Jan 2028 &middot; 12 days &middot; from US$2,100</span><i aria-hidden="true">&rarr;</i></a>
+        <p class="ep2-fly-note">Small-group guided expeditions, from the people behind the podcast.</p>
+      </div>
+      <div class="cd-box">
+        <h2>Download Audio</h2>
+        <a class="cd-dl" href="https://anchor.fm/s/ed1344d8/podcast/play/112132209/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-4%2F413747085-44100-2-915c547310118.mp3" download>
+          <span class="cd-dl-v">MP3, 61 MB</span>
+          <span class="cd-dl-s">Listen offline</span>
+        </a>
+      </div>
+
+      <div class="cd-box">
+        <h2>Related Episodes</h2>
+        <a class="cd-link" href="technical-masterclass-by-brett-janaway-science-of.html">Brett Janaway: Technical Masterclass</a>
+        <a class="cd-link" href="can-we-steer-a-round-reserve-parachute-urs-haari-answers.html">Urs Haari: Can we Steer a Round Reserve Parachute?</a>
+        <a class="cd-link" href="urs-haari-the-real-truth-about-reserve-parachutes-a.html">Urs Haari: The Real Truth About Reserve Parachutes</a>
+      </div>
+
+      <div class="cd-box">
+        <h2>Knowledge Base</h2>
+        <a class="cd-link" href="../knowledge-base/know-your-equipment.html">What Your Gear Can and Cannot Do</a>
+      </div>
+
+
+      <div class="cd-box">
+        <h2>Topics</h2>
+        <div class="cd-tags tag-pulse">
+        <a class="cd-tag" href="../tags/harnesses.html">Harnesses</a>
+        <a class="cd-tag" href="../tags/certification.html">Certification</a>
+        <span class="cd-tag">Protectors</span>
+        <span class="cd-tag">Origami</span>
+        <span class="cd-tag">Jerk Value</span>
+        <span class="cd-tag">Standards</span>
+        <span class="cd-tag">Airbag</span>
+        <span class="cd-tag">Testing</span>
+        </div>
+      </div>
+
+    </aside>
+
+  </div>
+
+  <section class="ep2-next" aria-labelledby="ep2-next-h">
+    <div class="ep2-next-head"><span class="ep2-k">Up next</span><h2 id="ep2-next-h">More From Know Your Equipment</h2><a class="ep2-next-all" href="../library.html#s=Know%20Your%20Equipment">All of the series <i aria-hidden="true">&rarr;</i></a></div>
+    <div class="ep2-next-grid"><a class="ep2-card" href="snippet-a-reserve-parachute-trick-every-pilot-should-know.html"><span class="ep2-card-art is-art"><picture class=""><source srcset="../assets/podcast/artwork/snippet-a-reserve-parachute-trick-every-pilot-should-know.webp" type="image/webp"><img width="1280" height="720" src="../assets/podcast/artwork/snippet-a-reserve-parachute-trick-every-pilot-should-know.jpg" alt="" loading="lazy" decoding="async"></picture></span><span class="ep2-card-body"><span class="ep2-card-k">Episode 63</span><span class="ep2-card-t">A Reserve Parachute Trick Every Pilot Should Know</span><span class="ep2-card-m">Urs Haari &middot; 5 min</span></span></a><a class="ep2-card" href="urs-haari-the-real-truth-about-reserve-parachutes-a.html"><span class="ep2-card-art is-still"><picture class=""><img width="320" height="180" src="https://i.ytimg.com/vi/EttlenmzWHM/mqdefault.jpg" alt="" loading="lazy" decoding="async"></picture></span><span class="ep2-card-body"><span class="ep2-card-k">Episode 41</span><span class="ep2-card-t">The Real Truth About Reserve Parachutes</span><span class="ep2-card-m">Urs Haari &middot; 166 min</span></span></a><a class="ep2-card" href="technical-masterclass-by-brett-janaway-science-of.html"><span class="ep2-card-art is-still"><picture class=""><img width="320" height="180" src="https://i.ytimg.com/vi/zzcktKfMcUI/mqdefault.jpg" alt="" loading="lazy" decoding="async"></picture></span><span class="ep2-card-body"><span class="ep2-card-k">Episode 78</span><span class="ep2-card-t">Technical Masterclass</span><span class="ep2-card-m">Brett Janaway &middot; 89 min</span></span></a><a class="ep2-card" href="helmet-safety-christian-ciech-icaro-2000.html"><span class="ep2-card-art is-still"><picture class=""><img width="320" height="180" src="https://i.ytimg.com/vi/fKWV5YR8MRE/mqdefault.jpg" alt="" loading="lazy" decoding="async"></picture></span><span class="ep2-card-body"><span class="ep2-card-k">Episode 25</span><span class="ep2-card-t">Helmet Safety</span><span class="ep2-card-m">Christian Ciech &middot; 47 min</span></span></a></div>
+  </section>
+</main>
+
+
+<div class="v4-epbar" id="v4Epbar"><button type="button" class="btn-solid v4-play"><span>Play</span></button><a class="btn-lines v4-next" href="snippet-a-reserve-parachute-trick-every-pilot-should-know.html"><span class="v4-next-k">Next</span> Urs Haari</a></div>
+</div><!-- /.page-wrap -->
+
+<footer><!--v4f-->
+  <div class="footer-content v4f-on">
+  <div class="footer-top">
+    <div class="footer-col footer-brand">
+      <a href="../index.html" class="wordmark" aria-label="Paragliding Atlas, home"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100" loading="lazy"></a>
+      <p class="footer-tagline">Touch The Sky With Glory</p>
+      <p class="footer-addr">Paragliding Atlas · Org. nr 937116934<br>Olav Troviks Vei M 68, 0864 Oslo, Norway</p>
+    </div>
+    <div class="footer-col">
+      <h2>Listen</h2>
+      <a href="../podcast.html">Podcast</a>
+      <a href="../library.html">Episode Library</a>
+      <a href="../tags.html">Topics</a>
+      <a href="../knowledge-base.html">Knowledge Base</a>
+    </div>
+    <div class="footer-col">
+      <h2>Fly With Us</h2>
+      <a href="../destinations/kenya.html">Kenya</a>
+      <a href="../destinations/india.html">India</a>
+      <a href="../destinations/panchgani.html">Panchgani</a>
+      <a href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a Call</a>
+    </div>
+    <div class="footer-col">
+      <h2>Atlas</h2>
+      <a href="../about.html">About</a>
+      <a href="../mission.html">Mission</a>
+      <a href="../partners.html">Partner With Me</a>
+      <a href="../media.html">Media</a>
+      <a href="../safety-and-disclosure.html">Safety &amp; Disclosure</a>
+    </div>
+    <div class="footer-col">
+      <h2>Legal</h2>
+      <a href="../terms.html">Terms</a>
+      <a href="../privacy-policy.html">Privacy</a>
+      <a href="../participant-agreement.html">Participant Agreement</a>
+      <a href="../corrections.html">Corrections</a>
+    </div>
+  </div>
+  <div class="v4f-k"><span class="footer-listen-label">Listen on</span></div>
+  <div class="footer-bottom v4f">
+    <div class="v4f-ls"><a href="https://www.youtube.com/@ParaglidingAtlas" target="_blank" rel="noopener">YouTube</a><a href="https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec" target="_blank" rel="noopener">Spotify</a><a href="https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445" target="_blank" rel="noopener">Castbox</a><a href="https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast" target="_blank" rel="noopener">Podbean</a><a href="https://www.patreon.com/cw/ParaglidingAtlas" target="_blank" rel="noopener">Patreon</a></div>
+    <div class="v4f-lg"><a href="../cookie-policy.html">Cookies</a><a href="../sitemap.html">Sitemap</a><span>© Paragliding Atlas <span data-year>2026</span></span></div>
+  </div>
+  </div>
+<!--/v4f-->
+</footer>
+
+<script>
+/* The transcript is clipped by CSS only. Every word is already in the HTML
+   above, so a crawler that does not run scripts still reads all of it. */
+(function () {
+  var btn = document.querySelector('.cd-more');
+  var body = document.getElementById('transcript-body');
+  if (!btn || !body) return;
+  btn.addEventListener('click', function () {
+    var open = body.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (!open) body.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
+})();
+/* Scrollspy: highlight the chapter you are currently reading. */
+(function () {
+  var chaps = [].slice.call(document.querySelectorAll('.cd-chap'));
+  var blocks = [].slice.call(document.querySelectorAll('.cd-block'));
+  if (!chaps.length || !blocks.length) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      // while the video plays, the rail follows the video (episode-sync.js)
+      if (!e.isIntersecting || document.body.classList.contains('cd-playing')) return;
+      var id = e.target.id;
+      chaps.forEach(function (a) {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+      });
+    });
+  }, { rootMargin: '-20% 0px -70% 0px' });
+  blocks.forEach(function (b) { io.observe(b); });
+})();
+</script>
+<script defer src="episode-sync.js?v=9eba1e10"></script>
+<!-- site-script -->
+<script defer src="../script.js?v=f322c4be"></script>
+<!-- /site-script -->
+<!-- nav-menu -->
+<script defer src="../nav-menu.js?v=001fbbf6"></script>
+<!-- /nav-menu -->
+</body>
+</html>

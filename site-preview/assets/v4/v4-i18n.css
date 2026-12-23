@@ -1,0 +1,83 @@
+/* The site in other languages (tools/v4_i18n.py, chat 27): the language menu in the nav, the
+   "translated from English" note, and type that copes with long German words and Chinese. */
+.page-wrap>nav .v4-lang{order:3;position:relative;z-index:3;margin-left:1rem;flex-shrink:0}
+.v4-lang summary{list-style:none;display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:0 .55rem;
+  color:var(--gray-light,#c9c7cc);font:600 .74rem/1 var(--font-body,inherit);letter-spacing:.12em;cursor:pointer;
+  border-radius:3px;-webkit-tap-highlight-color:transparent}
+.v4-lang summary::-webkit-details-marker{display:none}
+.v4-lang summary:hover,.v4-lang[open] summary{color:var(--white,#f6f4f4)}
+.v4-lang summary:focus-visible{outline:2px solid var(--orange,#ff7517);outline-offset:2px}
+.v4-lang svg{flex:none;opacity:.85}
+.v4-lang ul{position:absolute;right:0;top:calc(100% + .35rem);margin:0;padding:.35rem 0;list-style:none;min-width:11rem;
+  background:rgba(20,21,25,.97);border:1px solid rgba(246,244,244,.14);border-top:2px solid var(--orange,#ff7517);
+  box-shadow:0 18px 40px rgba(0,0,0,.45);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.v4-lang li a{display:flex;align-items:center;min-height:44px;padding:0 1.1rem;color:var(--gray-light,#c9c7cc);
+  font-size:.92rem;letter-spacing:0;text-decoration:none;white-space:nowrap}
+.v4-lang li a:hover,.v4-lang li a:focus-visible{color:var(--white,#f6f4f4);background:rgba(246,244,244,.06)}
+.v4-lang li a[aria-current]{color:var(--white,#f6f4f4);box-shadow:inset 2px 0 0 var(--orange,#ff7517)}
+@media (max-width:940px){
+  .page-wrap>nav .v4-lang{margin-left:auto}
+  html .page-wrap>nav .v4-lang~.nav-cta{margin-left:.35rem}
+  .v4-lang summary{padding:0 .35rem}
+}
+@media (max-width:480px){
+  .v4-lang summary span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .v4-lang summary{min-width:40px;justify-content:center;padding:0}
+  .v4-lang svg{width:18px;height:18px}
+  html:not([lang="en"]) .page-wrap>nav .nav-cta{padding-left:.8rem;padding-right:.8rem}
+}
+
+/* the note under the nav on a translated page */
+.v4-i18n-note{margin:0;padding:1.1rem var(--edge-x,clamp(1rem,4vw,4rem));font-size:.82rem;line-height:1.5;
+  color:var(--gray-light,#c9c7cc);border-top:1px solid rgba(246,244,244,.08)}
+.v4-i18n-note p{margin:0;max-width:none}
+.v4-i18n-note a{color:var(--white,#f6f4f4);text-decoration:underline;text-decoration-color:var(--orange,#ff7517);
+  text-underline-offset:.2em}
+
+/* long words: German and French headings break where the language allows, never past the edge */
+html[lang="de"] :is(h1,h2,h3,h4,.kit-kicker,.btn-solid,.btn-lines,legend,label,dt,th),
+html[lang="fr"] :is(h1,h2,h3,h4),html[lang="es"] :is(h1,h2,h3,h4){hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+/* Chinese: the system's own Chinese face (no web font download, which mainland China may block) */
+html[lang="zh-Hans"] body{font-synthesis:none}
+html[lang="zh-Hans"] :is(h1,h2,h3,h4){letter-spacing:0;line-break:strict}
+html[lang="zh-Hans"] :is(.kit-kicker,.op-kicker){letter-spacing:.08em}
+
+/* the nav in a longer language: the compact forms the English nav uses below 1300px (Speed Record and
+   "Live" as their icons) come in sooner, and the links sit closer, so Enquire never leaves the screen */
+@media (min-width:941px) and (max-width:1699px){
+  html:not([lang="en"]) .page-wrap>nav .v4-nav .v4-live-l{display:none}
+  html:not([lang="en"]) .page-wrap>nav .v4-nav .v4-live-s{display:inline}
+  html:not([lang="en"]) .page-wrap>nav .v4-nav a.v4-wr{font-size:0;gap:0}
+  html:not([lang="en"]) .page-wrap>nav .nav-links.v4-nav{gap:clamp(.5rem,1.3vw,1.4rem)}
+  html:not([lang="en"]) .page-wrap>nav .v4-lang{margin-left:.5rem}
+}
+/* 941 to 1119px in a longer language, and to 1219px in Spanish, the longest ("Base de conocimiento", "Reserva una
+   llamada"): the links go into the menu (Search opens it, and it holds every one of them), as they do in every
+   language below 941px. Only the links go: their place in the header's columns (src/v2.css, audit 1.17) stays,
+   empty, so the buttons keep to the right (with the whole row gone, Search sat beside the name). With the header's
+   columns the button ran past the page's edge between 1100 and 1210px: "Reserva una llamada" by up to 77px on
+   Enquire, "Consulta ahora" by 42px, "Réserver un appel" by 14px (audit 1.17 repair) */
+@media (min-width:941px) and (max-width:1119px){
+  html:not([lang="en"]) .page-wrap>nav .nav-links.v4-nav>*{display:none}
+}
+@media (min-width:941px) and (max-width:1219px){
+  html[lang="es"] .page-wrap>nav .nav-links.v4-nav>*{display:none}
+}
+/* where Speed Record takes its name again (1700px), Spanish Enquire's row was 3px too long: its links a little
+   closer for the first 20px */
+@media (min-width:1700px) and (max-width:1719px){
+  html[lang="es"] .page-wrap>nav .nav-links.v4-nav{gap:2.2rem}
+}
+/* a narrow laptop (941 to 1199px), every language: the menu is the globe alone and the links sit a little
+   closer, so the nav keeps the width it had before the menu came (the header's columns, src/v2.css 1.17, leave
+   the links their room; below 1101px they take the header's own closer spacing) */
+@media (min-width:1101px) and (max-width:1199px){
+  .page-wrap>nav:has(.v4-lang) .nav-links.v4-nav{gap:clamp(.9rem,1.9vw,1.4rem)}
+}
+@media (min-width:941px) and (max-width:1199px){
+  .page-wrap>nav .v4-lang{margin-left:.35rem}
+  .v4-lang summary span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .v4-lang summary{min-width:36px;justify-content:center;padding:0}
+  html:not([lang="en"]) .page-wrap>nav .v4-nav a{font-size:.84rem;padding-left:.35rem;padding-right:.35rem}
+  html:not([lang="en"]) .page-wrap>nav .nav-cta{padding-left:.9rem;padding-right:.9rem}
+}
