@@ -4,7 +4,9 @@ def load(f,ss=0,t=None):
     cmd=['ffmpeg','-v','error','-ss',str(ss)]+(['-t',str(t)] if t else [])+['-i',f,'-ac','2','-ar',str(SR),'-f','f32le','-']
     return np.frombuffer(subprocess.run(cmd,capture_output=True).stdout,np.float32).reshape(-1,2).copy()
 def env(x,w=0.02):
-    m=x.mean(1); k=int(SR*w); return np.sqrt(np.convolve(m**2,np.ones(k)/k,'same'))
+    m=x.mean(1).astype(np.float64); k=int(SR*w); c=np.concatenate([[0],np.cumsum(m**2)])
+    i=np.arange(len(m)); lo=np.clip(i-k//2,0,len(m)); hi=np.clip(i-k//2+k,0,len(m))
+    return np.sqrt(np.maximum(c[hi]-c[lo],0)/k)
 def peak_t(x): return env(x).argmax()/SR
 def speech_ref(x):
     e=env(x,0.4); return np.percentile(e[e>1e-4],90)
