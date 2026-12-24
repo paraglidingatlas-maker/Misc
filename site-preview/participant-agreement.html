@@ -81,11 +81,73 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/dm-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css?v=1f73ef11">
-<link rel="stylesheet" href="styles.css?v=0f20df0d">
-<link rel="stylesheet" href="assets/v4/v2.css?v=bc2f01e8">
-<link rel="stylesheet" href="policies.css?v=255207ee">
+<link rel="stylesheet" href="styles.css?v=1801ed60">
+<link rel="stylesheet" href="assets/v4/v2.css?v=bb99878b">
+<link rel="stylesheet" href="policies.css?v=5ef7cc87">
+<!--v4p:polish--><style>html.v4-toc .pol-toc::after{content:"";position:absolute;left:-2px;top:0;width:2px;height:var(--f,0px);background:var(--orange);box-shadow:0 0 10px rgba(255,117,23,.5)}html.v4-toc .pol-toc a{transition:color .3s var(--ease)}html.v4-toc .pol-toc a.done{color:var(--gray-light)}html.v4-toc .pol-toc a.on{color:var(--white)}@media (max-width:59.99rem){html.v4-toc .pol-toc::after{display:none}}</style><script>(function () {
+  var d = document, html = d.documentElement;
+  /* below 60rem the list folds into "On this page · N sections" (policies.css): the class is set here, in the head,
+     before the page paints, so the long list never shows and then shuts; without this script the list stays open */
+  html.classList.add('v4-tocc');
+  function fold(toc, open) {
+    toc.classList.toggle('is-open', open);
+    var b = toc.querySelector('.pol-toc-b');
+    if (b) b.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  d.addEventListener('click', function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var b = t.closest('.pol-toc-b');
+    if (b) { fold(b.closest('.pol-toc'), !b.closest('.pol-toc').classList.contains('is-open')); return; }
+    /* a section picked from the open list: the list folds first, so the page lands on the section and not a list's
+       height above it */
+    var a = t.closest('.pol-toc a[href^="#"]');
+    if (a && a.closest('.pol-toc').classList.contains('is-open')) fold(a.closest('.pol-toc'), false);
+    /* Print / Save as PDF (the side column, the agreement): the browser's print, which offers Save as PDF */
+    if (t.closest('[data-print]')) { e.preventDefault(); window.print(); }
+  });
+  d.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var toc = d.querySelector('.pol-toc.is-open');
+    if (toc && toc.contains(d.activeElement)) { fold(toc, false); toc.querySelector('.pol-toc-b').focus(); }
+  });
+  function ready(f) { if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', f); else f(); }
+  ready(function () {
+    var toc = d.querySelector('.pol-toc'), body = d.querySelector('.pol-body');
+    var links = toc ? [].slice.call(toc.querySelectorAll('a[href^="#"]')) : [];
+    var heads = links.map(function (a) { return d.getElementById(a.getAttribute('href').slice(1)); });
+    if (!body || !links.length || heads.some(function (h) { return !h; })) return;
+    html.classList.add('v4-toc');
+    var raf = 0, cur = -2;
+    function tick() {
+      raf = 0;
+      var line = window.innerHeight * 0.35, i = -1, tops = heads.map(function (h) { return h.getBoundingClientRect().top; });
+      tops.forEach(function (tp, k) { if (tp <= line) i = k; });
+      var bb = body.getBoundingClientRect(), f;
+      if (i < 0) {
+        f = links[0].offsetTop * Math.min(1, Math.max(0, (line - bb.top) / Math.max(1, tops[0] - bb.top)));
+      } else {
+        var end = i + 1 < tops.length ? tops[i + 1] : bb.bottom;
+        var fr = Math.min(1, Math.max(0, (line - tops[i]) / Math.max(1, end - tops[i])));
+        var a = links[i], nx = links[i + 1];
+        f = a.offsetTop + fr * ((nx ? nx.offsetTop : toc.offsetHeight) - a.offsetTop);
+      }
+      toc.style.setProperty('--f', f.toFixed(1) + 'px');
+      if (i !== cur) {
+        links.forEach(function (a, k) {
+          a.classList.toggle('on', k === i); a.classList.toggle('done', k < i);
+          if (k === i) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+        });
+        cur = i;
+      }
+    }
+    window.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
+    window.addEventListener('resize', function () { if (!raf) raf = requestAnimationFrame(tick); });
+    tick();
+  });
+})();</script><!--/v4p:polish-->
 <!-- site-schema -->
 <script type="application/ld+json">
 {
@@ -138,8 +200,8 @@ setTimeout(show,500)})();</script><!--/v4ld-->
  ]
 }
 </script>
-<!-- /site-schema --><script src="assets/v4/v2.js?v=65d2113c"></script>
-<script src="assets/v4/v2-immersive.js?v=edb42602"></script>
+<!-- /site-schema --><script defer src="assets/v4/v2.js?v=f83a077a"></script>
+<script src="assets/v4/v2-immersive.js?v=5241f4af"></script>
 <!-- app --><link rel="manifest" href="assets/v4/manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -187,6 +249,8 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <div class="pol-wrap">
   <nav class="pol-toc" aria-label="On this page">
     <h2>On This Page</h2>
+    <button type="button" class="pol-toc-b" aria-expanded="false" aria-controls="pol-toc-l"><span>On this page</span><span class="pol-toc-n"><span aria-hidden="true">&middot; </span>9 sections</span></button>
+    <div class="pol-toc-l" id="pol-toc-l">
     <a href="#risk">What I am acknowledging</a>
     <a href="#command">I fly as pilot in command</a>
     <a href="#qualified">My licence and experience</a>
@@ -196,6 +260,7 @@ setTimeout(show,500)})();</script><!--/v4ld-->
     <a href="#conduct">Conduct</a>
     <a href="#images">Photographs and film</a>
     <a href="#sign">Signature</a>
+    </div>
   </nav>
   <div class="pol-body">
 
@@ -203,6 +268,7 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <p>This is the form every participant completes before a trip. It is published here so you can read it in full before you book, rather than meeting it for the first time a week before departure.</p>
 <p><strong>It is not a waiver of our responsibility to you.</strong> Norwegian and EU law does not allow an operator to contract out of liability for death or personal injury caused by its own negligence, and we do not ask you to try. What this document does is record what you understand, what you are qualified to do, and how we reach someone if things go wrong.</p>
 </div>
+<!--v4p:print--><p class="pol-act pol-act-print"><button type="button" class="btn-lines pol-print" data-print>Print / Save as PDF</button></p><!--/v4p:print-->
 
 <h2 id="risk">1. What I Am Acknowledging</h2>
 <p>I understand that paragliding is an air sport with risks that cannot be designed out, and that those risks include serious injury and death. I have read the trip page and section 7 of the <a href="terms.html">booking terms</a>, and I am choosing to take part with that understanding.</p>
@@ -220,42 +286,100 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <h2 id="qualified">3. My Licence And Experience</h2>
 <p>I confirm that I hold a current IPPI 2, APPI or equivalent national rating, or the rating stated on the trip page, and that I can launch myself and land out unassisted.</p>
 <p>I confirm that what I have told Paragliding Atlas about my hours, recency, wing class and recent flying is accurate. I understand that overstating my experience puts the whole group at risk, and that participation may be refused or ended if what I described does not match what I can do.</p>
-<p><em>To complete: licence type and number, issuing body, total airtime, hours in the last 12 months, wing make, model and EN class, year of manufacture, date of last inspection.</em></p>
+<div class="pol-form">
+<p class="pol-form-k">To complete</p>
+<ul class="pol-fields">
+  <li>Licence type and number</li>
+  <li>Issuing body</li>
+  <li>Total airtime</li>
+  <li>Hours in the last 12 months</li>
+  <li>Wing make, model and EN class</li>
+  <li>Year of manufacture</li>
+  <li>Date of last inspection</li>
+</ul>
+</div>
 
 <h2 id="equipment">4. My Equipment</h2>
-<p>I confirm that my wing, harness and reserve are airworthy, within their service life, and inspected and repacked in line with the manufacturer's guidance. I understand that my equipment is my responsibility throughout the trip, and that I am responsible for anything Paragliding Atlas lends me beyond fair wear and tear.</p>
+<p>I confirm that my wing, harness and reserve are airworthy, within their service life, and inspected and repacked in line with the manufacturer’s guidance. I understand that my equipment is my responsibility throughout the trip, and that I am responsible for anything Paragliding Atlas lends me beyond fair wear and tear.</p>
 <p>I will carry a 2m radio on the frequencies the trip uses, and I understand that a radio is for coordination and not a substitute for my own judgement.</p>
 
 <h2 id="insurance">5. My Insurance</h2>
 <p>I confirm that I hold travel and accident insurance valid for paragliding, at the altitudes flown on this trip, covering search and rescue including helicopter, mountain rescue, medical treatment and repatriation.</p>
-<p>I understand that a policy covering "adventure sports" often excludes air sports, that I have checked the wording rather than assumed, and that I remain responsible for any rescue or medical cost my policy does not meet.</p>
-<p><em>To complete: insurer, policy number, 24 hour emergency number, confirmation that paragliding is covered.</em></p>
+<p>I understand that a policy covering “adventure sports” often excludes air sports, that I have checked the wording rather than assumed, and that I remain responsible for any rescue or medical cost my policy does not meet.</p>
+<div class="pol-form">
+<p class="pol-form-k">To complete</p>
+<ul class="pol-fields">
+  <li>Insurer</li>
+  <li>Policy number</li>
+  <li>24 hour emergency number</li>
+</ul>
+<ul class="pol-ticks">
+  <li>Confirmation that paragliding is covered</li>
+</ul>
+</div>
 
 <h2 id="health">6. Health And Emergency Contact</h2>
 <p>I have told Paragliding Atlas about any medical condition, medication, allergy or injury that could affect me in the air, at altitude, or in a rescue. I understand this information is held only for the duration of the trip, shared only with the people running it, and deleted afterwards unless I ask otherwise, as set out in the <a href="privacy-policy.html">Privacy Policy</a>.</p>
 <p>I consent to Paragliding Atlas arranging emergency medical treatment or evacuation on my behalf if I am unable to consent at the time, and I understand I am responsible for the cost.</p>
-<p><em>To complete: emergency contact name, relationship, phone number reachable during the trip, and any relevant medical information.</em></p>
+<div class="pol-form">
+<p class="pol-form-k">To complete</p>
+<ul class="pol-fields">
+  <li>Emergency contact name</li>
+  <li>Relationship</li>
+  <li>Phone number reachable during the trip</li>
+  <li class="is-wide is-tall">Any relevant medical information</li>
+</ul>
+</div>
 
 <h2 id="conduct">7. Conduct</h2>
 <p>I will not fly under the influence of alcohol or drugs, and I understand this ends my participation immediately and without refund. I will respect local rules, landowners, airspace and other site users, and I understand that behaviour endangering or seriously disrupting others has the same consequence.</p>
 
 <h2 id="images">8. Photographs And Film</h2>
 <p>Paragliding Atlas often films and photographs its trips and may use those images in marketing, on the website, in the podcast or on social media.</p>
-<p><em>Tick one: I agree to images of me being used / I would prefer images in which I am identifiable not to be used.</em></p>
+<div class="pol-form">
+<p class="pol-form-k">Tick one</p>
+<ul class="pol-ticks">
+  <li>I agree to images of me being used</li>
+  <li>I would prefer images in which I am identifiable not to be used</li>
+</ul>
+</div>
 <p>Either choice is fine, no reason is needed, and it can be changed at any time before or after the trip by emailing us.</p>
 
 <h2 id="sign">9. Signature</h2>
 <p>I confirm that I have read this agreement and the booking terms, that I have had the chance to ask questions, and that everything I have stated is true.</p>
-<p><em>Name, date, signature. For a participant under 18, a parent or guardian signs, gives the emergency contact and medical information, and consents to emergency treatment.</em></p>
+<div class="pol-form">
+<ul class="pol-fields pol-sign">
+  <li>Name</li>
+  <li>Date</li>
+  <li>Signature</li>
+</ul>
+<p class="pol-form-n">For a participant under 18, a parent or guardian signs, gives the emergency contact and medical information, and consents to emergency treatment.</p>
+</div>
 
 <div class="pol-contact">
   <h3>Before you sign</h3>
   <p>If anything here is unclear, or if you are unsure whether your experience or insurance is sufficient, email <a href="mailto:aninder@paraglidingatlas.com">aninder@paraglidingatlas.com</a> and ask. It is a much better conversation to have now than on a launch.</p>
 </div>
   </div>
+  <!--v4p:side--><aside class="pol-side" aria-label="This document">
+    <dl class="pol-facts">
+      <div><dt>Last updated</dt><dd>11 September 2026</dd></div>
+      <div><dt>Contact</dt><dd><a href="mailto:aninder@paraglidingatlas.com">aninder@paraglidingatlas.com</a></dd></div>
+    </dl>
+    <button type="button" class="btn-lines pol-print" data-print>Print / Save as PDF</button>
+    <nav class="pol-docs" aria-label="Policies">
+      <h2>Policies</h2>
+      <a href="terms.html">Terms</a>
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="cookie-policy.html">Cookies</a>
+      <a href="participant-agreement.html" aria-current="page">Participant Agreement</a>
+      <a href="safety-and-disclosure.html">Safety &amp; Disclosure</a>
+      <a href="corrections.html">Corrections</a>
+    </nav>
+  </aside><!--/v4p:side-->
 </div>
 
-<section class="v4-next"><div class="v4-next-in"><span class="kit-kicker">Ready To Touch The Sky With Glory?</span><a class="v4-next-a" href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a free <span class="v4-nw">30-minute</span>, no obligation virtual call <i aria-hidden="true">&rarr;</i></a></div></section>
+<section class="v4-next"><div class="v4-next-in"><span class="kit-kicker">Ready To Touch The Sky With Glory?</span><a class="v4-next-a" href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a free <span class="v4-nw">30-minute</span>, no obligation virtual <span class="v4-nw">call&nbsp;<i aria-hidden="true">&rarr;</i></span></a></div></section>
 </main>
 </div><!-- /.page-wrap -->
 

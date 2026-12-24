@@ -35,8 +35,7 @@
   ['pointerdown', 'click', 'focusin', 'auxclick', 'mouseover'].forEach(function (t) {
     document.addEventListener(t, function (e) { fixLink(e.target.closest && e.target.closest('a[href]')); }, true);
   });
-  window.addEventListener('error', function (e) {
-    var el = e.target;
+  function retry(el) {
     if (!el || !/^(IMG|VIDEO|SOURCE|AUDIO)$/.test(el.tagName) || el.dataset.v2) return;
     var src = el.currentSrc || el.src; if (!src) return;
     var u; try { u = new URL(src, location.href); } catch (x) { return; }
@@ -50,5 +49,12 @@
       }).join(', ');
     });
     el.src = live(u);
-  }, true);
+  }
+  window.addEventListener('error', function (e) { retry(e.target); }, true);
+  // the shim is deferred (audit 22 Dec 2026, 10.8), so a picture or film that failed while the page was still being
+  // read, before the listener above was there, is retried now (an SVG can have no natural size, so it is left alone)
+  [].forEach.call(document.querySelectorAll('img, video, audio'), function (el) {
+    var s = el.currentSrc || el.src;
+    if (el.tagName === 'IMG' ? s && el.complete && !el.naturalWidth && !/\.svg(?:[?#]|$)/i.test(s) : el.error) retry(el);
+  });
 })();

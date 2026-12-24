@@ -1,7 +1,7 @@
 /* Media pages (tools/v4_media.py), shared by media.html and the event pages.
    On every media page: the videos play where they are (youtube-nocookie, loaded only on a tap, as on the home page;
-   in the claude.ai preview, html[data-md-out], a play button opens YouTube instead), the showreel's list and chips, the
-   stills in justified rows, and the photo viewer of the India page (fly.js).
+   in the claude.ai preview, html[data-md-out], a play button opens YouTube instead), the showreel's list and chips, and
+   the stills in justified rows. A still opens in the event galleries' viewer (v4-gallery.js; audit 22 Dec 2026, 5.5).
    On media.html (designer E, "Pull Back To The Coverage", docs/designers/media-build-spec.md):
      the slate counts down to the next comp, lights "On air now" during its task days, and drops the countdown after (H3);
      the pull-back: the first screen is one shot of a race; scrolling pulls the camera back until that shot is the second
@@ -63,7 +63,9 @@
         if (m) m.textContent = b.getAttribute("data-views");
         if (ml) ml.textContent = b.getAttribute("data-len");
         if (dt) dt.textContent = b.getAttribute("data-date") || "";
-        if (ep) { ep.hidden = !eu; if (eu) ep.querySelector("a").href = eu; }
+        // the actions row (5.9): the episode where there is one, the film on YouTube; Share follows the frame's film
+        if (ep) { ep.hidden = !eu; if (eu) (ep.tagName === "A" ? ep : ep.querySelector("a") || ep).href = eu; }   // a translated page's old markup: the link inside a span
+        var yt = main.querySelector(".md-yt"); if (yt) yt.href = "https://www.youtube.com/watch?v=" + v;
       }
       list.forEach(function (li) { var bb = li.querySelector("button"); if (bb === b) bb.setAttribute("aria-current", "true"); else bb.removeAttribute("aria-current"); });
       return fr;
@@ -74,7 +76,27 @@
       chips.forEach(function (ch) { ch.setAttribute("aria-pressed", String((ch.getAttribute("data-comp") || "") === c)); });
       list.forEach(function (li) { li.hidden = !!c && li.getAttribute("data-comp") !== c; });
     }
-    chips.forEach(function (ch) { ch.addEventListener("click", function () { only(ch.getAttribute("data-comp") || ""); }); });
+    chips.forEach(function (ch) { ch.addEventListener("click", function () { only(ch.getAttribute("data-comp") || ""); fit(); }); });
+    // beside the player (a laptop) the list shows whole rows, never a film cut through its middle, and fades out at its
+    // foot while more is below (v4-media.css .is-end; audit 22 Dec 2026, 5.7, media-15). Its room is the player's
+    // height less the chips', so it is measured again whenever that changes (a longer title, the window)
+    var ul = box.querySelector(".md-list"), side = box.querySelector(".md-side-in");
+    function end() { ul.classList.toggle("is-end", ul.scrollTop + ul.clientHeight >= ul.scrollHeight - 2); }
+    function fit() {
+      ul.style.maxHeight = ""; ul.style.flex = "";
+      if (mm("(min-width: 901px)")) {
+        // the foot of the last row that fits whole, rows measured from the list's own top (a title on two lines makes
+        // its row taller)
+        var room = ul.clientHeight, top = ul.getBoundingClientRect().top - ul.scrollTop, cut = 0;
+        [].forEach.call(ul.querySelectorAll("li:not([hidden])"), function (li) { var b = li.getBoundingClientRect().bottom - top; if (b <= room + 1) cut = b; });
+        if (cut > 0) { ul.style.flex = "0 0 auto"; ul.style.maxHeight = cut.toFixed(1) + "px"; }
+      }
+      end();
+    }
+    ul.addEventListener("scroll", end, { passive: true });
+    if (w.ResizeObserver && side) new ResizeObserver(function () { fit(); }).observe(side);
+    else w.addEventListener("resize", fit);
+    fit();
     R.pick = function (v) { var b = box.querySelector('.md-list button[data-vid="' + v + '"]'); if (!b) return false; pick(b); return true; };
     R.comp = function (c) { only(c); var li = list.filter(function (x) { return x.getAttribute("data-comp") === c; })[0]; if (li) pick(li.querySelector("button")); };
     // a poster or the opening's shot holds an example: it plays here; a Watch on the season opens the showreel on that comp
@@ -123,7 +145,11 @@
     });
   }
 
-  /* ---------------------------------------------------------------- the viewer (fly.js): tap to come closer, pinch, drag, arrows ---- */
+  /* ---------------------------------------------------------------- the old photo viewer (translated pages) ---- */
+  // The English page's stills open in the event galleries' viewer (v4-gallery.js; audit 22 Dec 2026, 5.5). A translated
+  // copy built before 24 Dec 2026 keeps the old markup (#v4i-fl-lb, [data-zoom] grids) until it is rebuilt from the
+  // English page; this keeps its viewer working until then (fly.js's: tap to come closer, pinch, drag, arrows). Remove it,
+  // and its styles at the end of v4-media.css, once no page carries #v4i-fl-lb.
   function viewer() {
     var lb = d.getElementById("v4i-fl-lb"); if (!lb) return;
     var lbImg = lb.querySelector("img"), lbStage = lb.querySelector(".v4i-fl-lbs"), lbCap = lb.querySelector(".v4i-fl-lbc");

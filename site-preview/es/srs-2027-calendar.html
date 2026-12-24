@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<!--v4ld--><style>.v4ld{position:fixed;inset:0;z-index:2147483000;color:#f6f4f4;opacity:0;transition:opacity .3s cubic-bezier(.16,1,.3,1)}.v4ld.on{opacity:1}.v4ld svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.v4ld-a,.v4ld-b{position:absolute;left:0;right:0;background:#141519;transition:transform .75s cubic-bezier(.16,1,.3,1)}.v4ld-a{top:0}.v4ld-b{bottom:0}.v4ld.open .v4ld-a{transform:translateY(-101%)}.v4ld.open .v4ld-b{transform:translateY(101%)}.v4ld svg,.v4ld-n,.v4ld-p,.v4ld-w{transition:opacity .35s}.v4ld.open svg,.v4ld.open .v4ld-n,.v4ld.open .v4ld-p,.v4ld.open .v4ld-w{opacity:0}.v4ld-n{position:absolute;left:0;right:0;top:27%;text-align:center;padding:0 16px;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.5em;text-indent:.5em;text-transform:uppercase}.v4ld-n small{display:block;margin-top:1.1em;font-size:10px;letter-spacing:.32em;text-indent:.32em;color:#8d8c92}.v4ld-p{position:absolute;font:11px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;color:#c9c7cc;transform:translate(10px,-170%);font-variant-numeric:tabular-nums;white-space:nowrap}.v4ld-p i{font-style:normal;color:#8d8c92}.v4ld-w{position:absolute;left:0;right:0;top:12%;text-align:center;font:800 min(25vw,23rem)/1 Poppins,system-ui,sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(246,244,244,.32);white-space:nowrap}.v4ld-n{text-wrap:balance}@media (max-width:700px){.v4ld-w{top:18%}.v4ld-n{letter-spacing:.3em;text-indent:.3em}.v4ld-n small{letter-spacing:.2em;text-indent:.2em}}</style><script type="application/json" id="v4ld-c">{"k":"page","n":"Calendario de carreras SRS 2027"}</script><script>(function(){var d=document,w=window,C=JSON.parse(d.getElementById("v4ld-c").textContent);
+try{if(sessionStorage.getItem("v4ld"))return}catch(e){}
+var ready=false,tR=0,fi=null,el,t0,tl,raf=0,P=0,Pr=-1,reduce=w.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function go(){if(!ready){ready=true;tR=performance.now()}}
+function first(){var a=d.body?d.body.querySelectorAll("img,video[poster]"):[];for(var i=0;i<a.length;i++){var x=a[i];if(x.closest("nav")||(x.tagName=="IMG"&&x.loading=="lazy"))continue;return x}return null}
+function watch(){if(watch.on||d.readyState=="loading")return;watch.on=1;var x=first();if(!x){go();return}
+ if(x.tagName=="VIDEO"){fi=new Image();fi.src=x.poster}else fi=x;
+ if(fi.decode)fi.decode().then(go,go);else if(fi.complete)go();else{fi.addEventListener("load",go);fi.addEventListener("error",go)}}
+d.addEventListener("readystatechange",watch);w.addEventListener("load",go);watch();
+function share(){var im=d.images,n=0,k=0;for(var i=0;i<im.length;i++){if(im[i].loading=="lazy")continue;n++;if(im[i].complete)k++}
+ var f=d.fonts&&d.fonts.status=="loaded"?1:0;return Math.min(.9,(k+f+(d.readyState!="loading"?1:0))/(n+2))}
+function ns(t,a){var e=d.createElementNS("http://www.w3.org/2000/svg",t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function show(){if(ready)return;try{sessionStorage.setItem("v4ld","1")}catch(e){}
+ el=d.createElement("div");el.className="v4ld";el.setAttribute("role","status");el.setAttribute("aria-label","Loading");
+ var W=1000,H=600,s=ns("svg",{viewBox:"0 0 1000 600",preserveAspectRatio:"none","aria-hidden":"true"}),line,len=0,cols=[],tipY=360,x0=0,x1=1000;
+ if(C.k=="trip"){var pts=C.r||[],dd="";if(pts.length){for(var i=0;i<pts.length;i++)dd+=(i?"L":"M")+(i/(pts.length-1)*1000).toFixed(1)+" "+(400-pts[i]*150).toFixed(1)}else dd="M0 360L1000 360";
+  line=ns("path",{d:dd,fill:"none",stroke:"#ff7517","stroke-width":"1.2","stroke-linejoin":"round"});s.appendChild(line)}
+ else if(C.k=="home"){tipY=560;x0=50;x1=950;s.appendChild(ns("line",{x1:50,y1:560,x2:950,y2:560,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  line=ns("line",{x1:50,y1:560,x2:50,y2:560,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ else if(C.k=="listen"){tipY=520;x0=60;x1=940;s.appendChild(ns("line",{x1:60,y1:520,x2:940,y2:520,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  (C.c||[]).forEach(function(c){var l=ns("line",{x1:60+c[0]*880,x2:60+c[0]*880,y1:520,y2:520,stroke:"#ff7517","stroke-width":"1.2","vector-effect":"non-scaling-stroke"});l._h=c[1];l._x=60+c[0]*880;s.appendChild(l);cols.push(l)})}
+ else{tipY=360;x0=300;x1=700;line=ns("line",{x1:300,y1:360,x2:300,y2:360,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ var cut=(C.k=="trip"?400:tipY)/6,A=d.createElement("div"),B=d.createElement("div");A.className="v4ld-a";B.className="v4ld-b";A.style.height=cut+"%";B.style.height=(100-cut)+"%";el.appendChild(A);el.appendChild(B);
+ el.appendChild(s);
+ if(C.k=="home"&&C.w){var wd=d.createElement("div");wd.className="v4ld-w";wd.setAttribute("aria-hidden","true");wd.textContent=C.w;el.appendChild(wd)}
+ var nm=d.createElement("div");nm.className="v4ld-n";nm.textContent=C.n;if(C.f){var sm=d.createElement("small");sm.textContent=C.f;nm.appendChild(sm)}if(C.k!="home")el.appendChild(nm);
+ var pc=d.createElement("div");pc.className="v4ld-p";pc.setAttribute("aria-hidden","true");el.appendChild(pc);
+ (d.body||d.documentElement).appendChild(el);if(line&&line.getTotalLength&&C.k=="trip"){len=line.getTotalLength();line.style.strokeDasharray=len;line.style.strokeDashoffset=len}
+ el.addEventListener("click",out);requestAnimationFrame(function(){el.classList.add("on")});t0=tl=performance.now();
+ function frame(now){var t=now-t0,k=0,x;
+  if(!ready&&fi&&fi.complete&&fi.naturalWidth)go();
+  if(!ready){var a=Math.max(share(),.9*(1-Math.exp(-t/700)));P=reduce?a:P+(a-P)*(1-Math.exp(-Math.max(0,now-tl)/120))}
+  else{if(Pr<0)Pr=P;k=Math.min(1,Math.max(0,(now-tR)/300));P=reduce||k>=1?1:Pr+(1-Pr)*(1-Math.pow(1-k,3))}
+  tl=now;
+  if(C.k=="trip"){line.style.strokeDashoffset=(len*(1-P)).toFixed(1);var pt=line.getPointAtLength(len*P);x=pt.x;tipY=pt.y}
+  else if(C.k=="listen"){x=x0+(x1-x0)*P;cols.forEach(function(l){var k=Math.max(0,Math.min(1,(x-l._x)/80));l.setAttribute("y2",(520-l._h*170*(1-Math.pow(1-k,3))).toFixed(1))})}
+  else{x=x0+(x1-x0)*P;line.setAttribute("x2",x.toFixed(1))}
+  pc.style.left="min("+(x/10)+"%,calc(100% - 3.5rem))";pc.style.top=(tipY/6)+"%";pc.innerHTML=Math.round(P*100)+"<i>%</i>";
+  if((ready&&k>=1)||t>1500){out();return}raf=requestAnimationFrame(frame)}
+ raf=requestAnimationFrame(frame)}
+function out(){if(!el||el._out)return;el._out=1;cancelAnimationFrame(raf);
+ if(reduce)el.classList.remove("on");else el.classList.add("open");setTimeout(function(){if(el&&el.parentNode)el.parentNode.removeChild(el)},reduce?350:850)}
+setTimeout(show,500)})();</script><!--/v4ld-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calendario de carreras SRS 2027: Paragliding Atlas</title>
+<meta name="description" content="El calendario de carreras SRS 2027 de Paragliding Atlas: las cinco rondas de la Sports-Class Racing Series, mes a mes, sobre fotografías de SRS Tapalpa 2026. Descarga cada página o añade las rondas a tu calendario.">
+<link rel="canonical" href="https://paraglidingatlas.com/es/srs-2027-calendar.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calendario de carreras SRS 2027">
+<meta property="og:description" content="El calendario de carreras SRS 2027 de Paragliding Atlas: las cinco rondas de la Sports-Class Racing Series, mes a mes, sobre fotografías de SRS Tapalpa 2026. Descarga cada página o añade las rondas a tu calendario.">
+<meta property="og:image" content="https://paraglidingatlas.com/assets/v4/img/calendar/srs-2027/share.jpg">
+<meta property="og:url" content="https://paraglidingatlas.com/es/srs-2027-calendar.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/v4/img/favicon-96.png">
+<link rel="apple-touch-icon" href="../assets/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#141519">
+<link rel="alternate" type="application/rss+xml" title="Pódcast de Paragliding Atlas" href="https://anchor.fm/s/ed1344d8/podcast/rss">
+<link rel="preload" href="../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts.css?v=1f73ef11">
+<link rel="stylesheet" href="../styles.css?v=1801ed60">
+<link rel="stylesheet" href="../assets/v4/v2.css?v=bb99878b"><!--v4u-css--><style>@media (max-width:760px){html body :is(.v2-tour-tag,.cta-hud-tag,.band .chips .lab){font-size:var(--fs-micro)}}</style><!--/v4u-css-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://paraglidingatlas.com/srs-2027-calendar.html#webpage", "name": "SRS 2027 Race Calendar", "url": "https://paraglidingatlas.com/es/srs-2027-calendar.html", "description": "The SRS 2027 race calendar by Paragliding Atlas: the five rounds of the Sports-Class Racing Series, month by month, on photographs from SRS Tapalpa 2026. Download each page, or add the rounds to your calendar.", "isPartOf": {"@id": "https://paraglidingatlas.com/#website"}, "publisher": {"@id": "https://paraglidingatlas.com/#organization"}, "inLanguage": "es", "dateModified": "2026-11-23"}</script>
+<link rel="stylesheet" href="../assets/v4/v4-media.css?v=052905a0">
+<link rel="stylesheet" href="../assets/v4/v4-share.css?v=13b99985">
+<link rel="stylesheet" href="../assets/v4/v4-calendar.css?v=aa1a2a1d">
+<!-- site-schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://paraglidingatlas.com/#organization",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "email": "aninder@paraglidingatlas.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://paraglidingatlas.com/assets/logo/atlas-logo-white.png"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Aninder Singh"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Olav Troviks Vei M 68",
+    "postalCode": "0864",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+   },
+   "identifier": "937116934",
+   "sameAs": [
+    "https://www.youtube.com/@ParaglidingAtlas",
+    "https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803",
+    "https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec",
+    "https://www.patreon.com/cw/ParaglidingAtlas",
+    "https://www.instagram.com/anindersingh13",
+    "https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445",
+    "https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://paraglidingatlas.com/#website",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "inLanguage": "es",
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   }
+  }
+ ]
+}
+</script>
+<!-- /site-schema --><script defer src="../assets/v4/v2.js?v=f83a077a"></script>
+<script src="../assets/v4/v2-immersive.js?v=5241f4af"></script>
+<!-- app --><link rel="manifest" href="../assets/v4/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/v4/img/app-180.png">
+<script defer src="../assets/v4/pwa.js?v=7c836a4a"></script><!-- /app -->
+<!--i18n-->
+<link rel="alternate" hreflang="en" href="https://paraglidingatlas.com/srs-2027-calendar.html">
+<link rel="alternate" hreflang="de" href="https://paraglidingatlas.com/de/srs-2027-calendar.html">
+<link rel="alternate" hreflang="fr" href="https://paraglidingatlas.com/fr/srs-2027-calendar.html">
+<link rel="alternate" hreflang="es" href="https://paraglidingatlas.com/es/srs-2027-calendar.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://paraglidingatlas.com/zh/srs-2027-calendar.html">
+<link rel="alternate" hreflang="x-default" href="https://paraglidingatlas.com/srs-2027-calendar.html">
+<link rel="stylesheet" href="../assets/v4/v4-i18n.css?v=ba8320ff">
+<script defer src="../assets/v4/v4-lang-hint.js?v=52f72baa"></script>
+<script type="application/json" id="v4-i18n-d">{"lang":"es","exact":{"SRS 2027 Race Calendar":"Calendario de carreras SRS 2027","SRS 2027 Race Calendar: Paragliding Atlas":"Calendario de carreras SRS 2027: Paragliding Atlas","Paragliding Atlas Podcast":"Pódcast de Paragliding Atlas","Expeditions":"Expediciones","Podcast":"Pódcast","Knowledge Base":"Base de conocimiento","About":"Quiénes somos","Speed Record":"Récord de velocidad","SRS 2027 Calendar":"Calendario SRS 2027","Calendar":"Calendario","Search":"Buscar","Enquire Now":"Consulta ahora","Sports-Class Racing Series · Download":"Sports-Class Racing Series · Descargar","Add to Calendar":"Añadir al calendario","Download the PDF":"Descargar el PDF","See the Pages":"Ver las páginas","The five rounds":"Las cinco rondas","Lijak":"Lijak",", Slovenia":", Eslovenia","St Jean Montclar":"St Jean Montclar",", France":", Francia","Provisional":"Provisional","Gemona":"Gemona",", Italy":", Italia","Krushevo":"Krushevo",", North Macedonia":", Macedonia del Norte","St André":"St André","The cover: see the page large":"La portada: ver la página en grande","The cover of the SRS 2027 race calendar":"La portada del calendario de carreras SRS 2027","The calendar's pages":"Las páginas del calendario","Jan":"ene.","Feb":"feb.","Mar":"mar.","Apr":"abr.","May":"may.","Jun":"jun.","Jul":"jul.","Aug":"ago.","Sep":"sep.","Oct":"oct.","Nov":"nov.","Dec":"dic.","The pages":"Las páginas","January: see the page large":"Enero: ver la página en grande","January":"Enero","Season opens":"Arranca la temporada","Photo: SRS Tapalpa 2026, Task 6":"Foto: SRS Tapalpa 2026, manga 6","Download":"Descargar","February: see the page large":"Febrero: ver la página en grande","February":"Febrero","March: see the page large":"Marzo: ver la página en grande","March":"Marzo","This month":"Este mes","Photo: SRS Tapalpa 2026, Task 4":"Foto: SRS Tapalpa 2026, manga 4","April: see the page large":"Abril: ver la página en grande","April":"Abril","Next round":"Próxima prueba","· provisional":"· provisional","May: see the page large":"Mayo: ver la página en grande","June: see the page large":"Junio: ver la página en grande","June":"Junio","July: see the page large":"Julio: ver la página en grande","July":"Julio","Photo: SRS Tapalpa 2026, Task 3":"Foto: SRS Tapalpa 2026, manga 3","August: see the page large":"Agosto: ver la página en grande","August":"Agosto","September: see the page large":"Septiembre: ver la página en grande","September":"Septiembre","October: see the page large":"Octubre: ver la página en grande","October":"Octubre","Season complete":"Temporada terminada","November: see the page large":"Noviembre: ver la página en grande","November":"Noviembre","December: see the page large":"Diciembre: ver la página en grande","December":"Diciembre","The Five Rounds":"Las cinco rondas","Slovenia":"Eslovenia","Confirmed":"Confirmada","France":"Francia","Italy":"Italia","North Macedonia":"Macedonia del Norte","The SRS Events Page":"La página de eventos de SRS","The Photographs":"Las fotografías","All From SRS Tapalpa 2026":"Todas de SRS Tapalpa 2026","Every page is a photograph by Aninder Singh / Paragliding Atlas from the Tapalpa round in Mexico. The whole gallery, task by task, is on the event page.":"Cada página es una fotografía de Aninder Singh / Paragliding Atlas de la ronda de Tapalpa en México. La galería completa, manga a manga, está en la página del evento.","See the Tapalpa Photos":"Ver las fotos de Tapalpa","The calendar page, large":"La página del calendario, en grande","The page before":"Página anterior","The next page":"Página siguiente","Close the page":"Cerrar la página","Paragliding Atlas, home":"Paragliding Atlas, inicio","Listen":"Escuchar","Episode Library":"Biblioteca de episodios","Topics":"Temas","Fly With Us":"Vuela con nosotros","Kenya":"Kenia","India":"India","Book a Call":"Reserva una llamada","Mission":"Misión","Partner With Me":"Colabora conmigo","Media":"Medios","Safety & Disclosure":"Seguridad y transparencia","Legal":"Legal","Terms":"Condiciones","Privacy":"Privacidad","Participant Agreement":"Acuerdo del participante","Corrections":"Correcciones","Listen on":"Escuchar en","Castbox":"Castbox","Podbean":"Podbean","Cookies":"Cookies","Sitemap":"Mapa del sitio","Skip to content":"Saltar al contenido","Share":"Compartir","Copy link":"Copiar enlace","Copy this link":"Copiar este enlace","Link copied":"Enlace copiado","Install the app":"Instalar la app","Wind sound":"Sonido del viento","Loading":"Cargando","Next one starts today":"La próxima empieza hoy","Next one starts tomorrow":"La próxima empieza mañana","a second view of Kenya":"una segunda vista de Kenia","footage from Bir Billing":"imágenes de Bir Billing","the canyons seen through it":"los cañones vistos a través de él","the coast seen through it":"la costa vista a través de él","the plateau seen through it":"la meseta vista a través de él","Pause: stay on this place":"Pausa: quedarse en este lugar","Play: go on to the next places":"Reproducir: pasar a los siguientes lugares","Planned":"Previsto","See dates":"Ver fechas","Play the film":"Reproducir el vídeo","Resume the film":"Reanudar el vídeo","Watched":"Visto","Watch again":"Volver a ver","See the photos":"Ver las fotos","Copied":"Copiado","Copy name":"Copiar nombre","Downloaded":"Descargada","Getting it":"Obteniéndola","Ready: tap to save":"Lista: toca para guardar","Saved to Files":"Guardada en Archivos","flying today, photos tonight":"hoy se vuela, fotos esta noche","photos coming":"fotos próximamente","Sending…":"Enviando…","That did not go through.":"No se ha podido enviar.","Send it from your own email app instead":"Envíalo en su lugar desde tu propia app de correo","Task days, or a rough window":"Días de manga o un periodo aproximado","Your Event":"Tu evento","(optional)":"(opcional)","Close menu":"Cerrar el menú","Search episodes, the knowledge base and trips":"Buscar en los episodios, la base de conocimiento y los viajes","Library":"Biblioteca","Mission Statement":"Declaración de misión","Now playing":"Reproduciendo ahora","Back 15 seconds":"Retroceder quince segundos","Forward 15 seconds":"Avanzar quince segundos","Play":"Reproducir","Pause":"Pausa","Close the player":"Cerrar el reproductor","Southbound, back to land":"Rumbo sur, de vuelta para aterrizar","Could not reach the live feed right now. Every episode is in the":"Ahora mismo no se ha podido acceder al feed en directo. Todos los episodios están en la","library":"biblioteca","Play episode":"Reproducir episodio","Series":"Series","Episode":"Episodio","Runtime":"Duración","Chapters":"Capítulos","In series":"En la serie","// Inside":"// Dentro","// Topics":"// Temas","Open the episode":"Abrir el episodio","Share this episode":"Compartir este episodio","Open this episode on the globe":"Abrir este episodio en el globo","Audio episode. This one was never filmed.":"Episodio de audio. Este no se llegó a grabar en vídeo.","Full episode details and show notes coming soon.":"Pronto estarán los detalles completos y las notas del episodio.","Copy failed":"No se ha podido copiar","Sort episodes":"Ordenar episodios","Sort":"Ordenar","Newest":"Más reciente","Oldest":"Más antiguos","A to Z":"De la A a la Z","Z to A":"De la Z a la A","No conversations match":"Ninguna conversación coincide","clear":"quitar","Nothing matches":"Sin coincidencias","Conversation":"Conversación","Hear them say it":"Escúchalo de viva voz","Read it in the episode":"Léelo en el episodio","Playing the clip":"Reproduciendo el fragmento","Hear it again":"Volver a escuchar","Keep listening from the start, in the episode":"Sigue escuchando desde el principio, en el episodio","Another draw":"Otra selección","Show all":"Ver todo","Open menu":"Abrir el menú"},"pat":[["Thank you, your enquiry is with us. We read every one and usually reply within a couple of days, to {1}.","Gracias, hemos recibido tu consulta. Las leemos todas y solemos responder en un par de días, a {1}."],["Opening your email app. If nothing happens, your device may have no mail client set up: email {1}","Abriendo tu app de correo. Si no pasa nada, puede que tu dispositivo no tenga un cliente de correo configurado: escribe a {1}"],["That message is a little long for an email link. Please shorten it, or send it straight to {1}.","Ese mensaje es un poco largo para un enlace de correo. Acórtalo o envíalo directamente a {1}."],["{1#} episodes have no publish date and stay last on date sorts","{1} episodios no tienen fecha de publicación y quedan al final al ordenar por fecha"],["{1#} conversations, the first {2#} here, all in the rows below","{1} conversaciones, las primeras {2} aquí, todas en las filas de abajo"],["{1#} episode has no publish date and stays last on date sorts","{1} episodio no tiene fecha de publicación y queda al final al ordenar por fecha"],["Hear {1} say it at {2}, a clip of {3#} seconds","Escucha a {1} decirlo en el minuto {2}, un fragmento de {3} segundos"],["{1}, {2}, {3} photos and the highlights film","{1}, {2}, {3} fotos y el vídeo resumen"],["See {1}, {2} photos and the highlights film","Ver {1}, {2} fotos y el vídeo resumen"],["{1}, {2}, {3} photo and the highlights film","{1}, {2}, {3} foto y el vídeo resumen"],["Keep listening from {1}, in the episode","Sigue escuchando desde el minuto {1}, en el episodio"],["{1}, {2}, flying today, photos tonight","{1}, {2}, hoy se vuela, fotos esta noche"],["Hear {1} say it at {2}, in the episode","Escucha a {1} decirlo en el minuto {2}, en el episodio"],["{1#} conversations, in the rows below","{1} conversaciones, en las filas de abajo"],["{1#} conversation, in the rows below","{1} conversación, en las filas de abajo"],["{1}, {2}, cancelled, no task flown","{1}, {2}, cancelada, no se voló ninguna manga"],["{1}, Mexico · photos and videos","{1}, México · fotos y vídeos"],["{1} of {2} constellations found","{1} de {2} constelaciones encontradas"],["Hear {1} say it, in the episode","Escucha a {1} decirlo, en el episodio"],["Episode {1#} · {2} · {3#} min","Episodio {1} · {2} · {3} min"],["Read it at {1} in the episode","Léelo en el minuto {1} del episodio"],["All {1} constellations found","Encontradas las {1} constelaciones"],["{1#} episodes, sorted by {2}","{1} episodios, ordenados por {2}"],["{1#} conversations for “{2}”","{1} conversaciones para «{2}»"],["{1#} conversations with {2}","{1} conversaciones con {2}"],["{1#} conversation for “{2}”","{1} conversación para «{2}»"],["{1#} conversation with {2}","{1} conversación con {2}"],["Watch the film again, {1}","Volver a ver el vídeo, {1}"],["Northbound, into Turn {1}","Rumbo norte, hacia el viraje {1}"],["{1#} conversations in {2}","{1} conversaciones en la estantería {2}"],["{1#} conversations on {2}","{1} conversaciones sobre el tema {2}"],["Resume the film from {1}","Reanudar el vídeo desde {1}"],["Open listening mode: {1}","Abrir el modo de escucha: {1}"],["{1#} conversation in {2}","{1} conversación en la estantería {2}"],["{1#} conversation on {2}","{1} conversación sobre el tema {2}"],["{1}, {2}, photos coming","{1}, {2}, fotos próximamente"],["Point at the name: {1}","Señala el nombre: {1}"],["All {1#} conversations","Las {1} conversaciones"],["Show {1#} more of {2#}","Ver {1} más de {2}"],["Episode {1#}, {2}, {3}","Episodio {1}, {2}, {3}"],["Hear it again, at {1}","Volver a escuchar, en el minuto {1}"],["Next one in {1} days","La próxima, en {1} días"],["Playing on from {1}.","Reproduciendo desde {1}."],["{1}, {2}, {3} photos","{1}, {2}, {3} fotos"],["See {1}, {2} photos","Ver {1}, {2} fotos"],["{1}, {2}, {3} photo","{1}, {2}, {3} foto"],["See all {1} photos","Ver las {1} fotos"],["Episode {1#} · {2}","Episodio {1} · {2}"],["Tap the name: {1}","Toca el nombre: {1}"],["{1}, {2}, to come","{1}, {2}, por venir"],["Episode {1#}, {2}","Episodio {1}, {2}"],["{1}, Kenya · {2}","{1}, Kenia · {2}"],["{1}, on YouTube","{1}, en YouTube"],["Hear {1} say it","Escucha a {1} decirlo"],["Paused at {1}","En pausa en {1}"],["Our {1} trip","Nuestro viaje a {1}"],["{1#} chapter","{1} capítulo"],["{1#} of {2#}","{1} de {2}"],["Round {1#}","Ronda {1}"],["Photo: {1}","Foto: {1}"],["Turn {1}","Viraje {1}"],["{1} min","{1} min"],["Mon {1}","Lun. {1}"],["Tue {1}","Mar. {1}"],["Wed {1}","Mié. {1}"],["Thu {1}","Jue. {1}"],["Fri {1}","Vie. {1}"],["Sat {1}","Sáb. {1}"],["Sun {1}","Dom. {1}"],["at {1}","en el minuto {1}"]]}</script>
+<script src="../assets/v4/v4-i18n.js?v=a5bc1c58"></script>
+<!--/i18n-->
+</head>
+<body>
+
+<div class="page-wrap">
+
+<nav>
+  <span class="nav-corner-l"></span>
+  <span class="nav-corner-r"></span>
+  <span class="nav-coords">59.9139°N · 10.7522°E</span>
+  <a href="index.html" class="wordmark"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100"></a>
+  <div class="nav-links v4-nav">
+    <a href="expeditions.html">Expediciones</a>
+    <span class="nav-sep">|</span>
+    <a href="podcast.html">Pódcast</a>
+    <span class="nav-sep">|</span>
+    <a href="knowledge-base.html">Base de conocimiento</a>
+    <span class="nav-sep">|</span>
+    <a href="about.html">Quiénes somos</a>
+    <span class="nav-sep">|</span>
+    <a class="v4-wr" href="record-attempt.html" title="Récord de velocidad"><svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M6 1.5h9"/><path d="M2 5h13"/><path d="M8 8.5h7"/></svg>Récord de velocidad</a>
+    <!-- v4:live --><span class="nav-sep">|</span>
+    <a class="v4-live v4-cal is-here" href="srs-2027-calendar.html" title="Calendario SRS 2027" aria-current="page"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">Calendario SRS 2027</span><span class="v4-live-s" aria-hidden="true">Calendario</span></a><!-- /v4:live -->
+  </div>
+  <!--i18n--><details class="v4-lang"><summary aria-label="Idioma: Español"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>ES</span></summary><ul><li><a href="../srs-2027-calendar.html" hreflang="en" lang="en">English</a></li><li><a href="../de/srs-2027-calendar.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../fr/srs-2027-calendar.html" hreflang="fr" lang="fr">Français</a></li><li><a href="srs-2027-calendar.html" hreflang="es" lang="es" aria-current="true">Español</a></li><li><a href="../zh/srs-2027-calendar.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details><!--/i18n-->
+  <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="Buscar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Buscar</span></button><!-- /v4:search -->
+  <a href="enquire.html" class="nav-cta" data-hover><span>Consulta ahora</span></a>
+</nav>
+<div class="nav-chevron"></div>
+<main id="v4-main">
+
+<!-- chat 29, 23 Nov 2026: the SRS 2027 race calendar (tools/v4_srs_calendar.py). The signature moment: every page
+     of the calendar lies on a glow of its own colours, like a print under a lamp. Reduced motion and no JavaScript
+     show the finished page; without JavaScript a page opens as its large image. -->
+<div class="cal" data-n="13">
+<header class="cal-open">
+  <span class="cal-glow" style="background-image:url(../assets/v4/img/calendar/srs-2027/01-cover-1200.webp?v=6b71cdf0)" aria-hidden="true"></span>
+  <div class="cal-open-in">
+    <div class="cal-open-copy">
+      <span class="kit-kicker">Sports-Class Racing Series · Descargar</span>
+      <h1>Calendario de carreras SRS 2027</h1>
+      <p class="kit-intro">Las cinco rondas de la temporada 2027, mes a mes, sobre fotografías de SRS Tapalpa 2026. Descarga el calendario completo en PDF o cualquier página por separado, o añade las rondas a tu propio calendario.</p>
+      <div class="cal-cta">
+        <a class="btn-solid" href="../assets/v4/img/calendar/srs-2027/srs-2027.ics" download="srs-2027.ics" data-hover><span>Añadir al calendario</span></a>
+        <a class="btn-lines" href="../assets/v4/img/calendar/srs-2027/SRS-2027-Race-Calendar.pdf?v=f3924925" download="SRS-2027-Race-Calendar.pdf" data-hover>Descargar el PDF</a>
+        <a class="btn-lines" href="#january" data-hover>Ver las páginas</a>
+      </div>
+      <ol class="cal-glance" aria-label="Las cinco rondas"><li><span class="cal-g-n">01</span><span class="cal-g-p"><b>Lijak</b><span class="cal-g-c">, Eslovenia</span></span><span class="cal-g-d">15–21 mar</span></li><li class="is-prov"><span class="cal-g-n">02</span><span class="cal-g-p"><b>St Jean Montclar</b><span class="cal-g-c">, Francia</span> <i>Provisional</i></span><span class="cal-g-d">20–27 jun</span></li><li><span class="cal-g-n">03</span><span class="cal-g-p"><b>Gemona</b><span class="cal-g-c">, Italia</span></span><span class="cal-g-d">17–24 jul</span></li><li><span class="cal-g-n">04</span><span class="cal-g-p"><b>Krushevo</b><span class="cal-g-c">, Macedonia del Norte</span></span><span class="cal-g-d">22–29 ago</span></li><li><span class="cal-g-n">05</span><span class="cal-g-p"><b>St André</b><span class="cal-g-c">, Francia</span></span><span class="cal-g-d">12–19 sept</span></li></ol>
+      <p class="cal-fine">Añadir al calendario descarga un pequeño archivo (.ics) con las cinco rondas como eventos de día completo. Lo abren Apple Calendar, Google Calendar y Outlook. El PDF es el calendario completo: 13 páginas, A4 apaisado, 4,9 MB.</p>
+    </div>
+    <a class="cal-open-sheet" id="cover" href="../assets/v4/img/calendar/srs-2027/01-cover-2400.webp?v=ff5e735a" data-cal="0" data-name="Cover" data-dl="SRS-2027-Race-Calendar-Cover.webp" aria-label="La portada: ver la página en grande">
+      <img src="../assets/v4/img/calendar/srs-2027/01-cover-1200.webp?v=6b71cdf0" srcset="../assets/v4/img/calendar/srs-2027/01-cover-1200.webp?v=6b71cdf0 1200w, ../assets/v4/img/calendar/srs-2027/01-cover-2400.webp?v=ff5e735a 2400w" sizes="(max-width:900px) 92vw, 52vw" width="2400" height="1696" alt="La portada del calendario de carreras SRS 2027" fetchpriority="high">
+    </a>
+  </div>
+  <nav class="cal-rail" aria-label="Las páginas del calendario"><ol><li><a href="#january">ene.</a></li><li><a href="#february">feb.</a></li><li><a href="#march">mar.</a></li><li><a href="#april">abr.</a></li><li><a href="#may">may.</a></li><li><a href="#june">jun.</a></li><li><a href="#july">jul.</a></li><li><a href="#august">ago.</a></li><li><a href="#september">sep.</a></li><li><a href="#october">oct.</a></li><li><a href="#november">nov.</a></li><li><a href="#december">dic.</a></li></ol></nav>
+</header>
+
+<section class="cal-sheets" id="pages" aria-label="Las páginas">
+<figure class="cal-sheet cal-b" id="january" data-share-box>
+  <span class="cal-glow" style="background-image:url(../assets/v4/img/calendar/srs-2027/02-january-1200.webp?v=66342cf6)" aria-hidden="true"></span>
+  <a class="cal-page" href="../assets/v4/img/calendar/srs-2027/02-january-2400.webp?v=4be2718c" data-cal="1" aria-label="Enero: ver la página en grande">
+    <img src="../assets/v4/img/calendar/srs-2027/02-january-1200.webp?v=66342cf6" srcset="../assets/v4/img/calendar/srs-2027/02-january-1200.webp?v=66342cf6 1200w, ../assets/v4/img/calendar/srs-2027/02-january-2400.webp?v=4be2718c 2400w" sizes="(max-width:760px) 100vw, min(1500px, 88vw)" width="2400" height="1696" alt="La página de enero de 2027 del calendario de carreras SRS: una vela rosa, naranja y amarilla contra un bosque oscuro, junto a las fechas del mes" loading="lazy" decoding="async">
+  </a>
+  <figcaption>
+    <span class="cal-no">01 / 12</span>
+    <h2 data-t>Enero</h2>
+    <span class="cal-rd"><span class="cal-rd-l">Arranca la temporada</span> <b>Ronda 01</b> Lijak<span class="cal-rd-c">, Eslovenia</span> &middot; <span class="cal-nw">15 to 21 Mar</span></span>
+    <span class="cal-ph">Foto: SRS Tapalpa 2026, manga 6</span>
+    <span class="cal-act">
+      <a class="cal-dl" href="../assets/v4/img/calendar/srs-2027/02-january-2400.webp?v=4be2718c" download="SRS-2027-Race-Calendar-January.webp"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M6.2 9.2 10 13l3.8-3.8M4 16.5h12"/></svg><span>Descargar</span></a>
+      <button type="button" data-share data-share-url="#january" data-share-title="Enero"></button>
+    </span>
+  </figcaption>
+</figure>
+<figure class="cal-sheet cal-c" id="february" data-share-box>
+  <span class="cal-glow" style="background-image:url(../assets/v4/img/calendar/srs-2027/03-february-1200.webp?v=11e30302)" aria-hidden="true"></span>
+  <a class="cal-page" href="../assets/v4/img/calendar/srs-2027/03-february-2400.webp?v=7dc446b6" data-cal="2" aria-label="Febrero: ver la página en grande">
+    <img src="../assets/v4/img/calendar/srs-2027/03-february-1200.webp?v=11e30302" srcset="../assets/v4/img/calendar/srs-2027/03-february-1200.webp?v=11e30302 1200w, ../assets/v4/img/calendar/srs-2027/03-february-2400.webp?v=7dc446b6 2400w" sizes="(max-width:760px) 100vw, min(1500px, 88vw)" width="2400" height="1696" alt="La página de febrero de 2027 del calendario de carreras SRS: una vela naranja y verde azulado, con el suelo desenfocado detrás, junto a las fechas del mes" loading="lazy" decoding="async">
+  </a>
+  <figcaption>
+    <span class="cal-no">02 / 12</span>
+    <h2 data-t>Febrero</h2>
+    <span class="cal-rd"><span class="cal-rd-l">Arranca la temporada</span> <b>Ronda 01</b> Lijak<span class="cal-rd-c">, Eslovenia</span> &middot; <span class="cal-nw">15 to 21 Mar</span></span>
+    <span class="cal-ph">Foto: SRS Tapalpa 2026, manga 6</span>
+    <span class="cal-act">
+      <a class="cal-dl" href="../assets/v4/img/calendar/srs-2027/03-february-2400.webp?v=7dc446b6" download="SRS-2027-Race-Calendar-February.webp"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M6.2 9.2 10 13l3.8-3.8M4 16.5h12"/></svg><span>Descargar</span></a>
+      <button type="button" data-share data-share-url="#february" data-share-title="Febrero"></button>
+    </span>
+  </figcaption>
+</figure>
+<figure class="cal-sheet cal-a" id="march" data-share-box>
+  <span class="cal-glow" style="background-image:url(../assets/v4/img/calendar/srs-2027/04-march-1200.webp?v=a32d60fc)" aria-hidden="true"></span>
+  <a class="cal-page" href="../assets/v4/img/calendar/srs-2027/04-march-2400.webp?v=df0167ef" data-cal="3" aria-label="Marzo: ver la página en grande">
+    <img src="../assets/v4/img/calendar/srs-2027/04-march-1200.webp?v=a32d60fc" srcset="../assets/v4/img/calendar/srs-2027/04-march-1200.webp?v=a32d60fc 1200w, ../assets/v4/img/calendar/srs-2027/04-march-2400.webp?v=df0167ef 2400w" sizes="(max-width:760px) 100vw, min(1500px, 88vw)" width="2400" height="1696" alt="La página de marzo de 2027 del calendario de carreras SRS: una vela blanca y azul en pleno viraje, junto a las fechas del mes" loading="lazy" decoding="async">
+  </a>
+  <figcaption>
+    <span class="cal-no">03 / 12</span>
+    <h2 data-t>Marzo</h2>
+    <span class="cal-rd"><span class="cal-rd-l">Este mes</span> <b>Ronda 01</b> Lijak<span class="cal-rd-c">, Eslovenia</span> &middot; <span class="cal-nw">15 to 21 Mar</span></span>
+    <span class="cal-ph">Foto: SRS Tapalpa 2026, manga 4</span>
+    <span class="cal-act">
+      <a class="cal-dl" href="../assets/v4/img/calendar/srs-2027/04-march-2400.webp?v=df0167ef" download="SRS-2027-Race-Calendar-March.webp"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M6.2 9.2 10 13l3.8-3.8M4 16.5h12"/></svg><span>Descargar</span></a>
+      <button type="button" data-share data-share-url="#march" data-share-title="Marzo"></button>
+    </span>
+  </figcaption>
+</figure>
+<figure class="cal-sheet cal-b" id="april" data-share-box>
+  <span class="cal-glow" style="background-image:url(../assets/v4/img/calendar/srs-2027/05-april-1200.webp?v=36c99864)" aria-hidden="true"></span>
+  <a class="cal-page" href="../assets/v4/img/calendar/srs-2027/05-april-2400.webp?v=c0e89c92" data-cal="4" aria-label="Abril: ver la página en grande">
+    <img src="../assets/v4/img/calendar/srs-2027/05-april-1200.webp?v=36c99864" srcset="../assets/v4/img/calendar/srs-2027/05-april-1200.webp?v=36c99864 1200w, ../assets/v4/img/calendar/srs-2027/05-april-2400.webp?v=c0e89c92 2400w" sizes="(max-width:760px) 100vw, min(1500px, 88vw)" width="2400" height="1696" alt="La página de abril de 2027 del calendario de carreras SRS: un piloto en un arnés carenado negro y rojo, de cerca, junto a las fechas del mes" loading="lazy" decoding="async">
+  </a>
+  <figcaption>
+    <span class="cal-no">04 / 12</span>
+    <h2 data-t>Abril</h2>
+    <span class="cal-rd"><span class="cal-rd-l">Próxima prueba</span> <b>Ronda 02</b> St Jean Montclar<span class="cal-rd-c">, Francia</span> &middot; <span class="cal-nw">20 to 27 Jun</span> · provisional</span>
+    <span class="cal-ph">Foto: SRS Tapalpa 2026, manga 4</span>
+    <span class="cal-act">
+      <a class="cal-dl" href="../assets/v4/img/calendar/srs-2027/05-april-2400.webp?v=c0e89c92" download="SRS-2027-Race-Calendar-April.webp"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M6.2 9.2 10 13l3.8-3.8M4 16.5h12"/></svg><span>Descargar</span></a>
+      <button type="button" data-share data-share-url="#april" data-share-title="Abril"></button>
+    </span>
+  </figcaption>
+</figure>
+<figure class="cal-sheet cal-c" id="may" data-share-box>
+  <span class="cal-glow" style="background-image:url(../assets/v4/img/calendar/srs-2027/06-may-1200.webp?v=937d72e0)" aria-hidden="true"></span>
+  <a class="cal-page" href="../assets/v4/img/calendar/srs-2027/06-may-2400.webp?v=b3a04ec9" data-cal="5" aria-label="Mayo: ver la página en grande">
+    <img src="../assets/v4/img/calendar/srs-2027/06-may-1200.webp?v=937d72e0" srcset="../assets/v4/img/calendar/srs-2027/06-may-1200.webp?v=937d72e0 1200w, ../assets/v4/img/calendar/srs-2027/06-may-2400.webp?v=b3a04ec9 2400w" sizes="(max-width:760px) 100vw, min(1500px, 88vw)" width="2400" height="1696" alt="La página de mayo de 2027 del calendario de carreras SRS: dos velas blancas y azules sobre el bosque, junto a las fechas del mes" loading="lazy" decoding="async">
+  </a>
+  <figcaption>
+    <span class="cal-no">05 / 12</span>
+    <h2 data-t>may.</h2>
+    <span class="cal-rd"><span class="cal-rd-l">Próxima prueba</span> <b>Ronda 02</b> St Jean Montclar<span class="cal-rd-c">, Francia</span> &middot; <span class="cal-nw">20 to 27 Jun</span> · provisional</span>
+    <span class="cal-ph">Foto: SRS Tapalpa 2026, manga 4</span>
+    <span class="cal-act">
+      <a class="cal-dl" href="../assets/v4/img/calendar/srs-2027/06-may-2400.webp?v=b3a04ec9" download="SRS-2027-Race-Calendar-May.webp"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M6.2 9.2 10 13l3.8-3.8M4 16.5h12"/></svg><span>Descargar</span></a>
+      <button type="button" data-share data-share-url="#may" data-share-title="may."></button>
+    </span>
+  </figcaption>
+</figure>
+<figure class="cal-sheet cal-a" id="june" data-share-box>
+  <span class="cal-glow" style="background-image:url(../assets/v4/img/calendar/srs-2027/07-june-1200.webp?v=0c285103)" aria-hidden="true"></span>
+  <a class="cal-page" href="../assets/v4/img/calendar/srs-2027/07-june-2400.webp?v=07b18221" data-cal="6" aria-label="Junio: ver la página en grande">
+    <img src="../assets/v4/img/calendar/srs-2027/07-june-1200.webp?v=0c285103" srcset="../assets/v4/img/calendar/srs-2027/07-june-1200.webp?v=0c285103 1200w, ../assets/v4/img/calendar/srs-2027/07-june-2400.webp?v=07b18221 2400w" sizes="(max-width:760px) 100vw, min(1500px, 88vw)" width="2400" height="1696" alt="La página de junio de 2027 del calendario de carreras SRS: un enjambre de velas rojas, amarillas y verdes sobre las colinas, junto a las fechas del mes" loading="lazy" decoding="async">
+  </a>
+  <figcaption>
+    <span class="cal-no">06 / 12</span>
+    <h2 data-t>Junio</h2>
+    <span class="cal-rd"><span class="cal-rd-l">Este mes</span> <b>Ronda 02</b> St Jean Montclar<span class="cal-rd-c">, Francia</span> &middot; <span class="cal-nw">20 to 27 Jun</span> · provisional</span>
+    <span class="cal-ph">Foto: SRS Tapalpa 2026, manga 4</span>
+    <span class="cal-act">
+      <a class="cal-dl" href="../assets/v4/img/calendar/srs-2027/07-june-2400.webp?v=07b18221" download="SRS-2027-Race-Calendar-June.webp"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M6.2 9.2 10 13l3.8-3.8M4 16.5h12"/></svg><span>Descargar</span></a>
+      <button type="button" data-share data-share-url="#june" data-share-title="Junio"></button>
+    </span>
+  </figcaption>
+</figure>
+<figure class="cal-sheet cal-b" id="july" data-share-box>
+  <span class="cal-glow" style="background-image:url(../assets/v4/img/calendar/srs-2027/08-july-1200.webp?v=52f59d98)" aria-hidden="true"></span>
+  <a class="cal-page" href="../assets/v4/img/calendar/srs-2027/08-july-2400.webp?v=aa4a92d8" data-cal="7" aria-label="Julio: ver la página en grande">
+    <img src="../assets/v4/img/calendar/srs-2027/08-july-1200.webp?v=52f59d98" srcset="../assets/v4/img/calendar/srs-2027/08-july-1200.webp?v=52f59d98 1200w, ../assets/v4/img/calendar/srs-2027/08-july-2400.webp?v=aa4a92d8 2400w" sizes="(max-width:760px) 100vw, min(1500px, 88vw)" width="2400" height="1696" alt="La página de julio de 2027 del calendario de carreras SRS: una vela naranja, amarilla y blanca vista de lado, junto a las fechas del mes" loading="lazy" decoding="async">
+  </a>
+  <figcaption>
+    <span class="cal-no">07 / 12</span>
+    <h2 data-t>Julio</h2>
+    <span class="cal-rd"><span class="cal-rd-l">Este mes</span> <b>Ronda 03</b> Gemona<span class="cal-rd-c">, Italia</span> &middot; <span class="cal-nw">17 to 24 Jul</span></span>
+    <span class="cal-ph">Foto: SRS Tapalpa 2026, manga 3</span>
+    <span class="cal-act">
+      <a class="cal-dl" href="../assets/v4/img/calendar/srs-2027/08-july-2400.webp?v=aa4a92d8" download="SRS-2027-Race-Calendar-July.webp"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M6.2 9.2 10 13l3.8-3.8M4 16.5h12"/></svg><span>Descargar</span></a>
+      <button type="button" data-share data-share-url="#july" data-share-title="Julio"></button>
+    </span>
+  </figcaption>
+</figure>
+<figure class="cal-sheet cal-c" id="august" data-share-box>
+  <span class="cal-glow" style="background-image:url(../assets/v4/img/calendar/srs-2027/09-august-1200.webp?v=94d52975)" aria-hidden="true"></span>
+  <a class="cal-page" href="../assets/v4/img/calendar/srs-2027/09-august-2400.webp?v=83139178" data-cal="8" aria-label="Agosto: ver la página en grande">
+    <img src="../assets/v4/img/calendar/srs-2027/09-august-1200.webp?v=94d52975" srcset="../assets/v4/img/calendar/srs-2027/09-august-1200.webp?v=94d52975 1200w, ../assets/v4/img/calendar/srs-2027/09-august-2400.webp?v=83139178 2400w" sizes="(max-width:760px) 100vw, min(1500px, 88vw)" width="2400" height="1696" alt="La página de agosto de 2027 del calendario de carreras SRS: una vela naranja sobre campos e invernaderos, junto a las fechas del mes" loading="lazy" decoding="async">
+  </a>
+  <figcaption>
+    <span class="cal-no">08 / 12</span>
+    <h2 data-t>Agosto</h2>
+    <span class="cal-rd"><span class="cal-rd-l">Este mes</span> <b>Ronda 04</b> Krushevo<span class="cal-rd-c">, Macedonia del Norte</span> &middot; <span class="cal-nw">22 to 29 Aug</span></span>
+    <span class="cal-ph">Foto: SRS Tapalpa 2026, manga 3</span>
+    <span class="cal-act">
+      <a class="cal-dl" href="../assets/v4/img/calendar/srs-2027/09-august-2400.webp?v=83139178" download="SRS-2027-Race-Calendar-August.webp"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M6.2 9.2 10 13l3.8-3.8M4 16.5h12"/></svg><span>Descargar</span></a>
+      <button type="button" data-share data-share-url="#august" data-share-title="Agosto"></button>
+    </span>
+  </figcaption>
+</figure>
+<figure class="cal-sheet cal-a" id="september" data-share-box>
+  <span class="cal-glow" style="background-image:url(../assets/v4/img/calendar/srs-2027/10-september-1200.webp?v=e796b35e)" aria-hidden="true"></span>
+  <a class="cal-page" href="../assets/v4/img/calendar/srs-2027/10-september-2400.webp?v=82305be2" data-cal="9" aria-label="Septiembre: ver la página en grande">
+    <img src="../assets/v4/img/calendar/srs-2027/10-september-1200.webp?v=e796b35e" srcset="../assets/v4/img/calendar/srs-2027/10-september-1200.webp?v=e796b35e 1200w, ../assets/v4/img/calendar/srs-2027/10-september-2400.webp?v=82305be2 2400w" sizes="(max-width:760px) 100vw, min(1500px, 88vw)" width="2400" height="1696" alt="La página de septiembre de 2027 del calendario de carreras SRS: un enjambre de velas en un cielo azul por encima de las nubes, junto a las fechas del mes" loading="lazy" decoding="async">
+  </a>
+  <figcaption>
+    <span class="cal-no">09 / 12</span>
+    <h2 data-t>Septiembre</h2>
+    <span class="cal-rd"><span class="cal-rd-l">Este mes</span> <b>Ronda 05</b> St André<span class="cal-rd-c">, Francia</span> &middot; <span class="cal-nw">12 to 19 Sep</span></span>
+    <span class="cal-ph">Foto: SRS Tapalpa 2026, manga 3</span>
+    <span class="cal-act">
+      <a class="cal-dl" href="../assets/v4/img/calendar/srs-2027/10-september-2400.webp?v=82305be2" download="SRS-2027-Race-Calendar-September.webp"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M6.2 9.2 10 13l3.8-3.8M4 16.5h12"/></svg><span>Descargar</span></a>
+      <button type="button" data-share data-share-url="#september" data-share-title="Septiembre"></button>
+    </span>
+  </figcaption>
+</figure>
+<figure class="cal-sheet cal-b" id="october" data-share-box>
+  <span class="cal-glow" style="background-image:url(../assets/v4/img/calendar/srs-2027/11-october-1200.webp?v=33cc6021)" aria-hidden="true"></span>
+  <a class="cal-page" href="../assets/v4/img/calendar/srs-2027/11-october-2400.webp?v=a49d7a05" data-cal="10" aria-label="Octubre: ver la página en grande">
+    <img src="../assets/v4/img/calendar/srs-2027/11-october-1200.webp?v=33cc6021" srcset="../assets/v4/img/calendar/srs-2027/11-october-1200.webp?v=33cc6021 1200w, ../assets/v4/img/calendar/srs-2027/11-october-2400.webp?v=a49d7a05 2400w" sizes="(max-width:760px) 100vw, min(1500px, 88vw)" width="2400" height="1696" alt="La página de octubre de 2027 del calendario de carreras SRS: un piloto en un arnés carenado amarillo bajo una vela verde lima, con estelas de luz detrás de él, junto a las fechas del mes" loading="lazy" decoding="async">
+  </a>
+  <figcaption>
+    <span class="cal-no">10 / 12</span>
+    <h2 data-t>Octubre</h2>
+    <span class="cal-rd is-done">Temporada terminada</span>
+    <span class="cal-ph">Foto: SRS Tapalpa 2026, manga 3</span>
+    <span class="cal-act">
+      <a class="cal-dl" href="../assets/v4/img/calendar/srs-2027/11-october-2400.webp?v=a49d7a05" download="SRS-2027-Race-Calendar-October.webp"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M6.2 9.2 10 13l3.8-3.8M4 16.5h12"/></svg><span>Descargar</span></a>
+      <button type="button" data-share data-share-url="#october" data-share-title="Octubre"></button>
+    </span>
+  </figcaption>
+</figure>
+<figure class="cal-sheet cal-c" id="november" data-share-box>
+  <span class="cal-glow" style="background-image:url(../assets/v4/img/calendar/srs-2027/12-november-1200.webp?v=77f157a6)" aria-hidden="true"></span>
+  <a class="cal-page" href="../assets/v4/img/calendar/srs-2027/12-november-2400.webp?v=05c6af83" data-cal="11" aria-label="Noviembre: ver la página en grande">
+    <img src="../assets/v4/img/calendar/srs-2027/12-november-1200.webp?v=77f157a6" srcset="../assets/v4/img/calendar/srs-2027/12-november-1200.webp?v=77f157a6 1200w, ../assets/v4/img/calendar/srs-2027/12-november-2400.webp?v=05c6af83 2400w" sizes="(max-width:760px) 100vw, min(1500px, 88vw)" width="2400" height="1696" alt="La página de noviembre de 2027 del calendario de carreras SRS: un piloto en un arnés carenado amarillo bajo una vela amarilla, visto desde arriba sobre hileras de invernaderos, junto a las fechas del mes" loading="lazy" decoding="async">
+  </a>
+  <figcaption>
+    <span class="cal-no">11 / 12</span>
+    <h2 data-t>Noviembre</h2>
+    <span class="cal-rd is-done">Temporada terminada</span>
+    <span class="cal-ph">Foto: SRS Tapalpa 2026, manga 6</span>
+    <span class="cal-act">
+      <a class="cal-dl" href="../assets/v4/img/calendar/srs-2027/12-november-2400.webp?v=05c6af83" download="SRS-2027-Race-Calendar-November.webp"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M6.2 9.2 10 13l3.8-3.8M4 16.5h12"/></svg><span>Descargar</span></a>
+      <button type="button" data-share data-share-url="#november" data-share-title="Noviembre"></button>
+    </span>
+  </figcaption>
+</figure>
+<figure class="cal-sheet cal-a" id="december" data-share-box>
+  <span class="cal-glow" style="background-image:url(../assets/v4/img/calendar/srs-2027/13-december-1200.webp?v=354f80dc)" aria-hidden="true"></span>
+  <a class="cal-page" href="../assets/v4/img/calendar/srs-2027/13-december-2400.webp?v=1d1d193c" data-cal="12" aria-label="Diciembre: ver la página en grande">
+    <img src="../assets/v4/img/calendar/srs-2027/13-december-1200.webp?v=354f80dc" srcset="../assets/v4/img/calendar/srs-2027/13-december-1200.webp?v=354f80dc 1200w, ../assets/v4/img/calendar/srs-2027/13-december-2400.webp?v=1d1d193c 2400w" sizes="(max-width:760px) 100vw, min(1500px, 88vw)" width="2400" height="1696" alt="La página de diciembre de 2027 del calendario de carreras SRS: un piloto en un arnés carenado bajo una vela verde lima, con el cielo diurno retocado en colores de atardecer, junto a las fechas del mes" loading="lazy" decoding="async">
+  </a>
+  <figcaption>
+    <span class="cal-no">12 / 12</span>
+    <h2 data-t>Diciembre</h2>
+    <span class="cal-rd is-done">Temporada terminada</span>
+    <span class="cal-ph">Foto: SRS Tapalpa 2026, manga 6</span>
+    <span class="cal-act">
+      <a class="cal-dl" href="../assets/v4/img/calendar/srs-2027/13-december-2400.webp?v=1d1d193c" download="SRS-2027-Race-Calendar-December.webp"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M6.2 9.2 10 13l3.8-3.8M4 16.5h12"/></svg><span>Descargar</span></a>
+      <button type="button" data-share data-share-url="#december" data-share-title="Diciembre"></button>
+    </span>
+  </figcaption>
+</figure>
+</section>
+
+<section class="kit-band cal-rounds" id="rounds" aria-labelledby="cal-rounds-t">
+  <div class="kit-in">
+    <div class="kit-head"><span class="kit-kicker">SRS 2027</span><h2 class="kit-title" id="cal-rounds-t">Las cinco rondas</h2></div>
+    <ol class="cal-r"><li><span class="cal-r-n">Ronda 01</span><b>Lijak</b><span class="cal-r-c">Eslovenia</span><span class="cal-r-d">15–21 mar 2027</span><span class="cal-r-s">Confirmada</span></li><li class="is-prov"><span class="cal-r-n">Ronda 02</span><b>St Jean Montclar</b><span class="cal-r-c">Francia</span><span class="cal-r-d">20–27 jun 2027</span><span class="cal-r-s">Provisional</span></li><li><span class="cal-r-n">Ronda 03</span><b>Gemona</b><span class="cal-r-c">Italia</span><span class="cal-r-d">17–24 jul 2027</span><span class="cal-r-s">Confirmada</span></li><li><span class="cal-r-n">Ronda 04</span><b>Krushevo</b><span class="cal-r-c">Macedonia del Norte</span><span class="cal-r-d">22–29 ago 2027</span><span class="cal-r-s">Confirmada</span></li><li><span class="cal-r-n">Ronda 05</span><b>St André</b><span class="cal-r-c">Francia</span><span class="cal-r-d">12–19 sept 2027</span><span class="cal-r-s">Confirmada</span></li></ol>
+    <div class="cal-cta">
+      <a class="btn-solid" href="../assets/v4/img/calendar/srs-2027/srs-2027.ics" download="srs-2027.ics" data-hover><span>Añadir al calendario</span></a>
+      <a class="btn-lines" href="https://sportsracingseries.org/events/" target="_blank" rel="noopener" data-hover>La página de eventos de SRS</a>
+    </div>
+    <p class="cal-fine">Fechas según figuran en sportsracingseries.org/events a 23 nov 2026. St Jean Montclar aparece allí como provisional; consulta la página de SRS antes de reservar nada.</p>
+  </div>
+</section>
+
+<section class="kit-band cal-foot" aria-labelledby="cal-foot-t">
+  <div class="kit-in">
+    <div class="kit-head"><span class="kit-kicker">Las fotografías</span><h2 class="kit-title" id="cal-foot-t">Todas de SRS Tapalpa 2026</h2>
+      <p class="kit-intro">Cada página es una fotografía de Aninder Singh / Paragliding Atlas de la ronda de Tapalpa en México. La galería completa, manga a manga, está en la página del evento.</p></div>
+    <div class="cal-cta"><a class="btn-lines" href="media-srs-tapalpa-2026.html" data-hover>Ver las fotos de Tapalpa</a></div>
+  </div>
+</section>
+
+<dialog class="cal-lb" id="cal-lb" aria-label="La página del calendario, en grande">
+  <div class="cal-lb-s"><img alt="" draggable="false"></div>
+  <div class="cal-lb-bar">
+    <span class="cal-lb-c" aria-live="polite"></span>
+    <a class="cal-dl cal-lb-dl" href="#" download><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M6.2 9.2 10 13l3.8-3.8M4 16.5h12"/></svg><span>Descargar</span></a>
+    <button type="button" data-share class="cal-lb-sh"></button>
+  </div>
+  <button class="cal-lb-n cal-lb-p" type="button" aria-label="Página anterior"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
+  <button class="cal-lb-n cal-lb-nx" type="button" aria-label="Página siguiente"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
+  <button class="cal-lb-x" type="button" aria-label="Cerrar la página"></button>
+</dialog>
+</div>
+
+<!--i18n--><div class="v4-i18n-note" role="note"><p>Traducido del inglés. <a href="../srs-2027-calendar.html" hreflang="en" lang="en">Leer la página en inglés</a><span aria-hidden="true"> · </span><a href="../corrections.html">Informar de un error de traducción</a></p><p class="v4-i18n-bind">Nuestras páginas de condiciones, privacidad y seguridad están en inglés. La versión en inglés es la vinculante.</p></div><!--/i18n-->
+</main>
+</div><!-- /.page-wrap -->
+
+<footer><!--v4f-->
+  <div class="footer-content v4f-on">
+  <div class="footer-top">
+    <div class="footer-col footer-brand">
+      <a href="index.html" class="wordmark" aria-label="Paragliding Atlas, inicio"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100" loading="lazy"></a>
+      <p class="footer-tagline">Touch The Sky With Glory</p>
+      <p class="footer-addr">Paragliding Atlas · Org. nr 937116934<br>Olav Troviks Vei M 68, 0864 Oslo, Noruega</p>
+    </div>
+    <div class="footer-col">
+      <h2>Escuchar</h2>
+      <a href="podcast.html">Pódcast</a>
+      <a href="library.html">Biblioteca de episodios</a>
+      <a href="tags.html">Temas</a>
+      <a href="knowledge-base.html">Base de conocimiento</a>
+    </div>
+    <div class="footer-col">
+      <h2>Vuela con nosotros</h2>
+      <a href="destinations/kenya.html">Kenia</a>
+      <a href="destinations/india.html">India</a>
+      <a href="destinations/panchgani.html">Panchgani</a>
+      <a href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Reserva una llamada</a>
+    </div>
+    <div class="footer-col">
+      <h2>Atlas</h2>
+      <a href="about.html">Quiénes somos</a>
+      <a href="mission.html">Misión</a>
+      <a href="partners.html">Colabora conmigo</a>
+      <a href="media.html">Medios</a>
+      <a href="../safety-and-disclosure.html" hreflang="en" title="La versión en inglés es la vinculante.">Seguridad y transparencia<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+    </div>
+    <div class="footer-col">
+      <h2>Legal</h2>
+      <a href="../terms.html" hreflang="en" title="La versión en inglés es la vinculante.">Condiciones<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../privacy-policy.html" hreflang="en" title="La versión en inglés es la vinculante.">Privacidad<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../participant-agreement.html" hreflang="en" title="La versión en inglés es la vinculante.">Acuerdo del participante<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="corrections.html">Correcciones</a>
+    </div>
+  </div>
+  <div class="v4f-k"><span class="footer-listen-label">Escuchar en</span></div>
+  <div class="footer-bottom v4f">
+    <div class="v4f-ls"><a href="https://www.youtube.com/@ParaglidingAtlas" target="_blank" rel="noopener">YouTube</a><a href="https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec" target="_blank" rel="noopener">Spotify</a><a href="https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445" target="_blank" rel="noopener">Castbox</a><a href="https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast" target="_blank" rel="noopener">Podbean</a><a href="https://www.patreon.com/cw/ParaglidingAtlas" target="_blank" rel="noopener">Patreon</a></div>
+    <div class="v4f-lg"><a href="../cookie-policy.html" hreflang="en" title="La versión en inglés es la vinculante.">Cookies<span class="v4-en" lang="en" aria-hidden="true">EN</span></a><a href="sitemap.html">Mapa del sitio</a><span>© Paragliding Atlas <span data-year>2026</span></span></div>
+  </div>
+  </div>
+<!--/v4f-->
+</footer>
+
+<script src="../script.js?v=f322c4be"></script>
+<!-- nav-menu -->
+<script defer src="../nav-menu.js?v=001fbbf6"></script>
+<!-- /nav-menu -->
+<script defer src="../assets/v4/v4-share.js?v=16cf5afc"></script>
+<script defer src="../newsletter.js?v=d28c01a5"></script>
+<script defer src="../assets/v4/v4-media.js?v=f3821e79"></script>
+<script defer src="../assets/v4/v4-calendar.js?v=056caac5"></script>
+</body>
+</html>

@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<!--v4ld--><style>.v4ld{position:fixed;inset:0;z-index:2147483000;color:#f6f4f4;opacity:0;transition:opacity .3s cubic-bezier(.16,1,.3,1)}.v4ld.on{opacity:1}.v4ld svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.v4ld-a,.v4ld-b{position:absolute;left:0;right:0;background:#141519;transition:transform .75s cubic-bezier(.16,1,.3,1)}.v4ld-a{top:0}.v4ld-b{bottom:0}.v4ld.open .v4ld-a{transform:translateY(-101%)}.v4ld.open .v4ld-b{transform:translateY(101%)}.v4ld svg,.v4ld-n,.v4ld-p,.v4ld-w{transition:opacity .35s}.v4ld.open svg,.v4ld.open .v4ld-n,.v4ld.open .v4ld-p,.v4ld.open .v4ld-w{opacity:0}.v4ld-n{position:absolute;left:0;right:0;top:27%;text-align:center;padding:0 16px;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.5em;text-indent:.5em;text-transform:uppercase}.v4ld-n small{display:block;margin-top:1.1em;font-size:10px;letter-spacing:.32em;text-indent:.32em;color:#8d8c92}.v4ld-p{position:absolute;font:11px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;color:#c9c7cc;transform:translate(10px,-170%);font-variant-numeric:tabular-nums;white-space:nowrap}.v4ld-p i{font-style:normal;color:#8d8c92}.v4ld-w{position:absolute;left:0;right:0;top:12%;text-align:center;font:800 min(25vw,23rem)/1 Poppins,system-ui,sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(246,244,244,.32);white-space:nowrap}.v4ld-n{text-wrap:balance}@media (max-width:700px){.v4ld-w{top:18%}.v4ld-n{letter-spacing:.3em;text-indent:.3em}.v4ld-n small{letter-spacing:.2em;text-indent:.2em}}</style><script type="application/json" id="v4ld-c">{"k":"page","n":"Médias"}</script><script>(function(){var d=document,w=window,C=JSON.parse(d.getElementById("v4ld-c").textContent);
+try{if(sessionStorage.getItem("v4ld"))return}catch(e){}
+var ready=false,tR=0,fi=null,el,t0,tl,raf=0,P=0,Pr=-1,reduce=w.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function go(){if(!ready){ready=true;tR=performance.now()}}
+function first(){var a=d.body?d.body.querySelectorAll("img,video[poster]"):[];for(var i=0;i<a.length;i++){var x=a[i];if(x.closest("nav")||(x.tagName=="IMG"&&x.loading=="lazy"))continue;return x}return null}
+function watch(){if(watch.on||d.readyState=="loading")return;watch.on=1;var x=first();if(!x){go();return}
+ if(x.tagName=="VIDEO"){fi=new Image();fi.src=x.poster}else fi=x;
+ if(fi.decode)fi.decode().then(go,go);else if(fi.complete)go();else{fi.addEventListener("load",go);fi.addEventListener("error",go)}}
+d.addEventListener("readystatechange",watch);w.addEventListener("load",go);watch();
+function share(){var im=d.images,n=0,k=0;for(var i=0;i<im.length;i++){if(im[i].loading=="lazy")continue;n++;if(im[i].complete)k++}
+ var f=d.fonts&&d.fonts.status=="loaded"?1:0;return Math.min(.9,(k+f+(d.readyState!="loading"?1:0))/(n+2))}
+function ns(t,a){var e=d.createElementNS("http://www.w3.org/2000/svg",t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function show(){if(ready)return;try{sessionStorage.setItem("v4ld","1")}catch(e){}
+ el=d.createElement("div");el.className="v4ld";el.setAttribute("role","status");el.setAttribute("aria-label","Loading");
+ var W=1000,H=600,s=ns("svg",{viewBox:"0 0 1000 600",preserveAspectRatio:"none","aria-hidden":"true"}),line,len=0,cols=[],tipY=360,x0=0,x1=1000;
+ if(C.k=="trip"){var pts=C.r||[],dd="";if(pts.length){for(var i=0;i<pts.length;i++)dd+=(i?"L":"M")+(i/(pts.length-1)*1000).toFixed(1)+" "+(400-pts[i]*150).toFixed(1)}else dd="M0 360L1000 360";
+  line=ns("path",{d:dd,fill:"none",stroke:"#ff7517","stroke-width":"1.2","stroke-linejoin":"round"});s.appendChild(line)}
+ else if(C.k=="home"){tipY=560;x0=50;x1=950;s.appendChild(ns("line",{x1:50,y1:560,x2:950,y2:560,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  line=ns("line",{x1:50,y1:560,x2:50,y2:560,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ else if(C.k=="listen"){tipY=520;x0=60;x1=940;s.appendChild(ns("line",{x1:60,y1:520,x2:940,y2:520,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  (C.c||[]).forEach(function(c){var l=ns("line",{x1:60+c[0]*880,x2:60+c[0]*880,y1:520,y2:520,stroke:"#ff7517","stroke-width":"1.2","vector-effect":"non-scaling-stroke"});l._h=c[1];l._x=60+c[0]*880;s.appendChild(l);cols.push(l)})}
+ else{tipY=360;x0=300;x1=700;line=ns("line",{x1:300,y1:360,x2:300,y2:360,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ var cut=(C.k=="trip"?400:tipY)/6,A=d.createElement("div"),B=d.createElement("div");A.className="v4ld-a";B.className="v4ld-b";A.style.height=cut+"%";B.style.height=(100-cut)+"%";el.appendChild(A);el.appendChild(B);
+ el.appendChild(s);
+ if(C.k=="home"&&C.w){var wd=d.createElement("div");wd.className="v4ld-w";wd.setAttribute("aria-hidden","true");wd.textContent=C.w;el.appendChild(wd)}
+ var nm=d.createElement("div");nm.className="v4ld-n";nm.textContent=C.n;if(C.f){var sm=d.createElement("small");sm.textContent=C.f;nm.appendChild(sm)}if(C.k!="home")el.appendChild(nm);
+ var pc=d.createElement("div");pc.className="v4ld-p";pc.setAttribute("aria-hidden","true");el.appendChild(pc);
+ (d.body||d.documentElement).appendChild(el);if(line&&line.getTotalLength&&C.k=="trip"){len=line.getTotalLength();line.style.strokeDasharray=len;line.style.strokeDashoffset=len}
+ el.addEventListener("click",out);requestAnimationFrame(function(){el.classList.add("on")});t0=tl=performance.now();
+ function frame(now){var t=now-t0,k=0,x;
+  if(!ready&&fi&&fi.complete&&fi.naturalWidth)go();
+  if(!ready){var a=Math.max(share(),.9*(1-Math.exp(-t/700)));P=reduce?a:P+(a-P)*(1-Math.exp(-Math.max(0,now-tl)/120))}
+  else{if(Pr<0)Pr=P;k=Math.min(1,Math.max(0,(now-tR)/300));P=reduce||k>=1?1:Pr+(1-Pr)*(1-Math.pow(1-k,3))}
+  tl=now;
+  if(C.k=="trip"){line.style.strokeDashoffset=(len*(1-P)).toFixed(1);var pt=line.getPointAtLength(len*P);x=pt.x;tipY=pt.y}
+  else if(C.k=="listen"){x=x0+(x1-x0)*P;cols.forEach(function(l){var k=Math.max(0,Math.min(1,(x-l._x)/80));l.setAttribute("y2",(520-l._h*170*(1-Math.pow(1-k,3))).toFixed(1))})}
+  else{x=x0+(x1-x0)*P;line.setAttribute("x2",x.toFixed(1))}
+  pc.style.left="min("+(x/10)+"%,calc(100% - 3.5rem))";pc.style.top=(tipY/6)+"%";pc.innerHTML=Math.round(P*100)+"<i>%</i>";
+  if((ready&&k>=1)||t>1500){out();return}raf=requestAnimationFrame(frame)}
+ raf=requestAnimationFrame(frame)}
+function out(){if(!el||el._out)return;el._out=1;cancelAnimationFrame(raf);
+ if(reduce)el.classList.remove("on");else el.classList.add("open");setTimeout(function(){if(el&&el.parentNode)el.parentNode.removeChild(el)},reduce?350:850)}
+setTimeout(show,500)})();</script><!--/v4ld-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Médias : Paragliding Atlas</title>
+<meta name="description" content="Couverture de compétitions par Paragliding Atlas pour les organisateurs et les sponsors : vidéos des temps forts chaque jour, commentaires en direct et photos, diffusés en publications conjointes sur vos réseaux et les nôtres.">
+<link rel="canonical" href="https://paraglidingatlas.com/fr/media.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Médias">
+<meta property="og:description" content="Couverture de compétitions par Paragliding Atlas pour les organisateurs et les sponsors : vidéos des temps forts chaque jour, commentaires en direct et photos, diffusés en publications conjointes sur vos réseaux et les nôtres.">
+<meta property="og:image" content="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T2_133-2-1600.webp">
+<meta property="og:url" content="https://paraglidingatlas.com/fr/media.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/v4/img/favicon-96.png">
+<link rel="apple-touch-icon" href="../assets/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#141519">
+<link rel="alternate" type="application/rss+xml" title="Podcast Paragliding Atlas" href="https://anchor.fm/s/ed1344d8/podcast/rss">
+<link rel="preload" href="../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts.css?v=1f73ef11">
+<link rel="stylesheet" href="../styles.css?v=1801ed60">
+<link rel="stylesheet" href="../assets/v4/v2.css?v=bb99878b"><!--v4u-css--><style>@media (max-width:760px){html body :is(.v2-tour-tag,.cta-hud-tag,.band .chips .lab){font-size:var(--fs-micro)}}</style><!--/v4u-css-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://paraglidingatlas.com/media.html#webpage", "name": "Media", "url": "https://paraglidingatlas.com/fr/media.html", "description": "Comp coverage by Paragliding Atlas for organisers and sponsors: daily highlight videos, live commentary and stills, published as joint posts on your channels and ours.", "isPartOf": {"@id": "https://paraglidingatlas.com/#website"}, "publisher": {"@id": "https://paraglidingatlas.com/#organization"}, "inLanguage": "fr", "dateModified": "2026-11-03"}</script>
+<link rel="stylesheet" href="../assets/v4/v4-media.css?v=052905a0">
+<link rel="stylesheet" href="../assets/v4/v4-share.css?v=13b99985">
+<link rel="stylesheet" href="../assets/v4/v4-gallery.css?v=791a47b2" media="print" onload="this.media='all'">
+<!-- site-schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://paraglidingatlas.com/#organization",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "email": "aninder@paraglidingatlas.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://paraglidingatlas.com/assets/logo/atlas-logo-white.png"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Aninder Singh"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Olav Troviks Vei M 68",
+    "postalCode": "0864",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+   },
+   "identifier": "937116934",
+   "sameAs": [
+    "https://www.youtube.com/@ParaglidingAtlas",
+    "https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803",
+    "https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec",
+    "https://www.patreon.com/cw/ParaglidingAtlas",
+    "https://www.instagram.com/anindersingh13",
+    "https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445",
+    "https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://paraglidingatlas.com/#website",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "inLanguage": "fr",
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   }
+  }
+ ]
+}
+</script>
+<!-- /site-schema --><script defer src="../assets/v4/v2.js?v=f83a077a"></script>
+<script src="../assets/v4/v2-immersive.js?v=5241f4af"></script>
+<!-- app --><link rel="manifest" href="../assets/v4/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/v4/img/app-180.png">
+<script defer src="../assets/v4/pwa.js?v=7c836a4a"></script><!-- /app -->
+<!--i18n-->
+<link rel="alternate" hreflang="en" href="https://paraglidingatlas.com/media.html">
+<link rel="alternate" hreflang="de" href="https://paraglidingatlas.com/de/media.html">
+<link rel="alternate" hreflang="fr" href="https://paraglidingatlas.com/fr/media.html">
+<link rel="alternate" hreflang="es" href="https://paraglidingatlas.com/es/media.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://paraglidingatlas.com/zh/media.html">
+<link rel="alternate" hreflang="x-default" href="https://paraglidingatlas.com/media.html">
+<link rel="stylesheet" href="../assets/v4/v4-i18n.css?v=ba8320ff">
+<script defer src="../assets/v4/v4-lang-hint.js?v=52f72baa"></script>
+<script type="application/json" id="v4-i18n-d">{"lang":"fr","exact":{"Media":"Médias","Media: Paragliding Atlas":"Médias : Paragliding Atlas","Comp coverage by Paragliding Atlas for organisers and sponsors: daily highlight videos, live commentary and stills, published as joint posts on your channels and ours.":"Couverture de compétitions par Paragliding Atlas pour les organisateurs et les sponsors : vidéos des temps forts chaque jour, commentaires en direct et photos, diffusés en publications conjointes sur vos réseaux et les nôtres.","Paragliding Atlas Podcast":"Podcast Paragliding Atlas","Expeditions":"Expéditions","Podcast":"Podcast","Knowledge Base":"Base de connaissances","About":"À propos","Speed Record":"Record de vitesse","SRS 2027 Calendar":"Calendrier SRS 2027","Calendar":"Calendrier","Search":"Rechercher","Enquire Now":"Se renseigner","Daily Highlights":"Temps forts du jour","A video each task day, social clips and a results newsletter":"Une vidéo à chaque jour de manche, des clips pour les réseaux et une newsletter des résultats","Next":"Suivant","Media · For organisers and sponsors":"Médias · Pour les organisateurs et les sponsors","Highlights every task day, live commentary and stills, as joint posts on your channels and ours.":"Temps forts à chaque jour de manche, commentaires en direct et photos, en publications conjointes sur vos réseaux et les nôtres.","Check dates for your event":"Vérifier les dates de votre événement","Book a Call":"Réserver un appel","SRS, the Sports-Class Racing Series":"SRS, la Sports-Class Racing Series","The Paragliding World Cup":"La Paragliding World Cup","Covered for":"Couvertures réalisées pour","views":"vues","PWC Super Final":"Super Final PWC","one task day film":"un film d’un jour de manche","live":"en direct","What your event gets":"Ce que reçoit votre événement","Four Pieces Of Coverage":"Quatre volets de couverture","Before the race":"Avant la course","The host of the Paragliding Atlas podcast":"L’animateur du podcast Paragliding Atlas","Pre-Race Show":"L’émission d’avant-course","A podcast episode on your venue and its conditions":"Un épisode de podcast sur votre site et ses conditions","Every task day":"Chaque jour de manche","An orange and black wing between white clouds, SRS Piedrahita 2026":"Une aile orange et noire entre des nuages blancs, SRS Piedrahita 2026","After the race":"Après la course","The gaggle, dozens of wings in the blue":"La grappe, des dizaines d’ailes dans le bleu","Aftermovie":"Aftermovie","Task details, racing strategies, leaderboard standings, fun factor":"Détails de la manche, stratégies de course, classement, bonne humeur","Mid-season":"Mi-saison","A pilot in harness at launch among the crowd":"Un pilote en sellette au décollage au milieu de la foule","Race Behind The Race":"La course derrière la course","Behind the scenes and athlete showreels":"Coulisses et montages vidéo sur les athlètes","Everything goes out as joint posts on your channels and on Paragliding Atlas.":"Tout est diffusé en publications conjointes sur vos réseaux et sur Paragliding Atlas.","Packages":"Formules","Pick Your Coverage, Grow It Later":"Choisissez votre couverture, étoffez-la plus tard","Each package shows what you get. The price is agreed per event, on a call. Start with what your budget allows and add pieces as it grows.":"Chaque formule indique ce que vous recevez. Le prix est convenu pour chaque événement, lors d’un appel. Commencez avec ce que votre budget permet et ajoutez des éléments à mesure qu’il augmente.","Daily":"À la journée","Every task day of one event.":"Chaque jour de manche d’un événement.","Covers the task days":"Couvre les jours de manche","Before":"Avant","Task days":"Jours de manche","After":"Après","A long-form video each task day":"Une vidéo longue à chaque jour de manche","Social clips":"Clips pour les réseaux","Results newsletter":"Newsletter des résultats","The results, by email":"Les résultats, par e-mail","Priced per event":"Prix par événement","Check dates":"Vérifier les dates","Full Event":"Événement complet","Before, during and after your event.":"Avant, pendant et après votre événement.","Covers before the race, the task days and after the race":"Couvre l’avant-course, les jours de manche et l’après-course","With social clips and a results newsletter":"Avec des clips pour les réseaux et une newsletter des résultats","The event in one highlights film":"L’événement en un film des temps forts","Season":"Saison","Every event of your series.":"Tous les événements de votre série.","Covers every stop of the series":"Couvre toutes les étapes de la série","Every stop of the series":"Toutes les étapes de la série","Each event":"Chaque événement","Coverage at every stop":"Une couverture à chaque étape","The pieces you pick, at each event of the series":"Les éléments de votre choix, à chaque événement de la série","Also offered":"Également proposé","Live commentary, as at SRS Bassano: 5 broadcasts, 21 h 42 min on air":"Commentaires en direct, comme à SRS Bassano : 5 directs, 21 h 42 min à l’antenne","Stills, as at SRS Piedrahita":"Photos, comme à SRS Piedrahita","Where your sponsors appear":"Où apparaissent vos sponsors","In the joint posts":"Dans les publications conjointes","On your channels and on Paragliding Atlas":"Sur vos réseaux et sur Paragliding Atlas","In the films, the live commentary and the results newsletter":"Dans les films, les commentaires en direct et la newsletter des résultats","Banners, footnotes and premium spaces, depending on the collaboration":"Bannières, mentions en bas d’image et emplacements premium, selon la collaboration","The gaggle, dozens of wings in the blue, SRS Piedrahita 2026":"La grappe, des dizaines d’ailes dans le bleu, SRS Piedrahita 2026","Reach":"Portée","Your Audience, Not Just Your Video":"Votre public, pas seulement votre vidéo","Every piece goes out as one joint post on your channels and on Paragliding Atlas. One post, two audiences.":"Chaque contenu est diffusé en une publication conjointe sur vos réseaux et sur Paragliding Atlas. Une publication, deux publics.","Your channels":"Vos réseaux","Your event’s own followers":"Les abonnés de votre événement","YouTube subscribers":"Abonnés YouTube","YouTube views":"Vues YouTube","May":"mai","Jun":"juin","Jul":"juil.","Aug":"août","Sep":"sept.","Oct":"oct.","Nov":"nov.","Today":"Aujourd’hui","PWC Super Final: films":"Super Final PWC : films","Pegalajar, Spain":"Pegalajar, Espagne","SRS Bassano: broadcasts":"SRS Bassano : directs","SRS Skywalk Bassano Edition":"SRS Skywalk Bassano Edition","Monte Grappa, Italy":"Monte Grappa, Italie","SRS Piedrahita: photos and films":"SRS Piedrahita : photos et films","SRS BGD Edition":"SRS BGD Edition","Piedrahita, Ávila, Spain":"Piedrahita, Ávila, Espagne","SRS Tapalpa: photos and films":"SRS Tapalpa : photos et films","Tapalpa, Mexico":"Tapalpa, Mexique","The work":"Nos réalisations","Watch The Coverage":"Regardez la couverture","Play Task 1 Highlights, PWC Super Final, Pegalajar":"Lire les temps forts de la manche 1, Super Final PWC, Pegalajar","PWC Super Final, Pegalajar":"Super Final PWC, Pegalajar","Show the videos from":"Afficher les vidéos de","SRS Bassano, live":"SRS Bassano, en direct","Stills from SRS Piedrahita 2026":"Photos de SRS Piedrahita 2026","Every frame shown whole. Open one to see it full size and zoom in.":"Chaque image est montrée en entier. Ouvrez-en une pour la voir en grand et zoomer.","A red and blue wing over the valley and its winding road":"Une aile rouge et bleue au-dessus de la vallée et de sa route sinueuse","Piedrahita 2026, Task 3":"Piedrahita 2026, manche 3","Wings stacked in a climb":"Des ailes étagées dans une ascendance","An orange wing banking in a clear blue sky":"Une aile orange en virage dans un ciel bleu limpide","An orange wing high over a patchwork of fields under cloud":"Une aile orange haut au-dessus d’une mosaïque de champs, sous les nuages","Piedrahita 2026, Task 1":"Piedrahita 2026, manche 1","A green wing above a winding road":"Une aile verte au-dessus d’une route sinueuse","A yellow wing over a green hillside":"Une aile jaune au-dessus d’un versant verdoyant","A blue and white wing in a deep blue sky":"Une aile bleue et blanche dans un ciel d’un bleu profond","An orange wing over fields and trees":"Une aile orange au-dessus de champs et d’arbres","A white and blue wing over the dry plain":"Une aile blanche et bleue au-dessus de la plaine aride","A white wing with a red edge against a deep blue sky":"Une aile blanche à bord rouge sur un ciel d’un bleu profond","Piedrahita 2026, Task 2":"Piedrahita 2026, manche 2","All 325 from Piedrahita, by task":"Les 325 photos de Piedrahita, par manche","Delivery":"Livraison","What You Get, What We Need":"Ce que vous recevez, ce qu’il nous faut","What you get":"Ce que vous recevez","Videos":"Vidéos","Stills":"Photos","Web and full size":"Format web et pleine résolution","What we need from you":"Ce qu’il nous faut de votre part","Internet on site":"Internet sur place","For same-day delivery":"Pour une livraison le jour même","Access to footage":"Accès aux images","The daily timing depends on it too":"Le délai quotidien en dépend aussi","The same day or at the end of the week, as you need, subject to the internet on site, the task finish time and access to footage.":"Le jour même ou à la fin de la semaine, selon vos besoins, sous réserve de la connexion internet sur place, de l’heure de fin de la manche et de l’accès aux images.","Questions":"Questions","What Organisers Ask First":"Les premières questions des organisateurs","What does it cost?":"Combien ça coûte ?","Every package is priced per event. We agree the price with you on a call, once we know your event, its dates and what you would like from it.":"Le prix de chaque formule est fixé par événement. Nous le convenons avec vous lors d’un appel, une fois que nous connaissons votre événement, ses dates et ce que vous en attendez.","Can we start small?":"Peut-on commencer modestement ?","Yes. Start with the resources you have and grow the coverage as your budget allows.":"Oui. Commencez avec les moyens dont vous disposez et étoffez la couverture à mesure que votre budget le permet.","When does it come out?":"Quand est-ce publié ?","The same day or at the end of the week, as you need. Same-day delivery depends on the internet on site, when the task finishes and access to footage.":"Le jour même ou à la fin de la semaine, selon vos besoins. La livraison le jour même dépend de la connexion internet sur place, de l’heure de fin de la manche et de l’accès aux images.","Where is it published?":"Où est-ce publié ?","As joint posts on your channels and on Paragliding Atlas, so both audiences see it.":"En publications conjointes sur vos réseaux et sur Paragliding Atlas, pour que les deux publics les voient.","Can you cover a whole season?":"Pouvez-vous couvrir toute une saison ?","Yes. The Season package covers every event of your series, with Race Behind The Race mid-season.":"Oui. La formule Saison couvre tous les événements de votre série, avec La course derrière la course à la mi-saison.","Coverage for your comp":"Une couverture pour votre compétition","Check Dates For Your Event":"Vérifiez les dates de votre événement","Send the event, its dates and its place, and we will reply about availability.":"Envoyez-nous l’événement, ses dates et son lieu, et nous vous répondrons au sujet de nos disponibilités.","Event":"Événement","Its name":"Son nom","Task days, or a rough window":"Jours de manche, ou une période approximative","Site and country":"Site et pays","Package":"Formule","Not sure yet":"Je ne sais pas encore","Your name":"Votre nom","Full name":"Nom complet","Email":"E-mail","Or talk first":"Ou parlons-en d’abord","Newsletter":"Newsletter","Email Address":"Adresse e-mail","Sign Up":"S’inscrire","Your comp, seen.":"Votre compétition, vue.","The photo, enlarged":"La photo, agrandie","Copy name":"Copier le nom","Close the photo":"Fermer la photo","Previous photo":"Photo précédente","Photo among the stills":"Photo parmi les images","Next photo":"Photo suivante","Download":"Télécharger","Paragliding Atlas, home":"Paragliding Atlas, accueil","Listen":"Écouter","Episode Library":"Bibliothèque d’épisodes","Topics":"Thèmes","Fly With Us":"Volez avec nous","Kenya":"Kenya","India":"Inde","Mission":"Mission","Partner With Me":"Devenir partenaire","Safety & Disclosure":"Sécurité et transparence","Legal":"Mentions légales","Terms":"Conditions","Privacy":"Confidentialité","Participant Agreement":"Accord du participant","Corrections":"Corrections","Listen on":"Écouter sur","Castbox":"Castbox","Podbean":"Podbean","Cookies":"Cookies","Sitemap":"Plan du site","Skip to content":"Aller au contenu","Share":"Partager","Copy link":"Copier le lien","Copy this link":"Copier ce lien","Link copied":"Lien copié","Install the app":"Installer l’application","Wind sound":"Son du vent","Loading":"Chargement","Next one starts today":"Le prochain commence aujourd’hui","Next one starts tomorrow":"Le prochain commence demain","a second view of Kenya":"une autre vue du Kenya","footage from Bir Billing":"des images de Bir Billing","the canyons seen through it":"les canyons vus à travers","the coast seen through it":"la côte vue à travers","the plateau seen through it":"le plateau vu à travers","Pause: stay on this place":"Pause : rester sur ce lieu","Play: go on to the next places":"Lecture : passer aux lieux suivants","Planned":"Prévu","See dates":"Voir les dates","Play the film":"Lire le film","Resume the film":"Reprendre le film","Watched":"Vu","Watch again":"Revoir","See the photos":"Voir les photos","Copied":"Copié","Downloaded":"Téléchargé","Getting it":"Récupération","Ready: tap to save":"Prêt : touchez pour enregistrer","Saved to Files":"Enregistré dans Fichiers","flying today, photos tonight":"on vole aujourd’hui, photos ce soir","photos coming":"photos à venir","Sending…":"Envoi…","That did not go through.":"L’envoi n’a pas abouti.","Send it from your own email app instead":"Envoyez-le plutôt depuis votre propre application de messagerie","Your Event":"Votre événement","(optional)":"(facultatif)","Close menu":"Fermer le menu","Search episodes, the knowledge base and trips":"Rechercher dans les épisodes, la base de connaissances et les voyages","Library":"Bibliothèque","Mission Statement":"Notre mission","Now playing":"Lecture en cours","Back 15 seconds":"Reculer de quinze secondes","Forward 15 seconds":"Avancer de quinze secondes","Play":"Lire","Pause":"Pause","Close the player":"Fermer le lecteur","Southbound, back to land":"Cap au sud, retour à l’atterrissage","Could not reach the live feed right now. Every episode is in the":"Impossible d’accéder au flux en direct pour le moment. Tous les épisodes sont dans la","library":"bibliothèque","Play episode":"Écouter l’épisode","Series":"Série","Episode":"Épisode","Runtime":"Durée","Chapters":"Chapitres","In series":"Dans la série","// Inside":"// Au sommaire","// Topics":"// Thèmes","Open the episode":"Ouvrir l’épisode","Share this episode":"Partager cet épisode","Open this episode on the globe":"Ouvrir cet épisode sur le globe","Audio episode. This one was never filmed.":"Épisode audio. Celui-ci n’a jamais été filmé.","Full episode details and show notes coming soon.":"Détails complets et notes de l’épisode bientôt disponibles.","Copy failed":"Échec de la copie","Sort episodes":"Trier les épisodes","Sort":"Trier","Newest":"Les plus récentes","Oldest":"Plus anciens","A to Z":"De A à Z","Z to A":"De Z à A","No conversations match":"Aucune conversation ne correspond","clear":"effacer","Nothing matches":"Aucun résultat","Conversation":"Conversation","Hear them say it":"Écoutez-le de vive voix","Read it in the episode":"À lire dans l’épisode","Playing the clip":"Lecture de l’extrait","Hear it again":"Réécouter","Keep listening from the start, in the episode":"Continuer l’écoute depuis le début, dans l’épisode","Another draw":"Nouveau tirage","Show all":"Tout afficher","Open menu":"Ouvrir le menu"},"pat":[["The {1#} comp videos of {2#}, by comp and the most watched first: Task {3#} of the Super Final, {4#} views. Every one plays here.","Les {1} vidéos de compétition de {2}, classées par compétition, la plus regardée en premier : la manche {3} de la Super Final, {4} vues. Toutes se lisent ici."],["Thank you, your enquiry is with us. We read every one and usually reply within a couple of days, to {1}.","Merci, nous avons bien reçu votre demande. Nous les lisons toutes et répondons généralement sous deux ou trois jours, à {1}."],["Opening your email app. If nothing happens, your device may have no mail client set up: email {1}","Ouverture de votre application de messagerie. Si rien ne se passe, votre appareil n’a peut-être aucun client de messagerie configuré : écrivez à {1}"],["That message is a little long for an email link. Please shorten it, or send it straight to {1}.","Ce message est un peu long pour un lien e-mail. Raccourcissez-le, ou envoyez-le directement à {1}."],["{1#} episodes have no publish date and stay last on date sorts","{1} épisodes n’ont pas de date de publication et restent en dernier dans les tris par date"],["{1#} conversations, the first {2#} here, all in the rows below","{1} conversations, les {2} premières ici, toutes dans les rangées ci-dessous"],["{1#} episode has no publish date and stays last on date sorts","{1} épisode n’a pas de date de publication et reste en dernier dans les tris par date"],["The podcast: {1#} episodes, listened to in {2#} countries.","Le podcast : {1} épisodes, écoutés dans {2} pays."],["Live commentary: {1#} broadcasts, {2#} h {3#} min on air","Commentaires en direct : {1} directs, {2} h {3} min à l’antenne"],["{1#} tasks scored, {2#} pilots from {3#} countries","{1} manches validées, {2} pilotes de {3} pays"],["Hear {1} say it at {2}, a clip of {3#} seconds","Écoutez {1} le dire à {2}, un extrait de {3} secondes"],["{1}, {2}, {3} photos and the highlights film","{1}, {2}, {3} photos et le film des temps forts"],["See {1}, {2} photos and the highlights film","Voir {1}, {2} photos et le film des temps forts"],["{1}, {2}, {3} photo and the highlights film","{1}, {2}, {3} photo et le film des temps forts"],["Keep listening from {1}, in the episode","Continuer l’écoute à partir de {1}, dans l’épisode"],["{1}, {2}, flying today, photos tonight","{1}, {2}, on vole aujourd’hui, photos ce soir"],["Hear {1} say it at {2}, in the episode","Écoutez {1} le dire à {2}, dans l’épisode"],["{1#} conversations, in the rows below","{1} conversations, dans les rangées ci-dessous"],["{1#} conversation, in the rows below","{1} conversation, dans les rangées ci-dessous"],["Coupe Icare {1#}, seven stand films","Coupe Icare {1}, sept films de stands"],["{1}, {2}, cancelled, no task flown","{1}, {2}, annulée, aucune manche volée"],["views on {1#} comp videos in {2#}","vues sur {1} vidéos de compétition en {2}"],["Stills and {1#} highlight videos","Photos et {1} vidéos des temps forts"],["{1}, Mexico · photos and videos","{1}, Mexique · photos et vidéos"],["{1} of {2} constellations found","{1} sur {2} constellations trouvées"],["Hear {1} say it, in the episode","Écoutez {1} le dire, dans l’épisode"],["Episode {1#} · {2} · {3#} min","Épisode {1} · {2} · {3} min"],["Read it at {1} in the episode","À lire à {1} dans l’épisode"],["Task {1#}, an {2#} km sprint","Manche {1}, un sprint de {2} km"],["{1#} views · {2#} h {3#} min","{1} vues · {2} h {3} min"],["All {1} constellations found","Les {1} constellations ont toutes été trouvées"],["{1#} episodes, sorted by {2}","{1} épisodes, triés par {2}"],["{1#} conversations for “{2}”","{1} conversations pour « {2} »"],["{1#} conversations with {2}","{1} conversations avec {2}"],["{1#} conversation for “{2}”","{1} conversation pour « {2} »"],["{1#} conversation with {2}","{1} conversation avec {2}"],["Watch the film again, {1}","Revoir le film, {1}"],["Northbound, into Turn {1}","Cap au nord, vers la balise {1}"],["{1#} conversations in {2}","{1} conversations dans le rayon {2}"],["{1#} conversations on {2}","{1} conversations sur le thème {2}"],["Resume the film from {1}","Reprendre le film à {1}"],["Open listening mode: {1}","Ouvrir le mode écoute : {1}"],["{1#} conversation in {2}","{1} conversation dans le rayon {2}"],["{1#} conversation on {2}","{1} conversation sur le thème {2}"],["{1}, {2}, photos coming","{1}, {2}, photos à venir"],["Point at the name: {1}","Pointez le nom : {1}"],["All {1#} conversations","Les {1} conversations"],["Show {1#} more of {2#}","Afficher {1} de plus sur {2}"],["Episode {1#}, {2}, {3}","Épisode {1}, {2}, {3}"],["{1#} highlight videos","{1} vidéos des temps forts"],["Hear it again, at {1}","Réécouter, à {1}"],["Task {1#} Highlights","Temps forts de la manche {1}"],["Next one in {1} days","Le prochain dans {1} jours"],["Playing on from {1}.","Lecture reprise à {1}."],["{1}, {2}, {3} photos","{1}, {2}, {3} photos"],["See {1}, {2} photos","Voir {1}, {2} photos"],["{1}, {2}, {3} photo","{1}, {2}, {3} photo"],["{1#}, per task day","{1}, par jour de manche"],["See all {1} photos","Voir les {1} photos"],["Episode {1#} · {2}","Épisode {1} · {2}"],["{1#} views in all","{1} vues au total"],["{1#} views · {2#}","{1} vues · {2}"],["Tap the name: {1}","Touchez le nom : {1}"],["{1}, {2}, to come","{1}, {2}, à venir"],["Episode {1#}, {2}","Épisode {1}, {2}"],["{1}, Kenya · {2}","{1}, Kenya · {2}"],["The {1#} season","La saison {1}"],["{1}, on YouTube","{1}, sur YouTube"],["Hear {1} say it","Écoutez {1} le dire"],["Paused at {1}","En pause à {1}"],["Our {1} trip","Notre voyage {1}"],["{1#} chapter","{1} chapitre"],["{1#} of {2#}","{1} sur {2}"],["{1#} videos","{1} vidéos"],["{1#} views","{1} vues"],["Photo: {1}","Photo : {1}"],["Turn {1}","Balise {1}"],["{1} min","{1} min"],["Mon {1}","lun. {1}"],["Tue {1}","mar. {1}"],["Wed {1}","mer. {1}"],["Thu {1}","jeu. {1}"],["Fri {1}","ven. {1}"],["Sat {1}","sam. {1}"],["Sun {1}","dim. {1}"],["at {1}","à {1}"]]}</script>
+<script src="../assets/v4/v4-i18n.js?v=a5bc1c58"></script>
+<!--/i18n-->
+</head>
+<body>
+
+<div class="page-wrap">
+
+<nav>
+  <span class="nav-corner-l"></span>
+  <span class="nav-corner-r"></span>
+  <span class="nav-coords">59.9139°N · 10.7522°E</span>
+  <a href="index.html" class="wordmark"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100"></a>
+  <div class="nav-links v4-nav">
+    <a href="expeditions.html">Expéditions</a>
+    <span class="nav-sep">|</span>
+    <a href="podcast.html">Podcast</a>
+    <span class="nav-sep">|</span>
+    <a href="knowledge-base.html">Base de connaissances</a>
+    <span class="nav-sep">|</span>
+    <a href="about.html" aria-current="page" class="is-here">À propos</a>
+    <span class="nav-sep">|</span>
+    <a class="v4-wr" href="record-attempt.html" title="Record de vitesse"><svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M6 1.5h9"/><path d="M2 5h13"/><path d="M8 8.5h7"/></svg>Record de vitesse</a>
+    <!-- v4:live --><span class="nav-sep">|</span>
+    <a class="v4-live v4-cal" href="srs-2027-calendar.html" title="Calendrier SRS 2027"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">Calendrier SRS 2027</span><span class="v4-live-s" aria-hidden="true">Calendrier</span></a><!-- /v4:live -->
+  </div>
+  <!--i18n--><details class="v4-lang"><summary aria-label="Langue: Français"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>FR</span></summary><ul><li><a href="../media.html" hreflang="en" lang="en">English</a></li><li><a href="../de/media.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="media.html" hreflang="fr" lang="fr" aria-current="true">Français</a></li><li><a href="../es/media.html" hreflang="es" lang="es">Español</a></li><li><a href="../zh/media.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details><!--/i18n-->
+  <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="Rechercher"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Rechercher</span></button><!-- /v4:search -->
+  <a href="#dates" class="nav-cta" data-hover><span>Se renseigner</span></a>
+</nav>
+<div class="nav-chevron"></div>
+<main id="v4-main">
+
+<!-- Designer E (Cloudbase), "Pull Back To The Coverage": the first screen is one shot of a race, the way an audience
+     sees it; scrolling pulls the camera back until that shot is the second of four pieces of coverage. Reduced motion
+     and no JavaScript show the finished page: the opening, then the four. -->
+<script type="application/json" id="md-up">[]</script>
+<div class="e-pull" id="top">
+ <div class="e-stage">
+  <header class="e-hero" aria-labelledby="e-h1">
+    <div class="e-cam" aria-hidden="true">
+      <img class="e-cam-img" src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T2_133-2-1600.webp" srcset="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T2_133-2-800.webp 533w, https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T2_133-2-1600.webp 1067w, https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T2_133-2-2400.webp 1600w" sizes="100vw" width="1600" height="2400" alt="" fetchpriority="high">
+      <div class="e-shade"></div>
+      <span class="e-cam-foot"></span>
+      <span class="e-cam-lab"><span class="e-p-t">Temps forts du jour</span><span class="e-p-tags">Une vidéo à chaque jour de manche, des clips pour les réseaux et une newsletter des résultats</span><span class="e-p-go">Voir un exemple <i aria-hidden="true">→</i></span></span>
+      <i class="e-cam-tally"></i>
+    </div>
+    <div class="e-hero-in">
+      <div class="e-copy">
+        <p class="e-slate" data-slate hidden><i class="e-tally" aria-hidden="true"></i><span class="e-slate-k" data-slate-k>Suivant</span><span data-slate-e></span><span class="e-slate-n" data-slate-n></span></p>
+        <span class="e-kick">Médias · Pour les organisateurs et les sponsors</span>
+        <h1 id="e-h1">Votre compétition, <span class="e-seen">vue.</span></h1>
+        <p class="e-deck">Temps forts à chaque jour de manche, commentaires en direct et photos, en publications conjointes sur vos réseaux et les nôtres.</p>
+        <div class="e-actions">
+          <a class="btn-solid" href="#dates" data-cd data-hover><span>Vérifier les dates de votre événement</span></a>
+          <a class="btn-lines" href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener" data-hover>Réserver un appel</a>
+        </div>
+        <div class="e-for">
+          <span class="e-for-k">Couvertures réalisées pour</span>
+          <span class="e-logo e-logo-srs"><img src="../assets/v4/img/media/logo-srs.png" width="340" height="240" alt="SRS, la Sports-Class Racing Series" decoding="async"></span>
+          <span class="e-logo e-logo-pwca"><img src="../assets/v4/img/media/logo-pwca.png" width="113" height="130" alt="La Paragliding World Cup" decoding="async"></span>
+        </div>
+      </div>
+      <div class="kit-stats e-bug">
+        <div class="kit-stat"><b>21 890</b><span class="e-cr"><span>vues</span><span class="e-cr-sep">, </span><span class="e-cr-s">Super Final PWC</span></span><em>5 vidéos des temps forts, mai 2026</em></div>
+        <div class="kit-stat"><b>7 414</b><span class="e-cr"><span>vues</span><span class="e-cr-sep">, </span><span class="e-cr-s">un film d’un jour de manche</span></span><em>Manche 1, un sprint de 86,5 km</em></div>
+        <div class="kit-stat"><b>21<small> h</small> 42<small> min</small></b><span class="e-cr"><span>en direct</span><span class="e-cr-sep">, </span><span class="e-cr-s">SRS Bassano</span></span><em>5 directs, mai 2026</em></div>
+      </div>
+    </div>
+  </header>
+  <section class="e-four" id="coverage" aria-labelledby="e-four-t">
+    <div class="e-four-in">
+      <div class="kit-head e-four-head">
+        <span class="kit-kicker">Ce que reçoit votre événement</span>
+        <h2 class="kit-title" id="e-four-t">Quatre volets de couverture</h2>
+      </div>
+      <ol class="e-posters"><li class="e-pl" data-k="01"><p class="e-when"><i class="e-dot" aria-hidden="true"></i><b>01</b><span>Avant la course</span></p><a class="e-poster" href="../episodes/pre-pwc-kenya-nikolay-yotov.html"><img src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/poster-pre-race-show-600.webp" srcset="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/poster-pre-race-show-600.webp 600w, https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/poster-pre-race-show-900.webp 900w" sizes="(max-width:700px) 280px, (max-width:900px) 40vw, 24vw" width="600" height="800" alt="L’animateur du podcast Paragliding Atlas" decoding="async"><span class="e-p-t">L’émission d’avant-course</span><span class="e-p-tags">Un épisode de podcast sur votre site et ses conditions</span><span class="e-p-go">Écouter un exemple <i aria-hidden="true">→</i></span><i class="e-p-tally" aria-hidden="true"></i></a><p class="e-in">Inclus dans <a href="#pk-full" data-pkg="full">Événement complet</a></p></li><li class="e-pl is-cam" data-k="02"><p class="e-when"><i class="e-dot" aria-hidden="true"></i><b>02</b><span>Chaque jour de manche</span></p><a class="e-poster" href="#watch" data-play="BRAX1XMU390"><img class="e-p2-img" src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T2_133-2-1600.webp" srcset="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T2_133-2-800.webp 533w, https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T2_133-2-1600.webp 1067w" sizes="(max-width:700px) 280px, (max-width:900px) 40vw, 24vw" width="1067" height="1600" alt="Une aile orange et noire entre des nuages blancs, SRS Piedrahita 2026" decoding="async"><span class="e-p-t">Temps forts du jour</span><span class="e-p-tags">Une vidéo à chaque jour de manche, des clips pour les réseaux et une newsletter des résultats</span><span class="e-p-go">Voir un exemple <i aria-hidden="true">→</i></span><i class="e-p-tally" aria-hidden="true"></i></a><p class="e-in">Inclus dans <a href="#pk-daily" data-pkg="daily">À la journée</a> et <a href="#pk-full" data-pkg="full">Événement complet</a></p></li><li class="e-pl" data-k="03"><p class="e-when"><i class="e-dot" aria-hidden="true"></i><b>03</b><span>Après la course</span></p><a class="e-poster" href="#pk-full" data-pkg="full"><img src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/poster-aftermovie-600.webp" srcset="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/poster-aftermovie-600.webp 600w, https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/poster-aftermovie-900.webp 900w" sizes="(max-width:700px) 280px, (max-width:900px) 40vw, 24vw" width="600" height="800" alt="La grappe, des dizaines d’ailes dans le bleu" decoding="async"><span class="e-p-t">Aftermovie</span><span class="e-p-tags">Détails de la manche, stratégies de course, classement, bonne humeur</span><span class="e-p-go">Voir la formule <i aria-hidden="true">→</i></span><i class="e-p-tally" aria-hidden="true"></i></a><p class="e-in">Inclus dans <a href="#pk-full" data-pkg="full">Événement complet</a></p></li><li class="e-pl" data-k="04"><p class="e-when"><i class="e-dot" aria-hidden="true"></i><b>04</b><span>Mi-saison</span></p><a class="e-poster" href="#pk-season" data-pkg="season"><img src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/poster-race-behind-the-race-600.webp" width="540" height="720" alt="Un pilote en sellette au décollage au milieu de la foule" decoding="async"><span class="e-p-t">La course derrière la course</span><span class="e-p-tags">Coulisses et montages vidéo sur les athlètes</span><span class="e-p-go">Voir la formule <i aria-hidden="true">→</i></span><i class="e-p-tally" aria-hidden="true"></i></a><p class="e-in">Inclus dans <a href="#pk-season" data-pkg="season">Saison</a></p></li></ol>
+      <p class="e-four-note">Tout est diffusé en publications conjointes sur vos réseaux et sur Paragliding Atlas.</p>
+    </div>
+  </section>
+ </div>
+</div>
+
+<section class="kit-band e-pk" id="packages" aria-labelledby="e-pk-t">
+  <div class="kit-in">
+    <div class="kit-head">
+      <span class="kit-kicker">Formules</span>
+      <h2 class="kit-title" id="e-pk-t">Choisissez votre couverture, étoffez-la plus tard</h2>
+      <p class="kit-intro">Chaque formule indique ce que vous recevez. Le prix est convenu pour chaque événement, lors d’un appel. Commencez avec ce que votre budget permet et ajoutez des éléments à mesure qu’il augmente.</p>
+    </div>
+    <div class="e-pk-grid">
+      <article class="e-pk-card" id="pk-daily" aria-labelledby="pk-daily-t">
+        <div class="e-pk-top"><span class="e-pk-n">01</span><h3 id="pk-daily-t">À la journée</h3><p>Chaque jour de manche d’un événement.</p></div>
+        <div class="e-cov" role="img" aria-label="Couvre les jours de manche"><span>Avant</span><span class="is-on">Jours de manche</span><span>Après</span></div>
+        <ol class="e-run"><li><span>Jours de manche</span><b>Temps forts du jour</b><em>Une vidéo longue à chaque jour de manche</em></li><li><span>Jours de manche</span><b>Clips pour les réseaux</b><em>9:16, par jour de manche</em></li><li><span>Jours de manche</span><b>Newsletter des résultats</b><em>Les résultats, par e-mail</em></li></ol>
+        <div class="e-pk-foot"><span class="e-pk-price">Prix par événement</span><a class="btn-lines" href="#dates" data-pkg="daily" data-cd data-hover>Vérifier les dates</a></div>
+      </article>
+      <article class="e-pk-card" id="pk-full" aria-labelledby="pk-full-t">
+        <div class="e-pk-top"><span class="e-pk-n">02</span><h3 id="pk-full-t">Événement complet</h3><p>Avant, pendant et après votre événement.</p></div>
+        <div class="e-cov" role="img" aria-label="Couvre l’avant-course, les jours de manche et l’après-course"><span class="is-on">Avant</span><span class="is-on">Jours de manche</span><span class="is-on">Après</span></div>
+        <ol class="e-run"><li><span>Avant</span><b>L’émission d’avant-course</b><em>Un épisode de podcast sur votre site et ses conditions</em></li><li><span>Jours de manche</span><b>Temps forts du jour</b><em>Avec des clips pour les réseaux et une newsletter des résultats</em></li><li><span>Après</span><b>Aftermovie</b><em>L’événement en un film des temps forts</em></li></ol>
+        <div class="e-pk-foot"><span class="e-pk-price">Prix par événement</span><a class="btn-solid" href="#dates" data-pkg="full" data-cd data-hover><span>Vérifier les dates</span></a></div>
+      </article>
+      <article class="e-pk-card" id="pk-season" aria-labelledby="pk-season-t">
+        <div class="e-pk-top"><span class="e-pk-n">03</span><h3 id="pk-season-t">Saison</h3><p>Tous les événements de votre série.</p></div>
+        <div class="e-cov is-season" role="img" aria-label="Couvre toutes les étapes de la série"><span class="is-on">Toutes les étapes de la série</span></div>
+        <ol class="e-run"><li><span>Chaque événement</span><b>Une couverture à chaque étape</b><em>Les éléments de votre choix, à chaque événement de la série</em></li><li><span>Mi-saison</span><b>La course derrière la course</b><em>Coulisses et montages vidéo sur les athlètes</em></li></ol>
+        <div class="e-pk-foot"><span class="e-pk-price">Prix par événement</span><a class="btn-lines" href="#dates" data-pkg="season" data-cd data-hover>Vérifier les dates</a></div>
+      </article>
+    </div>
+    <p class="e-addons"><b>Également proposé</b><span>Commentaires en direct, comme à SRS Bassano : 5 directs, 21 h 42 min à l’antenne</span><span>Photos, comme à SRS Piedrahita</span></p>
+    <div class="e-spons" aria-labelledby="e-spons-t">
+      <h3 id="e-spons-t">Où apparaissent vos sponsors</h3>
+      <ul>
+        <li><b>Dans les publications conjointes</b><span>Sur vos réseaux et sur Paragliding Atlas</span></li>
+        <li><b>Dans les films, les commentaires en direct et la newsletter des résultats</b><span>Bannières, mentions en bas d’image et emplacements premium, selon la collaboration</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="e-reach" id="reach" aria-labelledby="e-reach-t">
+  <div class="e-reach-band">
+    <img src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_63-1600.webp" srcset="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_63-800.webp 800w, https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_63-1600.webp 1600w, https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_63-2400.webp 2400w" sizes="100vw" width="1600" height="1067" alt="La grappe, des dizaines d’ailes dans le bleu, SRS Piedrahita 2026" loading="lazy" decoding="async">
+    <div class="e-reach-in">
+      <div class="kit-head">
+        <span class="kit-kicker">Portée</span>
+        <h2 class="kit-title" id="e-reach-t">Votre public, pas seulement votre vidéo</h2>
+        <p class="kit-intro">Chaque contenu est diffusé en une publication conjointe sur vos réseaux et sur Paragliding Atlas. Une publication, deux publics.</p>
+      </div>
+      <div class="e-total">
+        <p class="e-total-n"><b>37 029</b><span>vues sur 16 vidéos de compétition en 2026</span><small>Comptées sur YouTube, 17 nov. 2026</small></p>
+        <p class="e-most"><b>La plus regardée</b> Temps forts de la manche 1, Super Final PWC, 7 414 vues pour 6:53 d’un sprint de 86,5 km</p>
+      </div>
+    </div>
+  </div>
+  <div class="kit-band e-reach-b">
+    <div class="kit-in">
+      <div class="e-two">
+        <p class="e-two-h">Une publication conjointe, <span>deux publics</span></p>
+        <div class="e-two-l">
+          <div class="e-aud"><b>Vos réseaux</b><span>Les abonnés de votre événement</span></div>
+          <span class="e-plus" aria-hidden="true">+</span>
+          <div class="e-aud"><b>Paragliding Atlas</b>
+            <dl class="e-base"><div><dt>Abonnés YouTube</dt><dd>2.28K <small>(16 déc. 2026)</small></dd></div><div><dt>Vues YouTube</dt><dd>322 216 <small>toutes vidéos confondues</small></dd></div></dl>
+          </div>
+        </div>
+        <p class="e-pod">Le podcast : 86 épisodes, écoutés dans 136 pays.</p>
+      </div>
+      <figure class="e-season" aria-labelledby="e-season-t">
+        <figcaption class="e-season-h"><b id="e-season-t">La saison 2026</b><span>Vues sur YouTube, 17 nov. 2026</span></figcaption>
+        <div class="e-tl" aria-hidden="true" data-from="2026-05-01" data-to="2026-12-01"><span class="e-tl-m" style="--x:0.0000">mai</span><span class="e-tl-m" style="--x:0.1449">juin</span><span class="e-tl-m" style="--x:0.2850">juil.</span><span class="e-tl-m" style="--x:0.4299">août</span><span class="e-tl-m" style="--x:0.5748">sept.</span><span class="e-tl-m" style="--x:0.7150">oct.</span><span class="e-tl-m" style="--x:0.8598">nov.</span><span class="e-tl-k" data-i="1" style="--x:0.0561;--w:0.0327"></span><span class="e-tl-k" data-i="2" style="--x:0.1121;--w:0.0234"></span><span class="e-tl-k" data-i="3" style="--x:0.5280;--w:0.0327"></span><span class="e-tl-k" data-i="4" style="--x:0.8925;--w:0.0280"></span><span class="e-tl-today" data-today hidden><i>Aujourd’hui</i></span></div>
+        <ol class="e-rows"><li class="e-row" data-i="1" style="--v:1.0000"><span class="e-row-d">mai 2026</span><span class="e-row-n"><b>Super Final PWC</b><small><span>15e Super Final de la Paragliding World Cup</span><span class="e-row-sep"> &middot; </span><span class="e-row-w">Pegalajar, Espagne</span></small></span><span class="e-row-m">5 vidéos des temps forts</span><span class="e-row-bar" aria-hidden="true"><i></i></span><span class="e-row-v">21 890<small> vues</small></span><a class="e-watch" href="media-pwc-pegalajar-2026.html" aria-label="Super Final PWC : films">Films <i aria-hidden="true">→</i></a></li><li class="e-row" data-i="2" style="--v:0.1875"><span class="e-row-d">mai 2026</span><span class="e-row-n"><b>SRS Bassano</b><small><span>SRS Skywalk Bassano Edition</span><span class="e-row-sep"> &middot; </span><span class="e-row-w">Monte Grappa, Italie</span></small></span><span class="e-row-m">Commentaires en direct : 5 directs, 21 h 42 min à l’antenne</span><span class="e-row-bar" aria-hidden="true"><i></i></span><span class="e-row-v">4 104<small> vues</small></span><a class="e-watch" href="media-srs-bassano-2026.html" aria-label="SRS Bassano : directs">Directs <i aria-hidden="true">→</i></a></li><li class="e-row" data-i="3" style="--v:0.2578"><span class="e-row-d">22–29 août 2026</span><span class="e-row-n"><b>SRS Piedrahita</b><small><span>SRS BGD Edition</span><span class="e-row-sep"> &middot; </span><span class="e-row-w">Piedrahita, Ávila, Espagne</span></small></span><span class="e-row-m">Photos et 3 vidéos des temps forts</span><span class="e-row-bar" aria-hidden="true"><i></i></span><span class="e-row-v">5 643<small> vues</small></span><a class="e-watch" href="media-srs-piedrahita-2026.html" aria-label="SRS Piedrahita : photos et films">Photos et films <i aria-hidden="true">→</i></a></li><li class="e-row" data-i="4" style="--v:0.2463"><span class="e-row-d">8–14 nov. 2026</span><span class="e-row-n"><b>SRS Tapalpa</b><small><span>SRS Advance Edition</span><span class="e-row-sep"> &middot; </span><span class="e-row-w">Tapalpa, Mexique</span></small></span><span class="e-row-m">5 manches validées, 116 pilotes de 25 pays</span><span class="e-row-bar" aria-hidden="true"><i></i></span><span class="e-row-v">5 392<small> vues</small></span><a class="e-watch" href="media-srs-tapalpa-2026.html" aria-label="SRS Tapalpa : photos et films">Photos et films <i aria-hidden="true">→</i></a></li></ol>
+        <p class="e-season-f"><span>16 vidéos</span><span>37 029 vues au total</span></p>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="kit-band e-proof" id="proof" aria-labelledby="e-watch-t">
+  <div class="kit-in">
+    <div class="kit-head e-watch-head" id="watch">
+      <span class="kit-kicker">Nos réalisations</span>
+      <h2 class="kit-title" id="e-watch-t">Regardez la couverture</h2>
+      <p class="kit-intro">Les 16 vidéos de compétition de 2026, classées par compétition, la plus regardée en premier : la manche 1 de la Super Final, 7 414 vues. Toutes se lisent ici.</p>
+    </div>
+    <div class="md-reel"><div class="md-main"><div class="md-frame" data-vid="BRAX1XMU390"><img src="https://i.ytimg.com/vi/BRAX1XMU390/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"><a class="md-play" href="https://www.youtube.com/watch?v=BRAX1XMU390" target="_blank" rel="noopener" aria-label="Lire les temps forts de la manche 1, Super Final PWC, Pegalajar"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1.2v7.6c0 .5.5.8.9.5l5.9-3.8c.4-.2.4-.8 0-1L2.9.7C2.5.4 2 .7 2 1.2z"/></svg></a></div><div class="md-now"><h3><span data-t>Temps forts de la manche 1</span><small data-c>Super Final PWC, Pegalajar</small></h3><p class="md-meta"><span data-m>7 414 vues</span><span data-l>6:53</span><span data-d>14 mai 2026</span></p><p class="md-acts"><a class="md-ep" href="../episodes/task-1-highlights-15th-paragliding-world-cup-super-final.html">Lire l’épisode <i aria-hidden="true">→</i></a><a class="md-yt" href="https://www.youtube.com/watch?v=BRAX1XMU390" target="_blank" rel="noopener">Regarder sur YouTube <i aria-hidden="true">↗</i></a><button type="button" data-share></button></p></div></div><div class="md-side"><div class="md-side-in"><div class="v2-chips" role="group" aria-label="Afficher les vidéos de"><button class="v2-chip" type="button" aria-pressed="true" data-comp="">Toutes <i>16</i></button><button class="v2-chip" type="button" aria-pressed="false" data-comp="pwc">Pegalajar <i>5</i></button><button class="v2-chip" type="button" aria-pressed="false" data-comp="srs5">Piedrahita <i>3</i></button><button class="v2-chip" type="button" aria-pressed="false" data-comp="tapalpa">Tapalpa <i>3</i></button><button class="v2-chip" type="button" aria-pressed="false" data-comp="srs4">Bassano en direct <i>5</i></button></div><ul class="md-list"><li data-comp="pwc"><button type="button" data-vid="BRAX1XMU390" data-date="14 May 2026" data-title="Task 1 Highlights" data-comp-name="PWC Super Final, Pegalajar" data-views="7,414 views" data-len="6:53" data-still="https://i.ytimg.com/vi/BRAX1XMU390/maxresdefault.jpg" data-ep="episodes/task-1-highlights-15th-paragliding-world-cup-super-final.html" aria-current="true"><img src="https://i.ytimg.com/vi/BRAX1XMU390/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="md-li"><b><i class="md-tally" aria-hidden="true"></i>Temps forts de la manche 1</b><small><span>Super Final PWC, Pegalajar</span><span>7 414 vues · 6:53</span></small></span></button></li><li data-comp="pwc"><button type="button" data-vid="7il6yV1vdIc" data-date="16 May 2026" data-title="Task 2 Highlights" data-comp-name="PWC Super Final, Pegalajar" data-views="4,078 views" data-len="8:17" data-still="https://i.ytimg.com/vi/7il6yV1vdIc/maxresdefault.jpg" data-ep="episodes/task-2-highlights-15th-paragliding-world-cup-super-final.html"><img src="https://i.ytimg.com/vi/7il6yV1vdIc/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="md-li"><b><i class="md-tally" aria-hidden="true"></i>Temps forts de la manche 2</b><small><span>Super Final PWC, Pegalajar</span><span>4 078 vues · 8:17</span></small></span></button></li><li data-comp="pwc"><button type="button" data-vid="FOuAWMeoxs4" data-date="13 May 2026" data-title="Day 1 Highlights" data-comp-name="PWC Super Final, Pegalajar" data-views="3,559 views" data-len="6:44" data-still="https://i.ytimg.com/vi/FOuAWMeoxs4/maxresdefault.jpg" data-ep="episodes/highlights-day-1-pwca-superfinal-2026.html"><img src="https://i.ytimg.com/vi/FOuAWMeoxs4/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="md-li"><b><i class="md-tally" aria-hidden="true"></i>Temps forts du jour 1</b><small><span>Super Final PWC, Pegalajar</span><span>3 559 vues · 6:44</span></small></span></button></li><li data-comp="pwc"><button type="button" data-vid="op1-O01xkH4" data-date="18 May 2026" data-title="Task 4 Highlights" data-comp-name="PWC Super Final, Pegalajar" data-views="3,460 views" data-len="7:47" data-still="https://i.ytimg.com/vi/op1-O01xkH4/maxresdefault.jpg" data-ep="episodes/task-4-highlights-15th-paragliding-world-cup-super-final.html"><img src="https://i.ytimg.com/vi/op1-O01xkH4/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="md-li"><b><i class="md-tally" aria-hidden="true"></i>Temps forts de la manche 4</b><small><span>Super Final PWC, Pegalajar</span><span>3 460 vues · 7:47</span></small></span></button></li><li data-comp="pwc"><button type="button" data-vid="vPnIYYKcvEg" data-date="20 May 2026" data-title="Task 5 Highlights" data-comp-name="PWC Super Final, Pegalajar" data-views="3,379 views" data-len="8:08" data-still="https://i.ytimg.com/vi/vPnIYYKcvEg/maxresdefault.jpg" data-ep="episodes/task-5-highlights-15th-paragliding-world-cup-super-final.html"><img src="https://i.ytimg.com/vi/vPnIYYKcvEg/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="md-li"><b><i class="md-tally" aria-hidden="true"></i>Temps forts de la manche 5</b><small><span>Super Final PWC, Pegalajar</span><span>3 379 vues · 8:08</span></small></span></button></li><li data-comp="srs5"><button type="button" data-vid="NXUEyPQ3V4E" data-date="6 Sep 2026" data-title="Task 2 Highlights" data-comp-name="SRS Piedrahita" data-views="2,417 views" data-len="13:46" data-still="https://i.ytimg.com/vi/NXUEyPQ3V4E/maxresdefault.jpg" data-ep="episodes/srs-piedrahita-bgd-edition-task-2-highlights.html"><img src="https://i.ytimg.com/vi/NXUEyPQ3V4E/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="md-li"><b><i class="md-tally" aria-hidden="true"></i>Temps forts de la manche 2</b><small><span>SRS Piedrahita</span><span>2 417 vues · 13:46</span></small></span></button></li><li data-comp="srs5"><button type="button" data-vid="uCEfssE40u8" data-date="27 Aug 2026" data-title="Task 1 Highlights" data-comp-name="SRS Piedrahita" data-views="2,004 views" data-len="7:38" data-still="https://i.ytimg.com/vi/uCEfssE40u8/maxresdefault.jpg" data-ep="episodes/srs-piedrahita-bgd-edition-task-1-highlights.html"><img src="https://i.ytimg.com/vi/uCEfssE40u8/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="md-li"><b><i class="md-tally" aria-hidden="true"></i>Temps forts de la manche 1</b><small><span>SRS Piedrahita</span><span>2 004 vues · 7:38</span></small></span></button></li><li data-comp="srs5"><button type="button" data-vid="cuGs7Lk6Dt4" data-date="23 Aug 2026" data-title="Day 1: Registration and the Peñas" data-comp-name="SRS Piedrahita" data-views="1,222 views" data-len="9:04" data-still="https://i.ytimg.com/vi/cuGs7Lk6Dt4/maxresdefault.jpg" data-ep="episodes/srs-bgd-edition-2026-day-1-registration-pilots-penas-de.html"><img src="https://i.ytimg.com/vi/cuGs7Lk6Dt4/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="md-li"><b><i class="md-tally" aria-hidden="true"></i>Jour 1 : les inscriptions et les peñas</b><small><span>SRS Piedrahita</span><span>1 222 vues · 9:04</span></small></span></button></li><li data-comp="tapalpa"><button type="button" data-vid="ZTxWnsHeUmE" data-date="9 Nov 2026" data-title="Task 1 Highlights" data-comp-name="SRS Tapalpa" data-views="2,282 views" data-len="4:48" data-still="https://i.ytimg.com/vi/ZTxWnsHeUmE/maxresdefault.jpg"><img src="https://i.ytimg.com/vi/ZTxWnsHeUmE/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="md-li"><b><i class="md-tally" aria-hidden="true"></i>Temps forts de la manche 1</b><small><span>SRS Tapalpa</span><span>2 282 vues · 4:48</span></small></span></button></li><li data-comp="tapalpa"><button type="button" data-vid="bB1TaxIN8Oo" data-date="11 Nov 2026" data-title="Task 3 Highlights" data-comp-name="SRS Tapalpa" data-views="1,666 views" data-len="6:41" data-still="https://i.ytimg.com/vi/bB1TaxIN8Oo/maxresdefault.jpg"><img src="https://i.ytimg.com/vi/bB1TaxIN8Oo/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="md-li"><b><i class="md-tally" aria-hidden="true"></i>Temps forts de la manche 3</b><small><span>SRS Tapalpa</span><span>1 666 vues · 6:41</span></small></span></button></li><li data-comp="tapalpa"><button type="button" data-vid="MXt0RJgXNs4" data-date="10 Nov 2026" data-title="Task 2 Highlights" data-comp-name="SRS Tapalpa" data-views="1,444 views" data-len="4:36" data-still="https://i.ytimg.com/vi/MXt0RJgXNs4/maxresdefault.jpg"><img src="https://i.ytimg.com/vi/MXt0RJgXNs4/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="md-li"><b><i class="md-tally" aria-hidden="true"></i>Temps forts de la manche 2</b><small><span>SRS Tapalpa</span><span>1 444 vues · 4:36</span></small></span></button></li><li data-comp="srs4"><button type="button" data-vid="ZL9B5eXip5o" data-date="25 May 2026" data-title="Live: Task 2" data-comp-name="SRS Bassano, live" data-views="1,147 views" data-len="5 h 41 min" data-still="https://i.ytimg.com/vi/ZL9B5eXip5o/maxresdefault.jpg"><img src="https://i.ytimg.com/vi/ZL9B5eXip5o/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="md-li"><b><i class="md-tally" aria-hidden="true"></i>En direct : manche 2</b><small><span>SRS Bassano, en direct</span><span>1 147 vues · 5 h 41 min</span></small></span></button></li><li data-comp="srs4"><button type="button" data-vid="SZWQjcO_fWk" data-date="26 May 2026" data-title="Live: Task 3" data-comp-name="SRS Bassano, live" data-views="894 views" data-len="4 h 59 min" data-still="https://i.ytimg.com/vi/SZWQjcO_fWk/maxresdefault.jpg"><img src="https://i.ytimg.com/vi/SZWQjcO_fWk/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="md-li"><b><i class="md-tally" aria-hidden="true"></i>En direct : manche 3</b><small><span>SRS Bassano, en direct</span><span>894 vues · 4 h 59 min</span></small></span></button></li><li data-comp="srs4"><button type="button" data-vid="x8sSBSBy4dI" data-date="29 May 2026" data-title="Live: Task 4, part 1" data-comp-name="SRS Bassano, live" data-views="854 views" data-len="1 h 57 min" data-still="https://i.ytimg.com/vi/x8sSBSBy4dI/maxresdefault.jpg"><img src="https://i.ytimg.com/vi/x8sSBSBy4dI/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="md-li"><b><i class="md-tally" aria-hidden="true"></i>En direct : manche 4, partie 1</b><small><span>SRS Bassano, en direct</span><span>854 vues · 1 h 57 min</span></small></span></button></li><li data-comp="srs4"><button type="button" data-vid="PEyO6MXngUw" data-date="30 May 2026" data-title="Live: Task 5, the final day" data-comp-name="SRS Bassano, live" data-views="695 views" data-len="5 h 8 min" data-still="https://i.ytimg.com/vi/PEyO6MXngUw/maxresdefault.jpg"><img src="https://i.ytimg.com/vi/PEyO6MXngUw/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="md-li"><b><i class="md-tally" aria-hidden="true"></i>En direct : manche 5, le dernier jour</b><small><span>SRS Bassano, en direct</span><span>695 vues · 5 h 8 min</span></small></span></button></li><li data-comp="srs4"><button type="button" data-vid="DA4nGop3i9g" data-date="30 May 2026" data-title="Live: Task 4, part 2" data-comp-name="SRS Bassano, live" data-views="514 views" data-len="3 h 55 min" data-still="https://i.ytimg.com/vi/DA4nGop3i9g/maxresdefault.jpg"><img src="https://i.ytimg.com/vi/DA4nGop3i9g/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="md-li"><b><i class="md-tally" aria-hidden="true"></i>En direct : manche 4, partie 2</b><small><span>SRS Bassano, en direct</span><span>514 vues · 3 h 55 min</span></small></span></button></li></ul></div></div></div>
+    <div class="e-stills-head">
+      <h3>Photos de SRS Piedrahita 2026</h3>
+      <p>Chaque image est montrée en entier. Ouvrez-en une pour la voir en grand et zoomer.</p>
+    </div>
+    <div class="md-grid" data-gfv aria-label="Photos de SRS Piedrahita 2026"><figure class="md-ph" id="photo-SRS_5_T3_21" style="--r:1.7098"><a href="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_21-2400.webp" data-stem="SRS_5_T3_21" data-W="2400" data-H="1404" data-where="Task 3 &middot; SRS Piedrahita 2026"><img src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_21-800.webp" srcset="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_21-800.webp 800w, https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_21-1600.webp 1600w" sizes="(max-width:700px) 70vw, 40vw" width="1600" height="936" alt="Une aile rouge et bleue au-dessus de la vallée et de sa route sinueuse" loading="lazy" decoding="async"></a><figcaption><b>Piedrahita 2026, manche 3</b></figcaption></figure><figure class="md-ph" id="photo-SRS_5_T3_64" style="--r:0.6667"><a href="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_64-2400.webp" data-stem="SRS_5_T3_64" data-W="1600" data-H="2400" data-where="Task 3 &middot; SRS Piedrahita 2026"><img src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_64-800.webp" srcset="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_64-800.webp 533w, https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_64-1600.webp 1067w" sizes="(max-width:700px) 70vw, 40vw" width="1067" height="1600" alt="Des ailes étagées dans une ascendance" loading="lazy" decoding="async"></a><figcaption><b>Piedrahita 2026, manche 3</b></figcaption></figure><figure class="md-ph" id="photo-SRS_5_T3_150" style="--r:1.4652"><a href="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_150-2400.webp" data-stem="SRS_5_T3_150" data-W="2400" data-H="1638" data-where="Task 3 &middot; SRS Piedrahita 2026"><img src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_150-800.webp" srcset="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_150-800.webp 800w, https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_150-1600.webp 1600w" sizes="(max-width:700px) 70vw, 40vw" width="1600" height="1092" alt="Une aile orange en virage dans un ciel bleu limpide" loading="lazy" decoding="async"></a><figcaption><b>Piedrahita 2026, manche 3</b></figcaption></figure><figure class="md-ph" id="photo-SRS_5_T1_9" style="--r:1.5000"><a href="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T1_9-2400.webp" data-stem="SRS_5_T1_9" data-W="2400" data-H="1600" data-where="Task 1 &middot; SRS Piedrahita 2026"><img src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T1_9-800.webp" srcset="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T1_9-800.webp 800w, https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T1_9-1600.webp 1600w" sizes="(max-width:700px) 70vw, 40vw" width="1600" height="1067" alt="Une aile orange haut au-dessus d’une mosaïque de champs, sous les nuages" loading="lazy" decoding="async"></a><figcaption><b>Piedrahita 2026, manche 1</b></figcaption></figure><figure class="md-ph" id="photo-SRS_5_T3_47" style="--r:0.6667"><a href="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_47-2400.webp" data-stem="SRS_5_T3_47" data-W="1600" data-H="2400" data-where="Task 3 &middot; SRS Piedrahita 2026"><img src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_47-800.webp" srcset="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_47-800.webp 533w, https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_47-1600.webp 1067w" sizes="(max-width:700px) 70vw, 40vw" width="1067" height="1600" alt="Une aile verte au-dessus d’une route sinueuse" loading="lazy" decoding="async"></a><figcaption><b>Piedrahita 2026, manche 3</b></figcaption></figure><figure class="md-ph" id="photo-SRS_5_T3_92" style="--r:1.4998"><a href="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_92-2400.webp" data-stem="SRS_5_T3_92" data-W="2400" data-H="1600" data-where="Task 3 &middot; SRS Piedrahita 2026"><img src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_92-800.webp" srcset="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_92-800.webp 800w, https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_92-1600.webp 1600w" sizes="(max-width:700px) 70vw, 40vw" width="1600" height="1067" alt="Une aile jaune au-dessus d’un versant verdoyant" loading="lazy" decoding="async"></a><figcaption><b>Piedrahita 2026, manche 3</b></figcaption></figure><figure class="md-ph" id="photo-SRS_5_T3_166" style="--r:1.5000"><a href="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_166-2400.webp" data-stem="SRS_5_T3_166" data-W="2400" data-H="1600" data-where="Task 3 &middot; SRS Piedrahita 2026"><img src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_166-800.webp" srcset="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_166-800.webp 800w, https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_166-1600.webp 1600w" sizes="(max-width:700px) 70vw, 40vw" width="1600" height="1067" alt="Une aile bleue et blanche dans un ciel d’un bleu profond" loading="lazy" decoding="async"></a><figcaption><b>Piedrahita 2026, manche 3</b></figcaption></figure><figure class="md-ph" id="photo-SRS_5_T3_38" style="--r:0.8456"><a href="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_38-2400.webp" data-stem="SRS_5_T3_38" data-W="2029" data-H="2400" data-where="Task 3 &middot; SRS Piedrahita 2026"><img src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_38-800.webp" srcset="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_38-800.webp 676w, https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_38-1600.webp 1353w" sizes="(max-width:700px) 70vw, 40vw" width="1353" height="1600" alt="Une aile orange au-dessus de champs et d’arbres" loading="lazy" decoding="async"></a><figcaption><b>Piedrahita 2026, manche 3</b></figcaption></figure><figure class="md-ph" id="photo-SRS_5_T3_27" style="--r:1.5000"><a href="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_27-2400.webp" data-stem="SRS_5_T3_27" data-W="2400" data-H="1600" data-where="Task 3 &middot; SRS Piedrahita 2026"><img src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_27-800.webp" srcset="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_27-800.webp 800w, https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_27-1600.webp 1600w" sizes="(max-width:700px) 70vw, 40vw" width="1600" height="1067" alt="Une aile blanche et bleue au-dessus de la plaine aride" loading="lazy" decoding="async"></a><figcaption><b>Piedrahita 2026, manche 3</b></figcaption></figure><figure class="md-ph" id="photo-SRS_5_T2_83" style="--r:0.6667"><a href="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T2_83-2400.webp" data-stem="SRS_5_T2_83" data-W="1600" data-H="2400" data-where="Task 2 &middot; SRS Piedrahita 2026"><img src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T2_83-800.webp" srcset="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T2_83-800.webp 533w, https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T2_83-1600.webp 1067w" sizes="(max-width:700px) 70vw, 40vw" width="1067" height="1600" alt="Une aile blanche à bord rouge sur un ciel d’un bleu profond" loading="lazy" decoding="async"></a><figcaption><b>Piedrahita 2026, manche 2</b></figcaption></figure></div>
+    <div class="e-more"><a class="btn-lines" href="media-srs-piedrahita-2026.html" data-hover>Les 325 photos de Piedrahita, par manche</a>
+      <a class="btn-lines" href="media-srs-tapalpa-2026.html" data-hover>Tapalpa 2026, chaque jour de manche à partir du 8 nov.</a>
+      <a class="btn-lines" href="media-coupe-icare-2026.html" data-hover>Coupe Icare 2026, sept films de stands</a></div>
+  </div>
+</section>
+
+<section class="kit-band e-del" id="delivery" aria-labelledby="e-del-t">
+  <div class="kit-in">
+    <div class="kit-head">
+      <span class="kit-kicker">Livraison</span>
+      <h2 class="kit-title" id="e-del-t">Ce que vous recevez, ce qu’il nous faut</h2>
+    </div>
+    <div class="e-del-grid">
+      <div class="e-get">
+        <h3>Ce que vous recevez</h3>
+        <ul class="e-frames"><li class="e-fr is-169"><span class="e-fr-box"><img src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_57-800.webp" width="800" height="533" alt="" loading="lazy" decoding="async"></span><span class="e-fr-t"><b>16:9</b><small>Vidéos</small></span></li><li class="e-fr is-916"><span class="e-fr-box"><img src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T2_76-800.webp" width="533" height="800" alt="" loading="lazy" decoding="async"></span><span class="e-fr-t"><b>9:16</b><small>Clips pour les réseaux</small></span></li><li class="e-fr is-still"><span class="e-fr-box"><img src="https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/SRS_5_T3_121-800.webp" width="800" height="533" alt="" loading="lazy" decoding="async"></span><span class="e-fr-t"><b>Photos</b><small>Format web et pleine résolution</small></span></li></ul>
+      </div>
+      <div class="e-need">
+        <h3>Ce qu’il nous faut de votre part</h3>
+        <ol class="e-needs">
+          <li><b>Internet sur place</b><span>Pour une livraison le jour même</span></li>
+          <li><b>Accès aux images</b><span>Le délai quotidien en dépend aussi</span></li>
+        </ol>
+      </div>
+    </div>
+    <p class="e-rider"><b>Livraison</b><span>Le jour même ou à la fin de la semaine, selon vos besoins, sous réserve de la connexion internet sur place, de l’heure de fin de la manche et de l’accès aux images.</span></p>
+  </div>
+</section>
+
+<section class="kit-band e-faq" id="faq" aria-labelledby="e-faq-t">
+  <div class="kit-in e-faq-in">
+    <div class="kit-head">
+      <span class="kit-kicker">Questions</span>
+      <h2 class="kit-title" id="e-faq-t">Les premières questions des organisateurs</h2>
+      <p class="e-faq-more">Une autre question ? <a href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Réservez un appel</a> ou <a href="https://wa.me/4796757456" target="_blank" rel="noopener">envoyez un message WhatsApp</a>.</p>
+    </div>
+    <div class="e-qs"><details><summary>Combien ça coûte ?</summary><p>Le prix de chaque formule est fixé par événement. Nous le convenons avec vous lors d’un appel, une fois que nous connaissons votre événement, ses dates et ce que vous en attendez.</p></details><details><summary>Peut-on commencer modestement ?</summary><p>Oui. Commencez avec les moyens dont vous disposez et étoffez la couverture à mesure que votre budget le permet.</p></details><details><summary>Quand est-ce publié ?</summary><p>Le jour même ou à la fin de la semaine, selon vos besoins. La livraison le jour même dépend de la connexion internet sur place, de l’heure de fin de la manche et de l’accès aux images.</p></details><details><summary>Où est-ce publié ?</summary><p>En publications conjointes sur vos réseaux et sur Paragliding Atlas, pour que les deux publics les voient.</p></details><details><summary>Pouvez-vous couvrir toute une saison ?</summary><p>Oui. La formule Saison couvre tous les événements de votre série, avec La course derrière la course à la mi-saison.</p></details></div>
+  </div>
+</section>
+
+<section class="cta-band e-dates" id="dates" aria-labelledby="e-dates-t">
+  <div class="cta-card e-dates-card">
+    <div class="kit-head e-dates-head">
+      <span class="kit-kicker">Une couverture pour votre compétition</span>
+      <h2 class="kit-title" id="e-dates-t">Vérifiez les dates de votre événement</h2>
+      <p class="kit-intro">Envoyez-nous l’événement, ses dates et son lieu, et nous vous répondrons au sujet de nos disponibilités.</p>
+    </div>
+    <form class="e-form" id="e-form" action="enquire.html" method="get" aria-labelledby="e-dates-t" data-md-form>
+      <input type="hidden" name="trip" value="media">
+      <div class="e-f-row">
+        <div class="e-field"><label for="e-event">Événement</label><input id="e-event" name="event" type="text" placeholder="Son nom" autocomplete="off" required></div>
+        <div class="e-field"><label for="e-when">Dates <span class="e-opt">(facultatif)</span></label><input id="e-when" name="when" type="text" placeholder="Jours de manche, ou une période approximative" autocomplete="off"></div>
+      </div>
+      <div class="e-f-row">
+        <div class="e-field"><label for="e-place">Lieu <span class="e-opt">(facultatif)</span></label><input id="e-place" name="place" type="text" placeholder="Site et pays" autocomplete="off"></div>
+        <div class="e-field e-sel"><label for="e-pkg">Formule</label><select id="e-pkg" name="package"><option value="unsure" data-en="Not sure yet">Je ne sais pas encore</option><option value="daily" data-en="Daily">À la journée</option><option value="full" data-en="Full Event">Événement complet</option><option value="season" data-en="Season">Saison</option></select></div>
+      </div>
+      <div class="e-f-row">
+        <div class="e-field"><label for="e-name">Votre nom</label><input id="e-name" type="text" placeholder="Nom complet" autocomplete="name" required></div>
+        <div class="e-field"><label for="e-email">E-mail</label><input id="e-email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+      </div>
+      <div class="e-f-go">
+        <button type="submit" class="btn-solid" data-cd data-hover><span>Vérifier les dates</span></button>
+        <p><b>Étape 1 sur 2.</b> Vous vérifierez ensuite les informations et les enverrez. Elles servent uniquement à vous répondre : voir la <a href="../privacy-policy.html" hreflang="en" title="La version anglaise fait foi.">politique de confidentialité<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>.</p>
+      </div>
+    </form>
+    <div class="e-or">
+      <span>Ou parlons-en d’abord</span>
+      <div class="e-or-b"><a class="btn-lines" href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener" data-hover>Réserver un appel</a>
+      <a class="btn-lines" href="https://wa.me/4796757456" target="_blank" rel="noopener" data-hover>WhatsApp</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="e-nl" id="newsletter" aria-label="Newsletter">
+  <div class="v2-nl e-nl-in" data-nl>
+    <p class="e-nl-t"><b>Vous n’êtes pas organisateur ?</b> Suivez les courses dans la newsletter.</p>
+    <label class="e-sr" for="newsletterEmail">Adresse e-mail</label>
+    <div class="v2-nl-row">
+      <input id="newsletterEmail" type="email" placeholder="you@example.com" autocomplete="email">
+      <button class="btn-lines" type="button" data-hover>S’inscrire</button>
+    </div>
+    <p class="nl-status" data-nl-status role="status" aria-live="polite"></p>
+  </div>
+</section>
+
+<div class="e-bar" id="eBar">
+  <span class="e-bar-l"><b>Votre compétition, vue.</b><small>Prix par événement</small></span>
+  <a class="btn-solid" href="#dates" data-hover><span>Vérifier les dates</span></a>
+</div>
+
+<dialog class="gfv" id="gfv" aria-label="La photo, agrandie">
+  <div class="gfv-stage"><img alt="" draggable="false">
+    <button class="gfv-zone gfv-zprev" type="button" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 34 34"><path d="M21 7 11 17l10 10"/></svg></button>
+    <button class="gfv-zone gfv-znext" type="button" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 34 34"><path d="m13 7 10 10-10 10"/></svg></button>
+  </div>
+  <div class="gfv-foot">
+    <div class="gfv-meta"><b class="gfv-where"></b><span class="gfv-id"><span class="gfv-name"></span><button class="gfv-copy gfv-copy-n" type="button">Copier le nom</button></span></div>
+    <button class="gfv-btn gfv-x" type="button" aria-label="Fermer la photo"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m3.5 3.5 11 11M14.5 3.5l-11 11"/></svg></button>
+    <div class="gfv-line">
+      <button class="gfv-btn gfv-nav gfv-prev" type="button" aria-label="Photo précédente"><svg viewBox="0 0 26 16" aria-hidden="true"><path class="tail" d="M3 8h21"/><path d="M8 3 3 8l5 5"/></svg></button>
+      <div class="gfv-rail" role="slider" tabindex="0" aria-label="Photo parmi les images" aria-valuemin="1">
+        <canvas aria-hidden="true"></canvas>
+        <div class="gfv-mark" aria-hidden="true"><span class="gfv-pos"></span><span class="gfv-glider"><svg viewBox="0 0 22 14" aria-hidden="true"><path d="M1.5 5.2C6 1.4 16 1.4 20.5 5.2" stroke-width="1.6"/><path d="M2.6 5 11 12.2 19.4 5" stroke-width=".6"/><circle cx="11" cy="12" r="1.5" fill="currentColor" stroke="none"/></svg></span></div>
+      </div>
+      <button class="gfv-btn gfv-nav gfv-next" type="button" aria-label="Photo suivante"><svg viewBox="0 0 26 16" aria-hidden="true"><path class="tail" d="M2 8h21"/><path d="m18 3 5 5-5 5"/></svg></button>
+    </div>
+    <div class="gfv-acts">
+      <a class="gfv-btn gfv-save" href="#" download data-state="ready"><span class="gfv-dl-ico" aria-hidden="true"><svg viewBox="0 0 22 24"><path class="arw" d="M11 3v12M6.5 10.5 11 15l4.5-4.5"/><path d="M4 20.5h14"/></svg><svg viewBox="0 0 22 24"><path class="chk" d="M5.5 12.5 9.5 16.5 16.5 8"/></svg></span><span class="gfv-dl-tt"><b class="gfv-dl-t">Télécharger</b><small class="gfv-dl-m"></small></span><i class="gfv-dl-bar"></i></a>
+      <i class="gfv-sep" aria-hidden="true"></i>
+      <button class="gfv-btn gfv-share" type="button" data-share></button>
+    </div>
+    <p class="gfv-terms">Copie web gratuite, <span class="gfv-px"></span>, sous licence <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener">CC BY-NC 4.0</a> : partagez-la avec la mention « <span class="gfv-cr">Photo : Aninder Singh, Paragliding Atlas</span> », sans usage commercial.</p>
+  </div>
+</dialog>
+
+<!--i18n--><div class="v4-i18n-note" role="note"><p>Traduit de l’anglais. <a href="../media.html" hreflang="en" lang="en">Lire la page en anglais</a><span aria-hidden="true"> · </span><a href="../corrections.html">Signaler une erreur de traduction</a></p><p class="v4-i18n-bind">Nos pages sur les conditions, la confidentialité et la sécurité sont en anglais. La version anglaise fait foi.</p></div><!--/i18n-->
+</main>
+</div><!-- /.page-wrap -->
+
+<footer><!--v4f-->
+  <div class="footer-content v4f-on">
+  <div class="footer-top">
+    <div class="footer-col footer-brand">
+      <a href="index.html" class="wordmark" aria-label="Paragliding Atlas, accueil"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100" loading="lazy"></a>
+      <p class="footer-tagline">Touch The Sky With Glory</p>
+      <p class="footer-addr">Paragliding Atlas · Org. nr 937116934<br>Olav Troviks Vei M 68, 0864 Oslo, Norvège</p>
+    </div>
+    <div class="footer-col">
+      <h2>Écouter</h2>
+      <a href="podcast.html">Podcast</a>
+      <a href="library.html">Bibliothèque d’épisodes</a>
+      <a href="tags.html">Thèmes</a>
+      <a href="knowledge-base.html">Base de connaissances</a>
+    </div>
+    <div class="footer-col">
+      <h2>Volez avec nous</h2>
+      <a href="destinations/kenya.html">Kenya</a>
+      <a href="destinations/india.html">Inde</a>
+      <a href="destinations/panchgani.html">Panchgani</a>
+      <a href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Réserver un appel</a>
+    </div>
+    <div class="footer-col">
+      <h2>Atlas</h2>
+      <a href="about.html">À propos</a>
+      <a href="mission.html">Mission</a>
+      <a href="partners.html">Devenir partenaire</a>
+      <a href="media.html">Médias</a>
+      <a href="../safety-and-disclosure.html" hreflang="en" title="La version anglaise fait foi.">Sécurité et transparence<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+    </div>
+    <div class="footer-col">
+      <h2>Mentions légales</h2>
+      <a href="../terms.html" hreflang="en" title="La version anglaise fait foi.">Conditions<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../privacy-policy.html" hreflang="en" title="La version anglaise fait foi.">Confidentialité<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../participant-agreement.html" hreflang="en" title="La version anglaise fait foi.">Accord du participant<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="corrections.html">Corrections</a>
+    </div>
+  </div>
+  <div class="v4f-k"><span class="footer-listen-label">Écouter sur</span></div>
+  <div class="footer-bottom v4f">
+    <div class="v4f-ls"><a href="https://www.youtube.com/@ParaglidingAtlas" target="_blank" rel="noopener">YouTube</a><a href="https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec" target="_blank" rel="noopener">Spotify</a><a href="https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445" target="_blank" rel="noopener">Castbox</a><a href="https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast" target="_blank" rel="noopener">Podbean</a><a href="https://www.patreon.com/cw/ParaglidingAtlas" target="_blank" rel="noopener">Patreon</a></div>
+    <div class="v4f-lg"><a href="../cookie-policy.html" hreflang="en" title="La version anglaise fait foi.">Cookies<span class="v4-en" lang="en" aria-hidden="true">EN</span></a><a href="sitemap.html">Plan du site</a><span>© Paragliding Atlas <span data-year>2026</span></span></div>
+  </div>
+  </div>
+<!--/v4f-->
+</footer>
+
+<script src="../script.js?v=f322c4be"></script>
+<!-- nav-menu -->
+<script defer src="../nav-menu.js?v=001fbbf6"></script>
+<!-- /nav-menu -->
+<script defer src="../assets/v4/v4-share.js?v=16cf5afc"></script>
+<script defer src="../newsletter.js?v=d28c01a5"></script>
+<script defer src="../assets/v4/v4-media.js?v=f3821e79"></script>
+<script type="application/json" id="gf-data">{"base":"https://paraglidingatlas-maker.github.io/media-2026/srs-piedrahita/"}</script>
+<script defer src="../assets/v4/v4-gallery.js?v=15be2926"></script>
+</body>
+</html>

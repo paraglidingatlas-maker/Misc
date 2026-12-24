@@ -23,11 +23,11 @@
 <link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/dm-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css?v=1f73ef11">
-<link rel="stylesheet" href="styles.css?v=0f20df0d">
-<link rel="stylesheet" href="assets/v4/v2.css?v=bc2f01e8">
-<link rel="stylesheet" href="assets/v4/record-hero.css?v=a6ecf386">
+<link rel="stylesheet" href="styles.css?v=1801ed60">
+<link rel="stylesheet" href="assets/v4/v2.css?v=bb99878b">
+<link rel="stylesheet" href="assets/v4/record-hero.css?v=e65b4706">
 <style>
 /* ===== The speed record attempt (tools/v4_record.py) ===== */
 .wr{--wr-top:92px;--wr-bar:56px;--wr-dock:58px;
@@ -37,7 +37,9 @@
   --wr-mega:min(calc(var(--fs-display) * 2.1),14.6vw);
   --wr-giga:min(calc(var(--fs-display) * 3.3),23vw);
   --wr-h2:calc(var(--fs-h1) * 1.2);
-  --wr-pad:calc(var(--sp-section) * 1.5);
+  /* one rhythm (audit 22 Dec 2026, 6.7): every chapter is half of it at top and foot, so two chapters always stand one
+     --wr-pad apart (they stood one to two apart: 72 to 240px at 1440) */
+  --wr-pad:clamp(80px,9vw,128px);
   --wr-x:var(--gutter);
   /* one easing curve for every motion on the page: the site's own --ease, long and decelerating (no snap, no overshoot) */
   position:relative;overflow-x:clip;}
@@ -129,8 +131,8 @@
   html{scroll-padding-top:calc(var(--wr-bar,56px) + .5rem);}
 }
 @media (max-width:899.98px){
-  .wr-bar{background:var(--wr-shade);border-top:1px solid var(--edge);}
-  @supports (backdrop-filter:blur(2px)){.wr-bar{-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);}}
+  /* solid (audit 22 Dec 2026, 6.7): 96% of the page's ground, so nothing behind shows through its words */
+  .wr-bar{background:color-mix(in srgb,var(--bg) 96%,transparent);border-top:1px solid var(--edge);}
   .wr-bar-in{gap:.4rem;padding-block:6px calc(6px + env(safe-area-inset-bottom,0px));padding-right:calc(var(--wr-x) + 4px);}
   .wr-bar ol{flex:1 1 auto;min-width:0;overflow-x:auto;scrollbar-width:none;margin-left:calc(var(--wr-x) * -1);padding-left:calc(var(--wr-x) - .7rem);
     -webkit-mask-image:linear-gradient(90deg,transparent,var(--bg) 1rem,var(--bg) calc(100% - 1.5rem),transparent);mask-image:linear-gradient(90deg,transparent,var(--bg) 1rem,var(--bg) calc(100% - 1.5rem),transparent);}
@@ -151,17 +153,24 @@
   .wr-js .wr-bar-in::before{content:attr(data-cur);flex:0 0 5.2rem;min-width:0;overflow:hidden;white-space:nowrap;
     font-size:var(--fs-small);font-weight:500;color:var(--white);}
   .wr-js .wr-bar ol{flex:0 1 auto;overflow:visible;margin-left:0;padding-left:0;-webkit-mask-image:none;mask-image:none;}
-  .wr-js .wr-bar ol a{padding:0 .42rem;}
+  /* every number a 44px target (6.7: they were 29px wide, and from 360px down the Partner button covered 04 and 05) */
+  .wr-js .wr-bar ol a{justify-content:center;min-width:44px;padding:0;}
   .wr-js .wr-bar ol a span{display:inline;font-size:var(--fs-small);}
   .wr-js .wr-bar ol a b{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
-  .wr-js .wr-bar ol a i{left:.42rem;right:.42rem;}
+  .wr-js .wr-bar ol a i{left:11px;right:11px;}
   .wr-js .wr-bar-in{padding-left:var(--wr-x);}
+  .wr-bar .wr-btn{padding:0 1rem;}
 }
+/* where the chapter's name, five 44px numbers and the button cannot share the line, the name goes (the numbers
+   and the chapter headings carry it); then a narrower edge, then 40px numbers on the smallest phones */
+@media (max-width:469.98px){.wr-js .wr-bar-in::before{display:none;}}
+@media (max-width:379.98px){.wr-js .wr-bar-in{padding-left:16px;padding-right:20px;}}
+@media (max-width:339.98px){.wr-js .wr-bar ol a{min-width:40px;}.wr-js .wr-bar-in{gap:.25rem;}.wr-bar .wr-btn{padding:0 .85rem;}}
 /* a key that reaches the bar always finds it on screen */
 .wr-js .wr-bar:focus-within,html.v2-nav-up.wr-js .wr-bar:focus-within{transform:none;}
 
 /* ---------- 01 the mark to beat: theirs in neutral, mine in orange, both solid ---------- */
-.wr-mark{padding-block:var(--wr-pad) calc(var(--wr-pad) * .55);}
+.wr-mark{padding-block:var(--wr-pad) calc(var(--wr-pad) * .5);}
 .wr-duel{display:grid;margin-top:var(--sp-5);}
 .wr-big{min-width:0;}
 .wr-big.is-mine{justify-self:end;text-align:right;margin-top:calc(var(--wr-giga) * -.2);}
@@ -193,7 +202,7 @@
 
 /* ---------- 02 the course, pinned and flown ---------- */
 .wr-course{position:relative;background:var(--wr-deep);}
-.wr-course .wr-stage{position:relative;padding-block:var(--wr-pad);}
+.wr-course .wr-stage{position:relative;padding-block:calc(var(--wr-pad) * .5);}
 .wr-course-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:var(--sp-3) var(--sp-4);}
 .wr-seg{position:relative;display:inline-flex;gap:3px;margin:0;padding:3px;min-width:0;border:1px solid var(--edge);}
 .wr-seg legend{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
@@ -244,18 +253,26 @@
 .wr-read .is-me dd{color:var(--orange);}
 .wr-read .is-me dt::before{content:"";display:inline-block;width:7px;height:7px;margin-right:.45rem;border-radius:50%;background:var(--orange);vertical-align:.05em;}
 /* a counting kilometre figure keeps three digits of room, so nothing beside it moves */
-#wrKm{display:inline-block;min-width:3ch;text-align:right;}
+#wrKm{display:inline-block;min-width:3ch;text-align:right;font-variant-numeric:tabular-nums;}
+/* where the figures stand under their labels, the distance flown starts under its own label like the others (6.7):
+   right-aligned in its three digits' room it stood a digit in while under 100 */
+@media (min-width:900px){#wrKm{text-align:left;}}
 
 /* ---------- 03 Kerio Valley: the name in solid type, then the valley ---------- */
-.wr-place{padding-top:var(--wr-pad);}
+.wr-place{padding-block:calc(var(--wr-pad) * .5);}
 .wr-cut{width:fit-content;max-width:100%;margin:0;font-family:var(--font-display);font-weight:700;font-size:min(calc(var(--fs-display) * 3),22vw);
   line-height:.86;letter-spacing:-.05em;color:var(--white);}
 .wr-cut span{display:block;}
+/* optical alignment (6.7): Kerio's K stood 13px in from the column at 1440 (its side bearing, .059em); the V's diagonal
+   already touches its box, so Valley stays */
+.wr-cut span:first-child{margin-left:-.055em;}
 .wr-plate{position:relative;margin:var(--sp-5) 0 0;}
 /* the photograph, still and at its own scale: up and down it dissolves through its own long mask, so no box edge
    can show; past 1440px it stops growing (the file is 1152px wide) and dissolves at the sides as well */
 .wr-plate-img{position:relative;height:min(96svh,62rem);overflow-x:clip;}
-.wr-par{position:absolute;inset:0;max-width:1440px;margin:0 auto;pointer-events:none;}
+.wr-par{position:absolute;inset:0;max-width:1440px;margin:0 auto;pointer-events:none;
+  /* its own mid tone while it loads, so a soft shape of the valley comes first, not empty sky (6.6) */
+  background:color-mix(in srgb,var(--ink) 72%,var(--gray-light));}
 .wr-par img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 72%;}
 /* its pale haze is tinted toward the very sky behind it (the script samples the painted sky into --wr-plate-sky;
    the still day's own colour there otherwise), so the photograph meets the sky without a band */
@@ -265,15 +282,16 @@
 .wr-facts div{padding-top:var(--sp-2);border-top:1px solid var(--edge-hi);}
 .wr-facts dt{font-family:var(--font-mono);font-size:var(--fs-micro);color:var(--gray-light);}
 .wr-facts dd{margin:.45rem 0 0;font-size:var(--fs-body);line-height:1.35;color:var(--white);}
-.wr-vario{display:block;width:100%;max-width:14rem;height:auto;margin:.7rem 0 0;overflow:visible;}
+.wr-vario{display:block;width:100%;max-width:15.5rem;height:auto;margin:.7rem 0 0;overflow:visible;}
 .wr-vario .v-base,.wr-vario .v-tk{stroke:var(--gray-light);stroke-width:1;}
 .wr-vario .v-n{fill:var(--gray-light);font-family:var(--font-mono);font-size:11px;text-anchor:middle;}
+.wr-vario .v-u{text-anchor:start;}
 .wr-vario .v-pk{fill:var(--orange);}
 .wr-vario .v-rr{fill:url(#wrHatch);stroke:var(--orange);stroke-width:1;}
 .wr-vario .v-ht{stroke:var(--orange);stroke-width:1.4;}
 
 /* ---------- 04 the window ---------- */
-.wr-win .wr-stage{padding-block:var(--wr-pad);}
+.wr-win .wr-stage{padding-block:calc(var(--wr-pad) * .5);}
 .wr-win-in{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "days" "vp";gap:var(--sp-5);}
 .wr-win-head{grid-area:head;}
 .wr-win .wr-h2{max-width:11ch;}
@@ -303,12 +321,15 @@
 .wr-step{position:relative;flex:0 0 min(19rem,76vw);box-sizing:border-box;padding:var(--sp-4) var(--sp-5) var(--sp-2) 0;border-top:1px solid var(--edge);}
 .wr-step::before{content:"";position:absolute;left:0;top:-5px;width:9px;height:9px;box-sizing:border-box;border-radius:50%;background:var(--bg);border:1px solid var(--gray-light);}
 .wr-when{display:block;margin:0 0 var(--sp-2);font-family:var(--font-mono);font-size:var(--fs-small);color:var(--gray-light);}
-.wr-step h3{margin:0;font-family:var(--font-display);font-weight:600;font-size:calc(var(--fs-h3) * 1.15);line-height:1.15;color:var(--white);}
+.wr-step h3{margin:0;font-family:var(--font-display);font-weight:600;font-size:calc(var(--fs-h3) * 1.15);line-height:1.15;color:var(--white);min-height:2lh;}
 .wr-step p{margin:.7rem 0 0;max-width:16rem;font-size:var(--fs-body);line-height:1.5;color:var(--gray-light);}
 .wr-step p a{display:inline-flex;align-items:center;min-height:44px;}
+/* a fact still to come, on its own line as a quiet chip, never mid-sentence (audit 2.9) */
+.wr-step .wr-chip{display:inline-block;margin:.8rem 0 0;padding:.3rem .7rem;border:1px solid var(--edge);border-radius:.8rem;font-size:var(--fs-micro);letter-spacing:.04em;line-height:1.3;color:var(--gray-light);}
+.wr-chip .wr-nw{white-space:nowrap;}
 
 /* ---------- 05 the audience ---------- */
-.wr-aud{padding-block:var(--wr-pad);}
+.wr-aud{padding-block:calc(var(--wr-pad) * .5);}
 .wr-aud-in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.85fr);grid-template-areas:"copy pic" "stats pic";column-gap:clamp(2rem,6vw,6rem);}
 .wr-aud-copy{grid-area:copy;}
 /* the portrait: a crisp frame in the page's light (its bright sky graded down from the top), the name under it */
@@ -323,7 +344,7 @@
 .wr-stats dt{margin-top:.6rem;font-size:var(--fs-body-s);color:var(--gray-light);}
 
 /* ---------- 06 the offer ---------- */
-.wr-offer{padding-block:var(--wr-pad) var(--sp-section);background:radial-gradient(70% 60% at 85% 0%,var(--sky-warm),transparent 70%);}
+.wr-offer{padding-block:calc(var(--wr-pad) * .5);background:radial-gradient(70% 60% at 85% 0%,var(--sky-warm),transparent 70%);}
 .wr-offer-head{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(2rem,6vw,6rem);align-items:end;}
 /* photographs of people: crisp frames with a hairline edge (never half dissolved), graded to the page's light */
 .wr-offer-pic{position:relative;margin:0;aspect-ratio:4/3;overflow:clip;outline:1px solid var(--line);outline-offset:-1px;}
@@ -343,7 +364,9 @@
 .wr-cta .btn-solid{margin:0;font-size:var(--fs-lead);padding:1.05rem 2.3rem;}
 .wr-cta .btn-lines{display:inline-flex;align-items:center;min-height:48px;box-sizing:border-box;font-size:var(--fs-lead);}
 .wr-cta .btn-lines:hover{color:var(--orange);border-color:var(--orange);}
-.wr-src{margin:var(--sp-5) 0 0;font-size:var(--fs-small);line-height:1.8;color:var(--gray);}
+.wr-src{margin:var(--sp-5) 0 0;font-size:var(--fs-small);line-height:2.3;color:var(--gray);}
+/* each source a taller target (6.7): padded above and below, its drawn line kept under the word */
+.wr-src .wr-u{padding-block:.5rem;background-position:0 calc(100% - .5rem);}
 
 /* ---------- photographs in frames: graded to the page's light ---------- */
 .wr-offer-pic img,.wr-portrait img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.72) brightness(.74);}
@@ -410,8 +433,12 @@
   .wr-step{padding:var(--sp-3) 0 var(--sp-2);}
   .wr-step p{max-width:none;}
   .wr-aud-in{grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "pic" "stats";}
-  .wr-portrait{justify-self:end;width:min(62%,20rem);margin-top:var(--sp-4);}
-  .wr-offer{padding-bottom:calc(var(--sp-section) + var(--wr-dock));}
+  /* the portrait the full width of the column (6.7; it stood at 62% on the right): 4:3 on a tablet, the face and the
+     shirt in frame, 4:5 on a phone */
+  .wr-portrait{justify-self:stretch;width:100%;margin-top:var(--sp-4);}
+  .wr-portrait picture{aspect-ratio:4/3;}
+  .wr-portrait img{object-position:50% 22%;}
+  .wr-offer{padding-bottom:calc(var(--wr-pad) * .5 + var(--wr-dock));}
   .wr-offer-head{grid-template-columns:minmax(0,1fr);}
   .wr-tiers{grid-template-columns:repeat(2,minmax(0,1fr));}
   .wr-tier.is-lead{grid-column:1/-1;}
@@ -439,6 +466,8 @@
   .wr-days-k a{font-size:var(--fs-body);}
   .wr-stats{gap:var(--sp-4) var(--sp-3);}
   .wr-stats dd{font-size:calc(var(--fs-display) * .82);}
+  .wr-portrait picture{aspect-ratio:4/5;}
+  .wr-portrait img{object-position:50% 50%;}
   .wr-tiers{grid-template-columns:minmax(0,1fr);}
   .wr-cta{flex-direction:column;align-items:flex-start;}
 }
@@ -496,7 +525,8 @@
    this page the footer's drawn ridge gives way to this soft horizon: no outline, no flat cut-out) ----- */
 /* the footer is completely transparent (owner, 25 Oct 2026): the moving sky runs on behind it to the page's end;
    the still page carries its last sky colour on under it, so no line marks where the page ends */
-footer{--wr-fh:clamp(110px,13vw,200px);padding-top:var(--wr-fh);background:none;}
+/* the horizon is shorter (6.7: about 350px of empty sky stood between the sources and the footer at 1440) */
+footer{--wr-fh:clamp(56px,6vw,96px);padding-top:var(--wr-fh);background:none;}
 /* no moving sky behind the words (the standing rule; audit 1.16): the night still runs on into the footer's soft
    horizon, so no line marks where the page ends, and then a veil of the sky's last colour comes up under the
    footer's words, so the turning stars fade out before they reach them; the words sit above the grain */
@@ -605,9 +635,9 @@ footer::after{background:radial-gradient(58% 40% at 68% 36%,color-mix(in srgb,va
  ]
 }
 </script>
-<!-- /site-schema --><script src="assets/v4/v2.js?v=65d2113c"></script>
-<script src="assets/v4/v2-immersive.js?v=edb42602"></script>
-<!--v4u-share--><link rel="stylesheet" href="assets/v4/v4-share.css?v=ab503a6a"><script defer src="assets/v4/v4-share.js?v=16cf5afc"></script><!--/v4u-share-->
+<!-- /site-schema --><script defer src="assets/v4/v2.js?v=f83a077a"></script>
+<script src="assets/v4/v2-immersive.js?v=5241f4af"></script>
+<!--v4u-share--><link rel="stylesheet" href="assets/v4/v4-share.css?v=13b99985"><script defer src="assets/v4/v4-share.js?v=16cf5afc"></script><!--/v4u-share-->
 <!-- app --><link rel="manifest" href="assets/v4/manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -615,6 +645,16 @@ footer::after{background:radial-gradient(58% 40% at 68% 36%,color-mix(in srgb,va
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/v4/img/app-180.png">
 <script defer src="assets/v4/pwa.js?v=7c836a4a"></script><!-- /app -->
+<!--i18n-->
+<link rel="alternate" hreflang="en" href="https://paraglidingatlas.com/record-attempt.html">
+<link rel="alternate" hreflang="de" href="https://paraglidingatlas.com/de/record-attempt.html">
+<link rel="alternate" hreflang="fr" href="https://paraglidingatlas.com/fr/record-attempt.html">
+<link rel="alternate" hreflang="es" href="https://paraglidingatlas.com/es/record-attempt.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://paraglidingatlas.com/zh/record-attempt.html">
+<link rel="alternate" hreflang="x-default" href="https://paraglidingatlas.com/record-attempt.html">
+<link rel="stylesheet" href="assets/v4/v4-i18n.css?v=ba8320ff">
+<script defer src="assets/v4/v4-lang-hint.js?v=52f72baa"></script>
+<!--/i18n-->
 </head>
 <body data-v2="pg">
 
@@ -638,6 +678,7 @@ footer::after{background:radial-gradient(58% 40% at 68% 36%,color-mix(in srgb,va
     <!-- v4:live --><span class="nav-sep">|</span>
     <a class="v4-live v4-cal" href="srs-2027-calendar.html" title="SRS 2027 Calendar"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">SRS 2027 Calendar</span><span class="v4-live-s" aria-hidden="true">Calendar</span></a><!-- /v4:live -->
   </div>
+  <!--i18n--><details class="v4-lang"><summary aria-label="Language: English"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>EN</span></summary><ul><li><a href="record-attempt.html" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="de/record-attempt.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="fr/record-attempt.html" hreflang="fr" lang="fr">Français</a></li><li><a href="es/record-attempt.html" hreflang="es" lang="es">Español</a></li><li><a href="zh/record-attempt.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details><!--/i18n-->
   <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Search</span></button><!-- /v4:search -->
   <a href="enquire.html" class="nav-cta" data-hover><span>Enquire Now</span></a>
 </nav>
@@ -683,7 +724,6 @@ footer::after{background:radial-gradient(58% 40% at 68% 36%,color-mix(in srgb,va
       <p class="wr-hero-sub">Two world records for speed: 100 km and 200 km, out and return.</p>
       <a class="wr-go" href="#wr-partner">Partner on the attempt <svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M7 1v11M2.5 7.5 7 12l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
     </div></div>
-    <p class="srh-credit" id="srh-credit">The ground is open terrain data (AWS Terrain Tiles, Mapzen Terrarium, from SRTM and other open sources), drawn as contour relief; the line of flight is the pilot's own tracklog, 6 Feb 2025.</p>
   </div>
   <div class="srh-stills" aria-label="World Speed Record Attempt, three still frames">
   <figure><img src="assets/v4/img/record/hero/still-1.jpg" alt="The pilot under his wing, seen from behind, with the words World Speed Record Attempt across the photograph" loading="lazy"><figcaption>World Speed Record Attempt</figcaption></figure>
@@ -694,7 +734,6 @@ footer::after{background:radial-gradient(58% 40% at 68% 36%,color-mix(in srgb,va
       <p class="wr-hero-sub">Two world records for speed: 100 km and 200 km, out and return.</p>
       <a class="wr-go" href="#wr-partner">Partner on the attempt <svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M7 1v11M2.5 7.5 7 12l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
   </div>
-  <p class="srh-credit">The ground is open terrain data (AWS Terrain Tiles, Mapzen Terrarium, from SRTM and other open sources), drawn as contour relief; the line of flight is the pilot's own tracklog, 6 Feb 2025.</p>
 </div>
 </header>
 
@@ -727,6 +766,7 @@ footer::after{background:radial-gradient(58% 40% at 68% 36%,color-mix(in srgb,va
       <p>Both marks are ratified, current world records in the FAI list, category General: 200&nbsp;km at 36.22&nbsp;km/h and 100&nbsp;km at 42.34&nbsp;km/h, both flown by Gregory Knudson at Nyeru, Kenya: <a class="wr-u" href="https://www.fai.org/page/civl-records" target="_blank" rel="noopener">FAI CIVL records</a>.</p>
       <p>My 198.86&nbsp;km flight, about 36&nbsp;km/h on a UP Trango X (EN C), was logged on XContest. It was not a record course: <a class="wr-u" href="https://www.up-paragliders.com/news/almost-200km-with-an-average-of-36kph" target="_blank" rel="noopener">UP Paragliders</a>.</p>
       <p>The claim goes to the FAI under the <a class="wr-u" href="https://www.fai.org/sites/default/files/civl/documents/sporting_code_s7_d_-_records_and_badges_2025.pdf" target="_blank" rel="noopener">Sporting Code, Section 7D</a>.</p>
+      <p>The flight at the top of the page is drawn from open terrain data (AWS Terrain Tiles, Mapzen Terrarium, from SRTM and other open sources) as contour relief; its line of flight is my own tracklog of 6&nbsp;Feb&nbsp;2025.</p>
     </details>
   </div>
 </section>
@@ -772,7 +812,7 @@ footer::after{background:radial-gradient(58% 40% at 68% 36%,color-mix(in srgb,va
     <dl class="wr-facts">
       <div><dt>Where</dt><dd>0.72&deg;N 35.65&deg;E</dd></div>
       <div><dt>Season</dt><dd>December to March</dd></div>
-      <div><dt>Thermals</dt><dd>4 to 6 m/s at the midday peaks, rare surges 6 to 7<svg class="wr-vario" viewBox="0 0 230 40" aria-hidden="true" focusable="false"><defs><pattern id="wrHatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="v-ht" x1="0" y1="0" x2="0" y2="4"/></pattern></defs><line class="v-base" x1="6" y1="16" x2="224" y2="16"/><line class="v-tk" x1="6.0" y1="11" x2="6.0" y2="21"/><text class="v-n" x="6.0" y="36">0</text><line class="v-tk" x1="33.2" y1="13" x2="33.2" y2="19"/><line class="v-tk" x1="60.5" y1="11" x2="60.5" y2="21"/><text class="v-n" x="60.5" y="36">2</text><line class="v-tk" x1="87.8" y1="13" x2="87.8" y2="19"/><line class="v-tk" x1="115.0" y1="11" x2="115.0" y2="21"/><text class="v-n" x="115.0" y="36">4</text><line class="v-tk" x1="142.2" y1="13" x2="142.2" y2="19"/><line class="v-tk" x1="169.5" y1="11" x2="169.5" y2="21"/><text class="v-n" x="169.5" y="36">6</text><line class="v-tk" x1="196.8" y1="13" x2="196.8" y2="19"/><line class="v-tk" x1="224.0" y1="11" x2="224.0" y2="21"/><text class="v-n" x="224.0" y="36">8</text><rect class="v-pk" x="115.0" y="11" width="54.5" height="9"/><rect class="v-rr" x="169.5" y="11" width="27.2" height="9"/></svg></dd></div>
+      <div><dt>Thermals</dt><dd>4&nbsp;to&nbsp;6&nbsp;m/s at the midday peaks, rare surges 6&nbsp;to&nbsp;7<svg class="wr-vario" viewBox="0 0 256 40" aria-hidden="true" focusable="false"><defs><pattern id="wrHatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="v-ht" x1="0" y1="0" x2="0" y2="4"/></pattern></defs><line class="v-base" x1="6" y1="16" x2="224" y2="16"/><line class="v-tk" x1="6.0" y1="11" x2="6.0" y2="21"/><text class="v-n" x="6.0" y="36">0</text><line class="v-tk" x1="33.2" y1="13" x2="33.2" y2="19"/><line class="v-tk" x1="60.5" y1="11" x2="60.5" y2="21"/><text class="v-n" x="60.5" y="36">2</text><line class="v-tk" x1="87.8" y1="13" x2="87.8" y2="19"/><line class="v-tk" x1="115.0" y1="11" x2="115.0" y2="21"/><text class="v-n" x="115.0" y="36">4</text><line class="v-tk" x1="142.2" y1="13" x2="142.2" y2="19"/><line class="v-tk" x1="169.5" y1="11" x2="169.5" y2="21"/><text class="v-n" x="169.5" y="36">6</text><line class="v-tk" x1="196.8" y1="13" x2="196.8" y2="19"/><line class="v-tk" x1="224.0" y1="11" x2="224.0" y2="21"/><text class="v-n" x="224.0" y="36">8</text><rect class="v-pk" x="115.0" y="11" width="54.5" height="9"/><rect class="v-rr" x="169.5" y="11" width="27.2" height="9"/><text class="v-n v-u" x="232" y="20">m/s</text></svg></dd></div>
       <div><dt>Flights</dt><dd>2 to 7 hours over the Rift Valley</dd></div>
     </dl>
   </figure>
@@ -798,7 +838,7 @@ footer::after{background:radial-gradient(58% 40% at 68% 36%,color-mix(in srgb,va
       <div class="wr-vp">
         <div class="wr-track">
           <ol class="wr-steps">
-            <li class="wr-step"><span class="wr-when">Before</span><h3>Preparation</h3><p>Wing, instruments, team, FAI observer <span class="wr-tbd">Coming soon</span></p></li>
+            <li class="wr-step"><span class="wr-when">Before</span><h3>Preparation</h3><p>Wing, instruments, team</p><p class="wr-chip">FAI observer &middot; <span class="wr-nw">to be confirmed</span></p></li>
             <li class="wr-step"><span class="wr-when">Before</span><h3>Build-Up Episodes</h3><p>And the newsletter</p></li>
           </ol>
           <ol class="wr-steps" start="3">
@@ -918,7 +958,7 @@ footer::after{background:radial-gradient(58% 40% at 68% 36%,color-mix(in srgb,va
 <script src="script.js?v=f322c4be"></script>
 <!-- nav-menu -->
 <script defer src="nav-menu.js?v=001fbbf6"></script>
-<script type="module" src="assets/v4/record-hero.js?v=91090b83"></script>
+<script type="module" src="assets/v4/record-hero.js?v=1b8c25be"></script>
 <!-- /nav-menu -->
 <script>
 /* The speed record attempt (tools/v4_record.py). Every frame here is caused
@@ -1010,8 +1050,9 @@ footer::after{background:radial-gradient(58% 40% at 68% 36%,color-mix(in srgb,va
   map.classList.add("is-live");
 
   /* 2b. the mark: the harness flies through. The owner's own photograph, cut out, crosses the gap between the
-     mark and the owner's best from left to right, eased with the scroll in the one loop below (part 6), and slips
-     behind the orange 36, which lights as it passes. Round it, on one canvas the size of the section: drawn
+     mark and the owner's best from left to right, eased with the scroll in the one loop below (part 6), and comes
+     to rest a breath before the orange 36, which lights as it arrives (audit 22 Dec 2026, 6.6: it flew on behind
+     the number, and over it on a tablet). Round it, on one canvas the size of the section: drawn
      clouds at three depths, drifting slower than it; speed lines streaming back past it, longer the faster it
      flies; and the wind, lines that bend round it and stream with the scroll, one in orange. Its speed is the
      eased progress's own (so a flick stretches the lines and they settle as it glides to rest); nothing is
@@ -1030,7 +1071,7 @@ footer::after{background:radial-gradient(58% 40% at 68% 36%,color-mix(in srgb,va
       var c = (getComputedStyle(t).color.match(/[\d.]+/g) || [0, 0, 0]).slice(0, 3).join(","); sec.removeChild(t); return c;
     }
     var OR = rgb("--orange"), WH = rgb("--white"), seed = 11, lines = [], clouds = [];
-    var m = { top: 0, W: 1, H: 1, mid: 0, hw: 1, hh: 1, dpr: 1, gx: 0, gw: 1, b0: 0, bh: 1, bx: 0, bw: 1, on: false };
+    var m = { top: 0, W: 1, H: 1, mid: 0, hw: 1, hh: 1, dpr: 1, gx: 0, gw: 1, end: 1, b0: 0, bh: 1, bx: 0, bw: 1, on: false };
     function rnd() { seed = seed * 16807 % 2147483647; return seed / 2147483647; }
     function col(c, a) { return "rgba(" + c + "," + a.toFixed(2) + ")"; }
     /* a speed line, drawn once: clear to solid along its length; each line on screen is this, stretched */
@@ -1055,6 +1096,9 @@ footer::after{background:radial-gradient(58% 40% at 68% 36%,color-mix(in srgb,va
       var r = sec.getBoundingClientRect(), a = aMeta.getBoundingClientRect(), b = bMeta.getBoundingClientRect(), q = gm.getBoundingClientRect();
       m.top = r.top + w.scrollY; m.W = Math.max(1, sec.clientWidth); m.H = Math.max(1, sec.clientHeight);
       m.mid = ((a.bottom - r.top) + (b.top - r.top)) / 2; m.gx = q.left - r.left; m.gw = q.width;
+      /* where its path ends: its right edge 18px short of the 36's first figure (the figure's ink, not its box) */
+      var n36 = gm.firstChild && gm.firstChild.nodeType === 3 ? gm.firstChild : gm, R6 = d.createRange(); R6.selectNodeContents(n36);
+      m.end = Math.max(0, (R6.getBoundingClientRect().left || q.left) - r.left - 18);
       m.hw = hx.offsetWidth || 200; m.hh = hx.offsetHeight || m.hw * 0.69;
       m.dpr = Math.min(w.devicePixelRatio || 1, 1.25);
       /* the canvas covers only the band between the two numbers: from under the mark's facts to over mine, and from
@@ -1082,11 +1126,11 @@ footer::after{background:radial-gradient(58% 40% at 68% 36%,color-mix(in srgb,va
     function seen(y, vh) { return y + vh > m.top - 200 && y < m.top + m.H + 200; }
     function render(p, sp, y) {
       var W = m.W, H = m.H, hw = m.hw, hh = m.hh, k;
-      var x = -hw * 1.4 + (W + hw * 1.8) * p, yy = m.mid - hh * 0.65 + hh * 0.3 * p;
+      var x = -hw * 1.4 + (m.end - hw + hw * 1.4) * p, yy = m.mid - hh * 0.65 + hh * 0.3 * p;
       hx.style.transform = "translate3d(" + x.toFixed(1) + "px," + yy.toFixed(1) + "px,0) rotate(" + (-6 + 5 * p - 5 * sp).toFixed(2) + "deg)";
       hx.style.setProperty("--sl", (1 + 1.8 * sp).toFixed(2));
       var cx = x + hw * 0.55, cy = yy + hh * 0.5;
-      mine.classList.toggle("is-passed", !still && cx > m.gx + m.gw * 0.25);
+      mine.classList.toggle("is-passed", !still && p > 0.9);
       if (!m.on) return;
       /* the canvas's own corner is the band's: everything below is drawn shifted by it */
       g.setTransform(m.dpr, 0, 0, m.dpr, -m.bx * m.dpr, -m.b0 * m.dpr); g.clearRect(m.bx, m.b0, m.bw, m.bh);
@@ -1422,6 +1466,19 @@ footer::after{background:radial-gradient(58% 40% at 68% 36%,color-mix(in srgb,va
     var vh = w.innerHeight, r = box.getBoundingClientRect();
     geo.mapW = r.width; geo.mapH = r.height; geo.vh = vh;
     geo.pin = root.classList.contains("wr-pin");
+    /* one rhythm round the pinned course (audit 22 Dec 2026, 6.7): its stage is a screen tall with the course centred
+       in it, so the course stood that screen's spare height away from its neighbours (240px at 1440, more on a tall
+       tablet, against one --wr-pad between the other chapters). The section is drawn in at both ends by that spare,
+       less half a --wr-pad (the mark's own foot), so both gaps are the page's one rhythm and the course still sits
+       centred while it is pinned; the stage is clear (the sky shows through), so nothing is covered */
+    if (geo.pin) {
+      var inC = Cst.querySelector(".wr-in"), half = MK ? parseFloat(getComputedStyle(MK).paddingBottom) || 0 : 0;
+      if (inC) {
+        var sR = Cst.getBoundingClientRect(), iR = inC.getBoundingClientRect();
+        C.style.marginTop = -Math.max(0, Math.round(iR.top - sR.top - half)) + "px";
+        C.style.marginBottom = -Math.max(0, Math.round(sR.bottom - iR.bottom - half)) + "px";
+      }
+    }
     geo.cStart = absTop(C); geo.cLen = Math.max(1, C.offsetHeight - Cst.offsetHeight);
     geo.tops = chaps.map(function (c) { return c ? absTop(c) : 0; });
     geo.ends = chaps.map(function (c, i) { return i + 1 < chaps.length ? geo.tops[i + 1] : (partner ? absTop(partner) : geo.tops[i] + 1); });
@@ -1450,10 +1507,13 @@ footer::after{background:radial-gradient(58% 40% at 68% 36%,color-mix(in srgb,va
     if (f !== now.f) { now.f = f; render(f); }
     now.D = D;
     /* the harness: its progress across the gap eases toward where the scroll has put it; its speed (the eased
-       progress's own) stretches the lines, and falls to nothing as it arrives */
+       progress's own) stretches the lines, and falls to nothing as it arrives. It sets off as the gap comes up from
+       the screen's foot and arrives half a screen later, with the 36 about the screen's middle (45 to 52% down at
+       every width), so the 36 lights in view; over 0.85 of a screen it arrived with the 36 under the chapter bar
+       (audit 22 Dec 2026, 6.6, repair) */
     var h = now.h, ht = h;
     if (FLY) {
-      ht = still ? 0.5 : clamp((y + vh * 0.98 - FLY.at()) / (vh * 0.85));
+      ht = still ? 0.5 : clamp((y + vh * 0.98 - FLY.at()) / (vh * 0.5));
       h = toward(now.h, ht, dt, 160, 0.0004);
       var sp = h === ht || now.h < 0 ? 0 : Math.min(1, Math.abs(h - now.h) / dt * 900);
       if ((h !== now.h || sp !== now.s) && FLY.seen(y, vh)) FLY.render(h, sp, y);

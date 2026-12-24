@@ -566,7 +566,8 @@
      (tools/v4_library_refresh.py lists each guest of a two-guest episode on their own, chat 34) */
   function fold(n) { return (n || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim(); }
   function gname(n) { var f = fold(n), a = D.ga || {}; return a[f] ? fold(a[f]) : f; }      // Heli Schrempf is Helmut Schrempf (owner, 17 Dec)
-  function gmatch(g, want) { var w = gname(want); return (g || "").split("&").some(function (p) { return gname(p) === w; }); }
+  /* a guest line that names one party is one guest (Finsterwalder & Charly, tools/v4_guests.py WHOLE; audit 2.7) */
+  function gmatch(g, want) { var w = gname(want); return gname(g) === w || (g || "").split("&").some(function (p) { return gname(p) === w; }); }
   function hay(e) { return e._f || (e._f = " " + words(e.t + " " + e.g + " " + e.k.join(" ") + " " + e.q).join(" ") + " " + (e.f || "") + " "); }
   function match(e) {
     if (F.sh >= 0 && e.sh !== F.sh) return false;

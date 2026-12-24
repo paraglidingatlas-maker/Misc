@@ -36,9 +36,22 @@
 
 .srh-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .srh-word{left:0;top:0;font-family:var(--srh-display);font-weight:700;line-height:.86;text-transform:uppercase;color:var(--srh-text);white-space:nowrap;will-change:transform,opacity;text-shadow:0 2px 34px rgba(8,10,14,.5),0 1px 3px rgba(8,10,14,.25)}
-/* the opening: a widescreen frame, its edges catching the light */
-.srh-lb{left:0;right:0;top:0;height:0;background:#050506;display:none;pointer-events:none}
-.srh-lb.srh-b{top:auto;bottom:0}
+/* the first paint is the script's first frame (audit 22 Dec 2026, 6.2: the page shifted by 0.10 to 0.29 while it
+   loaded): the hero already sits under the menu at its full length, the frame already closed to its slit, the
+   photograph already dim, and the title's words wait unseen until the script has set them in place in their own face
+   (record-hero.js adds .is-set). The script still corrects a menu of another height */
+.wr-pin #wr-goal{margin-top:calc(-1 * var(--nav-h,93px));height:540vh}
+.wr-pin .srh-photo{filter:brightness(.3)}
+.wr-pin .srh-stage:not(.is-set) .srh-word{visibility:hidden}
+/* the opening: a widescreen frame, its edges catching the light. Each bar is half the stage tall and only moves (a
+   transform, never its height, so nothing on the page is pushed and its edge's light is never squashed): the upper
+   one's foot and the lower one's head stand --srh-slit either side of the middle at first, as the script's slit */
+.srh{--srh-slit:2svh}
+@media (max-width:719.98px),(max-aspect-ratio:9/10){.srh{--srh-slit:1.5svh}}
+.srh-lb{left:0;right:0;top:0;height:50%;background:#050506;display:none;pointer-events:none;will-change:transform}
+.wr-pin .srh-lb{display:block;transform:translate3d(0,calc(-1 * var(--srh-slit)),0)}
+.srh-lb.srh-b{top:50%}
+.wr-pin .srh-lb.srh-b{transform:translate3d(0,var(--srh-slit),0)}
 .srh-lb i{position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,rgba(255,226,196,0) 4%,rgba(255,236,214,.75) 30%,rgba(255,248,236,.95) 50%,rgba(255,236,214,.75) 70%,rgba(255,226,196,0) 96%)}
 .srh-lb em{position:absolute;left:-10%;right:-10%;bottom:-23px;height:46px;background:radial-gradient(50% 50% at 50% 50%,rgba(255,214,170,.32),rgba(170,200,255,.10) 55%,rgba(170,200,255,0) 100%);filter:blur(5px);mix-blend-mode:screen}
 .srh-lb.srh-b i{bottom:auto;top:-1px}.srh-lb.srh-b em{bottom:auto;top:-23px}
@@ -77,8 +90,18 @@
 .srh-warp{right:var(--srh-x);bottom:calc(var(--srh-gut) + 22px);opacity:0;text-align:right;font:400 11px/1.7 var(--srh-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--srh-grey-l)}
 .srh-warp .srh-m{display:block;width:140px;height:1px;background:rgba(246,244,244,.25);margin:8px 0 0 auto;position:relative}
 .srh-warp .srh-m i{position:absolute;right:0;top:0;height:1px;width:100%;background:var(--srh-orange);transform-origin:100% 0;transform:scaleX(0)}
-.srh-end{position:absolute;left:0;right:0;bottom:0;opacity:0;pointer-events:none}
+.srh-end{position:absolute;left:0;right:0;bottom:0;opacity:0;pointer-events:none;isolation:isolate}
 .srh-end.is-on{pointer-events:auto}
+/* the end's words read on any part of the photograph (audit 22 Dec 2026, 6.3): a soft pool of shade behind them, an
+   ellipse that fades to nothing well inside its box (no edge anywhere), going with the words; the kicker in a light
+   orange, the line nearly white */
+.srh-end::before{content:"";position:absolute;z-index:-1;left:-40vw;right:-40vw;bottom:0;height:min(86vh,52rem);pointer-events:none;
+  background:radial-gradient(ellipse min(46rem,92vw) min(30rem,62vh) at calc(40vw + var(--srh-x) + min(15rem,30vw)) 76%,rgba(8,10,14,.66),rgba(8,10,14,.42) 42%,rgba(8,10,14,.14) 74%,rgba(8,10,14,0))}
+.wr-sky-on .srh-stage .srh-end::before{-webkit-mask-image:linear-gradient(180deg,#000 calc(100% - var(--srh-fb)),transparent);mask-image:linear-gradient(180deg,#000 calc(100% - var(--srh-fb)),transparent)}
+.srh-end .wr-kick{color:#ffb27c}
+.srh-end .wr-hero-sub{color:#e6e4e4}
+/* the terrain's credit moved into "About these numbers" (audit 6.3); these rules stay only for the translated pages built
+   before that, until they are rebuilt from the English one */
 .srh-credit{right:var(--srh-x);bottom:calc(var(--srh-gut) + 4px);max-width:430px;opacity:0;font:400 10px/1.6 var(--srh-mono);letter-spacing:.04em;color:var(--srh-grey);text-align:right;text-shadow:0 1px 10px rgba(0,0,0,.6);pointer-events:none}
 .srh-stills .srh-credit{position:static;opacity:1;max-width:none;text-align:left;padding:18px var(--srh-x) 28px}
 @media (max-width:720px){.srh-credit{left:var(--srh-x);right:var(--srh-x);bottom:10px;max-width:none;text-align:left;font-size:9px}}
@@ -97,6 +120,7 @@
 .srh-stills{display:none}
 :root:not(.wr-pin) .srh-stage{display:none}
 :root:not(.wr-pin) .srh-stills{display:block}
-.srh-stills .srh-still-end{padding:28px var(--srh-x) 0}
+/* the still frames' end keeps the page's column (.wr-in), on the logo's edge: its own padding put it 6px inside */
+.srh-stills .srh-still-end{padding-top:28px}
 /* the menu over the hero, which slides up under it (record-hero.js) */
 .page-wrap>nav{z-index:60}

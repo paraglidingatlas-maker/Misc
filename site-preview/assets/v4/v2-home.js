@@ -6,7 +6,7 @@
   var rail = document.querySelector('.v2-rail');
   var nav = document.querySelector('.v2-rail-nav');
   if (!rail || !nav) return;
-  var btns = nav.querySelectorAll('button');
+  var btns = nav.querySelectorAll('button[data-dir]');   // the arrows (a drifting rail's pause, v2-immersive.js, sits beside them)
   function sync() {
     var max = rail.scrollWidth - rail.clientWidth - 2;
     nav.hidden = max <= 0;

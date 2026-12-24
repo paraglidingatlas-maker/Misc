@@ -81,66 +81,96 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/dm-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css?v=1f73ef11">
-<link rel="stylesheet" href="styles.css?v=0f20df0d">
-<link rel="stylesheet" href="assets/v4/v2.css?v=bc2f01e8">
-<link rel="stylesheet" href="policies.css?v=255207ee">
-<!--v4p:polish--><style>@keyframes v4p-near{to{transform:scale(1.12) translateY(2%)}}@supports (animation-timeline: scroll()){@media (prefers-reduced-motion:no-preference){html body .v2-page-hero .v4-bg{animation:v4p-near linear both;animation-timeline:scroll(root);animation-range:0 100vh}}}html.v4-toc .pol-toc::after{content:"";position:absolute;left:-2px;top:0;width:2px;height:var(--f,0px);background:var(--orange);box-shadow:0 0 10px rgba(255,117,23,.5)}html.v4-toc .pol-toc a{transition:color .3s var(--ease)}html.v4-toc .pol-toc a.done{color:var(--gray-light)}html.v4-toc .pol-toc a.on{color:var(--white)}html.v4-vw .pol-verse-en .v4w{color:var(--edge-hi);transition:color .45s var(--ease)}html.v4-vw .pol-verse-en .v4w.on{color:var(--white)}</style><script>(function () {
+<link rel="stylesheet" href="styles.css?v=1801ed60">
+<link rel="stylesheet" href="assets/v4/v2.css?v=bb99878b">
+<link rel="stylesheet" href="policies.css?v=5ef7cc87">
+<!--v4p:polish--><style>@keyframes v4p-near{to{transform:scale(1.12) translateY(2%)}}@supports (animation-timeline: scroll()){@media (prefers-reduced-motion:no-preference){html body .v2-page-hero .v4-bg{animation:v4p-near linear both;animation-timeline:scroll(root);animation-range:0 100vh}}}html body .v2-page-hero .v4-bg img{height:calc(100% * 4 / 3);object-position:50% 0}html.v4-vw .pol-verse-en .v4w{color:var(--edge-hi);transition:color .45s var(--ease)}html.v4-vw .pol-verse-en .v4w.on{color:var(--white)}html.v4-toc .pol-toc::after{content:"";position:absolute;left:-2px;top:0;width:2px;height:var(--f,0px);background:var(--orange);box-shadow:0 0 10px rgba(255,117,23,.5)}html.v4-toc .pol-toc a{transition:color .3s var(--ease)}html.v4-toc .pol-toc a.done{color:var(--gray-light)}html.v4-toc .pol-toc a.on{color:var(--white)}@media (max-width:59.99rem){html.v4-toc .pol-toc::after{display:none}}</style><script>(function () {
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var html = document.documentElement;
+  if (reduce) return;
   function ready(f) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', f); else f(); }
   ready(function () {
-    var toc = document.querySelector('.pol-toc'), body = document.querySelector('.pol-body');
-    var links = toc ? [].slice.call(toc.querySelectorAll('a[href^="#"]')) : [];
-    var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
-    if (heads.some(function (h) { return !h; })) links = [];
-    if (links.length && body) {
-      html.classList.add('v4-toc');
-      if (getComputedStyle(toc).position === 'static') toc.style.position = 'relative';
-    }
     /* the verse's translation, a word at a time */
-    var q = reduce ? null : document.querySelector('.pol-verse-en'), words = [];
-    if (q && !q.querySelector('.v4w') && !q.children.length) {
-      var parts = q.textContent.split(/\s+/).filter(Boolean);
-      q.textContent = '';
-      parts.forEach(function (w, i) {
-        var sp = document.createElement('span'); sp.className = 'v4w'; sp.textContent = w;
-        q.appendChild(sp); if (i < parts.length - 1) q.appendChild(document.createTextNode(' '));
-        words.push(sp);
-      });
-      html.classList.add('v4-vw');
-    }
-    var raf = 0, lit = -1, cur = -2;
+    var q = document.querySelector('.pol-verse-en'), words = [];
+    if (!q || q.querySelector('.v4w') || q.children.length) return;
+    var parts = q.textContent.split(/\s+/).filter(Boolean);
+    q.textContent = '';
+    parts.forEach(function (w, i) {
+      var sp = document.createElement('span'); sp.className = 'v4w'; sp.textContent = w;
+      q.appendChild(sp); if (i < parts.length - 1) q.appendChild(document.createTextNode(' '));
+      words.push(sp);
+    });
+    html.classList.add('v4-vw');
+    var raf = 0, lit = -1;
     function tick() {
       raf = 0;
-      var vh = window.innerHeight;
-      if (words.length) {
-        var qb = q.getBoundingClientRect();
-        var t = Math.min(1, Math.max(0, (vh * 0.86 - qb.top) / (qb.height + vh * 0.36)));
-        var n = Math.round(t * words.length);
-        if (n !== lit) { for (var j = 0; j < words.length; j++) words[j].classList.toggle('on', j < n); lit = n; }
+      var vh = window.innerHeight, qb = q.getBoundingClientRect();
+      var t = Math.min(1, Math.max(0, (vh * 0.86 - qb.top) / (qb.height + vh * 0.36)));
+      var n = Math.round(t * words.length);
+      if (n !== lit) { for (var j = 0; j < words.length; j++) words[j].classList.toggle('on', j < n); lit = n; }
+    }
+    window.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
+    window.addEventListener('resize', function () { if (!raf) raf = requestAnimationFrame(tick); });
+    tick();
+  });
+})();
+(function () {
+  var d = document, html = d.documentElement;
+  /* below 60rem the list folds into "On this page · N sections" (policies.css): the class is set here, in the head,
+     before the page paints, so the long list never shows and then shuts; without this script the list stays open */
+  html.classList.add('v4-tocc');
+  function fold(toc, open) {
+    toc.classList.toggle('is-open', open);
+    var b = toc.querySelector('.pol-toc-b');
+    if (b) b.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  d.addEventListener('click', function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var b = t.closest('.pol-toc-b');
+    if (b) { fold(b.closest('.pol-toc'), !b.closest('.pol-toc').classList.contains('is-open')); return; }
+    /* a section picked from the open list: the list folds first, so the page lands on the section and not a list's
+       height above it */
+    var a = t.closest('.pol-toc a[href^="#"]');
+    if (a && a.closest('.pol-toc').classList.contains('is-open')) fold(a.closest('.pol-toc'), false);
+    /* Print / Save as PDF (the side column, the agreement): the browser's print, which offers Save as PDF */
+    if (t.closest('[data-print]')) { e.preventDefault(); window.print(); }
+  });
+  d.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var toc = d.querySelector('.pol-toc.is-open');
+    if (toc && toc.contains(d.activeElement)) { fold(toc, false); toc.querySelector('.pol-toc-b').focus(); }
+  });
+  function ready(f) { if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', f); else f(); }
+  ready(function () {
+    var toc = d.querySelector('.pol-toc'), body = d.querySelector('.pol-body');
+    var links = toc ? [].slice.call(toc.querySelectorAll('a[href^="#"]')) : [];
+    var heads = links.map(function (a) { return d.getElementById(a.getAttribute('href').slice(1)); });
+    if (!body || !links.length || heads.some(function (h) { return !h; })) return;
+    html.classList.add('v4-toc');
+    var raf = 0, cur = -2;
+    function tick() {
+      raf = 0;
+      var line = window.innerHeight * 0.35, i = -1, tops = heads.map(function (h) { return h.getBoundingClientRect().top; });
+      tops.forEach(function (tp, k) { if (tp <= line) i = k; });
+      var bb = body.getBoundingClientRect(), f;
+      if (i < 0) {
+        f = links[0].offsetTop * Math.min(1, Math.max(0, (line - bb.top) / Math.max(1, tops[0] - bb.top)));
+      } else {
+        var end = i + 1 < tops.length ? tops[i + 1] : bb.bottom;
+        var fr = Math.min(1, Math.max(0, (line - tops[i]) / Math.max(1, end - tops[i])));
+        var a = links[i], nx = links[i + 1];
+        f = a.offsetTop + fr * ((nx ? nx.offsetTop : toc.offsetHeight) - a.offsetTop);
       }
-      if (links.length && body) {
-        var line = vh * 0.35, i = -1, tops = heads.map(function (h) { return h.getBoundingClientRect().top; });
-        tops.forEach(function (tp, k) { if (tp <= line) i = k; });
-        var bb = body.getBoundingClientRect(), f;
-        if (i < 0) {
-          f = links[0].offsetTop * Math.min(1, Math.max(0, (line - bb.top) / Math.max(1, tops[0] - bb.top)));
-        } else {
-          var end = i + 1 < tops.length ? tops[i + 1] : bb.bottom;
-          var fr = Math.min(1, Math.max(0, (line - tops[i]) / Math.max(1, end - tops[i])));
-          var a = links[i], nx = links[i + 1];
-          f = a.offsetTop + fr * ((nx ? nx.offsetTop : toc.offsetHeight) - a.offsetTop);
-        }
-        toc.style.setProperty('--f', f.toFixed(1) + 'px');
-        if (i !== cur) {
-          links.forEach(function (a, k) {
-            a.classList.toggle('on', k === i); a.classList.toggle('done', k < i);
-            if (k === i) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
-          });
-          cur = i;
-        }
+      toc.style.setProperty('--f', f.toFixed(1) + 'px');
+      if (i !== cur) {
+        links.forEach(function (a, k) {
+          a.classList.toggle('on', k === i); a.classList.toggle('done', k < i);
+          if (k === i) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+        });
+        cur = i;
       }
     }
     window.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
@@ -200,8 +230,8 @@ setTimeout(show,500)})();</script><!--/v4ld-->
  ]
 }
 </script>
-<!-- /site-schema --><script src="assets/v4/v2.js?v=65d2113c"></script>
-<script src="assets/v4/v2-immersive.js?v=edb42602"></script>
+<!-- /site-schema --><script defer src="assets/v4/v2.js?v=f83a077a"></script>
+<script src="assets/v4/v2-immersive.js?v=5241f4af"></script>
 <!-- app --><link rel="manifest" href="assets/v4/manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -209,6 +239,16 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/v4/img/app-180.png">
 <script defer src="assets/v4/pwa.js?v=7c836a4a"></script><!-- /app -->
+<!--i18n-->
+<link rel="alternate" hreflang="en" href="https://paraglidingatlas.com/mission.html">
+<link rel="alternate" hreflang="de" href="https://paraglidingatlas.com/de/mission.html">
+<link rel="alternate" hreflang="fr" href="https://paraglidingatlas.com/fr/mission.html">
+<link rel="alternate" hreflang="es" href="https://paraglidingatlas.com/es/mission.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://paraglidingatlas.com/zh/mission.html">
+<link rel="alternate" hreflang="x-default" href="https://paraglidingatlas.com/mission.html">
+<link rel="stylesheet" href="assets/v4/v4-i18n.css?v=ba8320ff">
+<script defer src="assets/v4/v4-lang-hint.js?v=52f72baa"></script>
+<!--/i18n-->
 </head>
 <body data-v2="pg">
 
@@ -232,6 +272,7 @@ setTimeout(show,500)})();</script><!--/v4ld-->
     <!-- v4:live --><span class="nav-sep">|</span>
     <a class="v4-live v4-cal" href="srs-2027-calendar.html" title="SRS 2027 Calendar"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">SRS 2027 Calendar</span><span class="v4-live-s" aria-hidden="true">Calendar</span></a><!-- /v4:live -->
   </div>
+  <!--i18n--><details class="v4-lang"><summary aria-label="Language: English"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>EN</span></summary><ul><li><a href="mission.html" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="de/mission.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="fr/mission.html" hreflang="fr" lang="fr">Français</a></li><li><a href="es/mission.html" hreflang="es" lang="es">Español</a></li><li><a href="zh/mission.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details><!--/i18n-->
   <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Search</span></button><!-- /v4:search -->
   <a href="enquire.html" class="nav-cta" data-hover><span>Enquire Now</span></a>
 </nav>
@@ -249,10 +290,13 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <div class="pol-wrap pol-essay">
   <nav class="pol-toc" aria-label="On this page">
     <h2>On This Page</h2>
+    <button type="button" class="pol-toc-b" aria-expanded="false" aria-controls="pol-toc-l"><span>On this page</span><span class="pol-toc-n"><span aria-hidden="true">&middot; </span>4 sections</span></button>
+    <div class="pol-toc-l" id="pol-toc-l">
     <a href="#origin">Where it comes from</a>
     <a href="#why">Why we fly under it</a>
     <a href="#stand">What we are trying to build</a>
     <a href="#honest">The part most brands leave out</a>
+    </div>
   </nav>
   <div class="pol-body">
 
@@ -260,10 +304,13 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 
 <h2 id="origin">Where It Comes From</h2>
 <p>The line is taken from the eleventh chapter of the Bhagavad Gita, the discourse given by Lord Krishna to Arjuna on the battlefield of Kurukshetra during the great war of the Mahabharata. Krishna is showing Arjuna his supreme divine form, and that form reaches the sky with glory, overwhelming Arjuna and emptying him of self-control.</p>
+<figure class="pol-verse-fig">
 <blockquote class="pol-verse" lang="sa">
-  <p>नभ:स्पृशं दीप्तमनेकवर्णं व्यात्ताननं दीप्तविशालनेत्रम् ।</p>
-  <p>दृष्ट्वा हि त्वां प्रव्यथितान्तरात्मा धृतिं न विन्दामि शमं च विष्णो ।।</p>
+  <p>नभःस्पृशं दीप्तमनेकवर्णं व्यात्ताननं दीप्तविशालनेत्रम्&nbsp;।</p>
+  <p>दृष्ट्वा हि त्वां प्रव्यथितान्तरात्मा धृतिं न विन्दामि शमं च विष्णो&nbsp;॥</p>
 </blockquote>
+<figcaption class="pol-verse-src">Bhagavad Gita 11.24</figcaption>
+</figure>
 <p class="pol-verse-en">Lord, seeing your form touching the sky with glory, effulgent, multi-coloured, its mouth wide open and possessing large flaming eyes, I, with my innermost self frightened, have lost self-control and find no peace.</p>
 <p>The Indian Air Force took the phrase to describe overwhelming an adversary through the application of air power. We took it for a quieter reason, and we want to be clear that we claim no affiliation with them.</p>
 
@@ -287,7 +334,7 @@ setTimeout(show,500)})();</script><!--/v4ld-->
   </div>
 </div>
 
-<section class="v4-next"><div class="v4-next-in"><span class="kit-kicker">Ready To Touch The Sky With Glory?</span><a class="v4-next-a" href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a free <span class="v4-nw">30-minute</span>, no obligation virtual call <i aria-hidden="true">&rarr;</i></a></div></section>
+<section class="v4-next"><div class="v4-next-in"><span class="kit-kicker">Ready To Touch The Sky With Glory?</span><a class="v4-next-a" href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a free <span class="v4-nw">30-minute</span>, no obligation virtual <span class="v4-nw">call&nbsp;<i aria-hidden="true">&rarr;</i></span></a></div></section>
 </main>
 </div><!-- /.page-wrap -->
 

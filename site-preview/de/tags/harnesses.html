@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<!--v4ld--><style>.v4ld{position:fixed;inset:0;z-index:2147483000;color:#f6f4f4;opacity:0;transition:opacity .3s cubic-bezier(.16,1,.3,1)}.v4ld.on{opacity:1}.v4ld svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.v4ld-a,.v4ld-b{position:absolute;left:0;right:0;background:#141519;transition:transform .75s cubic-bezier(.16,1,.3,1)}.v4ld-a{top:0}.v4ld-b{bottom:0}.v4ld.open .v4ld-a{transform:translateY(-101%)}.v4ld.open .v4ld-b{transform:translateY(101%)}.v4ld svg,.v4ld-n,.v4ld-p,.v4ld-w{transition:opacity .35s}.v4ld.open svg,.v4ld.open .v4ld-n,.v4ld.open .v4ld-p,.v4ld.open .v4ld-w{opacity:0}.v4ld-n{position:absolute;left:0;right:0;top:27%;text-align:center;padding:0 16px;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.5em;text-indent:.5em;text-transform:uppercase}.v4ld-n small{display:block;margin-top:1.1em;font-size:10px;letter-spacing:.32em;text-indent:.32em;color:#8d8c92}.v4ld-p{position:absolute;font:11px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;color:#c9c7cc;transform:translate(10px,-170%);font-variant-numeric:tabular-nums;white-space:nowrap}.v4ld-p i{font-style:normal;color:#8d8c92}.v4ld-w{position:absolute;left:0;right:0;top:12%;text-align:center;font:800 min(25vw,23rem)/1 Poppins,system-ui,sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(246,244,244,.32);white-space:nowrap}.v4ld-n{text-wrap:balance}@media (max-width:700px){.v4ld-w{top:18%}.v4ld-n{letter-spacing:.3em;text-indent:.3em}.v4ld-n small{letter-spacing:.2em;text-indent:.2em}}</style><script type="application/json" id="v4ld-c">{"k":"page","n":"Gurtzeuge"}</script><script>(function(){var d=document,w=window,C=JSON.parse(d.getElementById("v4ld-c").textContent);
+try{if(sessionStorage.getItem("v4ld"))return}catch(e){}
+var ready=false,tR=0,fi=null,el,t0,tl,raf=0,P=0,Pr=-1,reduce=w.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function go(){if(!ready){ready=true;tR=performance.now()}}
+function first(){var a=d.body?d.body.querySelectorAll("img,video[poster]"):[];for(var i=0;i<a.length;i++){var x=a[i];if(x.closest("nav")||(x.tagName=="IMG"&&x.loading=="lazy"))continue;return x}return null}
+function watch(){if(watch.on||d.readyState=="loading")return;watch.on=1;var x=first();if(!x){go();return}
+ if(x.tagName=="VIDEO"){fi=new Image();fi.src=x.poster}else fi=x;
+ if(fi.decode)fi.decode().then(go,go);else if(fi.complete)go();else{fi.addEventListener("load",go);fi.addEventListener("error",go)}}
+d.addEventListener("readystatechange",watch);w.addEventListener("load",go);watch();
+function share(){var im=d.images,n=0,k=0;for(var i=0;i<im.length;i++){if(im[i].loading=="lazy")continue;n++;if(im[i].complete)k++}
+ var f=d.fonts&&d.fonts.status=="loaded"?1:0;return Math.min(.9,(k+f+(d.readyState!="loading"?1:0))/(n+2))}
+function ns(t,a){var e=d.createElementNS("http://www.w3.org/2000/svg",t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function show(){if(ready)return;try{sessionStorage.setItem("v4ld","1")}catch(e){}
+ el=d.createElement("div");el.className="v4ld";el.setAttribute("role","status");el.setAttribute("aria-label","Loading");
+ var W=1000,H=600,s=ns("svg",{viewBox:"0 0 1000 600",preserveAspectRatio:"none","aria-hidden":"true"}),line,len=0,cols=[],tipY=360,x0=0,x1=1000;
+ if(C.k=="trip"){var pts=C.r||[],dd="";if(pts.length){for(var i=0;i<pts.length;i++)dd+=(i?"L":"M")+(i/(pts.length-1)*1000).toFixed(1)+" "+(400-pts[i]*150).toFixed(1)}else dd="M0 360L1000 360";
+  line=ns("path",{d:dd,fill:"none",stroke:"#ff7517","stroke-width":"1.2","stroke-linejoin":"round"});s.appendChild(line)}
+ else if(C.k=="home"){tipY=560;x0=50;x1=950;s.appendChild(ns("line",{x1:50,y1:560,x2:950,y2:560,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  line=ns("line",{x1:50,y1:560,x2:50,y2:560,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ else if(C.k=="listen"){tipY=520;x0=60;x1=940;s.appendChild(ns("line",{x1:60,y1:520,x2:940,y2:520,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  (C.c||[]).forEach(function(c){var l=ns("line",{x1:60+c[0]*880,x2:60+c[0]*880,y1:520,y2:520,stroke:"#ff7517","stroke-width":"1.2","vector-effect":"non-scaling-stroke"});l._h=c[1];l._x=60+c[0]*880;s.appendChild(l);cols.push(l)})}
+ else{tipY=360;x0=300;x1=700;line=ns("line",{x1:300,y1:360,x2:300,y2:360,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ var cut=(C.k=="trip"?400:tipY)/6,A=d.createElement("div"),B=d.createElement("div");A.className="v4ld-a";B.className="v4ld-b";A.style.height=cut+"%";B.style.height=(100-cut)+"%";el.appendChild(A);el.appendChild(B);
+ el.appendChild(s);
+ if(C.k=="home"&&C.w){var wd=d.createElement("div");wd.className="v4ld-w";wd.setAttribute("aria-hidden","true");wd.textContent=C.w;el.appendChild(wd)}
+ var nm=d.createElement("div");nm.className="v4ld-n";nm.textContent=C.n;if(C.f){var sm=d.createElement("small");sm.textContent=C.f;nm.appendChild(sm)}if(C.k!="home")el.appendChild(nm);
+ var pc=d.createElement("div");pc.className="v4ld-p";pc.setAttribute("aria-hidden","true");el.appendChild(pc);
+ (d.body||d.documentElement).appendChild(el);if(line&&line.getTotalLength&&C.k=="trip"){len=line.getTotalLength();line.style.strokeDasharray=len;line.style.strokeDashoffset=len}
+ el.addEventListener("click",out);requestAnimationFrame(function(){el.classList.add("on")});t0=tl=performance.now();
+ function frame(now){var t=now-t0,k=0,x;
+  if(!ready&&fi&&fi.complete&&fi.naturalWidth)go();
+  if(!ready){var a=Math.max(share(),.9*(1-Math.exp(-t/700)));P=reduce?a:P+(a-P)*(1-Math.exp(-Math.max(0,now-tl)/120))}
+  else{if(Pr<0)Pr=P;k=Math.min(1,Math.max(0,(now-tR)/300));P=reduce||k>=1?1:Pr+(1-Pr)*(1-Math.pow(1-k,3))}
+  tl=now;
+  if(C.k=="trip"){line.style.strokeDashoffset=(len*(1-P)).toFixed(1);var pt=line.getPointAtLength(len*P);x=pt.x;tipY=pt.y}
+  else if(C.k=="listen"){x=x0+(x1-x0)*P;cols.forEach(function(l){var k=Math.max(0,Math.min(1,(x-l._x)/80));l.setAttribute("y2",(520-l._h*170*(1-Math.pow(1-k,3))).toFixed(1))})}
+  else{x=x0+(x1-x0)*P;line.setAttribute("x2",x.toFixed(1))}
+  pc.style.left="min("+(x/10)+"%,calc(100% - 3.5rem))";pc.style.top=(tipY/6)+"%";pc.innerHTML=Math.round(P*100)+"<i>%</i>";
+  if((ready&&k>=1)||t>1500){out();return}raf=requestAnimationFrame(frame)}
+ raf=requestAnimationFrame(frame)}
+function out(){if(!el||el._out)return;el._out=1;cancelAnimationFrame(raf);
+ if(reduce)el.classList.remove("on");else el.classList.add("open");setTimeout(function(){if(el&&el.parentNode)el.parentNode.removeChild(el)},reduce?350:850)}
+setTimeout(show,500)})();</script><!--/v4ld-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gurtzeuge | Folgen von Paragliding Atlas</title>
+<meta name="description" content="9 Gespräche von Paragliding Atlas über Gurtzeuge, jedes mit vollständigem Transkript.">
+<link rel="canonical" href="https://paraglidingatlas.com/de/tags/harnesses.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gurtzeuge">
+<meta property="og:description" content="9 Gespräche von Paragliding Atlas über Gurtzeuge, jedes mit vollständigem Transkript.">
+<meta property="og:image" content="https://paraglidingatlas.com/assets/images/hero.jpg">
+<meta property="og:url" content="https://paraglidingatlas.com/de/tags/harnesses.html">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://paraglidingatlas.com/tags/harnesses.html#webpage",
+  "name": "Harnesses episodes",
+  "url": "https://paraglidingatlas.com/de/tags/harnesses.html",
+  "description": "9 Paragliding Atlas conversations about harnesses, each with a full transcript.",
+  "isPartOf": {
+    "@id": "https://paraglidingatlas.com/#website"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 9,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "How to Fly With Your Dog | Explained by Shams",
+        "url": "https://paraglidingatlas.com/episodes/how-to-fly-with-your-dog-explained-by-shams.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Watch this Before you Buy a Paragliding Harness | A Talk with Zsolt Ero",
+        "url": "https://paraglidingatlas.com/episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Understanding Skymate: Paragliding Worlds First AI Driven Smart Harness System with Roman Barthelemy",
+        "url": "https://paraglidingatlas.com/episodes/understanding-skymate-paragliding-worlds-first-ai-driven.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Alain Zoller: The Science of EN Certifications : How Work Group 6 Shaped Paragliding Testing, Innovation & Safety",
+        "url": "https://paraglidingatlas.com/episodes/alain-zoller-the-science-of-en-certifications-how-work.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Ziad Bassil : Finest Paragliding Reviews & Superpower of Changing Wings as A Human",
+        "url": "https://paraglidingatlas.com/episodes/ziad-bassil-finest-paragliding-reviews-superpower-of.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Helmut Schrempf : Modernizing SIV Courses: How This New Training Method Can Help You Master Glider Control and Improve Paragliding Safety",
+        "url": "https://paraglidingatlas.com/episodes/helmut-schrempf-modernizing-siv-courses-how-this-new.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "Brand Stories : Neo : Eric Roussel",
+        "url": "https://paraglidingatlas.com/episodes/brand-stories-neo-eric-roussel.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "New Technologies 4 : Veselin Ovcharov (Fly The Earth)",
+        "url": "https://paraglidingatlas.com/episodes/new-technologies-4-veselin-ovcharov.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "name": "New Technologies 2 : Guillem Batlle & Adrià Grau (Niviuk Paragliders)",
+        "url": "https://paraglidingatlas.com/episodes/new-technologies-2-guillem-batlle-adria-grau.html"
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+  },
+  "inLanguage": "de",
+  "dateModified": "2026-09-25"
+}
+</script>
+<link rel="icon" type="image/png" href="../../assets/v4/img/favicon-96.png">
+<link rel="apple-touch-icon" href="../../assets/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#141519">
+<link rel="alternate" type="application/rss+xml" title="Paragliding Atlas Podcast" href="https://anchor.fm/s/ed1344d8/podcast/rss">
+<link rel="preload" href="../../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/dm-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts.css?v=1f73ef11">
+<link rel="stylesheet" href="../../styles.css?v=1801ed60">
+<link rel="stylesheet" href="../../assets/v4/v2.css?v=bb99878b">
+<link rel="stylesheet" href="../../tags.css?v=71f8244d">
+<!--v4p:polish--><style>html body .tg-v2 .tg-ep{container-type:inline-size}html body .tg-v2 .tg-ep-link{grid-template-columns:15rem minmax(0,1fr);column-gap:1.4rem}@container (max-width:36rem){html body .tg-v2 .tg-ep-link{grid-template-columns:12rem minmax(0,1fr);column-gap:1.1rem}}@container (max-width:30rem){html body .tg-v2 .tg-ep-link{grid-template-columns:minmax(0,1fr)}html body .tg-v2 .tg-thumb{grid-row:auto;grid-column:1/-1;margin-bottom:1rem}html body .tg-v2 .tg-ep p{grid-column:1/-1;margin-top:0}}html body .tg-v2 .tg-thumb{border-radius:8px}html body .tg-v2 .tg-thumb img{opacity:1;filter:grayscale(1) brightness(.68);transition:filter .5s var(--ease),transform .9s var(--ease)}html body .tg-v2 .tg-ep:is(:hover,:focus-within,.v4-lit) .tg-thumb img{filter:none;transform:scale(1.04)}html body .tg-v2 .tg-ep p{font-size:1rem;line-height:1.65}html body .tg-v2 .tg-ep h2{font-size:1.12rem;line-height:1.35}@media (prefers-reduced-motion:reduce){html body .tg-v2 .tg-ep .tg-thumb img{transform:none}}@media (max-width:600px){html body .dk.v4-tg-log :is(.sub,.val){font-size:21px}}</style><script>(function () {
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var EASE = 'cubic-bezier(.2,.8,.2,1)';
+  function ready(f) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', f); else f(); }
+  ready(function () {
+    var list = document.querySelector('.tg-list'); if (!list) return;
+    /* a touch screen has no pointer to rest on a card: the card mid-screen shows its picture in colour */
+    if (window.matchMedia && matchMedia('(hover: none)').matches && window.IntersectionObserver) {
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { e.target.classList.toggle('v4-lit', e.isIntersecting); });
+      }, { rootMargin: '-40% 0px -40% 0px' });
+      list.querySelectorAll('.tg-ep').forEach(function (li) { io.observe(li); });
+    }
+    if (reduce || !list.animate) return;
+    /* sorting (the live tags-sort.js reorders the cards): each card on screen glides from where it was to
+       where it is now, on top of its own rise; one from far away fades in on its way */
+    var first = null;
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest || !e.target.closest('.tg-sort button')) return;
+      first = new Map();
+      list.querySelectorAll('.tg-ep').forEach(function (li) { first.set(li, li.getBoundingClientRect()); });
+      requestAnimationFrame(glide);
+    }, true);
+    function glide() {
+      var f = first, vh = window.innerHeight, k = 0; first = null; if (!f) return;
+      list.querySelectorAll('.tg-ep').forEach(function (li) {
+        var o = f.get(li), r = li.getBoundingClientRect();
+        if (!o || r.bottom < -80 || r.top > vh + 80) return;
+        var dx = o.left - r.left, dy = o.top - r.top, far = Math.abs(dy) > vh * 0.9;
+        if (Math.abs(dx) < 1 && Math.abs(dy) < 1) return;
+        if (far) dy = (dy < 0 ? -1 : 1) * vh * 0.35;
+        if (li.v4g) li.v4g.cancel();
+        var kf = { transform: ['translate(' + dx.toFixed(1) + 'px,' + dy.toFixed(1) + 'px)', 'translate(0,0)'] };
+        if (far) kf.opacity = [0, 1];
+        li.v4g = li.animate(kf, { duration: 720, delay: Math.min(k++, 8) * 28, easing: EASE, fill: 'backwards', composite: 'add' });
+      });
+    }
+  });
+})();</script><!--/v4p:polish-->
+<!-- site-schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://paraglidingatlas.com/#organization",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "email": "aninder@paraglidingatlas.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://paraglidingatlas.com/assets/logo/atlas-logo-white.png"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Aninder Singh"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Olav Troviks Vei M 68",
+    "postalCode": "0864",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+   },
+   "identifier": "937116934",
+   "sameAs": [
+    "https://www.youtube.com/@ParaglidingAtlas",
+    "https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803",
+    "https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec",
+    "https://www.patreon.com/cw/ParaglidingAtlas",
+    "https://www.instagram.com/anindersingh13",
+    "https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445",
+    "https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://paraglidingatlas.com/#website",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "inLanguage": "de",
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://paraglidingatlas.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Topics",
+     "item": "https://paraglidingatlas.com/tags.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Harnesses",
+     "item": "https://paraglidingatlas.com/tags/harnesses.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- /site-schema --><script defer src="../../assets/v4/v2.js?v=f83a077a"></script>
+<script src="../../assets/v4/v2-immersive.js?v=5241f4af"></script>
+<!-- app --><link rel="manifest" href="../../assets/v4/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/v4/img/app-180.png">
+<script defer src="../../assets/v4/pwa.js?v=7c836a4a"></script><!-- /app -->
+<!--i18n-->
+<link rel="alternate" hreflang="en" href="https://paraglidingatlas.com/tags/harnesses.html">
+<link rel="alternate" hreflang="de" href="https://paraglidingatlas.com/de/tags/harnesses.html">
+<link rel="alternate" hreflang="fr" href="https://paraglidingatlas.com/fr/tags/harnesses.html">
+<link rel="alternate" hreflang="es" href="https://paraglidingatlas.com/es/tags/harnesses.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://paraglidingatlas.com/zh/tags/harnesses.html">
+<link rel="alternate" hreflang="x-default" href="https://paraglidingatlas.com/tags/harnesses.html">
+<link rel="stylesheet" href="../../assets/v4/v4-i18n.css?v=ba8320ff">
+<script defer src="../../assets/v4/v4-lang-hint.js?v=52f72baa"></script>
+<script type="application/json" id="v4-i18n-d">{"lang":"de","exact":{"Harnesses":"Gurtzeuge","Harnesses | Paragliding Atlas episodes":"Gurtzeuge | Folgen von Paragliding Atlas","9 Paragliding Atlas conversations about harnesses, each with a full transcript.":"9 Gespräche von Paragliding Atlas über Gurtzeuge, jedes mit vollständigem Transkript.","Paragliding Atlas Podcast":"Paragliding Atlas Podcast","Expeditions":"Expeditionen","Podcast":"Podcast","Knowledge Base":"Wissensdatenbank","About":"Über uns","Speed Record":"Geschwindigkeitsrekord","SRS 2027 Calendar":"SRS-Kalender 2027","Calendar":"Kalender","Search":"Suchen","Enquire Now":"Jetzt anfragen","Topic":"Thema","Listening":"Hörzeit","Chapters":"Kapitel","Series":"Serie","The Harnesses conversations by date and length":"Die Gespräche zum Thema Gurtzeuge nach Datum und Länge","Minutes":"Minuten","Newest":"Neueste","Living the Dream":"Den Traum leben","How to Fly With Your Dog":"Wie du mit deinem Hund fliegst","Shams & Ouka":"Shams & Ouka","Know Your Equipment":"Kenne deine Ausrüstung","Watch This Before You Buy a Paragliding Harness":"Schau dir das an, bevor du ein Gleitschirm-Gurtzeug kaufst","Zsolt Ero":"Zsolt Ero","New Technologies":"Neue Technologien","Understanding Skymate: Paragliding Worlds First AI Driven Smart Harness System":"Skymate verstehen: Das weltweit erste KI-gesteuerte Smart-Gurtzeugsystem im Gleitschirmfliegen","Roman Barthelemy":"Roman Barthelemy","Training":"Training","Certification":"Zulassung","Paragliding":"Gleitschirmfliegen","Flight Mechanics":"Flugmechanik","Alain Zoller":"Alain Zoller","Safety":"Sicherheit","Resources, Tools and Tips":"Ressourcen, Werkzeuge und Tipps","Finest Paragliding Reviews & Superpower of Changing Wings as a Human":"Feinste Gleitschirm-Testberichte & die Superkraft, als Mensch die Flügel zu wechseln","Ziad Bassil":"Ziad Bassil","Modernizing SIV Courses: How This New Training Method Can Help You Master Glider Control and Improve Paragliding Safety":"SIV-Kurse modernisieren: Wie diese neue Trainingsmethode dir helfen kann, die Schirmbeherrschung zu meistern und die Sicherheit beim Gleitschirmfliegen zu verbessern","Helmut Schrempf":"Helmut Schrempf","Brand Stories":"Markengeschichten","Brand Stories: Neo":"Markengeschichten: Neo","Eric Roussel":"Eric Roussel","Manufacturing":"Herstellung","Innovation":"Innovation","Veselin Ovcharov":"Veselin Ovcharov","Guillem Batlle & Adrià Grau":"Guillem Batlle & Adrià Grau","Next":"Weiter","Paragliding Atlas, home":"Paragliding Atlas, Startseite","Listen":"Hören","Episode Library":"Folgenarchiv","Topics":"Themen","Fly With Us":"Flieg mit uns","Kenya":"Kenia","India":"Indien","Book a Call":"Gespräch buchen","Mission":"Mission","Partner With Me":"Partner werden","Media":"Medien","Safety & Disclosure":"Sicherheit & Offenlegung","Legal":"Rechtliches","Terms":"AGB","Privacy":"Datenschutz","Participant Agreement":"Teilnahmevereinbarung","Corrections":"Korrekturen","Listen on":"Hören auf","Castbox":"Castbox","Podbean":"Podbean","Cookies":"Cookies","Sitemap":"Sitemap","Skip to content":"Zum Inhalt springen","Share":"Teilen","Copy link":"Link kopieren","Copy this link":"Diesen Link kopieren","Link copied":"Link kopiert","Install the app":"App installieren","Wind sound":"Windgeräusch","Loading":"Wird geladen","Next one starts today":"Die nächste beginnt heute","Next one starts tomorrow":"Die nächste beginnt morgen","a second view of Kenya":"ein zweiter Blick auf Kenia","footage from Bir Billing":"Aufnahmen aus Bir Billing","the canyons seen through it":"die Canyons durch ihn gesehen","the coast seen through it":"die Küste durch ihn gesehen","the plateau seen through it":"das Plateau durch ihn gesehen","Pause: stay on this place":"Pause: bei diesem Ort bleiben","Play: go on to the next places":"Abspielen: weiter zu den nächsten Orten","Planned":"Geplant","See dates":"Termine ansehen","Play the film":"Film abspielen","Resume the film":"Film fortsetzen","Watched":"Angesehen","Watch again":"Nochmal ansehen","See the photos":"Fotos ansehen","Copied":"Kopiert","Copy name":"Namen kopieren","Download":"Herunterladen","Downloaded":"Heruntergeladen","Getting it":"Wird geholt","Ready: tap to save":"Fertig: zum Speichern tippen","Saved to Files":"In Dateien gesichert","flying today, photos tonight":"heute wird geflogen, Fotos heute Abend","photos coming":"Fotos folgen","Sending…":"Wird gesendet…","That did not go through.":"Das hat nicht geklappt.","Send it from your own email app instead":"Stattdessen aus deiner eigenen E-Mail-App senden","Task days, or a rough window":"Task-Tage oder ein grober Zeitraum","Your Event":"Deine Veranstaltung","(optional)":"(optional)","Close menu":"Menü schließen","Search episodes, the knowledge base and trips":"Folgen, Wissensdatenbank und Reisen durchsuchen","Library":"Archiv","Mission Statement":"Leitbild","Now playing":"Läuft gerade","Back 15 seconds":"Fünfzehn Sekunden zurück","Forward 15 seconds":"Fünfzehn Sekunden vor","Play":"Abspielen","Pause":"Pause","Close the player":"Player schließen","Southbound, back to land":"Nach Süden, zurück zum Landen","Could not reach the live feed right now. Every episode is in the":"Der Live-Feed ist gerade nicht erreichbar. Alle Folgen findest du im","library":"Archiv","Play episode":"Folge abspielen","Episode":"Folge","Runtime":"Laufzeit","In series":"In der Serie","// Inside":"// Inhalt","// Topics":"// Themen","Open the episode":"Folge öffnen","Share this episode":"Folge teilen","Open this episode on the globe":"Diese Folge auf dem Globus öffnen","Audio episode. This one was never filmed.":"Audio-Folge. Diese wurde nie gefilmt.","Full episode details and show notes coming soon.":"Alle Details zur Folge und die Shownotes folgen in Kürze.","Copy failed":"Kopieren fehlgeschlagen","Sort episodes":"Folgen sortieren","Sort":"Sortieren","Oldest":"Älteste","A to Z":"A bis Z","Z to A":"Z bis A","No conversations match":"Keine passenden Gespräche","clear":"zurücksetzen","Nothing matches":"Keine Treffer","Conversation":"Gespräch","Hear them say it":"Im Originalton anhören","Read it in the episode":"In der Folge nachlesen","Playing the clip":"Ausschnitt läuft","Hear it again":"Noch einmal hören","Keep listening from the start, in the episode":"Von Anfang an weiterhören, in der Folge","Another draw":"Neu mischen","Show all":"Alle anzeigen","Open menu":"Menü öffnen"},"pat":[["Each bar is one of the {1#} conversations tagged Harnesses, placed by the date it was published and as tall as it is long; the longest is {2#} minutes.","Jeder Balken ist eines der {1} Gespräche mit dem Tag „Gurtzeuge“, nach Veröffentlichungsdatum angeordnet und so hoch, wie es lang ist; das längste dauert {2} Minuten."],["Thank you, your enquiry is with us. We read every one and usually reply within a couple of days, to {1}.","Danke, deine Anfrage ist bei uns angekommen. Wir lesen jede einzelne und antworten meist innerhalb von ein paar Tagen, an {1}."],["The Science of EN Certifications: How Work Group {1#} Shaped Paragliding Testing, Innovation & Safety","Die Wissenschaft hinter den EN-Zertifizierungen: Wie die Arbeitsgruppe {1} Gleitschirmtests, Innovation & Sicherheit geprägt hat"],["Opening your email app. If nothing happens, your device may have no mail client set up: email {1}","Deine E-Mail-App wird geöffnet. Wenn nichts passiert, ist auf deinem Gerät vielleicht kein E-Mail-Programm eingerichtet: Schreib an {1}"],["That message is a little long for an email link. Please shorten it, or send it straight to {1}.","Diese Nachricht ist für einen E-Mail-Link etwas zu lang. Bitte kürze sie oder schick sie direkt an {1}."],["New Technologies {1#}: Guillem Batlle & Adrià Grau (Niviuk Paragliders)","Neue Technologien {1}: Guillem Batlle & Adrià Grau (Niviuk Paragliders)"],["{1#} episodes have no publish date and stay last on date sorts","{1} Folgen haben kein Veröffentlichungsdatum und bleiben bei Sortierung nach Datum am Ende"],["{1#} conversations, the first {2#} here, all in the rows below","{1} Gespräche, die ersten {2} hier, alle unten in den Reihen"],["{1#} episode has no publish date and stays last on date sorts","{1} Folge hat kein Veröffentlichungsdatum und bleibt bei Sortierung nach Datum am Ende"],["New Technologies {1#}: Veselin Ovcharov (Fly the Earth)","Neue Technologien {1}: Veselin Ovcharov (Fly the Earth)"],["{1#} conversations, every one with a full transcript.","{1} Gespräche, jedes mit vollständigem Transkript."],["Hear {1} say it at {2}, a clip of {3#} seconds","Hör, wie {1} es bei {2} sagt, ein Ausschnitt von {3} Sekunden"],["{1}, {2}, {3} photos and the highlights film","{1}, {2}, {3} Fotos und Highlight-Film"],["See {1}, {2} photos and the highlights film","{1} ansehen, {2} Fotos und Highlight-Film"],["{1}, {2}, {3} photo and the highlights film","{1}, {2}, {3} Foto und Highlight-Film"],["Keep listening from {1}, in the episode","Ab {1} weiterhören, in der Folge"],["{1}, {2}, flying today, photos tonight","{1}, {2}, heute wird geflogen, Fotos heute Abend"],["Hear {1} say it at {2}, in the episode","Hör, wie {1} es bei {2} sagt, in der Folge"],["{1#} conversations, in the rows below","{1} Gespräche, unten in den Reihen"],["{1#} conversation, in the rows below","{1} Gespräch, unten in den Reihen"],["{1}, {2}, cancelled, no task flown","{1}, {2}, abgesagt, kein Task geflogen"],["{1}, Mexico · photos and videos","{1}, Mexiko · Fotos und Videos"],["{1} of {2} constellations found","{1} von {2} Sternbildern gefunden"],["Hear {1} say it, in the episode","Hör, wie {1} es sagt, in der Folge"],["Episode {1#} · {2} · {3#} min","Folge {1} · {2} · {3} Min."],["Read it at {1} in the episode","Bei {1} in der Folge nachlesen"],["All {1} constellations found","Alle {1} Sternbilder gefunden"],["{1#} episodes, sorted by {2}","{1} Folgen, sortiert nach {2}"],["{1#} conversations for “{2}”","{1} Gespräche zu „{2}“"],["{1#} conversations with {2}","{1} Gespräche mit {2}"],["{1#} conversation for “{2}”","{1} Gespräch zu „{2}“"],["{1#} conversation with {2}","{1} Gespräch mit {2}"],["Watch the film again, {1}","Film noch einmal ansehen, {1}"],["Northbound, into Turn {1}","Nach Norden, zu Wendepunkt {1}"],["{1#} conversations in {2}","{1} Gespräche im Regal {2}"],["{1#} conversations on {2}","{1} Gespräche zum Thema {2}"],["Resume the film from {1}","Film ab {1} fortsetzen"],["Open listening mode: {1}","Hörmodus öffnen: {1}"],["{1#} conversation in {2}","{1} Gespräch im Regal {2}"],["{1#} conversation on {2}","{1} Gespräch zum Thema {2}"],["{1}, {2}, photos coming","{1}, {2}, Fotos folgen"],["Point at the name: {1}","Zeig auf den Namen: {1}"],["All {1#} conversations","Alle {1} Gespräche"],["Show {1#} more of {2#}","{1} weitere von {2} anzeigen"],["Episode {1#}, {2}, {3}","Folge {1}, {2}, {3}"],["Hear it again, at {1}","Noch einmal hören, bei {1}"],["Next one in {1} days","Die nächste in {1} Tagen"],["Playing on from {1}.","Weiter ab {1}."],["{1}, {2}, {3} photos","{1}, {2}, {3} Fotos"],["See {1}, {2} photos","{1} ansehen, {2} Fotos"],["{1}, {2}, {3} photo","{1}, {2}, {3} Foto"],["See all {1} photos","Alle {1} Fotos ansehen"],["Episode {1#} · {2}","Folge {1} · {2}"],["Tap the name: {1}","Tipp auf den Namen: {1}"],["{1}, {2}, to come","{1}, {2}, folgt noch"],["Episode {1#}, {2}","Folge {1}, {2}"],["{1}, Kenya · {2}","{1}, Kenia · {2}"],["{1}, on YouTube","{1}, auf YouTube"],["Hear {1} say it","Hör, wie {1} es sagt"],["Paused at {1}","Pausiert bei {1}"],["Our {1} trip","Unsere {1}-Reise"],["{1#} chapter","{1} Kapitel"],["{1#} of {2#}","{1} von {2}"],["{1#}h {2#}m","{1} h {2} min"],["Photo: {1}","Foto: {1}"],["{1#} min","{1} Min."],["Turn {1}","Wendepunkt {1}"],["{1} min","{1} Min."],["Mon {1}","Mo. {1}"],["Tue {1}","Di. {1}"],["Wed {1}","Mi. {1}"],["Thu {1}","Do. {1}"],["Fri {1}","Fr. {1}"],["Sat {1}","Sa. {1}"],["Sun {1}","So. {1}"],["at {1}","bei {1}"]]}</script>
+<script src="../../assets/v4/v4-i18n.js?v=a5bc1c58"></script>
+<!--/i18n-->
+</head>
+<body data-v2="tg">
+
+<div class="page-wrap">
+
+<nav>
+  <span class="nav-corner-l"></span>
+  <span class="nav-corner-r"></span>
+  <span class="nav-coords">59.9139&deg;N &middot; 10.7522&deg;E</span>
+  <a href="../index.html" class="wordmark"><img src="../../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100"></a>
+  <div class="nav-links v4-nav">
+    <a href="../expeditions.html">Expeditionen</a>
+    <span class="nav-sep">|</span>
+    <a href="../podcast.html" aria-current="page" class="is-here">Podcast</a>
+    <span class="nav-sep">|</span>
+    <a href="../knowledge-base.html">Wissensdatenbank</a>
+    <span class="nav-sep">|</span>
+    <a href="../about.html">Über uns</a>
+    <span class="nav-sep">|</span>
+    <a class="v4-wr" href="../record-attempt.html" title="Geschwindigkeitsrekord"><svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M6 1.5h9"/><path d="M2 5h13"/><path d="M8 8.5h7"/></svg>Geschwindigkeitsrekord</a>
+    <!-- v4:live --><span class="nav-sep">|</span>
+    <a class="v4-live v4-cal" href="../srs-2027-calendar.html" title="SRS-Kalender 2027"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">SRS-Kalender 2027</span><span class="v4-live-s" aria-hidden="true">Kalender</span></a><!-- /v4:live -->
+  </div>
+  <!--i18n--><details class="v4-lang"><summary aria-label="Sprache: Deutsch"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>DE</span></summary><ul><li><a href="../../tags/harnesses.html" hreflang="en" lang="en">English</a></li><li><a href="harnesses.html" hreflang="de" lang="de" aria-current="true">Deutsch</a></li><li><a href="../../fr/tags/harnesses.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../es/tags/harnesses.html" hreflang="es" lang="es">Español</a></li><li><a href="../../zh/tags/harnesses.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details><!--/i18n-->
+  <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="Suchen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Suchen</span></button><!-- /v4:search -->
+  <a href="../enquire.html" class="nav-cta" data-hover><span>Jetzt anfragen</span></a>
+</nav>
+<div class="nav-chevron"></div>
+<main id="v4-main">
+
+<header class="kit-hero is-sky v2-tg-hero v4-tg-top">
+  <div class="kit-hero-copy">
+  <p class="breadcrumb"><a href="../index.html">Startseite</a> / <a href="../tags.html">Themen</a> / Gurtzeuge</p>
+  <span class="kit-kicker">Thema</span>
+  <h1><span class="tg-hash">#</span>Gurtzeuge</h1>
+  <p class="kit-intro">9 Gespräche, jedes mit vollständigem Transkript.</p>
+  <dl class="v4-stats"><div><dt>Hörzeit</dt><dd>10 h 19 min</dd></div><div><dt>Kapitel</dt><dd>105</dd></div><div><dt>Serie</dt><dd>6</dd></div></dl>
+  </div>
+  <figure class="v4-tg-fig"><svg class="dk dk-tg-harnesses v4-tg-log" viewBox="0 0 640 300" role="img" aria-labelledby="dk-tg-harnesses-t dk-tg-harnesses-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-tg-harnesses-t">Die Gespräche zum Thema Gurtzeuge nach Datum und Länge</title><desc id="dk-tg-harnesses-d">Jeder Balken ist eines der 9 Gespräche mit dem Tag „Gurtzeuge“, nach Veröffentlichungsdatum angeordnet und so hoch, wie es lang ist; das längste dauert 96 Minuten.</desc><defs><radialGradient id="dk-tg-harnesses-glow"><stop offset="0" stop-color="#ff7517" stop-opacity=".16"/><stop offset=".45" stop-color="#ff7517" stop-opacity=".05"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="325" cy="166" r="200" fill="url(#dk-tg-harnesses-glow)"/><path class="o" d="M40 236l570 0"/><path class="h" d="M40 236l0 8"/><text x="44" y="258" class="sub">2024</text><path class="h" d="M87.3 236l0 4"/><path class="h" d="M134.7 236l0 4"/><path class="h" d="M182.5 236l0 4"/><path class="h" d="M230.3 236l0 8"/><text x="234.3" y="258" class="sub">2025</text><path class="h" d="M277.2 236l0 4"/><path class="h" d="M324.5 236l0 4"/><path class="h" d="M372.3 236l0 4"/><path class="h" d="M420.2 236l0 8"/><text x="424.2" y="258" class="sub">2026</text><path class="h" d="M467 236l0 4"/><path class="h" d="M514.3 236l0 4"/><path class="h" d="M562.2 236l0 4"/><path class="h" d="M610 236l0 8"/><path class="d" d="M118 236V73.7M161.7 236V119.2M188.7 236V111.3M235 236V77.7M258.4 236V135.1M332.8 236V93.5M405.6 236V103.4M458.1 236V139"/><path d="M118 73.7h0M161.7 119.2h0M188.7 111.3h0M235 77.7h0M258.4 135.1h0M332.8 93.5h0M405.6 103.4h0M458.1 139h0" stroke="#f6f4f4" stroke-width="4.4" stroke-linecap="round" fill="none"/><path class="a" d="M265.7 236l0-190"/><circle class="fa" cx="265.7" cy="46" r="2.2"/><path class="g" d="M32 46l227.7 0"/><text x="32" y="40" class="val">96 Min.</text><text x="610" y="24" class="sub" text-anchor="end">Minuten</text></svg></figure>
+</header>
+
+
+<section class="v4-feat-row" aria-label="Neueste"><div class="kit-in"><span class="kit-kicker">Neueste</span><div class="v4-feat-grid"><a class="v4-feat" href="../../episodes/how-to-fly-with-your-dog-explained-by-shams.html"><span class="v4-feat-art"><img src="https://i.ytimg.com/vi/yNNqjTpQkRQ/hqdefault.jpg" width="480" height="360" loading="lazy" decoding="async" alt=""></span><span class="v4-feat-s">Den Traum leben</span><span class="v4-feat-t">Wie du mit deinem Hund fliegst</span><span class="v4-feat-g">Shams &amp; Ouka</span></a><a class="v4-feat" href="../../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html"><span class="v4-feat-art"><img src="https://i.ytimg.com/vi/kSoFk23TuX0/hqdefault.jpg" width="480" height="360" loading="lazy" decoding="async" alt=""></span><span class="v4-feat-s">Kenne deine Ausrüstung</span><span class="v4-feat-t">Schau dir das an, bevor du ein Gleitschirm-Gurtzeug kaufst</span><span class="v4-feat-g">Zsolt Ero</span></a><a class="v4-feat" href="../../episodes/understanding-skymate-paragliding-worlds-first-ai-driven.html"><span class="v4-feat-art"><img src="https://i.ytimg.com/vi/S2wiY4DO_TU/hqdefault.jpg" width="480" height="360" loading="lazy" decoding="async" alt=""></span><span class="v4-feat-s">Neue Technologien</span><span class="v4-feat-t">Skymate verstehen: Das weltweit erste KI-gesteuerte Smart-Gurtzeugsystem im Gleitschirmfliegen</span><span class="v4-feat-g">Roman Barthelemy</span></a></div></div></section>
+<p class="tg-answer">Paragliding Atlas hat 9 Gespräche mit dem Tag „Gurtzeuge“, davon 9 mit vollständigem Transkript, das du auf der Seite lesen und durchsuchen kannst. Zu den Gästen gehören Shams &amp; Ouka, Zsolt Ero, Roman Barthelemy und Alain Zoller. Das Thema geht Hand in Hand mit Gleitschirmfliegen, Sicherheit und Zertifizierung.</p>
+
+<ul class="tg-list tg-v2">
+    <li class="tg-ep is-feat" data-date="2026-03-15" data-title="how to fly with your dog explained by shams" data-series="Living the Dream">
+      <a class="tg-ep-link" href="../../episodes/how-to-fly-with-your-dog-explained-by-shams.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/yNNqjTpQkRQ/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Den Traum leben</span>
+        <h2>Wie du mit deinem Hund fliegst</h2>
+        <span class="tg-ep-guest">Shams &amp; Ouka</span>
+        <p>Shams fliegt mit seinem Hund Ouka, und hier geht es ganz praktisch darum, wie das funktioniert: das Training, die Ausrüstung und wie man einschätzt, ob der Hund wirklich dabei sein will.</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="training.html">Training</a></div>
+    </li>
+    <li class="tg-ep is-feat" data-date="2025-12-04" data-title="watch this before you buy a paragliding harness a talk with zsolt ero" data-series="Know Your Equipment">
+      <a class="tg-ep-link" href="../../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/kSoFk23TuX0/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Kenne deine Ausrüstung</span>
+        <h2>Schau dir das an, bevor du ein Gleitschirm-Gurtzeug kaufst</h2>
+        <span class="tg-ep-guest">Zsolt Ero</span>
+        <p>Zsolt Ero argumentiert, dass die Gurtzeugzertifizierung das Falsche prüft, weil ein perfekter senkrechter Fall keinen echten Aufprall abbildet, und dass die kommende Norm die Gewichtsgrenze, die Wirbelsäulen…</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="certification.html">Zulassung</a></div>
+    </li>
+    <li class="tg-ep is-feat" data-date="2025-07-17" data-title="understanding skymate paragliding worlds first ai driven smart harness system with roman barthelemy" data-series="New Technologies">
+      <a class="tg-ep-link" href="../../episodes/understanding-skymate-paragliding-worlds-first-ai-driven.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/S2wiY4DO_TU/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Neue Technologien</span>
+        <h2>Skymate verstehen: Das weltweit erste KI-gesteuerte Smart-Gurtzeugsystem im Gleitschirmfliegen</h2>
+        <span class="tg-ep-guest">Roman Barthelemy</span>
+        <p>Der leitende Gurtzeugkonstrukteur von Supair erklärt Skymate, ein Gurtzeug, das jede Sekunde rund hundert Datenpunkte ausliest und mithilfe von maschinellem Lernen eine Autorotation vom normalen Flug unterscheidet.</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="paragliding.html">Gleitschirmfliegen</a></div>
+    </li>
+    <li class="tg-ep" data-date="2025-03-10" data-title="alain zoller the science of en certifications how work group 6 shaped paragliding testing innovation safety" data-series="Flight Mechanics">
+      <a class="tg-ep-link" href="../../episodes/alain-zoller-the-science-of-en-certifications-how-work.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/CBxyezZ-UOw/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Flugmechanik</span>
+        <h2>Die Wissenschaft hinter den EN-Zertifizierungen: Wie die Arbeitsgruppe 6 Gleitschirmtests, Innovation &amp; Sicherheit geprägt hat</h2>
+        <span class="tg-ep-guest">Alain Zoller</span>
+        <p>Alain Zoller von Air Turquoise erklärt, wer tatsächlich entscheidet, dass ein Schirm sicher zu fliegen ist, und führt durch die technischen Komitees des CEN und die Arbeitsgruppe 6, die die Prüfnormen für das Gleitschirmfliegen schreibt.</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="certification.html">Zulassung</a><a class="tg-chip" href="paragliding.html">Gleitschirmfliegen</a><a class="tg-chip" href="safety.html">Sicherheit</a></div>
+    </li>
+    <li class="tg-ep" data-date="2025-02-24" data-title="ziad bassil finest paragliding reviews superpower of changing wings as a human" data-series="Resources, Tools and Tips">
+      <a class="tg-ep-link" href="../../episodes/ziad-bassil-finest-paragliding-reviews-superpower-of.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/i-QoHo0ZaPU/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Ressourcen, Werkzeuge und Tipps</span>
+        <h2>Feinste Gleitschirm-Testberichte &amp; die Superkraft, als Mensch die Flügel zu wechseln</h2>
+        <span class="tg-ep-guest">Ziad Bassil</span>
+        <p>Ziad Bassil testet mehr Schirme als fast jeder andere im Sport und schreibt über die meisten davon auch Testberichte, ausgehend von dem Gedanken, dass Vögel ihre Flügel nicht wechseln können, Menschen aber schon.</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="paragliding.html">Gleitschirmfliegen</a></div>
+    </li>
+    <li class="tg-ep" data-date="2025-01-10" data-title="helmut schrempf modernizing siv courses how this new training method can help you master glider control and improve paragliding safety" data-series="Flight Mechanics">
+      <a class="tg-ep-link" href="../../episodes/helmut-schrempf-modernizing-siv-courses-how-this-new.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/wTfS5kv1t9M/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Flugmechanik</span>
+        <h2>SIV-Kurse modernisieren: Wie diese neue Trainingsmethode dir helfen kann, die Schirmbeherrschung zu meistern und die Sicherheit beim Gleitschirmfliegen zu verbessern</h2>
+        <span class="tg-ep-guest">Helmut Schrempf</span>
+        <p>Helmut Schrempf stellt eine modernisierte Art vor, SIV-Kurse durchzuführen, bei der es darum geht, die bewusste Kontrolle über den Schirm zu lehren, statt eine feste Liste von Manövern abzuarbeiten.</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="paragliding.html">Gleitschirmfliegen</a><a class="tg-chip" href="siv.html">SIV</a><a class="tg-chip" href="training.html">Training</a></div>
+    </li>
+    <li class="tg-ep" data-date="2024-10-13" data-title="brand stories neo eric roussel" data-series="Brand Stories">
+      <a class="tg-ep-link" href="../../episodes/brand-stories-neo-eric-roussel.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/9GfZcM3P3jY/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Markengeschichten</span>
+        <h2>Markengeschichten: Neo</h2>
+        <span class="tg-ep-guest">Eric Roussel</span>
+        <p>Eric Roussel erklärt, warum Neo in Frankreich statt in Asien entwickelt und fertigt: von der Kostenrechnung, die sie zu höherer Qualität und mehr Innovation zwingt, bis zu dem Grund, warum die Marke den Namen trägt…</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="paragliding.html">Gleitschirmfliegen</a><a class="tg-chip" href="manufacturing.html">Herstellung</a><a class="tg-chip" href="innovation.html">Innovation</a></div>
+    </li>
+    <li class="tg-ep" data-date="2024-08-22" data-title="new technologies 4 veselin ovcharov fly the earth" data-series="New Technologies">
+      <a class="tg-ep-link" href="../../episodes/new-technologies-4-veselin-ovcharov.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/zEnjmp9hrlE/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Neue Technologien</span>
+        <h2>Neue Technologien 4: Veselin Ovcharov (Fly the Earth)</h2>
+        <span class="tg-ep-guest">Veselin Ovcharov</span>
+        <p>Veselin Ovcharov von Fly The Earth stellt die zweite Version seines Acro-Gurtzeugs vor und erklärt, warum er findet, dass der Sport seit Jahrzehnten mit Rucksäcken fliegt, während sich die Technik anderswohin entwickelt hat.</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="paragliding.html">Gleitschirmfliegen</a><a class="tg-chip" href="safety.html">Sicherheit</a><a class="tg-chip" href="innovation.html">Innovation</a></div>
+    </li>
+    <li class="tg-ep" data-date="2024-05-30" data-title="new technologies 2 guillem batlle adri grau niviuk paragliders" data-series="New Technologies">
+      <a class="tg-ep-link" href="../../episodes/new-technologies-2-guillem-batlle-adria-grau.html">
+        <span class="tg-thumb"><img src="https://i.ytimg.com/vi/MxwM1lJEVIU/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""></span>
+        <span class="tg-ep-series">Neue Technologien</span>
+        <h2>Neue Technologien 2: Guillem Batlle &amp; Adrià Grau (Niviuk Paragliders)</h2>
+        <span class="tg-ep-guest">Guillem Batlle &amp; Adrià Grau</span>
+        <p>Guillem Batlle, Luft- und Raumfahrtingenieur und Leiter der Forschung und Entwicklung bei Niviuk, und Maschinenbauingenieur Adria Grau erklären, wie ein Schirm tatsächlich entwickelt und getestet wird, bevor er überhaupt in den Handel kommt.</p>
+      </a>
+      <div class="tg-chips"><a class="tg-chip" href="paragliding.html">Gleitschirmfliegen</a><a class="tg-chip" href="manufacturing.html">Herstellung</a><a class="tg-chip" href="innovation.html">Innovation</a></div>
+    </li>
+</ul>
+
+<div class="tg-back v4-next v4-next-tg" role="navigation" aria-label="Weiter"><a href="../tags.html">Alle Themen</a> · <a class="is-next" href="../library.html">Gesamtes Folgenarchiv</a></div>
+
+
+<!--i18n--><div class="v4-i18n-note" role="note"><p>Aus dem Englischen übersetzt. <a href="../../tags/harnesses.html" hreflang="en" lang="en">Englische Seite lesen</a><span aria-hidden="true"> · </span><a href="../../corrections.html">Übersetzungsfehler melden</a></p><p class="v4-i18n-bind">Unsere Seiten zu Geschäftsbedingungen, Datenschutz und Sicherheit sind auf Englisch. Die englische Fassung ist verbindlich.</p></div><!--/i18n-->
+</main>
+</div><!-- /.page-wrap -->
+
+<footer><!--v4f-->
+  <div class="footer-content v4f-on">
+  <div class="footer-top">
+    <div class="footer-col footer-brand">
+      <a href="../index.html" class="wordmark" aria-label="Paragliding Atlas, Startseite"><img src="../../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100" loading="lazy"></a>
+      <p class="footer-tagline">Touch The Sky With Glory</p>
+      <p class="footer-addr">Paragliding Atlas · Org. nr 937116934<br>Olav Troviks Vei M 68, 0864 Oslo, Norwegen</p>
+    </div>
+    <div class="footer-col">
+      <h2>Hören</h2>
+      <a href="../podcast.html">Podcast</a>
+      <a href="../library.html">Folgenarchiv</a>
+      <a href="../tags.html">Themen</a>
+      <a href="../knowledge-base.html">Wissensdatenbank</a>
+    </div>
+    <div class="footer-col">
+      <h2>Flieg mit uns</h2>
+      <a href="../destinations/kenya.html">Kenia</a>
+      <a href="../destinations/india.html">Indien</a>
+      <a href="../destinations/panchgani.html">Panchgani</a>
+      <a href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Gespräch buchen</a>
+    </div>
+    <div class="footer-col">
+      <h2>Atlas</h2>
+      <a href="../about.html">Über uns</a>
+      <a href="../mission.html">Mission</a>
+      <a href="../partners.html">Partner werden</a>
+      <a href="../media.html">Medien</a>
+      <a href="../../safety-and-disclosure.html" hreflang="en" title="Die englische Fassung ist verbindlich.">Sicherheit &amp; Offenlegung<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+    </div>
+    <div class="footer-col">
+      <h2>Rechtliches</h2>
+      <a href="../../terms.html" hreflang="en" title="Die englische Fassung ist verbindlich.">AGB<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../../privacy-policy.html" hreflang="en" title="Die englische Fassung ist verbindlich.">Datenschutz<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../../participant-agreement.html" hreflang="en" title="Die englische Fassung ist verbindlich.">Teilnahmevereinbarung<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../corrections.html">Korrekturen</a>
+    </div>
+  </div>
+  <div class="v4f-k"><span class="footer-listen-label">Hören auf</span></div>
+  <div class="footer-bottom v4f">
+    <div class="v4f-ls"><a href="https://www.youtube.com/@ParaglidingAtlas" target="_blank" rel="noopener">YouTube</a><a href="https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec" target="_blank" rel="noopener">Spotify</a><a href="https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445" target="_blank" rel="noopener">Castbox</a><a href="https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast" target="_blank" rel="noopener">Podbean</a><a href="https://www.patreon.com/cw/ParaglidingAtlas" target="_blank" rel="noopener">Patreon</a></div>
+    <div class="v4f-lg"><a href="../../cookie-policy.html" hreflang="en" title="Die englische Fassung ist verbindlich.">Cookies<span class="v4-en" lang="en" aria-hidden="true">EN</span></a><a href="../sitemap.html">Sitemap</a><span>© Paragliding Atlas <span data-year>2026</span></span></div>
+  </div>
+  </div>
+<!--/v4f-->
+</footer>
+
+<script src="../../script.js?v=f322c4be"></script>
+<script src="../../tags-sort.js?v=2da1ce40" defer></script>
+<!-- nav-menu -->
+<script defer src="../../nav-menu.js?v=001fbbf6"></script>
+<!-- /nav-menu -->
+</body>
+</html>

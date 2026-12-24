@@ -81,11 +81,73 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/dm-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css?v=1f73ef11">
-<link rel="stylesheet" href="styles.css?v=0f20df0d">
-<link rel="stylesheet" href="assets/v4/v2.css?v=bc2f01e8">
-<link rel="stylesheet" href="policies.css?v=255207ee">
+<link rel="stylesheet" href="styles.css?v=1801ed60">
+<link rel="stylesheet" href="assets/v4/v2.css?v=bb99878b">
+<link rel="stylesheet" href="policies.css?v=5ef7cc87">
+<!--v4p:polish--><style>html.v4-toc .pol-toc::after{content:"";position:absolute;left:-2px;top:0;width:2px;height:var(--f,0px);background:var(--orange);box-shadow:0 0 10px rgba(255,117,23,.5)}html.v4-toc .pol-toc a{transition:color .3s var(--ease)}html.v4-toc .pol-toc a.done{color:var(--gray-light)}html.v4-toc .pol-toc a.on{color:var(--white)}@media (max-width:59.99rem){html.v4-toc .pol-toc::after{display:none}}</style><script>(function () {
+  var d = document, html = d.documentElement;
+  /* below 60rem the list folds into "On this page · N sections" (policies.css): the class is set here, in the head,
+     before the page paints, so the long list never shows and then shuts; without this script the list stays open */
+  html.classList.add('v4-tocc');
+  function fold(toc, open) {
+    toc.classList.toggle('is-open', open);
+    var b = toc.querySelector('.pol-toc-b');
+    if (b) b.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  d.addEventListener('click', function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var b = t.closest('.pol-toc-b');
+    if (b) { fold(b.closest('.pol-toc'), !b.closest('.pol-toc').classList.contains('is-open')); return; }
+    /* a section picked from the open list: the list folds first, so the page lands on the section and not a list's
+       height above it */
+    var a = t.closest('.pol-toc a[href^="#"]');
+    if (a && a.closest('.pol-toc').classList.contains('is-open')) fold(a.closest('.pol-toc'), false);
+    /* Print / Save as PDF (the side column, the agreement): the browser's print, which offers Save as PDF */
+    if (t.closest('[data-print]')) { e.preventDefault(); window.print(); }
+  });
+  d.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var toc = d.querySelector('.pol-toc.is-open');
+    if (toc && toc.contains(d.activeElement)) { fold(toc, false); toc.querySelector('.pol-toc-b').focus(); }
+  });
+  function ready(f) { if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', f); else f(); }
+  ready(function () {
+    var toc = d.querySelector('.pol-toc'), body = d.querySelector('.pol-body');
+    var links = toc ? [].slice.call(toc.querySelectorAll('a[href^="#"]')) : [];
+    var heads = links.map(function (a) { return d.getElementById(a.getAttribute('href').slice(1)); });
+    if (!body || !links.length || heads.some(function (h) { return !h; })) return;
+    html.classList.add('v4-toc');
+    var raf = 0, cur = -2;
+    function tick() {
+      raf = 0;
+      var line = window.innerHeight * 0.35, i = -1, tops = heads.map(function (h) { return h.getBoundingClientRect().top; });
+      tops.forEach(function (tp, k) { if (tp <= line) i = k; });
+      var bb = body.getBoundingClientRect(), f;
+      if (i < 0) {
+        f = links[0].offsetTop * Math.min(1, Math.max(0, (line - bb.top) / Math.max(1, tops[0] - bb.top)));
+      } else {
+        var end = i + 1 < tops.length ? tops[i + 1] : bb.bottom;
+        var fr = Math.min(1, Math.max(0, (line - tops[i]) / Math.max(1, end - tops[i])));
+        var a = links[i], nx = links[i + 1];
+        f = a.offsetTop + fr * ((nx ? nx.offsetTop : toc.offsetHeight) - a.offsetTop);
+      }
+      toc.style.setProperty('--f', f.toFixed(1) + 'px');
+      if (i !== cur) {
+        links.forEach(function (a, k) {
+          a.classList.toggle('on', k === i); a.classList.toggle('done', k < i);
+          if (k === i) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+        });
+        cur = i;
+      }
+    }
+    window.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
+    window.addEventListener('resize', function () { if (!raf) raf = requestAnimationFrame(tick); });
+    tick();
+  });
+})();</script><!--/v4p:polish-->
 <!-- site-schema -->
 <script type="application/ld+json">
 {
@@ -215,8 +277,8 @@ setTimeout(show,500)})();</script><!--/v4ld-->
  ]
 }
 </script>
-<!-- /site-schema --><script src="assets/v4/v2.js?v=65d2113c"></script>
-<script src="assets/v4/v2-immersive.js?v=edb42602"></script>
+<!-- /site-schema --><script defer src="assets/v4/v2.js?v=f83a077a"></script>
+<script src="assets/v4/v2-immersive.js?v=5241f4af"></script>
 <!-- app --><link rel="manifest" href="assets/v4/manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -264,6 +326,8 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <div class="pol-wrap">
   <nav class="pol-toc" aria-label="On this page">
     <h2>On This Page</h2>
+    <button type="button" class="pol-toc-b" aria-expanded="false" aria-controls="pol-toc-l"><span>On this page</span><span class="pol-toc-n"><span aria-hidden="true">&middot; </span>10 sections</span></button>
+    <div class="pol-toc-l" id="pol-toc-l">
     <a href="#danger">Is paragliding dangerous?</a>
     <a href="#techniques">Should I try the techniques discussed in the podcast?</a>
     <a href="#guidelines">Are your recommendations official safety guidelines?</a>
@@ -274,6 +338,7 @@ setTimeout(show,500)})();</script><!--/v4ld-->
     <a href="#reviews">How do you handle product reviews?</a>
     <a href="#content">What is your content policy?</a>
     <a href="#privacy">How do you handle listener privacy?</a>
+    </div>
   </nav>
   <div class="pol-body">
 
@@ -281,19 +346,20 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <p><strong>Nothing on this site or in the podcast is a substitute for training.</strong> Everything here is educational. If you are deciding whether to do something in the air, the people to ask are your instructor and your national association, not a podcast.</p>
 </div>
 
-<h2 id="danger">1. Is Paragliding Dangerous?</h2>
+<h2 id="danger">Is Paragliding Dangerous?</h2>
 <p>Paragliding carries inherent risks, as any aerial sport does. Following proper safety protocols, getting certified training and using appropriate equipment reduces those risks significantly. Our discussions are for informational purposes only and do not replace proper training.</p>
+<p>On a trip with us, the risks and what you take on are set out in <a href="terms.html#risk">section 7 of the booking terms</a>.</p>
 
-<h2 id="techniques">2. Should I Try The Techniques Discussed In The Podcast?</h2>
+<h2 id="techniques">Should I Try The Techniques Discussed In The Podcast?</h2>
 <p>Never attempt any technique discussed in the podcast without proper training and supervision from certified instructors. Everything shared is for educational purposes.</p>
 
-<h2 id="guidelines">3. Are Your Recommendations Official Safety Guidelines?</h2>
+<h2 id="guidelines">Are Your Recommendations Official Safety Guidelines?</h2>
 <p>No. We work hard to be accurate, but nothing here should be treated as official guidance. Always refer to your local paragliding association, certified instructors and equipment manufacturers.</p>
 
-<h2 id="liability">4. Do You Accept Liability For Podcast Information?</h2>
+<h2 id="liability">Do You Accept Liability For Podcast Information?</h2>
 <p>No. The information in our podcast is for entertainment and educational purposes. We do not accept liability for actions taken on the basis of podcast content. Seek professional instruction and follow your local regulations.</p>
 
-<h2 id="verify">5. How Do I Verify Safety Information?</h2>
+<h2 id="verify">How Do I Verify Safety Information?</h2>
 <p>Check anything that matters against:</p>
 <ul>
   <li>Your certified paragliding instructor</li>
@@ -302,13 +368,13 @@ setTimeout(show,500)})();</script><!--/v4ld-->
   <li>The official aviation authority in your region</li>
 </ul>
 
-<h2 id="affiliate">6. What Are Your Affiliate Relationships?</h2>
+<h2 id="affiliate">What Are Your Affiliate Relationships?</h2>
 <p>We may use affiliate links when recommending products or services, which means we could earn a commission if you buy through them, at no additional cost to you. All affiliate relationships are disclosed in the episode description.</p>
 
-<h2 id="sponsored">7. Do You Accept Sponsored Content?</h2>
+<h2 id="sponsored">Do You Accept Sponsored Content?</h2>
 <p>Yes, occasionally. Sponsored episodes or segments are clearly marked and disclosed at the start of the episode. We only partner with brands and products we believe in and that align with our values.</p>
 
-<h2 id="reviews">8. How Do You Handle Product Reviews?</h2>
+<h2 id="reviews">How Do You Handle Product Reviews?</h2>
 <p>When we review a product:</p>
 <ul>
   <li>We state clearly if it was provided free</li>
@@ -317,10 +383,10 @@ setTimeout(show,500)})();</script><!--/v4ld-->
   <li>We disclose any relationship with the manufacturer</li>
 </ul>
 
-<h2 id="content">9. What Is Your Content Policy?</h2>
+<h2 id="content">What Is Your Content Policy?</h2>
 <p>Our content is original, based on personal experience, expert interviews and research. We aim for accuracy, but the opinions expressed are our own and are not professional advice.</p>
 
-<h2 id="privacy">10. How Do You Handle Listener Privacy?</h2>
+<h2 id="privacy">How Do You Handle Listener Privacy?</h2>
 <p>We respect listener privacy and follow the GDPR. Data collected through this site or our social platforms is handled according to our <a href="privacy-policy.html">Privacy Policy</a>. We do not share personal information with third parties without consent.</p>
 
 <div class="pol-contact">
@@ -328,9 +394,25 @@ setTimeout(show,500)})();</script><!--/v4ld-->
   <p>Email <a href="mailto:aninder@paraglidingatlas.com">aninder@paraglidingatlas.com</a>. If it is a question about your own flying, ask your instructor first; we would rather be second in that queue.</p>
 </div>
   </div>
+  <!--v4p:side--><aside class="pol-side" aria-label="This document">
+    <dl class="pol-facts">
+      <div><dt>Last updated</dt><dd>11 September 2026</dd></div>
+      <div><dt>Contact</dt><dd><a href="mailto:aninder@paraglidingatlas.com">aninder@paraglidingatlas.com</a></dd></div>
+    </dl>
+    <button type="button" class="btn-lines pol-print" data-print>Print / Save as PDF</button>
+    <nav class="pol-docs" aria-label="Policies">
+      <h2>Policies</h2>
+      <a href="terms.html">Terms</a>
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="cookie-policy.html">Cookies</a>
+      <a href="participant-agreement.html">Participant Agreement</a>
+      <a href="safety-and-disclosure.html" aria-current="page">Safety &amp; Disclosure</a>
+      <a href="corrections.html">Corrections</a>
+    </nav>
+  </aside><!--/v4p:side-->
 </div>
 
-<section class="v4-next"><div class="v4-next-in"><span class="kit-kicker">Ready To Touch The Sky With Glory?</span><a class="v4-next-a" href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a free <span class="v4-nw">30-minute</span>, no obligation virtual call <i aria-hidden="true">&rarr;</i></a></div></section>
+<section class="v4-next"><div class="v4-next-in"><span class="kit-kicker">Ready To Touch The Sky With Glory?</span><a class="v4-next-a" href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a free <span class="v4-nw">30-minute</span>, no obligation virtual <span class="v4-nw">call&nbsp;<i aria-hidden="true">&rarr;</i></span></a></div></section>
 </main>
 </div><!-- /.page-wrap -->
 

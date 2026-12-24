@@ -10,11 +10,9 @@ var frame = player.querySelector("iframe");
 var audio = player.querySelector("audio");
 var au = player.querySelector(".ep-au");
 var vid = null, vt = 0, vseen = 0, vplaying = false, src0 = d.querySelector(".v4-ls-open[data-audio]");
-if (frame && !audio && src0) {
-vid = frame; frame = null;
-audio = new Audio();
-audio.preload = "none";
-audio.src = src0.getAttribute("data-audio");
+var filmed = !!(frame || player.querySelector("a.cd-yt[data-embed]"));
+function follow(v) {
+vid = v;
 w.addEventListener("message", function (e) {
 if (e.source !== vid.contentWindow) return;
 var m; try { m = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch (x) { return; }
@@ -23,9 +21,17 @@ if (typeof i.currentTime === "number") vt = i.currentTime;
 if (typeof i.playerState === "number") vplaying = i.playerState === 1;
 });
 }
+if (filmed && !audio && src0) {
+var v0 = frame; frame = null;
+audio = new Audio();
+audio.preload = "none";
+audio.src = src0.getAttribute("data-audio");
+if (v0) follow(v0);
+else d.addEventListener("cdvideo", function (e) { if (!vid && e.detail) follow(e.detail); });
+} else filmed = false;
 var dock = w.V4_DOCK || null, own = null, mySrc = null;
-if (audio) mySrc = vid ? audio.src : (audio.currentSrc || audio.getAttribute("src") || ((audio.querySelector("source") || {}).src) || "");
-if (dock && mySrc) { own = vid ? null : audio; audio = dock.audio; }
+if (audio) mySrc = filmed ? audio.src : (audio.currentSrc || audio.getAttribute("src") || ((audio.querySelector("source") || {}).src) || "");
+if (dock && mySrc) { own = filmed ? null : audio; audio = dock.audio; }
 function mine() { return !dock || !mySrc || dock.is(mySrc); }
 function info() {
 var og = d.querySelector('meta[property="og:image"]');

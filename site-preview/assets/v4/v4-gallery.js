@@ -2,18 +2,27 @@
    task at a time, the glider flies to the task you tap), with D's lift-out viewer (the photo leaves its cell and goes
    back to it) and an every-task view. Save hands over a JPEG made here from the 2400 px web copy (phones' Instagram
    and WhatsApp may refuse WebP). Moves are transform and opacity only. No JS: every task is stacked in order and each
-   photo links to its web copy. */
+   photo links to its web copy.
+   The viewer is the media pages' one photo viewer (audit 22 Dec 2026, 5.5): on a page with no gallery (media.html's
+   stills, a [data-gfv] grid whose links carry data-stem, data-W, data-H and data-where) only the viewer runs, the
+   gallery's parts stand in detached and are never shown. */
 (function () {
   "use strict";
   var d = document, w = window, root = d.documentElement;
-  var main = d.querySelector(".gf"); if (!main) return;
-  root.classList.add("gf-js");
+  var main = d.querySelector(".gf"), lone = !main && d.querySelector("[data-gfv] a[data-stem]");
+  if (!main && !lone) return;
+  if (main) root.classList.add("gf-js");
   var mq = w.matchMedia ? w.matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
   function reduced() { return mq.matches; }
   var EASE = "cubic-bezier(.2,.8,.2,1)";
   var data = {}; try { data = JSON.parse(d.getElementById("gf-data").textContent); } catch (e) {}
-  var line = d.querySelector(".gf-line"), glw = line.querySelector(".gf-glw"), glider = line.querySelector(".gf-glider"),
-      flown = line.querySelector(".gf-flown"), body = d.querySelector(".gf-body");
+  var line = d.querySelector(".gf-line"), body = d.querySelector(".gf-body");
+  if (!line) {           // a page with photos and no task line (media.html): stand-ins, detached, never shown
+    body = d.createElement("div");
+    body.innerHTML = '<div class="gf-line"><span class="gf-glw"><i class="gf-glider"></i></span><i class="gf-flown"></i></div>';
+    line = body.firstChild;
+  }
+  var glw = line.querySelector(".gf-glw"), glider = line.querySelector(".gf-glider"), flown = line.querySelector(".gf-flown");
   var tps = [].slice.call(line.querySelectorAll(".gf-tp")), days = [].slice.call(d.querySelectorAll(".gf-day"));
   var N = days.length;
 
@@ -147,13 +156,75 @@
     if (a.closest(".gf-df, .gf-wait")) { var h = days[i].querySelector("h2"); h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
   });
 
+  /* ---------------------------------------------------------------- the last rows (audit 22 Dec 2026, 5.6, media-12)
+     The grid ends flush like the rows above it, without one row suddenly taller than the rest (5.6, repair: Tapalpa's
+     Task 6 ended on a 597px row under 355px rows at 1440, the 2.4x cap). The photos of the last rows are broken into
+     rows again, each filling the width, so that together they stand as near as they can to the height the rows above
+     stand at (their median): a row can give photos to the next or take them from it, and a lone landscape may fill a
+     row of its own where the rows above are that tall (a phone). Each photo of those rows, and of the row before them,
+     gets its width as its flex basis (a breath under it, which the flex grow takes up), so the browser breaks the rows
+     where they were chosen; the rows above are left as the browser broke them. When no choice keeps every row within
+     1.3 times that height (or the farthest row above), the last row is filled only if it stays under 1.5 times it, else
+     it keeps the rows' base height and ends short. Measured when a grid's width changes (a day opening, a turned phone),
+     never while it is hidden. */
+  function fillLast(g) {
+    var W = g.clientWidth; if (!W) { g._fw = 0; return; }
+    if (W === g._fw) return; g._fw = W;
+    var cells = g.querySelectorAll(".gf-ph"), n = cells.length; if (!n) return;
+    /* from the browser's own rows */
+    g.classList.remove("is-fill");
+    (g._fx || []).forEach(function (c) { c.style.removeProperty("flex-basis"); }); g._fx = [];
+    var cs = getComputedStyle(g), gap = parseFloat(cs.columnGap) || 0, base = parseFloat(cs.getPropertyValue("--h")) || 0;
+    if (!base) return;
+    var r = [], rows = [], top = null, i;
+    for (i = 0; i < n; i++) {
+      r.push(parseFloat(cells[i].style.getPropertyValue("--r")) || 1.5);
+      var t = cells[i].offsetTop; if (t !== top) { rows.push(i); top = t; }
+    }
+    rows.push(n);                                  /* rows[k] is row k's first photo; the last entry closes the last row */
+    var nr = rows.length - 1;
+    function hOf(a, b) { var sum = 0; for (var q = a; q < b; q++) sum += r[q]; return (W - gap * (b - a - 1)) / sum; }   /* photos a..b-1 filling one row */
+    function fix(a, b, h) { for (var q = a; q < b; q++) { cells[q].style.flexBasis = Math.max(1, r[q] * h - 0.3).toFixed(2) + "px"; g._fx.push(cells[q]); } }
+    /* the last R rows' photos broken again: best[e] sums each row's squared distance from T (as a log ratio, so taller
+       and shorter weigh alike) over the first e photos, so every row comes as near T as the photos allow; worst[e] is
+       the farthest row of that choice, kept if no row is farther than 1.3 times T, or than the farthest row above.
+       Three rows first; where they cannot balance (a run of portraits), five, then eight. */
+    function tail(R) {
+      var above = [], k;
+      for (k = 0; k < nr - R; k++) above.push(hOf(rows[k], rows[k + 1]));
+      above.sort(function (a, b) { return a - b; });
+      var T = above.length >= 3 ? above[above.length >> 1] : base * 1.15, tol = Math.log(1.35);
+      for (k = 0; k < above.length; k++) tol = Math.max(tol, Math.abs(Math.log(above[k] / T)));
+      var s0 = rows[nr - R], m = n - s0, best = [0], worst = [0], cut = [0];
+      for (var e = 1; e <= m; e++) {
+        best[e] = Infinity; worst[e] = Infinity; cut[e] = e - 1;
+        for (var q = e - 1; q >= 0; q--) {
+          var hh = hOf(s0 + q, s0 + e); if (hh < T / 2) break;
+          var dv = Math.log(hh / T), c = best[q] + dv * dv;
+          if (c < best[e]) { best[e] = c; worst[e] = Math.max(worst[q], Math.abs(dv)); cut[e] = q; }
+        }
+      }
+      return { s0: s0, m: m, cut: cut, ok: worst[m] <= tol, T: T };
+    }
+    var plan = null, R0 = [3, 5, 8];
+    for (i = 0; i < R0.length && !plan; i++) { var R = Math.min(R0[i], nr), pl = tail(R); if (pl.ok) plan = pl; if (R === nr) break; }
+    if (plan) {
+      if (plan.s0 > 0) { var p0 = rows[rows.indexOf(plan.s0) - 1]; fix(p0, plan.s0, hOf(p0, plan.s0)); }     /* the row before keeps its photos */
+      for (var e2 = plan.m; e2 > 0; e2 = plan.cut[e2]) fix(plan.s0 + plan.cut[e2], plan.s0 + e2, hOf(plan.s0 + plan.cut[e2], plan.s0 + e2));
+      g.classList.add("is-fill");
+    } else if (n - rows[nr - 1] >= 2 && hOf(rows[nr - 1], n) <= tail(Math.min(3, nr)).T * 1.5) g.classList.add("is-fill");
+  }
+  var grids = [].slice.call(d.querySelectorAll(".gf-grid"));
+  if (w.ResizeObserver) { var gro = new ResizeObserver(function (es) { es.forEach(function (e) { fillLast(e.target); }); }); grids.forEach(function (g) { gro.observe(g); }); }
+  else { grids.forEach(fillLast); w.addEventListener("resize", function () { grids.forEach(fillLast); }); }
+
   /* ---------------------------------------------------------------- the viewer (from v4-media.js viewer(): tap to come closer, pinch, drag, swipe) */
   var lb = d.getElementById("gfv"), stage = lb.querySelector(".gfv-stage"), img = stage.querySelector("img");
   var bPrev = lb.querySelector(".gfv-prev"), bNext = lb.querySelector(".gfv-next"), pos = lb.querySelector(".gfv-pos");
   var nameEl = lb.querySelector(".gfv-name"), whereEl = lb.querySelector(".gfv-where"), pxEl = lb.querySelector(".gfv-px"), crEl = lb.querySelector(".gfv-cr"), origEl = lb.querySelector(".gfv-orig");
   var shareB = lb.querySelector(".gfv-share");
   var save = lb.querySelector(".gfv-save"), buy = lb.querySelector(".gfv-buy"), pay = lb.querySelector(".gfv-pay"), back = lb.querySelector(".gfv-back");
-  var copy = lb.querySelector(".gfv-copy"), refs = lb.querySelectorAll(".gfv-ref-n, .gfv-ref-n2"), payNote = lb.querySelector(".gfv-paynote");
+  var copies = [].slice.call(lb.querySelectorAll(".gfv-copy")), refs = lb.querySelectorAll(".gfv-ref-n, .gfv-ref-n2"), payNote = lb.querySelector(".gfv-paynote");
   // a page built before the task line (the frozen event samples) has none of it: a detached stand-in keeps it working
   var spare = d.createElement("div");
   spare.innerHTML = '<div class="gfv-rail"><canvas></canvas><div class="gfv-mark"></div></div><button class="gfv-zprev"></button><button class="gfv-znext"></button>';
@@ -196,14 +267,20 @@
     pre.onload = function () { Z.got[k] = Math.max(Z.got[k] || 0, size); if (Z.set[Z.i] === a && Z.got[k] === size) img.src = pre.src; };
     pre.src = url(a, size);
   }
-  function dayOf(a) { return +a.closest(".gf-day").getAttribute("data-i"); }
+  function dayOf(a) { var s = a.closest(".gf-day"); return s ? +s.getAttribute("data-i") : -1; }
+  // the photo's title in the viewer: its task and day ("Task 6 · Fri 13 Nov"); a grid outside the days names it on the link
+  function whereOf(a) {
+    var at = a.getAttribute("data-where"); if (at) return at;
+    var di = dayOf(a), info = (data.days || [])[di] || {};
+    return (info.name || "Task " + (di + 1)) + (info.label ? " · " + info.label : "");
+  }
   function show(a) {
     var th = a.querySelector("img"), stem = a.getAttribute("data-stem"), di = dayOf(a), info = (data.days || [])[di] || {};
     Z.s = 1; Z.x = Z.y = 0; lb.classList.remove("is-zoomed", "is-drag");
     img.src = Z.got[stem] ? url(a, Z.got[stem]) : (th.currentSrc || th.src); img.alt = th.alt || "";
     want(1600);
     nameEl.textContent = stem;
-    whereEl.textContent = (info.name || "Task " + (di + 1)) + (info.label ? " · " + info.label : "");
+    whereEl.textContent = whereOf(a);
     pxEl.textContent = a.getAttribute("data-W") + " × " + a.getAttribute("data-H") + " px";
     if (crEl) { if (crEl._d == null) crEl._d = crEl.textContent; crEl.textContent = info.cred ? "Photo: " + info.cred : crEl._d; }
     count();
@@ -212,7 +289,7 @@
     if (origEl) { if (data.orig) { origEl.href = data.orig + stem + ".jpg"; origEl.hidden = false; } else origEl.hidden = true; }
     resetSave(); meta(a); warm(a);
     [].forEach.call(refs, function (r) { r.textContent = stem; });
-    copy.textContent = "Copy name"; payNote.classList.remove("is-lit");
+    copies.forEach(function (c) { c.textContent = "Copy name"; }); if (payNote) payNote.classList.remove("is-lit");
     apply();
     var shp = d.querySelector(".v4sh"); if (shp && !shp.hidden) shp.hidden = true;   // a share panel never offers the last photo
     setHash("#" + stem);
@@ -221,7 +298,7 @@
   }
   function openLb(a, o) {
     o = o || {};
-    Z.set = [].slice.call((all ? main : a.closest(".gf-grid")).querySelectorAll(all ? ".gf-day[data-state=photos] a[data-stem]" : "a[data-stem]"));
+    Z.set = [].slice.call((all ? main : a.closest(".gf-grid, [data-gfv]")).querySelectorAll(all ? ".gf-day[data-state=photos] a[data-stem]" : "a[data-stem]"));
     Z.i = Math.max(0, Z.set.indexOf(a)); Z.ptrs = {}; Z.pinch = null; Z.closing = 0;
     lb.classList.remove("is-in", "is-buy"); img.style.transform = "";
     // the viewer is a step in history: the phone's Back closes it and stays on the gallery (site audit 14 Nov)
@@ -272,8 +349,8 @@
   function closeLb() {
     if (!lb.open || Z.closing) return; Z.closing = 1;
     var a = Z.set[Z.i];
-    if (a && !all && dayOf(a) !== cur) openDay(dayOf(a), { keepHash: true });
-    var f0 = a && a.closest(".gf-ph");
+    if (a && !all && dayOf(a) >= 0 && dayOf(a) !== cur) openDay(dayOf(a), { keepHash: true });
+    var f0 = a && a.closest(".gf-ph, .md-ph");
     // the photo goes back into its own cell (D): bring the cell on screen behind the viewer first, then fly there
     if (f0 && !reduced() && img.animate && Z.s <= 1.01) {
       var r0 = f0.getBoundingClientRect();
@@ -288,21 +365,19 @@
       if (lb.open) lb.close(); img.getAnimations && img.getAnimations().forEach(function (x) { x.cancel(); });
       img.removeAttribute("src"); lb.classList.remove("is-in", "is-zoomed", "is-drag", "is-lift", "is-lift-out"); Z.closing = 0;
       if (a) {   // back to the cell of the last photo seen (Trim's idea), so the place among 50 is never lost
-        var f = a.closest(".gf-ph"), r = f.getBoundingClientRect();
+        var f = a.closest(".gf-ph, .md-ph"), r = f.getBoundingClientRect();
         if (r.top < 90 || r.bottom > innerHeight) f.scrollIntoView({ block: "center" });
         a.focus({ preventScroll: true });
         if (!reduced()) { f.classList.remove("is-last"); void f.offsetWidth; f.classList.add("is-last"); }
-        setHash(all ? "" : "#" + days[dayOf(a)].id);
+        setHash(all || dayOf(a) < 0 ? "" : "#" + days[dayOf(a)].id);
       }
       if (Z.pushed && !Z.popped) { Z.skipHash = Date.now(); try { history.back(); } catch (e) {} }
       Z.pushed = Z.popped = 0;
     }
   }
   w.addEventListener("popstate", function () { if (lb.open && Z.pushed) { Z.popped = 1; Z.skipHash = Date.now(); closeLb(); } });
-  days.forEach(function (sec) {
-    [].forEach.call(sec.querySelectorAll("a[data-stem]"), function (a) {
-      a.addEventListener("click", function (e) { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); openLb(a); });
-    });
+  [].forEach.call(d.querySelectorAll(".gf-day a[data-stem], [data-gfv] a[data-stem]"), function (a) {
+    a.addEventListener("click", function (e) { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); openLb(a); });
   });
   bPrev.addEventListener("click", function () { go(-1); });
   bNext.addEventListener("click", function () { go(1); });
@@ -377,7 +452,7 @@
     var N = Z.set.length, n = Z.i + 1, a = Z.set[Z.i], di = a ? dayOf(a) : 0, info = (data.days || [])[di] || {};
     pos.innerHTML = "<b>" + n + "</b><i>of</i><span>" + N + "</span>";
     rail.setAttribute("aria-valuemax", N); rail.setAttribute("aria-valuenow", n);
-    rail.setAttribute("aria-valuetext", n + " of " + N + ", " + (info.name || "Task " + (di + 1)));
+    rail.setAttribute("aria-valuetext", n + " of " + N + ", " + (a && a.getAttribute("data-where") ? a.getAttribute("data-where").replace(/ · /g, ", ") : info.name || "Task " + (di + 1)));
   }
   var tl = (function () {
     var ctx = cv.getContext && cv.getContext("2d"), W = 0, H = 48, DPR = 1, PAD = 6, raf = 0, me = { pos: 0, grow: 1 };
@@ -547,17 +622,20 @@
   function openSheet() { lb.classList.add("is-buy"); setTimeout(function () { lb.querySelector(".gfv-sheet-t").focus({ preventScroll: true }); }, reduced() ? 0 : 60); }
   function closeSheet() { lb.classList.remove("is-buy"); if (buy) buy.focus({ preventScroll: true }); }
   if (buy) buy.addEventListener("click", openSheet);     // the EUR 1 original: off while the Patreon button stands in
-  back.addEventListener("click", closeSheet);
-  pay.addEventListener("click", function (e) {
+  if (back) back.addEventListener("click", closeSheet);
+  if (pay) pay.addEventListener("click", function (e) {
     var link = data.pay || "";
     if (link) { pay.href = link.replace("{stem}", encodeURIComponent(Z.set[Z.i].getAttribute("data-stem"))); pay.target = "_blank"; pay.rel = "noopener"; return; }
     e.preventDefault(); payNote.classList.add("is-lit");   // the owner's PayPal is not set up yet: the link is [to supply]
   });
-  copy.addEventListener("click", function () {
-    var stem = Z.set[Z.i].getAttribute("data-stem");
-    function ok() { copy.textContent = "Copied"; }
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(stem).then(ok, function () {});
-    else { var r = d.createRange(); r.selectNodeContents(lb.querySelector(".gfv-ref-n")); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  // Copy name: the photo's file name, the one a buyer quotes (the foot's button beside it, 5.9; the sheet's)
+  copies.forEach(function (copy) {
+    copy.addEventListener("click", function () {
+      var stem = Z.set[Z.i].getAttribute("data-stem");
+      function ok() { copy.textContent = "Copied"; }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(stem).then(ok, function () {});
+      else { var r = d.createRange(); r.selectNodeContents(copy.closest(".gfv-ref") ? lb.querySelector(".gfv-ref-n") : nameEl); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+    });
   });
 
   /* ---------------------------------------------------------------- the films (owner, 9 Nov 2026)
@@ -910,6 +988,9 @@
         openLb(f.querySelector("a"));
         return true;
       }
+      if (!(f && f.closest("[data-gfv]"))) f = d.getElementById("photo-" + h);
+      var sa = f && f.closest("[data-gfv]") && f.querySelector("a[data-stem]");
+      if (sa) { openLb(sa); return true; }
     }
     return false;
   }

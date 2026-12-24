@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<!--v4ld--><style>.v4ld{position:fixed;inset:0;z-index:2147483000;color:#f6f4f4;opacity:0;transition:opacity .3s cubic-bezier(.16,1,.3,1)}.v4ld.on{opacity:1}.v4ld svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.v4ld-a,.v4ld-b{position:absolute;left:0;right:0;background:#141519;transition:transform .75s cubic-bezier(.16,1,.3,1)}.v4ld-a{top:0}.v4ld-b{bottom:0}.v4ld.open .v4ld-a{transform:translateY(-101%)}.v4ld.open .v4ld-b{transform:translateY(101%)}.v4ld svg,.v4ld-n,.v4ld-p,.v4ld-w{transition:opacity .35s}.v4ld.open svg,.v4ld.open .v4ld-n,.v4ld.open .v4ld-p,.v4ld.open .v4ld-w{opacity:0}.v4ld-n{position:absolute;left:0;right:0;top:27%;text-align:center;padding:0 16px;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.5em;text-indent:.5em;text-transform:uppercase}.v4ld-n small{display:block;margin-top:1.1em;font-size:10px;letter-spacing:.32em;text-indent:.32em;color:#8d8c92}.v4ld-p{position:absolute;font:11px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;color:#c9c7cc;transform:translate(10px,-170%);font-variant-numeric:tabular-nums;white-space:nowrap}.v4ld-p i{font-style:normal;color:#8d8c92}.v4ld-w{position:absolute;left:0;right:0;top:12%;text-align:center;font:800 min(25vw,23rem)/1 Poppins,system-ui,sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(246,244,244,.32);white-space:nowrap}.v4ld-n{text-wrap:balance}@media (max-width:700px){.v4ld-w{top:18%}.v4ld-n{letter-spacing:.3em;text-indent:.3em}.v4ld-n small{letter-spacing:.2em;text-indent:.2em}}</style><script type="application/json" id="v4ld-c">{"k":"page","n":"你的装备能做什么、不能做什么"}</script><script>(function(){var d=document,w=window,C=JSON.parse(d.getElementById("v4ld-c").textContent);
+try{if(sessionStorage.getItem("v4ld"))return}catch(e){}
+var ready=false,tR=0,fi=null,el,t0,tl,raf=0,P=0,Pr=-1,reduce=w.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function go(){if(!ready){ready=true;tR=performance.now()}}
+function first(){var a=d.body?d.body.querySelectorAll("img,video[poster]"):[];for(var i=0;i<a.length;i++){var x=a[i];if(x.closest("nav")||(x.tagName=="IMG"&&x.loading=="lazy"))continue;return x}return null}
+function watch(){if(watch.on||d.readyState=="loading")return;watch.on=1;var x=first();if(!x){go();return}
+ if(x.tagName=="VIDEO"){fi=new Image();fi.src=x.poster}else fi=x;
+ if(fi.decode)fi.decode().then(go,go);else if(fi.complete)go();else{fi.addEventListener("load",go);fi.addEventListener("error",go)}}
+d.addEventListener("readystatechange",watch);w.addEventListener("load",go);watch();
+function share(){var im=d.images,n=0,k=0;for(var i=0;i<im.length;i++){if(im[i].loading=="lazy")continue;n++;if(im[i].complete)k++}
+ var f=d.fonts&&d.fonts.status=="loaded"?1:0;return Math.min(.9,(k+f+(d.readyState!="loading"?1:0))/(n+2))}
+function ns(t,a){var e=d.createElementNS("http://www.w3.org/2000/svg",t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function show(){if(ready)return;try{sessionStorage.setItem("v4ld","1")}catch(e){}
+ el=d.createElement("div");el.className="v4ld";el.setAttribute("role","status");el.setAttribute("aria-label","Loading");
+ var W=1000,H=600,s=ns("svg",{viewBox:"0 0 1000 600",preserveAspectRatio:"none","aria-hidden":"true"}),line,len=0,cols=[],tipY=360,x0=0,x1=1000;
+ if(C.k=="trip"){var pts=C.r||[],dd="";if(pts.length){for(var i=0;i<pts.length;i++)dd+=(i?"L":"M")+(i/(pts.length-1)*1000).toFixed(1)+" "+(400-pts[i]*150).toFixed(1)}else dd="M0 360L1000 360";
+  line=ns("path",{d:dd,fill:"none",stroke:"#ff7517","stroke-width":"1.2","stroke-linejoin":"round"});s.appendChild(line)}
+ else if(C.k=="home"){tipY=560;x0=50;x1=950;s.appendChild(ns("line",{x1:50,y1:560,x2:950,y2:560,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  line=ns("line",{x1:50,y1:560,x2:50,y2:560,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ else if(C.k=="listen"){tipY=520;x0=60;x1=940;s.appendChild(ns("line",{x1:60,y1:520,x2:940,y2:520,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  (C.c||[]).forEach(function(c){var l=ns("line",{x1:60+c[0]*880,x2:60+c[0]*880,y1:520,y2:520,stroke:"#ff7517","stroke-width":"1.2","vector-effect":"non-scaling-stroke"});l._h=c[1];l._x=60+c[0]*880;s.appendChild(l);cols.push(l)})}
+ else{tipY=360;x0=300;x1=700;line=ns("line",{x1:300,y1:360,x2:300,y2:360,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ var cut=(C.k=="trip"?400:tipY)/6,A=d.createElement("div"),B=d.createElement("div");A.className="v4ld-a";B.className="v4ld-b";A.style.height=cut+"%";B.style.height=(100-cut)+"%";el.appendChild(A);el.appendChild(B);
+ el.appendChild(s);
+ if(C.k=="home"&&C.w){var wd=d.createElement("div");wd.className="v4ld-w";wd.setAttribute("aria-hidden","true");wd.textContent=C.w;el.appendChild(wd)}
+ var nm=d.createElement("div");nm.className="v4ld-n";nm.textContent=C.n;if(C.f){var sm=d.createElement("small");sm.textContent=C.f;nm.appendChild(sm)}if(C.k!="home")el.appendChild(nm);
+ var pc=d.createElement("div");pc.className="v4ld-p";pc.setAttribute("aria-hidden","true");el.appendChild(pc);
+ (d.body||d.documentElement).appendChild(el);if(line&&line.getTotalLength&&C.k=="trip"){len=line.getTotalLength();line.style.strokeDasharray=len;line.style.strokeDashoffset=len}
+ el.addEventListener("click",out);requestAnimationFrame(function(){el.classList.add("on")});t0=tl=performance.now();
+ function frame(now){var t=now-t0,k=0,x;
+  if(!ready&&fi&&fi.complete&&fi.naturalWidth)go();
+  if(!ready){var a=Math.max(share(),.9*(1-Math.exp(-t/700)));P=reduce?a:P+(a-P)*(1-Math.exp(-Math.max(0,now-tl)/120))}
+  else{if(Pr<0)Pr=P;k=Math.min(1,Math.max(0,(now-tR)/300));P=reduce||k>=1?1:Pr+(1-Pr)*(1-Math.pow(1-k,3))}
+  tl=now;
+  if(C.k=="trip"){line.style.strokeDashoffset=(len*(1-P)).toFixed(1);var pt=line.getPointAtLength(len*P);x=pt.x;tipY=pt.y}
+  else if(C.k=="listen"){x=x0+(x1-x0)*P;cols.forEach(function(l){var k=Math.max(0,Math.min(1,(x-l._x)/80));l.setAttribute("y2",(520-l._h*170*(1-Math.pow(1-k,3))).toFixed(1))})}
+  else{x=x0+(x1-x0)*P;line.setAttribute("x2",x.toFixed(1))}
+  pc.style.left="min("+(x/10)+"%,calc(100% - 3.5rem))";pc.style.top=(tipY/6)+"%";pc.innerHTML=Math.round(P*100)+"<i>%</i>";
+  if((ready&&k>=1)||t>1500){out();return}raf=requestAnimationFrame(frame)}
+ raf=requestAnimationFrame(frame)}
+function out(){if(!el||el._out)return;el._out=1;cancelAnimationFrame(raf);
+ if(reduce)el.classList.remove("on");else el.classList.add("open");setTimeout(function(){if(el&&el.parentNode)el.parentNode.removeChild(el)},reduce?350:850)}
+setTimeout(show,500)})();</script><!--/v4ld-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>滑翔伞装备：备份伞、座袋、头盔 | Paragliding Atlas</title>
+<meta name="description" content="滑翔伞装备的实际作用：备份伞尺寸与开伞、座袋保护装置与加加速度、EN 966头盔、主锁疲劳和伞绳配平，由做测试的人来讲。">
+<link rel="canonical" href="https://paraglidingatlas.com/zh/knowledge-base/know-your-equipment.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="你的装备能做什么、不能做什么">
+<meta property="og:description" content="滑翔伞装备的实际作用：备份伞尺寸与开伞、座袋保护装置与加加速度、EN 966头盔、主锁疲劳和伞绳配平，由做测试的人来讲。">
+<meta property="og:image" content="https://paraglidingatlas.com/assets/images/kb-know-your-equipment.jpg">
+<meta property="og:url" content="https://paraglidingatlas.com/zh/knowledge-base/know-your-equipment.html">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://paraglidingatlas.com/knowledge-base/know-your-equipment.html#webpage",
+  "name": "What Your Gear Can and Cannot Do",
+  "url": "https://paraglidingatlas.com/zh/knowledge-base/know-your-equipment.html",
+  "description": "What paragliding gear really does: reserve size and deployment, harness protectors and jerk, EN 966 helmets, carabiner fatigue and line trim, from those who test it.",
+  "image": "https://paraglidingatlas.com/assets/images/kb-know-your-equipment.jpg",
+  "isPartOf": {
+    "@id": "https://paraglidingatlas.com/#website"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "url": "https://paraglidingatlas.com/episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html",
+        "name": "Urs Haari: The Real Truth About Reserve Parachutes : A Paragliding Survival Guide"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "url": "https://paraglidingatlas.com/episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html",
+        "name": "Watch this Before you Buy a Paragliding Harness | A Talk with Zsolt Ero"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "url": "https://paraglidingatlas.com/episodes/snippet-a-reserve-parachute-trick-every-pilot-should-know.html",
+        "name": "Snippet: A Reserve Parachute Trick Every Pilot Should Know, by Urs Haari"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "url": "https://paraglidingatlas.com/episodes/helmet-safety-christian-ciech-icaro-2000.html",
+        "name": "Helmet Safety : Christian Ciech : ICARO 2000"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "url": "https://paraglidingatlas.com/episodes/carabiner-fatigue-finsterwalder-charly.html",
+        "name": "Carabiner Fatigue : Finsterwalder & Charly (whitepaper)"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "url": "https://paraglidingatlas.com/episodes/a-note-of-thanks.html",
+        "name": "A Note of Thanks"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "url": "https://paraglidingatlas.com/episodes/technical-masterclass-by-brett-janaway-science-of.html",
+        "name": "Technical Masterclass by Brett Janaway | Science of Paraglider Trimming,Performance & New Legalities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "url": "https://paraglidingatlas.com/episodes/can-we-steer-a-round-reserve-parachute-urs-haari-answers.html",
+        "name": "Can we Steer a Round Reserve Parachute? Urs Haari Answers!"
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+  },
+  "inLanguage": "zh-Hans",
+  "dateModified": "2026-09-25"
+}
+</script>
+<link rel="icon" type="image/png" href="../../assets/v4/img/favicon-96.png">
+<link rel="apple-touch-icon" href="../../assets/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#141519">
+<link rel="alternate" type="application/rss+xml" title="Paragliding Atlas播客" href="https://anchor.fm/s/ed1344d8/podcast/rss">
+<link rel="preload" href="../../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/dm-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts.css?v=1f73ef11">
+<link rel="stylesheet" href="../../styles.css?v=1801ed60">
+<link rel="stylesheet" href="../../assets/v4/v2.css?v=bb99878b"><!--v4u-css--><style>@media (max-width:760px){html [data-v2="kb"] #episodes{padding-top:var(--sp-4);padding-bottom:var(--sp-4)}html [data-v2="kb"] #episodes .k-head{margin-bottom:var(--sp-3)}html [data-v2="kb"] #episodes .ep-grid{display:flex;gap:.75rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0 calc(-1 * clamp(1.5rem,5vw,4rem));padding:0 clamp(1.5rem,5vw,4rem) .25rem;scroll-padding-inline:clamp(1.5rem,5vw,4rem)}html [data-v2="kb"] #episodes .ep-grid::-webkit-scrollbar{display:none}html [data-v2="kb"] #episodes .ep-tile{flex:0 0 min(78vw,20rem);scroll-snap-align:start;grid-template-columns:7.5rem minmax(0,1fr);grid-template-rows:auto 1fr auto;padding:.6rem;row-gap:.25rem}html [data-v2="kb"] #episodes .ep-tile .ep-th{grid-row:1 / 4}html [data-v2="kb"] #episodes .ep-tile :is(.ep-stamp,.ep-foot){padding:0;min-height:0;border:0}html [data-v2="kb"] #episodes .ep-tile .ep-tile-body{padding:0}html [data-v2="kb"] #episodes .ep-tile .ep-tile-title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden}html [data-v2="kb"] #episodes .ep-tile .ep-tile-guest{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}html .v4u-jump{position:sticky;top:0;z-index:15;background:rgba(20,21,25,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}html .v4u-jump .dst-jump-in{display:flex;align-items:center;gap:.2rem;overflow-x:auto;padding:0 var(--edge-x);scrollbar-width:none;-webkit-overflow-scrolling:touch}html .v4u-jump .dst-jump-in::-webkit-scrollbar{display:none}html .v4u-jump a{white-space:nowrap;color:var(--gray-light);text-decoration:none;font-size:.86rem;padding:1rem .95rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}html .v4u-jump a:first-child{padding-left:0}html .v4u-jump a:hover,html .v4u-jump a:focus-visible{color:var(--white);border-bottom-color:var(--orange)}@media (pointer:coarse){html .v4u-jump a{min-height:44px;display:inline-flex;align-items:center}}html [data-v2="kb"] :is(.k-sec,.band-fig){scroll-margin-top:3.75rem}html [data-v2="kb"] :is(.faq-r details p,.k-more p,.band .short,.check p,.k-hero p){font-size:var(--fs-body);max-width:31rem}html [data-v2="kb"] .bd-src{max-width:28rem}@media (max-width:760px){html body :is(.band .chips a,.band .chips .lab,.bf-q .cap,.ep-tile .ep-foot,.cardx .n,.ep-audio){font-size:var(--fs-micro)}}</style><!--/v4u-css-->
+<style> and body,
+  and replaces the episode grid with the freshly generated one so episodes stay current.
+-->
+<style>
+
+  .cat-hero{padding:clamp(3.5rem,8vw,5.5rem) clamp(1.5rem,5vw,4rem) clamp(2.5rem,6vw,3.5rem);background:var(--bg);}
+  .breadcrumb{color:var(--gray);font-size:0.8rem;margin-bottom:1.2rem;}
+  .breadcrumb a{color:var(--gray-light);text-decoration:none;}
+  .breadcrumb a:hover{color:var(--orange);}
+  .cat-hero h1{font-family:var(--font-display);font-weight:800;font-size:clamp(1.9rem,4vw,2.8rem);color:var(--white);margin-bottom:1rem;}
+  .cat-hero p{color:var(--gray-light);line-height:1.7;max-width:700px;margin-bottom:1.5rem;}
+  .point-row{display:flex;flex-wrap:wrap;gap:1.5rem;}
+  .point-row span{color:var(--gray-light);font-size:0.82rem;position:relative;padding-left:1rem;}
+  .point-row span::before{content:"▸";position:absolute;left:0;color:var(--orange);}
+  .ep-body{padding:0 clamp(1.5rem,5vw,4rem) clamp(4rem,9vw,6rem);background:var(--bg);}
+  /* Series page figures. Real counts, computed at build time from the episodes
+     actually on the page, so they cannot drift from what is shown below them. */
+  .ep-stats{display:flex;gap:2rem;flex-wrap:wrap;padding:0.85rem 0;margin:0 0 1.2rem;
+    border-top:1px solid rgba(180,180,180,0.16);border-bottom:1px solid rgba(180,180,180,0.16);}
+  .ep-stats span{color:var(--gray);font-size:0.78rem;}
+  .ep-stats b{color:var(--white);font-family:var(--font-display);font-weight:600;
+    font-size:0.95rem;margin-right:0.35rem;font-variant-numeric:tabular-nums;}
+
+  /* The tile. It replaced a flat #8a1c1c gradient box that carried a title and a
+     guest and nothing else, while the data behind it held a still, a runtime and
+     a chapter count. The red was not in the palette either. */
+  .ep-grid{display:grid;grid-template-columns:repeat(auto-fill, minmax(278px, 1fr));gap:1.3rem;max-width:1300px;margin:0 auto;}
+  .ep-tile{
+    display:flex;flex-direction:column;position:relative;cursor:pointer;text-decoration:none;
+    background:var(--card);border:1px solid rgba(180,180,180,0.22);
+    transition:border-color 0.2s ease, var(--t-press);
+  }
+  /* The rise and the brackets are shared: see Feedback in styles.css. */
+  .ep-tile:hover{border-color:rgba(255,117,23,0.45);}
+  .ep-tile::before{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;z-index:4;
+    border-top:2px solid var(--orange);border-left:2px solid var(--orange);}
+  .ep-stamp{display:flex;justify-content:space-between;padding:0.42rem 1rem;font-size:0.6rem;
+    letter-spacing:0.11em;text-transform:uppercase;color:var(--gray);font-variant-numeric:tabular-nums;}
+  .ep-stamp i{font-style:normal;}
+  .ep-th{display:block;position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;
+    border-top:1px solid rgba(180,180,180,0.16);border-bottom:1px solid rgba(180,180,180,0.16);}
+  .ep-th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+  /* Eight episodes were never filmed and carry the placeholder artwork. Labelling
+     them stops that placeholder reading as an image that failed to load. */
+  .ep-audio{position:absolute;z-index:3;top:0.6rem;right:0.6rem;font-size:0.55rem;letter-spacing:0.11em;
+    text-transform:uppercase;color:var(--gray-light);background:rgba(12,13,16,0.8);
+    border:1px solid rgba(180,180,180,0.16);padding:0.16rem 0.4rem;}
+  .ep-tile-body{display:block;padding:0.85rem 1rem 0.7rem;flex:1;}
+  /* Clamped to two lines: titles on this site run from 30 to 133 characters, and
+     without this one card in a row is twice the height of its neighbour. */
+  .ep-tile-title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+    font-family:var(--font-display);font-weight:600;font-size:0.88rem;color:var(--white);line-height:1.32;}
+  .ep-tile-guest{display:block;color:var(--gray-light);font-size:0.78rem;margin-top:0.3rem;}
+  .ep-foot{display:flex;justify-content:space-between;align-items:center;padding:0.5rem 1rem 0.8rem;
+    color:var(--gray);font-size:0.72rem;margin-top:auto;}
+  .ep-foot .dim{opacity:0.55;}
+  .ep-foot i{font-style:normal;color:var(--orange);display:inline-flex;transition:transform 0.18s ease;}
+  .ep-foot i svg{width:14px;height:14px;}
+  .ep-tile:hover .ep-foot i{transform:scale(1.15);}
+  .ep-empty{background:var(--card);border:1px solid rgba(255,117,23,0.2);border-left:3px solid var(--orange);padding:2rem;max-width:1300px;margin:0 auto;color:var(--gray-light);font-size:0.92rem;}
+
+  .cat-hero .kicker{display:block;font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:0.9rem;}
+  .kb-ed,.kb-take,.kb-faq{padding:0 clamp(1.5rem,5vw,4rem);background:var(--bg);}
+  .kb-ed{padding-bottom:clamp(2rem,5vw,3rem);}
+  .kb-ed h2,.kb-take h2,.kb-faq h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.25rem,2.4vw,1.6rem);
+    color:var(--white);max-width:760px;margin:0 0 1rem;}
+  .kb-ed p{color:var(--gray-light);line-height:1.75;font-size:0.98rem;max-width:760px;margin:0 0 1.1rem;}
+  .kb-take{padding-bottom:clamp(3rem,7vw,4.5rem);}
+  .kb-take ol{list-style:none;counter-reset:take;max-width:760px;margin:0;padding:0;}
+  .kb-take li{counter-increment:take;position:relative;padding:1rem 0 1rem 3rem;border-top:1px solid var(--line);}
+  .kb-take li:last-child{border-bottom:1px solid var(--line);}
+  .kb-take li::before{content:counter(take,decimal-leading-zero);position:absolute;left:0;top:1.05rem;
+    font-family:var(--font-display);font-weight:600;font-size:0.8rem;color:var(--orange);font-variant-numeric:tabular-nums;}
+  .kb-take li p{color:var(--gray-light);line-height:1.65;font-size:0.95rem;margin:0 0 0.45rem;}
+  .kb-src{display:inline-block;color:var(--gray);font-size:0.78rem;text-decoration:none;}
+  .kb-src span{color:var(--orange);}
+  .kb-src span::before{content:"\2192  ";}
+
+  .kb-faq{padding-top:clamp(3rem,7vw,4.5rem);padding-bottom:clamp(4rem,9vw,6rem);}
+  .kb-faq h2{margin-bottom:1.5rem;}
+  .kb-qa{max-width:760px;margin:0;padding:1.1rem 0 1.2rem;border-top:1px solid var(--line);}
+  .kb-qa:last-child{border-bottom:1px solid var(--line);}
+  .kb-qa h3{font-family:var(--font-display);font-weight:600;font-size:1.02rem;color:var(--white);margin:0 0 0.5rem;}
+  .kb-qa p{color:var(--gray-light);line-height:1.7;font-size:0.95rem;margin:0 0 0.45rem;}
+  .ep-body .kb-grid-head{max-width:1300px;margin:0 auto 1rem;font-family:var(--font-display);font-weight:700;
+    font-size:clamp(1.25rem,2.4vw,1.6rem);color:var(--white);}
+
+
+  .src{display:inline-block;color:var(--gray);font-size:0.76rem;text-decoration:none;margin-top:.5rem;}
+  .src span{color:var(--orange);} .src span::before{content:"\2192  ";}
+  .k-hero{position:relative;min-height:62vh;display:flex;align-items:flex-end;}
+  .k-hero-media{position:absolute;inset:0;z-index:-2;} .k-hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;}
+  .k-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,21,25,.25) 0%,rgba(20,21,25,1) 100%);}
+  .k-hero-copy{padding:0 clamp(1.5rem,5vw,4rem) 2.4rem;max-width:860px;}
+  .k-hero-copy .breadcrumb{margin-bottom:1.6rem;}
+  .k-hero-copy .kicker{display:block;color:var(--orange);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:.9rem;}
+  .k-hero-copy h1{font-family:var(--font-display);font-weight:800;font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.08;color:var(--white);margin-bottom:1rem;}
+  .k-hero-copy p.lead{color:var(--gray-light);font-size:1.02rem;line-height:1.7;max-width:640px;margin-bottom:1.4rem;}
+  .k-stats{display:flex;gap:2.2rem;flex-wrap:wrap;padding:.9rem 0 0;border-top:1px solid rgba(180,180,180,.16);}
+  .k-stats span{color:var(--gray);font-size:.76rem;} .k-stats b{color:var(--white);font-family:var(--font-display);font-weight:600;font-size:1rem;margin-right:.35rem;font-variant-numeric:tabular-nums;}
+  .k-sec{padding:clamp(3rem,7vw,5rem) clamp(1.5rem,5vw,4rem);} .k-sec.card{background:var(--card);} .k-sec.bg{background:var(--bg);}
+  .k-sec + .k-sec{border-top:1px solid var(--rule);}
+  .k-head{display:flex;align-items:baseline;justify-content:space-between;gap:2rem;max-width:1300px;margin:0 auto 1.6rem;}
+  .k-head h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--white);margin:0;}
+  .k-head .kicker{color:var(--gray);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:1.2rem;max-width:1300px;margin:0 auto;}
+  .cardx{position:relative;background:var(--card);border:1px solid var(--edge);padding:1.5rem 1.4rem 1.3rem;display:flex;flex-direction:column;}
+  .k-sec.card .cardx{background:var(--bg);}
+  .cardx::before{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;border-top:2px solid var(--orange);border-left:2px solid var(--orange);}
+  .cardx .n{font-family:var(--font-display);font-weight:600;font-size:.72rem;color:var(--orange);letter-spacing:.12em;margin-bottom:.8rem;font-variant-numeric:tabular-nums;}
+  .cardx p{color:var(--gray-light);line-height:1.62;font-size:.93rem;margin:0 0 .4rem;flex:1;}
+  .faq{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,2.2fr);gap:3rem;}
+  .faq-l h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--white);margin:0 0 .8rem;position:sticky;top:6rem;}
+  .faq-l p{color:var(--gray);font-size:.85rem;line-height:1.6;}
+  details{border-top:1px solid var(--line);} details:last-child{border-bottom:1px solid var(--line);}
+  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;font-family:var(--font-display);font-weight:600;font-size:1rem;color:var(--white);}
+  summary::-webkit-details-marker{display:none;} summary::after{content:"+";color:var(--orange);font-weight:400;font-size:1.3rem;line-height:1;}
+  details[open] summary::after{content:"\2212";}
+  details p{color:var(--gray-light);line-height:1.7;font-size:.95rem;margin:0 0 .3rem;} details .src{margin:0 0 1.1rem;}
+  @media(max-width:820px){.faq{grid-template-columns:1fr;gap:1rem;} .faq-l h2{position:static;}}
+
+  .band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(2rem,6vw,5rem);max-width:1300px;margin:0 auto;align-items:start;}
+  .band .kicker{display:block;color:var(--orange);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:.8rem;}
+  .band h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.15;color:var(--white);margin:0;}
+  .band p{color:var(--gray-light);line-height:1.78;font-size:1rem;margin:0;}
+  .band-img{position:relative;min-height:46vh;background:#000;}
+  .band-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85;}
+  .band-img .cap{position:absolute;left:clamp(1.5rem,5vw,4rem);bottom:1.6rem;color:var(--gray-light);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;background:rgba(20,21,25,.7);padding:.4rem .7rem;}
+  @media(max-width:820px){.band{grid-template-columns:1fr;gap:1rem;}}
+
+  .k-hero::after{background:linear-gradient(180deg,rgba(20,21,25,.15) 0%,rgba(20,21,25,.55) 45%,rgba(20,21,25,1) 100%),
+    radial-gradient(60% 55% at 12% 100%,rgba(255,117,23,.22) 0%,rgba(255,117,23,0) 70%);}
+  .k-hero-copy h1{font-size:clamp(2.2rem,5.2vw,3.8rem);max-width:820px;}
+  .k-hero-copy p.lead{font-size:1.08rem;color:var(--white);opacity:.9;}
+  .k-hero-copy .sub{color:var(--gray-light);font-size:.95rem;max-width:600px;margin:-.6rem 0 1.4rem;}
+  .k-sec.card{position:relative;overflow:hidden;}
+  .k-sec.card::before{content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(50% 60% at 100% 0%,rgba(255,117,23,.07) 0%,rgba(255,117,23,0) 70%);}
+  .band{position:relative;}
+  .band .num{position:absolute;left:-.1em;top:-.55em;font-family:var(--font-display);font-weight:800;font-size:7rem;line-height:1;
+    color:transparent;-webkit-text-stroke:1px rgba(180,180,180,.13);pointer-events:none;user-select:none;}
+  .band .l{position:relative;padding-top:1.6rem;}
+  .band .kicker{color:var(--orange);}
+  .band .short{color:var(--white);font-size:1.02rem;line-height:1.6;margin:1.1rem 0 0;font-weight:500;max-width:30rem;}
+  .band .r p{color:var(--gray-light);line-height:1.8;font-size:1.02rem;margin:0 0 1.1rem;max-width:44rem;}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.4rem;}
+  .chips a{font-size:.74rem;letter-spacing:.04em;color:var(--gray-light);text-decoration:none;border:1px solid var(--edge);padding:.32rem .7rem;transition:border-color .2s,color .2s,var(--t-press);}
+  .chips a:hover{border-color:var(--live);color:var(--white);}
+  .chips .lab{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);align-self:center;margin-right:.3rem;}
+  .band-img{min-height:52vh;}
+  .band-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,21,25,.65) 0%,rgba(20,21,25,0) 60%);}
+  .band-img .q{position:absolute;left:clamp(1.5rem,5vw,4rem);bottom:2.4rem;z-index:1;max-width:520px;color:var(--white);font-family:var(--font-display);font-weight:600;font-size:clamp(1.1rem,2.2vw,1.55rem);line-height:1.3;}
+  .band-img .q small{display:block;color:var(--orange);font-family:var(--font-body);font-weight:500;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;margin-top:.7rem;}
+  .cardx h3{font-family:var(--font-display);font-weight:600;font-size:1rem;color:var(--white);margin:0 0 .5rem;line-height:1.3;}
+  .cardx{transition:border-color .2s,var(--t-press);} .cardx:hover{border-color:var(--live);}
+  .cardx .n{margin-bottom:.6rem;}
+  details[open]{border-left:2px solid var(--orange);padding-left:1rem;margin-left:-1.15rem;}
+  details[open] summary{color:var(--orange);}
+  @media(max-width:820px){.band .num{font-size:5rem;} .band-img .q{font-size:1.1rem;bottom:1.4rem;}}
+
+  .band-fig{position:relative;margin:0;background:var(--bg);border-top:1px solid var(--rule);overflow:hidden;}
+  .bf-media{position:relative;aspect-ratio:12/5;max-height:640px;width:100%;}
+  .bf-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center;}
+  .bf-q{position:absolute;left:clamp(1.5rem,5vw,4rem);top:50%;transform:translateY(-50%);width:min(34%,440px);}
+  .bf-q .kicker{display:block;color:var(--orange);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:1rem;}
+  .bf-q .qt{font-family:var(--font-display);font-weight:600;font-size:clamp(1.15rem,1.9vw,1.6rem);line-height:1.32;color:var(--white);margin:0 0 1rem;}
+  .bf-q .qt::before{content:"\201C";color:var(--orange);margin-right:.08em;} .bf-q .qt::after{content:"\201D";color:var(--orange);margin-left:.04em;}
+  .bf-q .who{color:var(--gray-light);font-size:.85rem;margin:0 0 1.2rem;} .bf-q .who a{color:var(--orange);text-decoration:none;display:block;width:fit-content;margin-top:.2rem;font-size:.78rem;}
+  .bf-q .cap{color:var(--gray);font-size:.74rem;line-height:1.55;border-top:1px solid var(--line);padding-top:.8rem;margin:0;}
+  @media(max-width:900px){.bf-media{aspect-ratio:auto;height:62vw;} .bf-media img{object-fit:cover;object-position:80% center;} .bf-q{position:static;transform:none;width:auto;padding:1.4rem clamp(1.5rem,5vw,4rem) 2.4rem;}}
+
+  .band .r strong{color:var(--white);font-weight:600;}
+  .band-draw{max-width:1300px;margin:clamp(2rem,4vw,3rem) auto 0;}
+  .band-draw img{display:block;width:100%;height:auto;}
+  .bd-caps{display:grid;gap:1.4rem;margin-top:.4rem;}
+  .bd-caps.c3{grid-template-columns:repeat(3,1fr);} .bd-caps.c2{grid-template-columns:repeat(2,1fr);}
+  .bd-caps div{color:var(--gray-light);font-size:.9rem;line-height:1.6;padding-right:1rem;}
+  .bd-caps div span{display:block;font-family:var(--font-display);font-weight:600;color:var(--white);font-size:.95rem;margin-bottom:.3rem;}
+  .bd-caps div span::before{content:"";display:inline-block;width:18px;height:2px;background:var(--orange);vertical-align:middle;margin-right:.6rem;}
+  .bd-src{grid-column:1/-1;color:var(--gray);font-size:.76rem;margin:.2rem 0 0;border-top:1px solid var(--line);padding-top:.8rem;}
+  .bd-src a{color:var(--orange);text-decoration:none;}
+  .check{max-width:1300px;margin:0 auto 2.6rem;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:2rem;align-items:center;
+    position:relative;background:linear-gradient(120deg,rgba(255,117,23,.12) 0%,rgba(255,117,23,.03) 55%,rgba(255,117,23,0) 100%),var(--card);
+    border:1px solid rgba(255,117,23,.35);border-left:3px solid var(--orange);padding:1.8rem 2rem;}
+  .check h3{font-family:var(--font-display);font-weight:700;font-size:clamp(1.25rem,2.2vw,1.6rem);color:var(--white);margin:.4rem 0 .6rem;}
+  .check .kicker{color:var(--orange);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;}
+  .check p{color:var(--gray-light);line-height:1.65;font-size:.95rem;margin:0 0 .4rem;max-width:36rem;}
+  .ck-n{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;}
+  .ck-n div{border-left:1px solid var(--edge);padding-left:1.2rem;}
+  .ck-n b{display:block;font-family:var(--font-display);font-weight:800;font-size:clamp(2.6rem,5vw,3.8rem);line-height:1;color:var(--white);font-variant-numeric:tabular-nums;}
+  .ck-n b small{font-size:.38em;font-weight:600;color:var(--orange);margin-left:.15em;}
+  .ck-n span{display:block;color:var(--gray-light);font-size:.82rem;line-height:1.5;margin-top:.5rem;}
+  .tk-row{max-width:1300px;margin:0 auto 1.4rem;display:grid;grid-template-columns:170px minmax(0,1fr);gap:1.6rem;align-items:start;}
+  .tk-lab{padding-top:1.3rem;border-top:1px solid var(--edge-hi);}
+  .tk-lab .kicker{color:var(--orange);font-size:.7rem;letter-spacing:.14em;}
+  .tk-lab h3{font-family:var(--font-display);font-weight:700;font-size:1.1rem;color:var(--white);margin:.3rem 0 0;}
+  .tk-row .cards{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .faq-l h2{position:static;}
+  .fq-in{position:sticky;top:6rem;}
+  .fq-n{display:flex;gap:2rem;margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid var(--line);}
+  .fq-n b{display:block;font-family:var(--font-display);font-weight:800;font-size:2.2rem;line-height:1;color:var(--white);}
+  .fq-n span{color:var(--gray);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;}
+  .k-next{padding-top:clamp(3rem,6vw,4.5rem);padding-bottom:clamp(3rem,6vw,4.5rem);}
+  .nx{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem;} .nx-main{grid-column:span 2;}
+  .nx a{position:relative;display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--edge);background:var(--card);padding:1.6rem 1.5rem;transition:border-color .2s,var(--t-press);}
+  .nx a:hover{border-color:var(--live);}
+  .nx a::before{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;border-top:2px solid var(--orange);border-left:2px solid var(--orange);}
+  .nx .kicker{color:var(--gray);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.8rem;}
+  .nx strong{font-family:var(--font-display);font-weight:700;color:var(--white);font-size:1.15rem;line-height:1.25;margin-bottom:.5rem;}
+  .nx em{font-style:normal;color:var(--gray-light);font-size:.88rem;line-height:1.55;}
+  .nx-main{background:linear-gradient(135deg,rgba(255,117,23,.14) 0%,rgba(255,117,23,0) 60%),var(--card)!important;}
+  .nx-main strong{font-size:clamp(1.5rem,2.8vw,2.1rem);}
+  .nx-main .kicker{color:var(--orange);}
+  .nx-main i{font-style:normal;color:var(--orange);font-weight:600;font-size:.9rem;margin-top:auto;padding-top:1.2rem;}
+  @media(max-width:980px){.check{grid-template-columns:1fr;} .tk-row{grid-template-columns:1fr;gap:.8rem;} .tk-row .cards{grid-template-columns:1fr;} .nx{grid-template-columns:1fr 1fr;} .nx-main{grid-column:1/-1;}} @media(max-width:600px){.nx{grid-template-columns:1fr;}}
+  @media(max-width:760px){.bd-caps.c3,.bd-caps.c2{grid-template-columns:1fr;gap:1rem;} .band-draw{overflow-x:auto;} .band-draw picture{display:block;min-width:720px;}}
+.k-hero{min-height:clamp(470px,37.5vw,680px);align-items:center;}
+ .k-hero-media{background:var(--bg);} .k-hero-media img{object-fit:contain;object-position:right center;}
+ .k-hero-copy{padding-top:2rem;padding-bottom:2rem;max-width:640px;} .k-hero-copy p.lead,.k-hero-copy .sub{max-width:470px;}
+ .k-hero-copy h1{font-size:clamp(2rem,3.5vw,3.3rem);max-width:520px;}
+ .k-hero::after{background:linear-gradient(90deg,rgba(20,21,25,.95) 0%,rgba(20,21,25,.75) 30%,rgba(20,21,25,0) 46%),linear-gradient(180deg,rgba(20,21,25,0) 80%,rgba(20,21,25,1) 100%);}
+ @media(max-width:980px){.k-hero{align-items:flex-end;min-height:78vh;} .k-hero-media img{object-fit:cover;object-position:62% center;} .k-hero::after{background:linear-gradient(180deg,rgba(20,21,25,.5) 0%,rgba(20,21,25,.82) 45%,rgba(20,21,25,1) 100%);}}
+  summary h3{font:inherit;color:inherit;margin:0;display:inline;}
+
+  /* ===================== immersive pass ===================== */
+  /* One continuous canvas: no section switches colour; depth comes from a fixed
+     blueprint grid and slow ambient light that drift as you read. */
+  .kb-atmos{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;}
+  .kb-atmos::before{content:"";position:absolute;inset:-60px;
+    background-image:linear-gradient(rgba(180,180,180,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(180,180,180,.045) 1px,transparent 1px);
+    background-size:60px 60px;transform:translate3d(0,var(--gy,0px),0);
+    -webkit-mask-image:radial-gradient(ellipse 80% 75% at 62% 45%,#000 15%,transparent 78%);mask-image:radial-gradient(ellipse 80% 75% at 62% 45%,#000 15%,transparent 78%);}
+  .kb-atmos i{position:absolute;border-radius:50%;will-change:transform;}
+  .kb-atmos .g1{width:80vmax;height:80vmax;left:-38vmax;top:18vh;background:radial-gradient(circle,rgba(255,117,23,.11) 0%,rgba(255,117,23,.03) 35%,rgba(255,117,23,0) 62%);transform:translate3d(0,var(--g1,0px),0);}
+  .kb-atmos .g2{width:70vmax;height:70vmax;right:-34vmax;top:-10vh;background:radial-gradient(circle,rgba(255,154,82,.07) 0%,rgba(255,154,82,0) 60%);transform:translate3d(0,var(--g2,0px),0);}
+  .kb-atmos .g3{width:60vmax;height:60vmax;left:35vw;top:55vh;background:radial-gradient(circle,rgba(170,185,210,.045) 0%,rgba(170,185,210,0) 60%);transform:translate3d(var(--g3,0px),0,0);}
+  .k-sec,.k-sec.bg,.k-sec.card,.band-fig{background:transparent!important;border-top:0!important;}
+  .k-sec{position:relative;}
+  .k-sec.card::before{background:radial-gradient(ellipse 70% 60% at 50% 50%,rgba(255,255,255,.022) 0%,rgba(255,255,255,0) 72%)!important;}
+  .k-sec.card .cardx{background:var(--card);}
+  /* sections are separated by a soft hairline that fades out at both ends */
+  .k-sec + .k-sec::after,.band-fig + .k-sec::after,.k-sec + .band-fig::after{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);
+    width:min(1100px,86%);height:1px;background:linear-gradient(90deg,rgba(180,180,180,0),rgba(180,180,180,.13) 50%,rgba(180,180,180,0));pointer-events:none;}
+  /* the hero hands off into the canvas instead of ending on an edge */
+  #episodes{position:relative;}
+  #episodes::before{content:"";position:absolute;left:0;right:0;top:0;height:240px;background:linear-gradient(180deg,var(--bg) 0%,rgba(20,21,25,0) 100%);pointer-events:none;}
+  #episodes > *{position:relative;}
+  .k-next{position:relative;}
+  /* .k-next::before, a 220px fade to the solid ground, is gone: it ended in a straight line across the page's glow, above the footer's ridge (audit 22 Dec 2026, 1.10, knowledge-1) */
+  .k-next .nx{position:relative;}
+  /* diagrams dissolve into the canvas: the grid shows through their background */
+  .bf-media img,.band-draw img{mix-blend-mode:lighten;}
+  .bf-media{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);}
+  /* reading progress */
+  .kb-progress{position:fixed;top:0;left:0;right:0;height:2px;transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:9999;pointer-events:none;
+    background:linear-gradient(90deg,var(--orange),var(--orange-lite));box-shadow:0 0 12px rgba(255,117,23,.55);}
+  /* reveal on scroll (only when JS is running, so nothing is hidden without it) */
+  .kr-on .kr{opacity:0;transform:translate3d(0,26px,0);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s);}
+  .kr-on .kr.in{opacity:1;transform:none;}
+  .kr-on .kr-wipe img{clip-path:inset(0 100% 0 0);transition:clip-path 1.8s cubic-bezier(.65,0,.2,1) .15s;}
+  .kr-on .kr-wipe.in img{clip-path:inset(0 0 0 0);}
+  .band .l .kicker::before{content:"";display:inline-block;vertical-align:middle;height:1px;width:22px;margin-right:.6rem;background:var(--orange);transition:width .8s ease .35s,margin .8s ease .35s;}
+  .kr-on .band .l.kr:not(.in) .kicker::before{width:0;margin-right:0;}
+  /* depth: ghost numerals and the hero drawing move at their own pace */
+  .band .num{transform:translate3d(0,var(--py,0px),0);will-change:transform;}
+  .k-hero{overflow:hidden;}
+  .k-hero-media img{transform:translate3d(0,var(--hy,0px),0) scale(var(--hs,1));transform-origin:70% 50%;will-change:transform;}
+  /* a soft light follows the pointer across cards */
+  .cardx,.nx a,.check{background-image:radial-gradient(280px circle at var(--mx,50%) var(--my,-60%),rgba(255,117,23,.10),rgba(255,117,23,0) 65%);}
+  .check{background-image:radial-gradient(360px circle at var(--mx,20%) var(--my,-60%),rgba(255,117,23,.12),rgba(255,117,23,0) 65%),linear-gradient(120deg,rgba(255,117,23,.12) 0%,rgba(255,117,23,.03) 55%,rgba(255,117,23,0) 100%);}
+  @media(prefers-reduced-motion:reduce){
+    .kr-on .kr{opacity:1;transform:none;transition:none;} .kr-on .kr-wipe img{clip-path:none;transition:none;}
+    .band .num,.k-hero-media img,.kb-atmos::before,.kb-atmos i{transform:none!important;}
+  }
+
+  /* ===== Horizon (PROJECT_HANDOFF.md 68, 75) ================================
+     Light is never cut, lines fade at their ends, panels are lit rather than
+     boxed. A lighter section fades in and out instead of being a grey slab
+     with two cut edges; section rules fade; cards are lit from the bracket
+     corner; the "check" box is lit from its orange edge with no drawn frame. */
+  .k-sec.card{background:linear-gradient(180deg,transparent 0%,var(--card) 16%,var(--card) 84%,transparent 100%);}
+  .k-sec + .k-sec,.band-fig{border-image:linear-gradient(90deg,transparent,var(--rule) 12%,var(--rule) 88%,transparent) 1;}
+  .kb-take li,.kb-qa,details{border-image:linear-gradient(90deg,var(--line),var(--line) 70%,transparent) 1;}
+  .cardx,.k-sec.card .cardx,.nx a{
+    background:radial-gradient(120% 120% at 0% 0%,rgba(180,180,180,.075) 0%,rgba(180,180,180,.025) 45%,transparent 78%);
+    border:0;border-top:1px solid;border-image:linear-gradient(90deg,var(--edge-hi),var(--line) 55%,transparent) 1;}
+  .nx a:hover{background:radial-gradient(120% 120% at 0% 0%,rgba(255,117,23,.09) 0%,rgba(180,180,180,.03) 45%,transparent 78%);}
+  .check{background:radial-gradient(90% 160% at 0% 50%,rgba(255,117,23,.13) 0%,rgba(255,117,23,.04) 50%,transparent 85%);
+    border:0;border-left:3px solid var(--orange);}
+</style>
+<!--v4p:polish--><style>html body .k-hero{overflow:hidden}@media (min-width:1200px){html body .k-hero-media:not(:has(text)){transform:scale(1.28);transform-origin:88% 50%}html body .k-hero-copy h1{font-size:clamp(2.6rem,4.6vw,4.4rem);max-width:15ch}}@media (min-width:761px) and (max-width:1199px){html body .k-hero-media{transform:scale(.72);transform-origin:100% 50%}}@media (min-width:1200px) and (max-width:1439px){html body .k-hero-media:has(text){transform:scale(.86);transform-origin:100% 50%}}html body .faq-r summary{padding:1.35rem 0;font-size:clamp(1.08rem,1.5vw,1.3rem);line-height:1.35}html body .faq-r details[open]{padding-left:1.5rem;margin-left:-1.625rem}html body[data-v2] .faq .faq-r details p{font-size:clamp(1rem,.55vw + .8rem,1.1rem);line-height:1.7;max-width:46rem}html body .faq-r details{border-image:linear-gradient(90deg,var(--line),var(--line) 92%,transparent) 1}html body .faq-r details[open]{border-image:none;border-top-color:transparent;border-left:2px solid var(--orange);background:linear-gradient(90deg,var(--line),var(--line) 92%,transparent) border-box 0 0/100% 1px no-repeat}html body .faq-r details[open]:last-child{border-bottom-color:transparent;background:linear-gradient(90deg,var(--line),var(--line) 92%,transparent) border-box 0 0/100% 1px no-repeat,linear-gradient(90deg,var(--line),var(--line) 92%,transparent) border-box 0 100%/100% 1px no-repeat}html body .faq-r details .src{font-size:var(--fs-body)}html body .faq-r details .src span{font-size:inherit}html body .faq-r details .src{display:inline-block;margin-bottom:1.3rem}html body .faq .faq-l p{font-size:var(--fs-body);line-height:1.65;color:var(--gray-light)}@media (max-width:760px){html body .faq-r details[open]{margin-left:0;padding-left:1rem}html body .faq-r details .src{display:block;margin:0 0 .5rem}html body .faq-r details .src + .src{margin-left:0}html body .faq-r details .src:last-of-type{margin-bottom:1.3rem}}html.v4-kbc .k-hero-media{perspective:1200px}html.v4-kbc .k-hero-media>:is(svg,canvas){transform:translate3d(0,var(--py,0px),0) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .9s var(--ease);will-change:transform}html.v4-kbc .faq-r details{overflow:hidden}</style><script>(function () {
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var html = document.documentElement; html.classList.add('v4-kbc');
+  function ready(f) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', f); else f(); }
+  ready(function () {
+    /* the hero drawing (or the encyclopedia's moving wing): drifts slower than the page, and on a desktop leans towards the mouse */
+    var media = document.querySelector('.k-hero-media'), art = media && media.querySelector(':scope > svg, :scope > canvas'), raf = 0;
+    function tick() {
+      raf = 0; if (!art) return;
+      var y = Math.min(window.scrollY, window.innerHeight);
+      art.style.setProperty('--py', (y * 0.25).toFixed(1) + 'px');
+    }
+    if (art) {
+      window.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
+      if (window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        var hero = document.querySelector('.k-hero');
+        hero.addEventListener('pointermove', function (e) {
+          if (e.pointerType !== 'mouse') return;
+          var r = hero.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, yy = (e.clientY - r.top) / r.height - 0.5;
+          art.style.setProperty('--ry', (x * 6).toFixed(2) + 'deg'); art.style.setProperty('--rx', (-yy * 4).toFixed(2) + 'deg');
+        });
+        hero.addEventListener('pointerleave', function () { art.style.removeProperty('--rx'); art.style.removeProperty('--ry'); });
+      }
+    }
+    /* the questions glide open and closed */
+    var EASE = 'cubic-bezier(.2,.8,.2,1)';
+    document.querySelectorAll('.faq-r details').forEach(function (d) {
+      var sum = d.querySelector('summary'); if (!sum || !d.animate) return;
+      var anim = null;
+      sum.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (anim) anim.cancel();
+        var start = d.offsetHeight;
+        if (d.open) {
+          var end = sum.offsetHeight;
+          anim = d.animate({ height: [start + 'px', end + 'px'] }, { duration: 380, easing: EASE });
+          anim.onfinish = function () { d.open = false; anim = null; d.style.height = ''; };
+        } else {
+          d.style.height = start + 'px'; d.open = true;
+          var full = d.scrollHeight; d.style.height = '';
+          anim = d.animate({ height: [start + 'px', full + 'px'] }, { duration: 460, easing: EASE });
+          anim.onfinish = function () { anim = null; };
+          var kids = [].slice.call(d.children).filter(function (k) { return k !== sum; });
+          kids.forEach(function (k, i) { k.animate({ opacity: [0, 1], transform: ['translateY(6px)', 'none'] }, { duration: 420, delay: 80 + i * 40, easing: EASE, fill: 'backwards' }); });
+        }
+      });
+    });
+  });
+})();</script><!--/v4p:polish-->
+<!-- site-schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://paraglidingatlas.com/#organization",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "email": "aninder@paraglidingatlas.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://paraglidingatlas.com/assets/logo/atlas-logo-white.png"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Aninder Singh"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Olav Troviks Vei M 68",
+    "postalCode": "0864",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+   },
+   "identifier": "937116934",
+   "sameAs": [
+    "https://www.youtube.com/@ParaglidingAtlas",
+    "https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803",
+    "https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec",
+    "https://www.patreon.com/cw/ParaglidingAtlas",
+    "https://www.instagram.com/anindersingh13",
+    "https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445",
+    "https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://paraglidingatlas.com/#website",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "inLanguage": "zh-Hans",
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://paraglidingatlas.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Knowledge Base",
+     "item": "https://paraglidingatlas.com/knowledge-base.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Technical Focus & Flight Safety",
+     "item": "https://paraglidingatlas.com/knowledge-base/technical.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Know Your Equipment",
+     "item": "https://paraglidingatlas.com/knowledge-base/know-your-equipment.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How big should my reserve parachute be?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Bigger than the marketing suggests. Urs Haari's test is whether the reserve dominates the paraglider whatever the paraglider does, and he says a 20 square metre canopy for an 80 kg pilot will not. Certification allows a 1:1 glide, so small reserves pass by gliding, which becomes a downplane once a wing is attached. Buy surface, and if you insist on small, carry two."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Round, square or Rogallo: which reserve is safest?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "All of them, and none of them, according to Haari, who has tested nearly everything on the market. There are good and bad rounds, squares and Rogallos. What separates them is whether the design has been tested hundreds of times in real openings or only described in a brochure. A steerable reserve only helps if you have practised steering it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What do I do if my reserve does not open?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Get active. Haari says the pilots who throw and then wait are the ones who never see an opening; there are ways to help a hesitating canopy, and they need to be learned before the day. As it inflates, neutralise the paraglider with a B-stall or C-stall so the two stop fighting. Only after that, if there is height, steer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I steer a non-steerable reserve?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A little, and it can be enough. Pull in the lines on one side of a round or square canopy and it will drift the other way; Haari uses it to avoid a power line, a house or a river, not to pick a landing. It works better with some wind. Try it over water first, because the first time is not the time to find out."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I air my reserve on the grass before repacking?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Light reserve fabric can be ruined in two or three moves on freshly cut grass, and the damage does not show until the canopy is hung under strong light. Haari's method: pull it in a simulator to check it comes out, avoid any sharp edge, and hang it on its lines indoors for 48 hours before packing it the way the manual says."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a thin crumple protector as safe as foam?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not in the way that matters, argues Zsolt Ero. It can pass the peak-G drop test, but a honeycomb does nothing until its threshold and then collapses at once, delivering the load as a step. The ejection-seat research the standard leans on links that rate of rise, the jerk, to fractured vertebrae. Foam and airbags compress progressively, and the older race harnesses came in under the limit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I read a harness test report?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Every certified harness has a published drop-test graph of G against time. Most pilots look up the peak and stop. Ero says to look at the shape of the first rise: a smooth curve means a spring-like protector, a near-vertical corner means a crumple structure that did nothing until it gave way. The peak matters less than how suddenly it arrives."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I fly with a climbing or cycling helmet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can, but it is not a flying helmet. Christian Ciech says the vents that make them cool to hike in fail the EN 966 penetration test outright, and their sharp edges can catch lines. A motorcycle helmet fails for the opposite reasons: too heavy for hours of flying, and its visor and vents protrude beyond the 5 mm the standard allows."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How often should I replace my helmet and carabiners?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Helmet: after any real crash, and otherwise the five-year rule is a recommendation for helmets that get dropped and forgotten, not a law for one that is looked after. Carabiners: aluminium fatigues from cyclic loads with no visible sign, so five years is the guidance, sooner for acro, and steel is not immune. Rinse after salt air, store dry."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does a paraglider need trimming, and when?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Lines shrink with use and the cascade knots tighten, so a new wing that inflates 10 to 15 mm fast settles to zero over its first hours and then drifts slow. A slow competition wing climbs badly and recovers worse. Brett Janaway trims after about 20 to 30 hours, checks again as it stabilises, and never spirals a trimmed comp wing down. If it flies nicely, do not touch it."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- /site-schema --><script defer src="../../assets/v4/v2.js?v=f83a077a"></script>
+<script src="../../assets/v4/v2-immersive.js?v=5241f4af"></script>
+<!-- app --><link rel="manifest" href="../../assets/v4/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/v4/img/app-180.png">
+<script defer src="../../assets/v4/pwa.js?v=7c836a4a"></script><!-- /app -->
+<!--i18n-->
+<link rel="alternate" hreflang="en" href="https://paraglidingatlas.com/knowledge-base/know-your-equipment.html">
+<link rel="alternate" hreflang="de" href="https://paraglidingatlas.com/de/knowledge-base/know-your-equipment.html">
+<link rel="alternate" hreflang="fr" href="https://paraglidingatlas.com/fr/knowledge-base/know-your-equipment.html">
+<link rel="alternate" hreflang="es" href="https://paraglidingatlas.com/es/knowledge-base/know-your-equipment.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://paraglidingatlas.com/zh/knowledge-base/know-your-equipment.html">
+<link rel="alternate" hreflang="x-default" href="https://paraglidingatlas.com/knowledge-base/know-your-equipment.html">
+<link rel="stylesheet" href="../../assets/v4/v4-i18n.css?v=ba8320ff">
+<script defer src="../../assets/v4/v4-lang-hint.js?v=52f72baa"></script>
+<script type="application/json" id="v4-i18n-d">{"lang":"zh-Hans","exact":{"What Your Gear Can and Cannot Do":"你的装备能做什么、不能做什么","Paragliding Gear: Reserves, Harnesses, Helmets | Paragliding Atlas":"滑翔伞装备：备份伞、座袋、头盔 | Paragliding Atlas","Paragliding Atlas Podcast":"Paragliding Atlas播客","Expeditions":"远征","Podcast":"播客","Knowledge Base":"知识库","About":"关于","Speed Record":"速度纪录","SRS 2027 Calendar":"SRS 2027日历","Calendar":"日历","Search":"搜索","Enquire Now":"立即咨询","the paraglider, neutralised":"主伞已被制服","certified, and still gliding":"通过认证，却仍在滑翔","big enough to dominate the wing,":"要大到足以压制主伞，","or it does not work":"否则就不起作用","Know Your Equipment":"了解你的装备","What Your Gear Can And Cannot Do":"你的装备能做什么、不能做什么","On this page":"本页内容","The Eight Conversations":"八场对话","Reserves":"备份伞","Deploying":"抛伞开伞","Wear":"磨损","Harness":"座袋","Helmet":"头盔","Worth Remembering":"值得记住","FAQ":"常见问题","Open any tile for chapters, quotes and links":"点开任一卡片，查看章节、引述和链接","Episode still: The Real Truth About Reserve Parachutes: A Paragliding Survival Guide":"节目画面：备份伞的真相：滑翔伞生存指南","The Real Truth About Reserve Parachutes: A Paragliding Survival Guide":"备份伞的真相：滑翔伞生存指南","Urs Haari":"Urs Haari","Episode still: Watch This Before You Buy a Paragliding Harness":"节目画面：买滑翔伞运动座袋前先看这期","Watch This Before You Buy a Paragliding Harness":"买滑翔伞运动座袋前先看这期","Zsolt Ero":"Zsolt Ero","Episode still: A Reserve Parachute Trick Every Pilot Should Know":"节目画面：每位飞行员都该知道的一个备份伞技巧","Audio only":"仅音频","A Reserve Parachute Trick Every Pilot Should Know":"每位飞行员都该知道的一个备份伞技巧","Christian Ciech":"Christian Ciech","Episode still: Carabiner Fatigue: Finsterwalder & Charly (whitepaper)":"节目画面：主锁疲劳：Finsterwalder & Charly（白皮书）","Carabiner Fatigue: Finsterwalder & Charly (whitepaper)":"主锁疲劳：Finsterwalder & Charly（白皮书）","Finsterwalder & Charly":"Finsterwalder & Charly","Episode still: A Note of Thanks":"节目画面：一封感谢信","A Note of Thanks":"一封感谢信","Episode still: Technical Masterclass":"节目画面：技术大师课","Technical Masterclass":"技术大师课","Brett Janaway":"Brett Janaway","Episode still: Can We Steer a Round Reserve Parachute? Urs Haari Answers!":"节目画面：圆形备份伞能操控方向吗？Urs Haari 来解答！","Can We Steer a Round Reserve Parachute? Urs Haari Answers!":"圆形备份伞能操控方向吗？Urs Haari 来解答！","No chapters yet":"暂无章节","Introduction":"简介","Getting back to a calm mind, and finding options":"恢复冷静的头脑，寻找出路","Flying somewhere new, and staying in flow":"在新地方飞行，保持心流状态","Starting Beamer after his own accident":"在自己出事故之后创办Beamer","Why the procedure has to be in your unconscious":"为什么操作程序必须融入潜意识","Safety Training":"安全训练","Muscle Memory":"肌肉记忆","Unconscious Reaction":"无意识反应","Survival Skills":"求生技能","I found out I could never really test a harness hanging in a shop. The only way to figure it out is to have a test flight.":"我发现，座袋挂在店里永远试不出真正的感觉。唯一的办法就是试飞。","How Zsolt ended up studying harnesses":"Zsolt是如何研究起座袋的","Foam, and choosing a protector responsibly":"泡沫，以及负责任地选择保护装置","Where Origami came from":"Origami从何而来","How Origami rates against the alternatives":"Origami与其他方案相比表现如何","Volunteers, norms, and who writes the standard":"志愿者、规范，以及标准由谁编写","Harnesses":"座袋","Certification":"认证","Protectors":"保护装置","Origami":"Origami","Jerk Value":"加加速度值","Standards":"标准","No matter where you are, it's your last chance and you have to go for it. If nothing happens, you have to get active.":"无论你身在何处，这是你最后的机会，你必须放手一搏。如果什么都没发生，你必须主动行动。","Why lucky, and whether there is a sure way":"为什么说是幸运，以及有没有万无一失的办法","Deployment":"开伞","Training":"训练","Emergency":"紧急情况","Snippet":"片段","Welcome, and a year of the show":"欢迎收听，节目一周年","Why so few competitors enter the market":"为什么进入这个市场的竞争者这么少","Norms, and what certification means today":"规范，以及认证在今天意味着什么","Why not simply use a motorcycle helmet":"为什么不直接用摩托车头盔","Impact Protection":"撞击防护","Paragliding":"滑翔伞运动","Free Flight":"自由飞行","Acknowledging the incidents that prompted this":"正视促成本期节目的几起事故","Dirt, salt water, drying and storage":"污垢、盐水、晾干与存放","Sharing experience on forums and social media":"在论坛和社交媒体上分享经验","Materials":"材料","Safety":"安全","Equipment":"装备","A simple shift, and what it changed":"一个简单的转变，以及它带来的变化","Tripling up for the year ahead":"来年增至三倍","The doubts about whether it could be done":"对能否做到的怀疑","Listeners":"听众","Who in the room trims, and who never has":"在场的人谁做过配平，谁从没做过","How stable a trim actually is":"配平到底有多稳定","Measuring consistently, and testing the tools":"保持测量一致，并检验工具","Handling the wing while you measure":"测量时如何摆弄伞翼","Telling the system which wing you have":"告诉系统你用的是哪顶伞","Line Trim":"伞绳配平","Trimming":"配平调整","Competition":"比赛","CCC":"CCC","Three-liners":"三线伞","Two Liners":"两线伞","Steering":"操控","The Reserve Must Dominate The Wing":"备份伞必须压得住主伞","Read more":"阅读更多","From":"起价","Reserve size against the wing":"备份伞尺寸与主伞对比","passes certification":"可通过认证","starts to dominate":"开始压得住主伞","or carry two":"或者带两具","reserves, same scale":"备份伞，同一比例","Size":"尺寸","The Throw Is A Procedure, Not A Reflex":"抛伞是一套程序，不是条件反射","Fabric, Metal And Line All Fail Quietly":"布料、金属和伞绳的失效都悄无声息","The Number On The Test Report Is The Wrong Number":"测试报告上的数字，是个错误的指标","The standard measures peak G in a vertical drop. What breaks vertebrae is how suddenly that G arrives, and a crumple protector delivers it as a step.":"标准测量的是垂直坠落中的峰值G。而让椎骨断裂的是这个G值来得有多突然，溃缩式护背恰恰是以一个陡阶把它传给你。","Same peak G, very different jerk":"峰值G相同，加加速度却大不相同","Foam or airbag":"泡沫或气囊","the rise is gradual: low jerk":"上升平缓：加加速度低","same peak":"峰值相同","jerk":"加加速度","time":"时间","Crumple honeycomb":"溃缩蜂窝","nothing, then a step: high jerk":"先无反应，然后陡升：加加速度高","the corner that breaks vertebrae":"会折断椎骨的那个拐角","the corner that":"会折断椎骨的","breaks vertebrae":"那个拐角","Drop test":"跌落测试","Penetration":"穿刺测试","vented bike and climbing shells fail here":"带通风孔的自行车盔和攀岩盔在此不合格","Nothing to snag":"无处可挂","a line round a camera is the failure mode":"伞绳缠住相机正是失效方式","head form must see":"头模所受须","a falling point must":"下落尖锥须停在","head":"头部","vented bike and":"带通风孔的自行车盔","climbing shells fail":"和攀岩盔在此项","here":"不合格","shell parts, mounts":"盔壳部件、支架","less":"以内","a line round a camera":"伞绳缠住相机","is the failure mode":"就是失效方式","Each one links to the chapter where it is said":"每一条都链接到说出这番话的章节","Before you need it":"在你需要它之前","Pull it out in a simulator":"在模拟器上把它拉出来","of pilots could not get their reserve out of the harness in the simulator":"的飞行员在模拟器里无法把备份伞从座袋中拉出","the repack age past which a skydiver is refused a seat on the plane":"超过这个叠伞间隔，跳伞员就会被拒绝登机","Reserve":"备份伞","Buy surface, not weight":"买面积，别买轻量","If it does not open, act":"如果它没打开，就动手","Pilots who throw and wait are the ones who never open it. Get active, then neutralise the paraglider.":"抛完就干等的飞行员，正是永远等不到开伞的那些人。主动处理，然后抵消主伞的作用。","You can steer a round one":"圆形伞也能操控","Pull the lines on one side and it drifts the other. Not a spot landing, just enough to miss the power line.":"拉住一侧的伞绳，它就会往另一侧飘。做不到定点着陆，但足够避开电线。","Protection":"防护","Read the curve, not the peak":"看曲线，不看峰值","Every harness report shows G against time. A smooth rise is what the body tolerates. A step is jerk.":"每份座袋报告都给出G值随时间变化的曲线。平滑上升是身体能承受的。阶跃式跳升就是加加速度。","A soft liner is a good sign":"内衬软是好迹象","Bike helmets are not flying helmets":"自行车头盔不是飞行头盔","Never ground-handle a reserve":"绝不要拿备份伞做地面操控","Aluminium fatigues in silence":"铝的疲劳悄无声息","A new wing is fast, then slow":"新伞先快后慢","Questions These Conversations Answer":"这些对话回答的问题","Each answer links to the chapter of the episode where the guest says it.":"每个回答都链接到节目中嘉宾讲到该内容的章节。","questions":"个问题","episodes":"节目","How big should my reserve parachute be?":"我的备份伞应该买多大？","Round, square or Rogallo: which reserve is safest?":"圆形、方形还是罗加洛：哪种备份伞最安全？","What do I do if my reserve does not open?":"如果备份伞没打开，我该怎么办？","Can I steer a non-steerable reserve?":"不可操控的备份伞能操控方向吗？","Can I air my reserve on the grass before repacking?":"重新叠伞前，可以把备份伞摊在草地上晾吗？","Is a thin crumple protector as safe as foam?":"薄型溃缩式护背和泡沫护背一样安全吗？","How do I read a harness test report?":"怎么看座袋测试报告？","Can I fly with a climbing or cycling helmet?":"可以戴攀岩头盔或骑行头盔飞行吗？","How often should I replace my helmet and carabiners?":"头盔和主锁应该多久更换一次？","Why does a paraglider need trimming, and when?":"滑翔伞为什么需要配平，什么时候做？","Next in the Knowledge Base":"知识库下一篇","Meteorology":"气象","How pilots read the sky before and during the flight: fronts, inversions, valley winds and the day's timing.":"飞行员如何在飞行前和飞行中读天：锋面、逆温、谷风和一天中的时机。","Read it →":"阅读 →","Listen":"收听","The full Know Your Equipment series":"《了解你的装备》完整系列","Related":"相关内容","Risk vs Reward":"风险与回报","When to throw the reserve, and why earlier than you think":"何时抛备份伞，以及为什么要比你想的更早","Flight Mechanics":"飞行力学","What the lines and the trim actually do to the wing":"伞绳和配平究竟对伞翼起什么作用","Ask":"提问","A question we did not answer?":"有我们没回答到的问题？","Send it in for the next AMA episode":"发给我们，在下一期AMA节目中解答","Paragliding Atlas, home":"Paragliding Atlas，首页","Episode Library":"节目库","Topics":"主题","Fly With Us":"和我们一起飞","Kenya":"肯尼亚","India":"印度","Book a Call":"预约通话","Mission":"使命","Partner With Me":"与我合作","Media":"媒体","Safety & Disclosure":"安全与披露","Legal":"法律","Terms":"条款","Privacy":"隐私","Participant Agreement":"参与者协议","Corrections":"更正","Listen on":"收听平台","Castbox":"Castbox","Podbean":"Podbean","Cookies":"Cookie","Sitemap":"网站地图","Skip to content":"跳到正文","Share":"分享","Copy link":"复制链接","Copy this link":"复制此链接","Link copied":"链接已复制","Install the app":"安装应用","Wind sound":"风声","Loading":"加载中","Next one starts today":"下一团今天出发","Next one starts tomorrow":"下一团明天出发","a second view of Kenya":"再看一眼肯尼亚","footage from Bir Billing":"Bir Billing 的影像","the canyons seen through it":"透过它看峡谷","the coast seen through it":"透过它看海岸","the plateau seen through it":"透过它看高原","Pause: stay on this place":"暂停：停留在此地点","Play: go on to the next places":"播放：继续前往下一个地点","Planned":"计划中","See dates":"查看日期","Play the film":"播放视频","Resume the film":"继续播放视频","Watched":"已观看","Watch again":"再看一遍","See the photos":"查看照片","Copied":"已复制","Copy name":"复制名称","Download":"下载","Downloaded":"已下载","Getting it":"正在获取","Ready: tap to save":"已就绪：点按保存","Saved to Files":"已保存到“文件”","flying today, photos tonight":"今日飞行，今晚发布照片","photos coming":"照片即将发布","Sending…":"正在发送…","That did not go through.":"发送没有成功。","Send it from your own email app instead":"改用你自己的邮件应用发送","Task days, or a rough window":"任务日，或大致时间段","Your Event":"你的赛事","(optional)":"（选填）","Close menu":"关闭菜单","Search episodes, the knowledge base and trips":"搜索节目、知识库和行程","Library":"节目库","Mission Statement":"使命宣言","Now playing":"正在播放","Back 15 seconds":"后退十五秒","Forward 15 seconds":"前进十五秒","Play":"播放","Pause":"暂停","Close the player":"关闭播放器","Southbound, back to land":"向南飞行，返航降落","Could not reach the live feed right now. Every episode is in the":"暂时无法连接实时订阅源。每一集节目都收录在","library":"节目库","Play episode":"播放节目","Series":"系列","Episode":"节目","Runtime":"时长","Chapters":"章节","In series":"所属系列","// Inside":"// 本期内容","// Topics":"// 话题","Open the episode":"打开本期节目","Share this episode":"分享本期节目","Open this episode on the globe":"在地球仪上打开本期节目","Audio episode. This one was never filmed.":"音频节目。本期从未拍摄视频。","Full episode details and show notes coming soon.":"完整的节目详情和节目笔记即将公布。","Copy failed":"复制失败","Sort episodes":"节目排序","Sort":"排序","Newest":"最新","Oldest":"最早","A to Z":"A到Z","Z to A":"Z到A","No conversations match":"没有匹配的对话","clear":"清除","Nothing matches":"没有匹配结果","Conversation":"对话","Hear them say it":"听亲口讲述","Read it in the episode":"在节目中阅读","Playing the clip":"正在播放片段","Hear it again":"再听一遍","Keep listening from the start, in the episode":"在节目中从头继续收听","Another draw":"换一批","Show all":"显示全部","Open menu":"打开菜单"},"pat":[["Drawn to scale: a {1#} m² wing and three reserve canopies. Reserve hook-in weights are quoted without the paraglider attached.","按比例绘制：一顶{1} m²的主伞和三顶备份伞伞衣。备份伞标注的挂载重量是在未连接滑翔伞的情况下给出的。"],["{1#} to {2#} mm fast on first inflation, zero after the knots bed in, then drifting slow. If it flies nicely, leave it.","首次充气时偏快{1}到{2} mm，绳结收紧定型后归零，之后逐渐偏慢。如果飞得好，就别动它。"],["The new helmets that pass at {1#} G have thicker, softer polystyrene. If it dents under your fingertip, it is working.","以{1} G通过测试的新头盔，聚苯乙烯内衬更厚、更软。如果指尖一按就凹下去，说明它在起作用。"],["Certified reserves are allowed to glide {1#}. Connected to a paraglider that becomes a downplane. Go big, or go two.","认证允许备份伞有{1}的滑翔比。一旦和滑翔伞连在一起，就会变成下俯对拉（downplane）。要么买大的，要么带两顶。"],["Five years for carabiners, less for acro. A {1#} kN rating says nothing about cyclic loads or cracks you cannot see.","主锁用五年，特技飞行更短。{1} kN的额定值完全说明不了循环载荷，也说明不了你看不见的裂纹。"],["When you buy it in, the lines have never been loaded, and they will change over the next {1#} or {2#} hours.","当你把伞买回来时，伞绳从未受过载荷，在接下来的{1}或{2}个小时里它们会发生变化。"],["Two or three moves on cut grass can ruin light fabric, invisibly. Hang it indoors for {1#} hours instead.","在割过的草地上折腾两三下，就可能毁掉轻薄面料，而且看不出来。应改为挂在室内晾{1}小时。"],["Thank you, your enquiry is with us. We read every one and usually reply within a couple of days, to {1}.","谢谢，我们已收到你的咨询。每一封我们都会阅读，通常在一两天内回复到{1}。"],["Opening your email app. If nothing happens, your device may have no mail client set up: email {1}","正在打开你的邮件应用。如果没有反应，可能是你的设备没有设置邮件客户端：请发邮件至{1}"],["That message is a little long for an email link. Please shorten it, or send it straight to {1}.","这条留言对邮件链接来说有点长。请缩短一些，或直接发送到{1}。"],["Vents fail the penetration test and sharp edges catch lines. EN {1#} or it is improvisation.","通风孔过不了穿透测试，锋利的边缘还会挂住伞绳。要么是EN {1}，要么就是凑合。"],["{1#} episodes have no publish date and stay last on date sorts","{1}期节目没有发布日期，按日期排序时始终排在最后"],["{1#} conversations, the first {2#} here, all in the rows below","{1}场对话，此处显示前{2}场，全部见下方列表"],["{1#} episode has no publish date and stays last on date sorts","{1}期节目没有发布日期，按日期排序时始终排在最后"],["a falling point must stop {1#} mm short of the head","下落尖锥须停在距头部{1} mm以外"],["{1#} episodes, {2#}h {3#}m, every one transcribed","{1}期节目，共{2}小时{3}分钟，每期都有文字稿"],["What EN {1#} Tests, And What A Bike Helmet Fails","EN {1}测什么，自行车头盔又栽在哪里"],["shell parts, mounts and cameras: {1#} mm or less","盔壳部件、支架和相机：{1} mm以内"],["Hear {1} say it at {2}, a clip of {3#} seconds","在{2}处听{1}亲口讲述，片段时长{3}秒"],["{1}, {2}, {3} photos and the highlights film","{1}，{2}，{3}张照片及精彩集锦视频"],["See {1}, {2} photos and the highlights film","查看{1}，{2}张照片及精彩集锦视频"],["{1}, {2}, {3} photo and the highlights film","{1}，{2}，{3}张照片及精彩集锦视频"],["Episode still: Helmet Safety: ICARO {1#}","节目画面：头盔安全：ICARO {1}"],["Keep listening from {1}, in the episode","在节目中从{1}处继续收听"],["{1}, {2}, flying today, photos tonight","{1}，{2}，今日飞行，今晚发布照片"],["Hear {1} say it at {2}, in the episode","在节目{2}处听{1}亲口讲述"],["{1#} conversations, in the rows below","{1}场对话，见下方列表"],["A reserve in use, and the {1#} glide","使用中的备份伞，以及{1}滑翔比"],["the wing it has to dominate: {1#} m²","它要压制的主伞：{1} m²"],["{1#} conversation, in the rows below","{1}场对话，见下方列表"],["{1}, {2}, cancelled, no task flown","{1}，{2}，已取消，没有飞任务"],["a good new helmet: {1#} to {2#} G","好的新头盔：{1}到{2} G"],["head form must see under {1#} G","头模所受须低于{1} G"],["{1}, Mexico · photos and videos","{1}，墨西哥 · 照片与视频"],["{1} of {2} constellations found","已找到{2}个星座中的{1}个"],["Hear {1} say it, in the episode","在节目中听{1}亲口讲述"],["Episode {1#} · {2} · {3#} min","第{1}期 · {2} · {3}分钟"],["Read it at {1} in the episode","在节目{1}处阅读"],["All {1} constellations found","{1}个星座已全部找到"],["{1#} episodes, sorted by {2}","共{1}期节目，排序方式：{2}"],["{1#} conversations for “{2}”","与“{2}”相关的{1}场对话"],["{1#} conversations with {2}","与{2}的{1}场对话"],["{1#} conversation for “{2}”","与“{2}”相关的{1}场对话"],["{1#} conversation with {2}","与{2}的{1}场对话"],["Helmet Safety: ICARO {1#}","头盔安全：ICARO {1}"],["stop {1#} mm short of the","距离{1} mm以外，不触及"],["Watch the film again, {1}","再看一遍视频，{1}"],["Northbound, into Turn {1}","向北飞行，进入第{1}个转弯"],["{1#} conversations in {2}","{2}书架中的{1}场对话"],["{1#} conversations on {2}","关于{2}的{1}场对话"],["Resume the film from {1}","从{1}继续播放视频"],["Open listening mode: {1}","打开收听模式：{1}"],["{1#} conversation in {2}","{2}书架中的{1}场对话"],["{1#} conversation on {2}","关于{2}的{1}场对话"],["a {1#} glide is allowed","允许{1}的滑翔比"],["a good new helmet: {1#}","好的新头盔：{1}"],["and cameras: {1#} mm or","和相机：{1} mm"],["{1}, {2}, photos coming","{1}，{2}，照片即将发布"],["Point at the name: {1}","指向名称：{1}"],["All {1#} conversations","全部{1}场对话"],["Show {1#} more of {2#}","再显示{1}场（共{2}场）"],["Episode {1#}, {2}, {3}","第{1}期，{2}，{3}"],["Hear it again, at {1}","在{1}处再听一遍"],["Next one in {1} days","下一团{1}天后出发"],["Playing on from {1}.","从{1}继续播放。"],["{1}, {2}, {3} photos","{1}，{2}，{3}张照片"],["See {1}, {2} photos","查看{1}，{2}张照片"],["{1}, {2}, {3} photo","{1}，{2}，{3}张照片"],["What EN {1#} tests","EN {1}测什么"],["See all {1} photos","查看全部{1}张照片"],["Episode {1#} · {2}","第{1}期 · {2}"],["Tap the name: {1}","点按名称：{1}"],["{1}, {2}, to come","{1}，{2}，尚未进行"],["Episode {1#}, {2}","第{1}期，{2}"],["{1#} m/s forward","前进{1} m/s"],["{1}, Kenya · {2}","{1}，肯尼亚 · {2}"],["{1}, on YouTube","{1}，在 YouTube 上"],["Hear {1} say it","听{1}亲口讲述"],["{1#} m/s down","下降{1} m/s"],["{1#} chapters","{1}个章节"],["Paused at {1}","暂停于{1}"],["Episode {1#}","第{1}集"],["{1#} chapter","{1}个章节"],["under {1#} G","低于{1} G"],["Our {1} trip","我们的{1}行程"],["{1#} of {2#}","第{1}项，共{2}项"],["{1#}h {2#}m","{1}小时{2}分"],["{1#} mm gap","间隙{1} mm"],["{1#} mm max","最多{1} mm"],["Photo: {1}","摄影：{1}"],["to {1#} G","到{1} G"],["{1#} min","{1}分钟"],["Turn {1}","第{1}个转弯"],["{1} min","{1}分钟"],["Mon {1}","周一{1}"],["Tue {1}","周二{1}"],["Wed {1}","周三{1}"],["Thu {1}","周四{1}"],["Fri {1}","周五{1}"],["Sat {1}","周六{1}"],["Sun {1}","周日{1}"],["at {1}","在{1}处"]]}</script>
+<script src="../../assets/v4/v4-i18n.js?v=a5bc1c58"></script>
+<!--/i18n-->
+</head>
+<body data-v2="kb">
+
+<div class="page-wrap">
+
+<nav>
+  <span class="nav-corner-l"></span>
+  <span class="nav-corner-r"></span>
+  <span class="nav-coords">59.9139°N · 10.7522°E</span>
+  <a href="../index.html" class="wordmark"><img src="../../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100"></a>
+  <div class="nav-links v4-nav">
+    <a href="../expeditions.html">远征</a>
+    <span class="nav-sep">|</span>
+    <a href="../podcast.html">播客</a>
+    <span class="nav-sep">|</span>
+    <a href="../knowledge-base.html" aria-current="page" class="is-here">知识库</a>
+    <span class="nav-sep">|</span>
+    <a href="../about.html">关于</a>
+    <span class="nav-sep">|</span>
+    <a class="v4-wr" href="../record-attempt.html" title="速度纪录"><svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M6 1.5h9"/><path d="M2 5h13"/><path d="M8 8.5h7"/></svg>速度纪录</a>
+    <!-- v4:live --><span class="nav-sep">|</span>
+    <a class="v4-live v4-cal" href="../srs-2027-calendar.html" title="SRS 2027日历"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">SRS 2027日历</span><span class="v4-live-s" aria-hidden="true">日历</span></a><!-- /v4:live -->
+  </div>
+  <!--i18n--><details class="v4-lang"><summary aria-label="语言: 简体中文"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>中文</span></summary><ul><li><a href="../../knowledge-base/know-your-equipment.html" hreflang="en" lang="en">English</a></li><li><a href="../../de/knowledge-base/know-your-equipment.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../fr/knowledge-base/know-your-equipment.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../es/knowledge-base/know-your-equipment.html" hreflang="es" lang="es">Español</a></li><li><a href="know-your-equipment.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li></ul></details><!--/i18n-->
+  <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="搜索"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>搜索</span></button><!-- /v4:search -->
+  <a href="../enquire.html" class="nav-cta" data-hover><span>立即咨询</span></a>
+</nav>
+<div class="nav-chevron"></div>
+<main id="v4-main">
+
+<header class="k-hero"><div class="k-hero-media"><svg data-kb="kb-know-your-equipment" class="kbd kbd-hero dk dk-rs-kye" viewBox="0 0 1600 600" preserveAspectRatio="xMaxYMid meet" role="img" aria-labelledby="dk-rs-kye-t dk-rs-kye-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-rs-kye-t">使用中的备份伞，以及1:1滑翔比</title><desc id="dk-rs-kye-d">使用中的备份伞：上方是圆形伞衣，飞行员在下面，已失效化的滑翔伞垂在一旁；认证允许两个速度相等：下沉5.5 m/s、前进5.5 m/s，即1:1滑翔比。备份伞要大到足以压制主伞，否则就不起作用。</desc><defs><radialGradient id="rs-kye-g" gradientUnits="userSpaceOnUse" cx="1040" cy="173.3" r="300"><stop offset="0" stop-color="#ff7517" stop-opacity="0.12"/><stop offset="0.4" stop-color="#ff7517" stop-opacity="0.041999999999999996"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient><linearGradient id="rs-kye-fl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#141519" stop-opacity="1"/><stop offset="1" stop-color="#141519" stop-opacity="0"/></linearGradient></defs><circle cx="1040" cy="173.3" r="300" fill="url(#rs-kye-g)"/><path class="f" d="M822.1 197.3l-.4-5.2 .2-5.3 .7-5.4 1.4-5.4 2-5.4 2.5-5.4 3.1-5.4 3.7-5.4 4.3-5.4 4.8-5.3 5.3-5.3 5.9-5.2 6.3-5.1 6.9-4.9 7.3-4.9 7.8-4.7 8.2-4.6 8.6-4.5 9-4.2 9.3-4.1 9.7-3.9 10-3.6 10.2-3.5 10.5-3.3 10.8-3 10.9-2.7 11.1-2.6 11.2-2.2 11.3-2 11.4-1.8 11.4-1.4 11.4-1.2 11.4-.9 11.4-.7 11.2-.3 11.2-.1 11 .2 10.8 .5 10.6 .8 10.4 1.1 10.1 1.3 9.8 1.7 9.5 1.8 9.1 2.2 8.8 2.4 8.4 2.7 7.9 2.9 7.6 3.1 7 3.4 6.6 3.5 6.1 3.8 5.6 4 5 4.2 4.5 4.3 3.9 4.6 3.4 4.6 2.8 4.8 2.2 5 1.6 5 1.1 5.1 0 0-.3 .1-.9 .3-1.5 .4-2 .7-2.6 .7-3.2 1-3.7 1.1-4.3 1.2-4.8 1.4-5.3 1.5-5.9 1.7-6.3 1.7-6.8 1.9-7.3 1.9-7.7 2-8.2 2.1-8.5 2.1-9 2.1-9.2 2.2-9.7 2.1-9.9 2.2-10.2 2.1-10.4 2.2-10.7 2-10.9 2.1-11 1.9-11.2 1.9-11.2 1.8-11.4 1.8-11.4 1.6-11.4 1.6-11.4 1.4-11.3 1.4-11.3 1.3-11.1 1.1-11 1.1-10.9 .9-10.6 .8-10.4 .8-10.1 .6-9.9 .6-9.5 .5-9.1 .4-8.8 .3-8.4 .3-8 .2-7.6 .2-7 .1-6.6 0-6.1 .1-5.5 0-5 0-4.5 0-3.9-.1-3.3 0-2.7 0-2.1-.1-1.5 0-1 0-.3 0z"/><path class="o" d="M822.1 197.3l-.4-5.2 .2-5.3 .7-5.4 1.4-5.4 2-5.4 2.5-5.4 3.1-5.4 3.7-5.4 4.3-5.4 4.8-5.3 5.3-5.3 5.9-5.2 6.3-5.1 6.9-4.9 7.3-4.9 7.8-4.7 8.2-4.6 8.6-4.5 9-4.2 9.3-4.1 9.7-3.9 10-3.6 10.2-3.5 10.5-3.3 10.8-3 10.9-2.7 11.1-2.6 11.2-2.2 11.3-2 11.4-1.8 11.4-1.4 11.4-1.2 11.4-.9 11.4-.7 11.2-.3 11.2-.1 11 .2 10.8 .5 10.6 .8 10.4 1.1 10.1 1.3 9.8 1.7 9.5 1.8 9.1 2.2 8.8 2.4 8.4 2.7 7.9 2.9 7.6 3.1 7 3.4 6.6 3.5 6.1 3.8 5.6 4 5 4.2 4.5 4.3 3.9 4.6 3.4 4.6 2.8 4.8 2.2 5 1.6 5 1.1 5.1 0 0-.3 .1-.9 .3-1.5 .4-2 .7-2.6 .7-3.2 1-3.7 1.1-4.3 1.2-4.8 1.4-5.3 1.5-5.9 1.7-6.3 1.7-6.8 1.9-7.3 1.9-7.7 2-8.2 2.1-8.5 2.1-9 2.1-9.2 2.2-9.7 2.1-9.9 2.2-10.2 2.1-10.4 2.2-10.7 2-10.9 2.1-11 1.9-11.2 1.9-11.2 1.8-11.4 1.8-11.4 1.6-11.4 1.6-11.4 1.4-11.3 1.4-11.3 1.3-11.1 1.1-11 1.1-10.9 .9-10.6 .8-10.4 .8-10.1 .6-9.9 .6-9.5 .5-9.1 .4-8.8 .3-8.4 .3-8 .2-7.6 .2-7 .1-6.6 0-6.1 .1-5.5 0-5 0-4.5 0-3.9-.1-3.3 0-2.7 0-2.1-.1-1.5 0-1 0-.3 0z"/><path class="g" d="M822.1 197.3l0 0"/><path class="g" d="M858.5 192.2l-7.7-54.8"/><path class="g" d="M894.8 187.1l-10.4-73.8"/><path class="g" d="M931.1,182 L919,96.2"/><path class="g" d="M967.4 176.9l-13.1-93.4"/><path class="g" d="M1003.7,171.8 L990,74.1"/><path class="g" d="M1040 166.7l-13.9-99.1"/><path class="g" d="M1076.3 161.6l-13.7-97.7"/><path class="g" d="M1112.6 156.5l-13.1-93.4"/><path class="g" d="M1148.9 151.4l-12-85.8"/><path class="g" d="M1185.2 146.3l-10.3-73.9"/><path class="g" d="M1221.5 141.2l-7.6-54.8"/><path class="g" d="M1257.9 136l0 0"/><path class="d" d="M822.1 197.3l.3 0 1 0 1.5 0 2.1 .1 2.7 0 3.3 0 3.9 .1 4.5 0 5 0 5.5 0 6.1-.1 6.6 0 7-.1 7.6-.2 8-.2 8.4-.3 8.8-.3 9.1-.4 9.5-.5 9.9-.6 10.1-.6 10.4-.8 10.6-.8 10.9-.9 11-1.1 11.1-1.1 11.3-1.3 11.3-1.4 11.4-1.4 11.4-1.6 11.4-1.6 11.4-1.8 11.2-1.8 11.2-1.9 11-1.9 10.9-2.1 10.7-2 10.4-2.2 10.2-2.1 9.9-2.2 9.7-2.1 9.2-2.2 9-2.1 8.5-2.1 8.2-2.1 7.7-2 7.3-1.9 6.8-1.9 6.3-1.7 5.9-1.7 5.3-1.5 4.8-1.4 4.3-1.2 3.7-1.1 3.2-1 2.6-.7 2-.7 1.5-.4 .9-.3 .3-.1"/><path class="g" d="M822.1 197.3l157.9 204"/><path class="g" d="M853.3,192.9 L980,401.3"/><path class="g" d="M884.4,188.5 L980,401.3"/><path class="g" d="M915.5,184.2 L980,401.3"/><path class="g" d="M946.6,179.8 L980,401.3"/><path class="g" d="M977.8 175.4l2.2 225.9"/><path class="g" d="M1008.9,171 L980,401.3"/><path class="g" d="M1040 166.7l-60 234.6"/><path class="g" d="M1071.1 162.3l-91.1 239"/><path class="g" d="M1102.2,157.9 L980,401.3"/><path class="g" d="M1133.4,153.5 L980,401.3"/><path class="g" d="M1164.5,149.2 L980,401.3"/><path class="g" d="M1195.6,144.8 L980,401.3"/><path class="g" d="M1226.7,140.4 L980,401.3"/><path class="g" d="M1257.9,136 L980,401.3"/><path class="f" d="M972,378.7 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0"/><path class="o" d="M972,378.7 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0"/><path class="f" d="M969.3 388l24 2.7 9.4 26.6-21.4 12-21.3-8z"/><path class="o" d="M969.3 388l24 2.7 9.4 26.6-21.4 12-21.3-8z"/><path class="f" d="M845.5 279.7l-.3-3.2-.7-3.1-1.2-3-1.7-3-2.3-2.9-2.7-2.7-3.2-2.7-3.6-2.5-4.1-2.4-4.5-2.2-4.8-2.1-5.1-1.9-5.4-1.7-5.5-1.5-5.7-1.3-5.7-1.1-5.8-.9-5.7-.7-5.7-.5-5.5-.3-5.4 0-5.2 .2-5 .4-4.8 .6-4.6 .9-4.4 1-4.2 1.3-3.9 1.4-3.8 1.7-3.6 1.8-3.5 2-3.3 2.2-3.1 2.3-3 2.5-2.9 2.6-2.8 2.7-2.5 2.9-2.5 2.9-2.2 3-2 3.1 0 14.7 2-3.1 2.2-3 2.5-3 2.5-2.8 2.8-2.7 2.9-2.7 3-2.4 3.1-2.4 3.3-2.1 3.5-2.1 3.6-1.8 3.8-1.6 3.9-1.5 4.2-1.2 4.4-1.1 4.6-.8 4.8-.6 5-.4 5.2-.2 5.4 0 5.5 .3 5.7 .4 5.7 .7 5.8 .9 5.7 1.2 5.7 1.3 5.5 1.5 5.4 1.7 5.1 1.9 4.8 2.1 4.5 2.2 4.1 2.4 3.6 2.5 3.2 2.6 2.7 2.8 2.3 2.9 1.7 3 1.2 3 .7 3.1 .3 3.2z"/><path class="d" d="M845.5 279.7l-.3-3.2-.7-3.1-1.2-3-1.7-3-2.3-2.9-2.7-2.7-3.2-2.7-3.6-2.5-4.1-2.4-4.5-2.2-4.8-2.1-5.1-1.9-5.4-1.7-5.5-1.5-5.7-1.3-5.7-1.1-5.8-.9-5.7-.7-5.7-.5-5.5-.3-5.4 0-5.2 .2-5 .4-4.8 .6-4.6 .9-4.4 1-4.2 1.3-3.9 1.4-3.8 1.7-3.6 1.8-3.5 2-3.3 2.2-3.1 2.3-3 2.5-2.9 2.6-2.8 2.7-2.5 2.9-2.5 2.9-2.2 3-2 3.1 0 14.7 2-3.1 2.2-3 2.5-3 2.5-2.8 2.8-2.7 2.9-2.7 3-2.4 3.1-2.4 3.3-2.1 3.5-2.1 3.6-1.8 3.8-1.6 3.9-1.5 4.2-1.2 4.4-1.1 4.6-.8 4.8-.6 5-.4 5.2-.2 5.4 0 5.5 .3 5.7 .4 5.7 .7 5.8 .9 5.7 1.2 5.7 1.3 5.5 1.5 5.4 1.7 5.1 1.9 4.8 2.1 4.5 2.2 4.1 2.4 3.6 2.5 3.2 2.6 2.7 2.8 2.3 2.9 1.7 3 1.2 3 .7 3.1 .3 3.2z"/><path class="g" d="M844.5 288.1l47.8 102.6 78.4 9.3"/><path class="g" d="M829.8 271.3l55.1 111 85.8 17.7"/><path class="g" d="M800.4 259.5l69.8 116.9 100.5 23.6"/><path class="g" d="M766.3 254.7l86.8 119.3 117.6 26"/><path class="g" d="M736.9 257.8l101.5 117.8 132.3 24.4"/><path class="g" d="M714.6 268.1l112.7 112.6 143.4 19.3"/><path class="g" d="M697.8 284.1l121.1 104.6 151.8 11.3"/><text x="766.7" y="328" class="sub" text-anchor="middle">主伞已被制服</text><path class="fa" style="fill-opacity:.08" d="M1320 220l200 0 0 200z"/><path class="a" d="M1320 220l0 193"/><path class="fa" d="M1320 420l-3.2-10 6.4 0z"/><path class="a" d="M1320 220l193 0"/><path class="fa" d="M1520 220l-10 3.2 0-6.4z"/><path class="a" d="M1320 220l200 200" style="stroke-dasharray:6 5"/><path class="fl" d="M1320 220l200 200" fill="none" stroke="#f6f4f4" stroke-opacity="0.6" stroke-width="1.4" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path class="a" d="M1366,220 A46,46 0 0,1 1352.5,252.5"/><text x="1373.6" y="246.2" class="val">45°</text><text x="1310" y="320" class="val" text-anchor="end">下降5.5 m/s</text><text x="1420" y="208" class="val" text-anchor="middle">前进5.5 m/s</text><text x="1520" y="440" class="tv" text-anchor="end">允许1:1的滑翔比</text><text x="1520" y="456" class="sub" text-anchor="end">通过认证，却仍在滑翔</text><text x="1286.7" y="120" class="sub">要大到足以压制主伞，</text><text x="1286.7" y="134.7" class="sub">否则就不起作用</text><path class="h" d="M640 546.7l960 0"/><rect x="638" y="0" width="120" height="600" fill="url(#rs-kye-fl)"/><rect x="0" y="0" width="639" height="600" fill="#141519"/></svg><!--/kb--></div><div class="k-hero-copy"><p class="breadcrumb"><a href="../knowledge-base.html">知识库</a> / <a href="technical.html">技术聚焦与飞行安全</a> / 了解你的装备</p><span class="kicker">了解你的装备</span><h1>你的装备能做什么、不能做什么</h1><p class="lead">备份伞、座袋保护装置、头盔、主锁和伞绳，由设计、测试和重新叠装它们的人讲解，并说明认证标志承诺了什么、没承诺什么。</p><p class="sub">八场对话。一位有400次开伞经验的备份伞设计师、一位逆向研究座袋标准的飞行员、一位同时是世界冠军的头盔制造者、一位比赛伞调伞师，以及一份白皮书，说明为什么看上去完好的主锁仍可能失效。</p><div class="k-stats"><span><b>8</b>场对话</span><span><b>6小时39分</b></span><span><b>57</b>个章节</span><span><b>61,893</b>个单词的文字稿</span></div></div></header>
+<div class="dst-jump v4u-jump" role="navigation" aria-label="本页内容">
+  <div class="dst-jump-in">
+    <a href="#episodes">八场对话</a>
+    <a href="#k-reserves">备份伞</a>
+    <a href="#k-deploying">抛伞开伞</a>
+    <a href="#k-wear">磨损</a>
+    <a href="#k-harness">座袋</a>
+    <a href="#k-helmet">头盔</a>
+    <a href="#takeaways">值得记住</a>
+    <a href="#questions">常见问题</a>
+  </div>
+</div>
+<section class="k-sec bg" id="episodes"><div class="k-head"><h2>八场对话</h2><span class="kicker">点开任一卡片，查看章节、引述和链接</span></div><div class="ep-grid">
+    <a class="ep-tile" href="../../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html" data-ep-index="0" data-title="The Real Truth About Reserve Parachutes: A Paragliding Survival Guide" data-guest="Urs Haari" data-desc="Urs Haari argues the reserve certification process needs new rules, describing a descent where his measured ground speed under a reserve reached 50 kilometres an hour, far beyond what the published limits imply." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">第41集<i>166分钟</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/EttlenmzWHM/maxresdefault.jpg" alt="节目画面：备份伞的真相：滑翔伞生存指南" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/EttlenmzWHM/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">备份伞的真相：滑翔伞生存指南</span><span class="ep-tile-guest">Urs Haari</span></span><span class="ep-foot">13个章节<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html" data-ep-index="1" data-title="Watch This Before You Buy a Paragliding Harness" data-guest="Zsolt Ero" data-desc="Zsolt Ero argues that harness certification tests the wrong thing, because a perfect vertical drop does not represent a real impact, and the standard coming next leaves the weight limit, the spine protection and the…" data-readmore="../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html" data-yt-id="kSoFk23TuX0"><span class="ep-stamp">第62集<i>67分钟</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/kSoFk23TuX0/maxresdefault.jpg" alt="节目画面：买滑翔伞运动座袋前先看这期" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/kSoFk23TuX0/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">买滑翔伞运动座袋前先看这期</span><span class="ep-tile-guest">Zsolt Ero</span></span><span class="ep-foot">12个章节<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/snippet-a-reserve-parachute-trick-every-pilot-should-know.html" data-ep-index="2" data-title="A Reserve Parachute Trick Every Pilot Should Know" data-guest="Urs Haari" data-desc="There is much more to reserve parachutes than just getting them repacked periodically and in a correct way!" data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">第63集<i>5分钟</i></span><span class="ep-th"><picture><source media="(max-width: 760px)" srcset="../../assets/v4/img/art/snippet-a-reserve-parachute-trick-every-pilot-should-know-s.webp" type="image/webp"><source srcset="../../assets/podcast/artwork/snippet-a-reserve-parachute-trick-every-pilot-should-know.webp" type="image/webp"><img loading="lazy" width="1280" height="720" src="../../assets/podcast/artwork/snippet-a-reserve-parachute-trick-every-pilot-should-know.jpg" alt="节目画面：每位飞行员都该知道的一个备份伞技巧"></picture><span class="ep-audio">仅音频</span></span><span class="ep-tile-body"><span class="ep-tile-title">每位飞行员都该知道的一个备份伞技巧</span><span class="ep-tile-guest">Urs Haari</span></span><span class="ep-foot">1个章节<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/helmet-safety-christian-ciech-icaro-2000.html" data-ep-index="3" data-title="Helmet Safety: ICARO 2000" data-guest="Christian Ciech" data-desc="Christian Ciech of ICARO 2000 explains what actually goes into a flying helmet, from design and materials through to how certification works in practice." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">第25集<i>47分钟</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/fKWV5YR8MRE/maxresdefault.jpg" alt="节目画面：头盔安全：ICARO 2000" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/fKWV5YR8MRE/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">头盔安全：ICARO 2000</span><span class="ep-tile-guest">Christian Ciech</span></span><span class="ep-foot">11个章节<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/carabiner-fatigue-finsterwalder-charly.html" data-ep-index="4" data-title="Carabiner Fatigue: Finsterwalder &amp; Charly (whitepaper)" data-guest="Finsterwalder &amp; Charly" data-desc="A solo episode built on a whitepaper from Finsterwalder and Charly, about the carabiners connecting a pilot to the wing and why metal that looks perfectly fine can already be fatigued." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">第22集<i>17分钟</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/QPkIlI2qG5A/maxresdefault.jpg" alt="节目画面：主锁疲劳：Finsterwalder &amp; Charly（白皮书）" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/QPkIlI2qG5A/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">主锁疲劳：Finsterwalder &amp; Charly（白皮书）</span><span class="ep-tile-guest">Finsterwalder &amp; Charly</span></span><span class="ep-foot">4个章节<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/a-note-of-thanks.html" data-ep-index="5" data-title="A Note of Thanks" data-guest="Aninder Singh" data-desc="A short opening to 2025 in which the host thanks listeners for the first stretch of the show and sets out what is planned for the year ahead." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">第31集<i>8分钟</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/B9mx2zGLk0I/maxresdefault.jpg" alt="节目画面：一封感谢信" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/B9mx2zGLk0I/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">一封感谢信</span><span class="ep-tile-guest">Aninder Singh</span></span><span class="ep-foot">3个章节<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/technical-masterclass-by-brett-janaway-science-of.html" data-ep-index="6" data-title="Technical Masterclass" data-guest="Brett Janaway" data-desc="Recorded on a non flying day at SRS Piedrahita, Brett Janaway explains why line trim has become a competition level concern, with three wings now checked daily at events like the European Championships and the PWC." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">第78集<i>89分钟</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/zzcktKfMcUI/maxresdefault.jpg" alt="节目画面：技术大师课" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/zzcktKfMcUI/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">技术大师课</span><span class="ep-tile-guest">Brett Janaway</span></span><span class="ep-foot">13个章节<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/can-we-steer-a-round-reserve-parachute-urs-haari-answers.html" data-ep-index="7" data-title="Can We Steer a Round Reserve Parachute? Urs Haari Answers!" data-guest="Urs Haari" data-desc="" data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">&nbsp;<i></i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/wvJWd8lVZzc/maxresdefault.jpg" alt="节目画面：圆形备份伞能操控方向吗？Urs Haari 来解答！" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/wvJWd8lVZzc/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">圆形备份伞能操控方向吗？Urs Haari 来解答！</span><span class="ep-tile-guest">Urs Haari</span></span><span class="ep-foot"><span class="dim">暂无章节</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+  </div>
+  <script type="application/json" id="kbEpisodes">[{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/101740078/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-24%2F399031304-44100-2-0904033f9788f.m4a","mb":154,"fmt":"M4A"},"slug":"urs-haari-the-real-truth-about-reserve-parachutes-a","page":"../../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html","title":"备份伞的真相：滑翔伞生存指南","guest":"Urs Haari","quote":"你的身体应该知道备份伞的手柄在哪里。闭着眼睛、不假思索，那些程序需要融入你的血液、你的记忆、你的细胞、你的潜意识","summary":"Urs Haari认为备份伞认证流程需要新规则，他描述了一次下降：他在备份伞下实测的地速达到每小时50公里，远远超出公布限值所暗示的范围。他还警告说，拿备份伞做地面操控可能在几分钟内毁掉面料，留下的损伤在适当的光照下才看得出来，肉眼无法察觉。","video":"EttlenmzWHM","epno":"第41集","date":"2025年4月24日","dur":"166分钟","series":"了解你的装备","seriesPage":"know-your-equipment.html","pos":4,"nser":8,"nchapters":13,"chapters":[{"at":"00:00:00","title":"简介","anchor":null},{"at":"00:15:12","title":"恢复冷静的头脑，寻找出路","anchor":"c2"},{"at":"00:18:47","title":"在新地方飞行，保持心流状态","anchor":"c3"},{"at":"00:25:40","title":"在自己出事故之后创办Beamer","anchor":"c4"},{"at":"00:33:43","title":"为什么操作程序必须融入潜意识","anchor":"c5"}],"tags":[{"name":"备份伞","page":"tags/reserves.html"},{"name":"安全训练","page":"tags/safety-training.html"},{"name":"肌肉记忆","page":null},{"name":"无意识反应","page":null},{"name":"求生技能","page":null}],"lon":8.2,"lat":46.8,"shareUrl":"https://paraglidingatlas.com/episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html","spotify":"","artwork":""},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/112132209/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-4%2F413747085-44100-2-915c547310118.mp3","mb":61,"fmt":"MP3"},"slug":"watch-this-before-you-buy-a-paragliding-harness-a-talk","page":"../../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html","title":"买滑翔伞运动座袋前先看这期","guest":"Zsolt Ero","quote":"我发现，座袋挂在店里永远试不出真正的感觉。唯一的办法就是试飞。","summary":"Zsolt Ero认为座袋认证测错了东西，因为完美的垂直坠落并不能代表真实的撞击，而即将出台的标准对重量限制、脊柱保护和水平分量都没有改动。他阐述了为什么除了峰值G值之外还应测量加加速度（jerk），以及为何他认为现行测试对体重轻和体重重的飞行员都有误导。","video":"kSoFk23TuX0","epno":"第62集","date":"2025年12月4日","dur":"67分钟","series":"了解你的装备","seriesPage":"know-your-equipment.html","pos":5,"nser":8,"nchapters":12,"chapters":[{"at":"00:02:29","title":"Zsolt是如何研究起座袋的","anchor":"c2"},{"at":"00:13:46","title":"泡沫，以及负责任地选择保护装置","anchor":"c3"},{"at":"00:19:22","title":"Origami从何而来","anchor":"c4"},{"at":"00:24:08","title":"Origami与其他方案相比表现如何","anchor":"c5"},{"at":"00:29:05","title":"志愿者、规范，以及标准由谁编写","anchor":"c6"}],"tags":[{"name":"座袋","page":"tags/harnesses.html"},{"name":"认证","page":"tags/certification.html"},{"name":"保护装置","page":null},{"name":"Origami","page":null},{"name":"加加速度值","page":null},{"name":"标准","page":null}],"lon":null,"lat":null,"shareUrl":"https://paraglidingatlas.com/episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html","spotify":"","artwork":""},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/112474299/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-11%2F414182108-44100-2-42f13f7e23cf1.mp3","mb":5,"fmt":"MP3"},"slug":"snippet-a-reserve-parachute-trick-every-pilot-should-know","page":"../../episodes/snippet-a-reserve-parachute-trick-every-pilot-should-know.html","title":"每位飞行员都该知道的一个备份伞技巧","guest":"Urs Haari","quote":"无论你身在何处，这是你最后的机会，你必须放手一搏。如果什么都没发生，你必须主动行动。","summary":"关于备份伞，要做的远不只是定期、正确地重新叠伞！这段对话节选自我们某期节目中重播次数最多的片段之一，那期节目最终揭示了关于备份伞的真相。想了解更多精彩的滑翔伞内容，完全免费","video":"","epno":"第63集","date":"2025年12月11日","dur":"5分钟","series":"了解你的装备","seriesPage":"know-your-equipment.html","pos":6,"nser":8,"nchapters":1,"chapters":[{"at":"00:03:53","title":"为什么说是幸运，以及有没有万无一失的办法","anchor":"c2"}],"tags":[{"name":"备份伞","page":"tags/reserves.html"},{"name":"开伞","page":null},{"name":"训练","page":"tags/training.html"},{"name":"肌肉记忆","page":null},{"name":"紧急情况","page":null},{"name":"片段","page":null}],"lon":null,"lat":null,"shareUrl":"https://paraglidingatlas.com/episodes/snippet-a-reserve-parachute-trick-every-pilot-should-know.html","spotify":"https://creators.spotify.com/pod/profile/paragliding-atlas/episodes/Snippet-A-Reserve-Parachute-Trick-Every-Pilot-Should-Know--by-Urs-Haari-e3c6unr","artwork":"../../assets/podcast/artwork/snippet-a-reserve-parachute-trick-every-pilot-should-know.jpg"},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/94478911/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-15%2F389885040-44100-2-8f8b901fa72b4.m4a","mb":43,"fmt":"M4A"},"slug":"helmet-safety-christian-ciech-icaro-2000","page":"../../episodes/helmet-safety-christian-ciech-icaro-2000.html","title":"头盔安全：ICARO 2000","guest":"Christian Ciech","quote":"头盔五年更换并不是强制要求。如果你把头盔保养得很好，没让它摔到地上，也没出过任何撞击事故，那么头盔可以用得更久","summary":"ICARO 2000的Christian Ciech讲解一顶飞行头盔究竟包含些什么，从设计、材料到认证在实践中如何运作。在这项运动里，很少有对话的嘉宾既飞到过最顶尖水平，又亲手制造装备。","video":"fKWV5YR8MRE","epno":"第25集","date":"2024年11月15日","dur":"47分钟","series":"了解你的装备","seriesPage":"know-your-equipment.html","pos":2,"nser":8,"nchapters":11,"chapters":[{"at":"00:00:00","title":"简介","anchor":null},{"at":"00:00:06","title":"欢迎收听，节目一周年","anchor":null},{"at":"00:04:18","title":"为什么进入这个市场的竞争者这么少","anchor":"c2"},{"at":"00:09:34","title":"规范，以及认证在今天意味着什么","anchor":"c3"},{"at":"00:13:13","title":"为什么不直接用摩托车头盔","anchor":"c4"}],"tags":[{"name":"撞击防护","page":"tags/impact-protection.html"},{"name":"滑翔伞运动","page":"tags/paragliding.html"},{"name":"认证","page":"tags/certification.html"},{"name":"自由飞行","page":"tags/free-flight.html"}],"lon":12.5,"lat":41.9,"shareUrl":"https://paraglidingatlas.com/episodes/helmet-safety-christian-ciech-icaro-2000.html","spotify":"","artwork":""},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/92646049/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-6%2F387614509-44100-2-e5b98e870857.m4a","mb":16,"fmt":"M4A"},"slug":"carabiner-fatigue-finsterwalder-charly","page":"../../episodes/carabiner-fatigue-finsterwalder-charly.html","title":"主锁疲劳：Finsterwalder & Charly（白皮书）","guest":"Finsterwalder & Charly","quote":"每一次应力循环，即使低于主锁的最大额定值，也会随时间累积。这种累积效应会削弱主锁，最终使它更容易失效","summary":"这是一期单人节目，内容基于Finsterwalder和Charly的一份白皮书，讲的是连接飞行员与伞翼的主锁，以及为什么看起来完好无损的金属可能早已疲劳。节目涵盖造成这种疲劳的原因，以及飞行员在检查和更换方面应该怎么做。","video":"QPkIlI2qG5A","epno":"第22集","date":"2024年10月6日","dur":"17分钟","series":"了解你的装备","seriesPage":"know-your-equipment.html","pos":1,"nser":8,"nchapters":4,"chapters":[{"at":"00:00:00","title":"简介","anchor":null},{"at":"00:02:14","title":"正视促成本期节目的几起事故","anchor":"c2"},{"at":"00:08:24","title":"污垢、盐水、晾干与存放","anchor":"c3"},{"at":"00:13:18","title":"在论坛和社交媒体上分享经验","anchor":"c4"}],"tags":[{"name":"材料","page":"tags/materials.html"},{"name":"安全","page":"tags/safety.html"},{"name":"装备","page":"tags/equipment.html"}],"lon":10.4,"lat":51.2,"shareUrl":"https://paraglidingatlas.com/episodes/carabiner-fatigue-finsterwalder-charly.html","spotify":"","artwork":""},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/96635565/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-5%2F392560883-44100-2-4f2e86cca748e.m4a","mb":7,"fmt":"M4A"},"slug":"a-note-of-thanks","page":"../../episodes/a-note-of-thanks.html","title":"一封感谢信","guest":"Aninder Singh","quote":"","summary":"2025年的简短开篇，主持人感谢听众陪伴节目走过的第一段时光，并介绍未来一年的计划。节目还邀请你一起立下约定：把安全放在首位，既包括你自己的安全，也包括你身边飞行员的安全。","video":"B9mx2zGLk0I","epno":"第31集","date":"2025年1月5日","dur":"8分钟","series":"了解你的装备","seriesPage":"know-your-equipment.html","pos":3,"nser":8,"nchapters":3,"chapters":[{"at":"00:02:54","title":"一个简单的转变，以及它带来的变化","anchor":"c2"},{"at":"00:04:53","title":"来年增至三倍","anchor":"c3"},{"at":"00:05:55","title":"对能否做到的怀疑","anchor":"c4"}],"tags":[{"name":"Paragliding Atlas","page":null},{"name":"听众","page":null},{"name":"安全","page":"tags/safety.html"},{"name":"2025","page":null},{"name":"播客","page":null}],"lon":10.75,"lat":59.91,"shareUrl":"https://paraglidingatlas.com/episodes/a-note-of-thanks.html","spotify":"","artwork":""},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/124716075/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-25%2F430514374-44100-2-ac5ef16046dc6.mp3","mb":82,"fmt":"MP3"},"slug":"technical-masterclass-by-brett-janaway-science-of","page":"../../episodes/technical-masterclass-by-brett-janaway-science-of.html","title":"技术大师课","guest":"Brett Janaway","quote":"当你把伞买回来时，伞绳从未受过载荷，在接下来的20或30个小时里它们会发生变化。","summary":"本期录制于SRS Piedrahita的一个非飞行日，Brett Janaway解释了为什么伞绳配平已成为竞赛层面的关注点，在欧洲锦标赛和PWC等赛事上，如今每天要检查三顶伞。他把过去把组带拴在树上的老习惯与现代配平方法作了对比，后者会先让伞绳缩回自然状态，并展示了从三线伞到两线伞再到CCC级伞，公差是如何逐步收紧的。","video":"zzcktKfMcUI","epno":"第78集","date":"2026年8月25日","dur":"89分钟","series":"了解你的装备","seriesPage":"know-your-equipment.html","pos":7,"nser":8,"nchapters":13,"chapters":[{"at":"00:00:25","title":"在场的人谁做过配平，谁从没做过","anchor":"c2"},{"at":"00:05:48","title":"配平到底有多稳定","anchor":"c3"},{"at":"00:13:46","title":"保持测量一致，并检验工具","anchor":"c4"},{"at":"00:18:59","title":"测量时如何摆弄伞翼","anchor":"c5"},{"at":"00:23:41","title":"告诉系统你用的是哪顶伞","anchor":"c6"}],"tags":[{"name":"伞绳配平","page":null},{"name":"配平调整","page":null},{"name":"比赛","page":"tags/competition.html"},{"name":"CCC","page":"tags/ccc.html"},{"name":"三线伞","page":null},{"name":"两线伞","page":"tags/two-liners.html"}],"lon":-5.28,"lat":40.46,"shareUrl":"https://paraglidingatlas.com/episodes/technical-masterclass-by-brett-janaway-science-of.html","spotify":"","artwork":""},{"audio":null,"slug":"can-we-steer-a-round-reserve-parachute-urs-haari-answers","page":"../../episodes/can-we-steer-a-round-reserve-parachute-urs-haari-answers.html","title":"圆形备份伞能操控方向吗？Urs Haari 来解答！","guest":"Urs Haari","quote":"","summary":"","video":"wvJWd8lVZzc","epno":"","date":"","dur":"","series":"了解你的装备","seriesPage":"know-your-equipment.html","pos":8,"nser":8,"nchapters":0,"chapters":[],"tags":[{"name":"备份伞","page":"tags/reserves.html"},{"name":"操控","page":null},{"name":"安全","page":"tags/safety.html"},{"name":"装备","page":"tags/equipment.html"}],"lon":null,"lat":null,"shareUrl":"https://paraglidingatlas.com/episodes/can-we-steer-a-round-reserve-parachute-urs-haari-answers.html","spotify":"","artwork":""}]</script></section><section class="k-sec bg" id="k-reserves"><div class="band"><div class="l"><span class="num">01</span><span class="kicker">备份伞</span><h2>备份伞必须压得住主伞</h2><p class="short">小而轻的备份伞能通过认证，是因为测试时没有连着滑翔伞。一旦连上，它就得打赢一场较量，而20平方米的伞往往赢不了。</p></div><div class="r"><p class="k-lead">Urs Haari设计备份伞已有几十年，开伞次数接近400次，大多是在地面上空。他的第一条规则是尺寸。现行标准允许认证备份伞<strong>以最高1:1的滑翔比滑翔</strong>，因此一顶以每秒5.5米下沉的伞衣，前进速度也可能达到每秒5.5米，约18 km/h。小而轻的设计只能靠滑翔来达到下沉率要求，而滑翔本身无害，直到连上滑翔伞的那一刻。这时前进速度会变成下冲对开（downplane），如今他在安全训练营里看到的下冲对开比以往任何时候都多。他曾在水面上测试一顶认证备份伞，身前带着一名双人伞乘客，仪表读数是<strong>地速50 km/h</strong>。</p><details class="v4-fold k-more"><summary>阅读更多</summary><p>所以他的建议是买面积，而不是杂志上最轻的那款：无论滑翔伞怎么动，<strong>备份伞都必须压得住它</strong>，而对一名80公斤的飞行员来说，20平方米做不到。如果你飞高性能伞又想用小备份伞，就<strong>带两顶</strong>，因为备份伞一旦缠进旋转中的滑翔伞伞绳，而你的高度又不够执行备用方案，那就全完了。圆形、方形还是罗加洛，哪种最安全？他的回答很干脆：都安全。每一种都有好设计和差设计，区别在于它是经过几百次测试，还是只做过广告。</p></details><div class="chips"><span class="lab">起价</span><a href="../../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html">Urs Haari</a></div></div></div></section><figure class="band-fig"><div class="bf-media"><svg data-kb="kb-know-your-equipment-section" class="kbd dk dk-rs-kyes" viewBox="0 0 1600 667" preserveAspectRatio="xMaxYMid slice" role="img" aria-labelledby="dk-rs-kyes-t dk-rs-kyes-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-rs-kyes-t">备份伞尺寸与主伞对比</title><desc id="dk-rs-kyes-d">备份伞尺寸与它必须压制的主伞对比：三顶备份伞按同一比例画成等面积的圆，20 m²（能通过认证）、30 m²（开始能压制）和40 m²（或带两顶），旁边是一顶25 m²滑翔伞的平面轮廓。</desc><defs><radialGradient id="rs-kyes-g" gradientUnits="userSpaceOnUse" cx="1000" cy="400" r="330"><stop offset="0" stop-color="#ff7517" stop-opacity="0.12"/><stop offset="0.4" stop-color="#ff7517" stop-opacity="0.041999999999999996"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="1000" cy="400" r="330" fill="url(#rs-kyes-g)"/><path class="f" d="M909.7 206.7l2.2-7.5 2.1-2.6 2.2-2 2.2-1.6 2.2-1.4 2.2-1.3 2.2-1.2 2.2-1 2.2-1 2.2-.9 2.2-.9 2.2-.8 2.1-.8 2.2-.7 2.2-.7 2.2-.7 2.2-.6 2.2-.6 2.2-.6 2.2-.6 2.2-.5 2.2-.5 2.1-.5 2.2-.5 2.2-.4 2.2-.4 2.2-.5 2.2-.4 2.2-.4 2.2-.3 2.2-.4 2.2-.3 2.2-.3 2.1-.3 2.2-.3 2.2-.3 2.2-.3 2.2-.2 2.2-.3 2.2-.2 2.2-.2 2.2-.2 2.2-.2 2.1-.2 2.2-.2 2.2-.1 2.2-.2 2.2-.1 2.2-.1 2.2-.1 2.2-.1 2.2-.1 2.2-.1 2.2-.1 2.1 0 2.2-.1 2.2 0 2.2 0 2.2 0 2.2 0 2.2 0 2.2 0 2.2 0 2.2 .1 2.1 0 2.2 .1 2.2 .1 2.2 .1 2.2 .1 2.2 .1 2.2 .1 2.2 .1 2.2 .2 2.2 .1 2.2 .2 2.1 .2 2.2 .2 2.2 .2 2.2 .2 2.2 .2 2.2 .3 2.2 .2 2.2 .3 2.2 .3 2.2 .3 2.1 .3 2.2 .3 2.2 .3 2.2 .4 2.2 .3 2.2 .4 2.2 .4 2.2 .5 2.2 .4 2.2 .4 2.2 .5 2.1 .5 2.2 .5 2.2 .5 2.2 .6 2.2 .6 2.2 .6 2.2 .6 2.2 .7 2.2 .7 2.2 .7 2.1 .8 2.2 .8 2.2 .9 2.2 .9 2.2 1 2.2 1 2.2 1.2 2.2 1.3 2.2 1.4 2.2 1.6 2.2 2 2.1 2.6 2.2 7.5 0 0-2.2 5-2.1 1.5-2.2 1.1-2.2 .8-2.2 .7-2.2 .5-2.2 .5-2.2 .4-2.2 .4-2.2 .4-2.2 .3-2.2 .2-2.1 .3-2.2 .2-2.2 .2-2.2 .2-2.2 .2-2.2 .2-2.2 .1-2.2 .2-2.2 .1-2.2 .2-2.1 .1-2.2 .1-2.2 .1-2.2 .1-2.2 .1-2.2 0-2.2 .1-2.2 .1-2.2 .1-2.2 0-2.2 .1-2.1 0-2.2 .1-2.2 0-2.2 .1-2.2 0-2.2 .1-2.2 0-2.2 0-2.2 .1-2.2 0-2.1 0-2.2 0-2.2 .1-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 .1-2.2 0-2.2 0-2.1 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.1 0-2.2 0-2.2 0-2.2-.1-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2-.1-2.2 0-2.1 0-2.2 0-2.2-.1-2.2 0-2.2 0-2.2-.1-2.2 0-2.2-.1-2.2 0-2.2-.1-2.1 0-2.2-.1-2.2 0-2.2-.1-2.2-.1-2.2-.1-2.2 0-2.2-.1-2.2-.1-2.2-.1-2.2-.1-2.1-.1-2.2-.2-2.2-.1-2.2-.2-2.2-.1-2.2-.2-2.2-.2-2.2-.2-2.2-.2-2.2-.2-2.1-.3-2.2-.2-2.2-.3-2.2-.4-2.2-.4-2.2-.4-2.2-.5-2.2-.5-2.2-.7-2.2-.8-2.2-1.1-2.1-1.5-2.2-5z"/><path class="d" d="M909.7 206.7l2.2-7.5 2.1-2.6 2.2-2 2.2-1.6 2.2-1.4 2.2-1.3 2.2-1.2 2.2-1 2.2-1 2.2-.9 2.2-.9 2.2-.8 2.1-.8 2.2-.7 2.2-.7 2.2-.7 2.2-.6 2.2-.6 2.2-.6 2.2-.6 2.2-.5 2.2-.5 2.1-.5 2.2-.5 2.2-.4 2.2-.4 2.2-.5 2.2-.4 2.2-.4 2.2-.3 2.2-.4 2.2-.3 2.2-.3 2.1-.3 2.2-.3 2.2-.3 2.2-.3 2.2-.2 2.2-.3 2.2-.2 2.2-.2 2.2-.2 2.2-.2 2.1-.2 2.2-.2 2.2-.1 2.2-.2 2.2-.1 2.2-.1 2.2-.1 2.2-.1 2.2-.1 2.2-.1 2.2-.1 2.1 0 2.2-.1 2.2 0 2.2 0 2.2 0 2.2 0 2.2 0 2.2 0 2.2 0 2.2 .1 2.1 0 2.2 .1 2.2 .1 2.2 .1 2.2 .1 2.2 .1 2.2 .1 2.2 .1 2.2 .2 2.2 .1 2.2 .2 2.1 .2 2.2 .2 2.2 .2 2.2 .2 2.2 .2 2.2 .3 2.2 .2 2.2 .3 2.2 .3 2.2 .3 2.1 .3 2.2 .3 2.2 .3 2.2 .4 2.2 .3 2.2 .4 2.2 .4 2.2 .5 2.2 .4 2.2 .4 2.2 .5 2.1 .5 2.2 .5 2.2 .5 2.2 .6 2.2 .6 2.2 .6 2.2 .6 2.2 .7 2.2 .7 2.2 .7 2.1 .8 2.2 .8 2.2 .9 2.2 .9 2.2 1 2.2 1 2.2 1.2 2.2 1.3 2.2 1.4 2.2 1.6 2.2 2 2.1 2.6 2.2 7.5 0 0-2.2 5-2.1 1.5-2.2 1.1-2.2 .8-2.2 .7-2.2 .5-2.2 .5-2.2 .4-2.2 .4-2.2 .4-2.2 .3-2.2 .2-2.1 .3-2.2 .2-2.2 .2-2.2 .2-2.2 .2-2.2 .2-2.2 .1-2.2 .2-2.2 .1-2.2 .2-2.1 .1-2.2 .1-2.2 .1-2.2 .1-2.2 .1-2.2 0-2.2 .1-2.2 .1-2.2 .1-2.2 0-2.2 .1-2.1 0-2.2 .1-2.2 0-2.2 .1-2.2 0-2.2 .1-2.2 0-2.2 0-2.2 .1-2.2 0-2.1 0-2.2 0-2.2 .1-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 .1-2.2 0-2.2 0-2.1 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.1 0-2.2 0-2.2 0-2.2-.1-2.2 0-2.2 0-2.2 0-2.2 0-2.2 0-2.2-.1-2.2 0-2.1 0-2.2 0-2.2-.1-2.2 0-2.2 0-2.2-.1-2.2 0-2.2-.1-2.2 0-2.2-.1-2.1 0-2.2-.1-2.2 0-2.2-.1-2.2-.1-2.2-.1-2.2 0-2.2-.1-2.2-.1-2.2-.1-2.2-.1-2.1-.1-2.2-.2-2.2-.1-2.2-.2-2.2-.1-2.2-.2-2.2-.2-2.2-.2-2.2-.2-2.2-.2-2.1-.3-2.2-.2-2.2-.3-2.2-.4-2.2-.4-2.2-.4-2.2-.5-2.2-.5-2.2-.7-2.2-.8-2.2-1.1-2.1-1.5-2.2-5z"/><path class="g" d="M909.7 206.7l0 0"/><path class="g" d="M922.8 190.3l0 26"/><path class="g" d="M936 184.5l0 34"/><path class="g" d="M949.1 180.4l0 39.4"/><path class="g" d="M962.2 177.2l0 43.4"/><path class="g" d="M975.4 174.8l0 46.3"/><path class="g" d="M988.5 172.9l0 48.5"/><path class="g" d="M1001.7 171.5l0 50.2"/><path class="g" d="M1014.8 170.5l0 51.3"/><path class="g" d="M1028 169.9l0 52"/><path class="g" d="M1041.1 169.8l0 52.1"/><path class="g" d="M1054.2 170l0 51.9"/><path class="g" d="M1067.4 170.6l0 51.2"/><path class="g" d="M1080.5 171.7l0 49.9"/><path class="g" d="M1093.7 173.2l0 48.2"/><path class="g" d="M1106.8 175.1l0 45.9"/><path class="g" d="M1120 177.7l0 42.8"/><path class="g" d="M1133.1 181l0 38.6"/><path class="g" d="M1146.2 185.3l0 33"/><path class="g" d="M1159.4 191.6l0 24.2"/><text x="1040" y="256.7" class="sub" text-anchor="middle">它要压制的主伞：25 m²</text><circle class="fa" cx="860" cy="426.7" r="57.2" style="fill-opacity:0.06"/><path class="o" d="M802.8,426.7 a57.2,57.2 0 1,0 114.4,0 a57.2,57.2 0 1,0 -114.4,0"/><text x="860" y="503.9" class="lab" text-anchor="middle">20 m²</text><text x="860" y="519.9" class="sub" text-anchor="middle">可通过认证</text><circle class="fa" cx="1060" cy="426.7" r="70" style="fill-opacity:0.14"/><path class="a" d="M990,426.7 a70,70 0 1,0 140.1,0 a70,70 0 1,0 -140.1,0"/><text x="1060" y="516.7" class="lab" text-anchor="middle">30 m²</text><text x="1060" y="532.7" class="sub" text-anchor="middle">开始压得住主伞</text><circle class="fa" cx="1260" cy="426.7" r="80.9" style="fill-opacity:0.22"/><path class="a" d="M1179.1,426.7 a80.9,80.9 0 1,0 161.8,0 a80.9,80.9 0 1,0 -161.8,0"/><text x="1260" y="527.5" class="lab" text-anchor="middle">40 m²</text><text x="1260" y="543.5" class="sub" text-anchor="middle">或者带两具</text><text x="860" y="326.7" class="sub">备份伞，同一比例</text></svg><!--/kb--></div><figcaption class="bf-q"><span class="kicker">尺寸</span><p class="qt">开伞时间已经不是问题了，它们开得都很快。问题在于，无论你的滑翔伞怎么动，备份伞能不能压得住它。二十平方米的做不到。</p><p class="who">Urs Haari，备份伞设计师 <a href="../../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c11">第41集，意译</a></p><p class="cap">按比例绘制：一顶25 m²的主伞和三顶备份伞伞衣。备份伞标注的挂载重量是在未连接滑翔伞的情况下给出的。</p></figcaption></figure><section class="k-sec card" id="k-deploying"><div class="band"><div class="l"><span class="num">02</span><span class="kicker">抛伞开伞</span><h2>抛伞是一套程序，不是条件反射</h2><p class="short">抛出，等待开伞，不开就采取行动，然后让滑翔伞失效化。做完这些之后才去操控。可操控与不可操控的备份伞，顺序都一样。</p></div><div class="r"><p class="k-lead">Haari开办训练营，是因为通常的做法，即在一次SIV结束时做个大塌陷、抛出备份伞看看会怎样，教不会任何能记得住的东西。前一天晚上，飞行员在模拟器上拉备份伞，有<strong>百分之30</strong>的人没法把它从座袋里拉出来。然后是步骤：抛出；等待开伞；如果没动静，就<strong>主动处理</strong>，因为一直干等的飞行员，正是那些永远等不到开伞的人；伞充气时，开始用B失速或C失速让滑翔伞失效化，让两顶伞衣不再互相较劲。只有在这之后，如果还有高度，才用空出的手抓住可操控备份伞的一根刹车绳，转向避开电线或河流。</p><details class="v4-fold k-more"><summary>阅读更多</summary><p>有两件事大多数飞行员不知道。不可操控的方形或圆形伞衣<strong>仍然可以稍作调整</strong>：拉一侧的伞绳，它会朝另一侧飘移，足以避开一个障碍物。另外，备份伞在<strong>30或40米</strong>的高度打开仍然管用；哪怕最后挂在树上、你吊在伞绳里，也算成功，因为你没有撞到地面。他还随身带一把像样的钩刀，因为有一次在一顶原型伞上组带扭转，他不得不割断伞绳；他指出，大多数飞行员带着飞的那种玩具店小刀割不断受力的组带。</p></details><div class="chips"><span class="lab">起价</span><a href="../../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html">Urs Haari</a><a href="../../episodes/snippet-a-reserve-parachute-trick-every-pilot-should-know.html">Urs Haari</a></div></div></div></section><section class="k-sec bg" id="k-wear"><div class="band"><div class="l"><span class="num">03</span><span class="kicker">磨损</span><h2>布料、金属和伞绳的失效都悄无声息</h2><p class="short">在刚割过的草地上拽三下就能毁掉一顶备份伞，主锁可能已经疲劳却看上去完好无损，比赛伞可能慢慢偏慢18毫米而飞行员毫无察觉。这些都看不出来。</p></div><div class="r"><p class="k-lead">不要拿备份伞做地面操控。Haari看到特技飞行员在Garda的草地上晾罗加洛，他说，在刚割过草的坡上，轻质面料<strong>两三下</strong>就可能被毁掉；损伤要把伞衣挂在强光下才看得出来。重新叠装前要给它透气：在模拟器上拉出来，确认它能顺利拉出，避开所有锋利边缘，然后在室内、正常湿度下用伞绳把它挂起来晾<strong>48小时</strong>。按制造商规定的方式叠装：随意塞包（trash packing）对带着第二顶备份伞的特技飞行员行得通，但细心叠装开伞更干净，扭转更少。如果备份伞叠装超过<strong>四个月</strong>，跳伞员是不会登机的。滑翔伞运动没有这样的规定。</p><details class="v4-fold k-more"><summary>阅读更多</summary><p>主锁同样是悄无声息地失效。20 kN的额定值是静态数字；真正要紧的是<strong>循环载荷</strong>，也就是每一次起飞、每一次伞衣重新张开所施加的力，它们早在任何迹象显现之前，就让铝材长出微小的裂纹。Finsterwalder和Charly的建议是铝锁使用五年，特技飞行则应更早更换，接触过含盐空气后要冲洗，并存放在干燥处。再说伞绳：Brett Janaway以给竞赛伞做配平为业，如今世界杯每天要检查三顶伞。新伞充气时<strong>偏快10到15 mm</strong>，在最初几个小时里，随着分支绳结逐渐收紧定型，偏差会归向零，之后再慢慢偏慢；在英国队里，他发现有一名飞行员偏慢18 mm，整整一年从未做过配平。竞赛配平的上限从偏快20 mm降到了10 mm，因为飞行员把这个公差当成了速度设定来用。他给其他所有人的准则是：<strong>如果伞飞得好，就别去动它</strong>。</p></details><div class="chips"><span class="lab">起价</span><a href="../../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html">Urs Haari</a><a href="../../episodes/carabiner-fatigue-finsterwalder-charly.html">Finsterwalder &amp; Charly</a><a href="../../episodes/technical-masterclass-by-brett-janaway-science-of.html">Brett Janaway</a></div></div></div></section><section class="k-sec card" id="k-harness"><div class="band"><div class="l"><span class="num">04</span><span class="kicker">座袋</span><h2>测试报告上的数字，是个错误的指标</h2><p class="short">标准测量的是垂直坠落中的峰值G。而让椎骨断裂的是这个G值来得有多突然，溃缩式护背恰恰是以一个陡阶把它传给你。</p></div><div class="r"><p class="k-lead">Zsolt Ero曾作为独立飞行员代表之一加入座袋标准工作组，离开时确信这个标准测错了东西。测试坠落是完全垂直的，而真实的撞击从来不是这样，合格线则是一个<strong>峰值G</strong>。但业内引用的NASA弹射座椅研究同时还给<strong>加加速度（jerk）</strong>，即G值上升的速率，设了上限，因为椎骨骨折的是G值上升快的飞行员，而不是峰值最高的那些。泡沫和气囊是渐进压缩的，所以曲线平滑上升。蜂窝溃缩结构在载荷超过阈值之前毫无动作，然后一下子整体垮塌：<strong>曲线图上出现一个折角</strong>，在他的测量中，其加加速度是上一代竞赛座袋的好几倍。</p><details class="v4-fold k-more"><summary>阅读更多</summary><p>他研读公开的测试文件得出的数字是：较老的竞赛座袋虽然没有人专门为此设计，却都低于NASA的上限。如果认真测量<strong>加加速度</strong>，护背就得<strong>从约7 cm加回到约13 cm</strong>，这正是制造商团体一直抵制它的原因，也是他主张关乎安全的装备应当像赛车运动中的头盔那样，由独立于卖家的机构来监管的原因。对我们其他人来说，测试数据库里的报告给出了每款座袋的G值曲线；要看<strong>上升段的形状</strong>，而不只是峰值。另外，当滑翔性能开始变得重要时，大约在飞行50小时左右，在稳定的茧式座袋里进步，比在一个让你越坐越累的坐式座袋里更安全。</p></details><div class="chips"><span class="lab">起价</span><a href="../../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html">Zsolt Ero</a></div></div></div><figure class="band-draw"><svg data-kb="kb-know-your-equipment-jerk" class="kbd has-p dk dk-cp-jerk" viewBox="0 0 1200 360" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="dk-cp-jerk-t dk-cp-jerk-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-cp-jerk-t">峰值G相同，加加速度却大不相同</title><desc id="dk-cp-jerk-d">座袋坠落测试的两条撞击曲线。左：泡沫或气囊，平滑上升到峰值。右：溃缩式护背，屈服之前一直平直，然后出现一个陡阶。峰值G相同；加加速度却大不相同。每条曲线下方是它的加加速度：即G值的变化率，由上方曲线推算得出。</desc><defs><radialGradient id="dk-cp-jerk-glow"><stop offset="0" stop-color="#ff7517" stop-opacity=".16"/><stop offset=".45" stop-color="#ff7517" stop-opacity=".05"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="880" cy="220" r="260" fill="url(#dk-cp-jerk-glow)"/><text x="110" y="40" class="lab">泡沫或气囊</text><text x="110" y="58" class="sub">上升平缓：加加速度低</text><path class="h" d="M110 200l420 0"/><path class="h" d="M110 200l0-120"/><text x="104" y="84" class="tb" text-anchor="end">G</text><path class="a" d="M110 200l1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8-.1 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7-.1 1.8 0 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7-.1 1.8 0 1.7-.1 1.8-.1 1.7 0 1.8-.1 1.8-.1 1.7-.1 1.8-.1 1.7-.1 1.8-.1 1.7-.1 1.8-.2 1.8-.1 1.7-.2 1.8-.2 1.7-.2 1.8-.2 1.8-.2 1.7-.3 1.8-.3 1.7-.3 1.8-.3 1.7-.4 1.8-.4 1.8-.4 1.7-.4 1.8-.5 1.7-.5 1.8-.6 1.7-.6 1.8-.6 1.8-.6 1.7-.8 1.8-.7 1.7-.8 1.8-.9 1.7-.9 1.8-.9 1.8-1 1.7-1.1 1.8-1.1 1.7-1.2 1.8-1.2 1.7-1.3 1.8-1.4 1.8-1.4 1.7-1.4 1.8-1.6 1.7-1.5 1.8-1.7 1.7-1.7 1.8-1.7 1.8-1.9 1.7-1.8 1.8-2 1.7-1.9 1.8-2 1.7-2.1 1.8-2.1 1.8-2.2 1.7-2.2 1.8-2.2 1.7-2.2 1.8-2.3 1.7-2.3 1.8-2.3 1.8-2.3 1.7-2.4 1.8-2.3 1.7-2.3 1.8-2.3 1.7-2.3 1.8-2.2 1.8-2.2 1.7-2.2 1.8-2.2 1.7-2.1 1.8-2 1.7-2 1.8-1.9 1.8-1.8 1.7-1.7 1.8-1.7 1.7-1.6 1.8-1.4 1.7-1.4 1.8-1.2 1.8-1.2 1.7-1 1.8-.9 1.7-.8 1.8-.7 1.7-.5 1.8-.4 1.8-.3 1.7-.1 1.8 0 1.7 .1 1.8 .3 1.8 .4 1.7 .5 1.8 .7 1.7 .8 1.8 .9 1.7 1 1.8 1.2 1.8 1.2 1.7 1.4 1.8 1.4 1.7 1.6 1.8 1.7 1.7 1.7 1.8 1.8 1.8 1.9 1.7 2 1.8 2 1.7 2.1 1.8 2.2 1.7 2.2 1.8 2.2 1.8 2.2 1.7 2.3 1.8 2.3 1.7 2.3 1.8 2.3 1.7 2.4 1.8 2.3 1.8 2.3 1.7 2.3 1.8 2.3 1.7 2.2 1.8 2.2 1.7 2.2 1.8 2.2 1.8 2.1 1.7 2.1 1.8 2 1.7 1.9 1.8 2 1.7 1.8 1.8 1.9 1.8 1.7 1.7 1.7 1.8 1.7 1.7 1.5 1.8 1.6 1.7 1.4 1.8 1.4 1.8 1.4 1.7 1.3 1.8 1.2 1.7 1.2 1.8 1.1 1.7 1.1 1.8 1 1.8 .9 1.7 .9 1.8 .9 1.7 .8 1.8 .7 1.7 .8 1.8 .6 1.8 .6 1.7 .6 1.8 .6 1.7 .5 1.8 .5 1.7 .4 1.8 .4 1.8 .4 1.7 .4 1.8 .3 1.7 .3 1.8 .3 1.7 .3 1.8 .2 1.8 .2 1.7 .2 1.8 .2 1.7 .2 1.8 .1 1.8 .2 1.7 .1 1.8 .1 1.7 .1 1.8 .1 1.7 .1 1.8 .1 1.8 .1 1.7 0 1.8 .1 1.7 .1 1.8 0 1.7 .1 1.8 0 1.8 0 1.7 .1 1.8 0 1.7 0 1.8 0 1.7 .1 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 .1 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0"/><path class="g" d="M110 90l420 0"/><text x="530" y="84" class="tb" text-anchor="end">峰值相同</text><path class="h" d="M110 280l420 0"/><text x="104" y="240" class="tb" text-anchor="end">加加速度</text><path class="d" d="M110 280l1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7-.1 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8-.1 1.8 0 1.7 0 1.8 0 1.7-.1 1.8 0 1.7 0 1.8 0 1.8-.1 1.7 0 1.8-.1 1.7 0 1.8-.1 1.7 0 1.8-.1 1.8 0 1.7-.1 1.8-.1 1.7 0 1.8-.1 1.8-.1 1.7-.1 1.8-.1 1.7-.1 1.8-.1 1.7-.2 1.8-.1 1.8-.1 1.7-.2 1.8-.1 1.7-.2 1.8-.1 1.7-.2 1.8-.2 1.8-.2 1.7-.2 1.8-.2 1.7-.2 1.8-.2 1.7-.3 1.8-.2 1.8-.2 1.7-.3 1.8-.2 1.7-.3 1.8-.2 1.7-.3 1.8-.3 1.8-.2 1.7-.3 1.8-.3 1.7-.2 1.8-.3 1.7-.2 1.8-.3 1.8-.2 1.7-.3 1.8-.2 1.7-.2 1.8-.3 1.7-.2 1.8-.1 1.8-.2 1.7-.2 1.8-.1 1.7-.1 1.8-.1 1.7-.1 1.8 0 1.8-.1 1.7 0 1.8 0 1.7 .1 1.8 0 1.7 .1 1.8 .2 1.8 .1 1.7 .2 1.8 .2 1.7 .3 1.8 .2 1.7 .3 1.8 .4 1.8 .3 1.7 .4 1.8 .4 1.7 .4 1.8 .5 1.7 .4 1.8 .5 1.8 .6 1.7 .5 1.8 .5 1.7 .6 1.8 .6 1.7 .5 1.8 .6 1.8 .6 1.7 .6 1.8 .3 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0"/><text x="530" y="296" class="tb" text-anchor="end">时间</text><text x="680" y="40" class="lab">溃缩蜂窝</text><text x="680" y="58" class="sub">先无反应，然后陡升：加加速度高</text><path class="h" d="M680 200l420 0"/><path class="h" d="M680 200l0-120"/><text x="674" y="84" class="tb" text-anchor="end">G</text><path class="o" d="M680 197.8l1.8 0 1.7-.1 1.8 0 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7 0 1.8-.1 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7 0 1.8-.1 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7 0 1.8-.1 1.7 0 1.8 0 1.7 0 1.8-.1 1.8 0 1.7 0 1.8-.1 1.7 0 1.8 0 1.7 0 1.8-.1 1.8 0 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7-.1 1.8 0 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7-.1 1.8 0 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7 0 1.8-.1 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7 0 1.8-.1 1.7 0 1.8 0 1.7-.1 1.8 0 1.8 0 1.7 0 1.8-.1 1.7 0 1.8 0 1.7 0 1.8-.1 1.8 0 1.7 0 1.8-.1 1.7 0 1.8 0 1.7 0 1.8-.1 1.8 0 1.7 0 1.8 0 1.7-.1 1.8-11.4 1.7-10.9 1.8-11 1.8-10.9 1.7-10.9 1.8-10.9 1.7-11 1.8-10.9 1.7-10.9 1.8-6.6 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 .2 1.8 .4 1.7 .4 1.8 .7 1.8 .7 1.7 .9 1.8 1.1 1.7 1.2 1.8 1.3 1.7 1.4 1.8 1.6 1.8 1.6 1.7 1.8 1.8 1.8 1.7 2 1.8 2 1.7 2.2 1.8 2.1 1.8 2.3 1.7 2.3 1.8 2.3 1.7 2.4 1.8 2.4 1.7 2.5 1.8 2.4 1.8 2.5 1.7 2.5 1.8 2.4 1.7 2.5 1.8 2.4 1.7 2.4 1.8 2.4 1.8 2.4 1.7 2.3 1.8 2.2 1.7 2.3 1.8 2.1 1.7 2.1 1.8 2.1 1.8 2 1.7 1.9 1.8 1.9 1.7 1.8 1.8 1.8 1.7 1.7 1.8 1.6 1.8 1.5 1.7 1.5 1.8 1.4 1.7 1.4 1.8 1.2 1.7 1.3 1.8 1.1 1.8 1.1 1.7 1 1.8 1 1.7 .9 1.8 .9 1.7 .8 1.8 .8 1.8 .7 1.7 .6 1.8 .7 1.7 .5 1.8 .6 1.7 .5 1.8 .4 1.8 .4 1.7 .4 1.8 .4 1.7 .3 1.8 .3 1.7 .3 1.8 .3 1.8 .2 1.7 .2 1.8 .2 1.7 .2 1.8 .2 1.8 .1 1.7 .2 1.8 .1 1.7 .1 1.8 .1 1.7 .1 1.8 .1 1.8 0 1.7 .1 1.8 .1 1.7 0 1.8 .1 1.7 0 1.8 0 1.8 .1 1.7 0 1.8 0 1.7 0 1.8 .1 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 .1 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0"/><path class="g" d="M680 90l420 0"/><text x="1100" y="84" class="tb" text-anchor="end">峰值相同</text><path class="h" d="M680 280l420 0"/><text x="674" y="240" class="tb" text-anchor="end">加加速度</text><path class="a" d="M680 280l1.8-.1 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7-25.5 1.8-24.4 1.7 1.1 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 9.8 1.8 24.4 1.8 14.7 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0 1.7 0 1.8 0"/><text x="1100" y="296" class="tb" text-anchor="end">时间</text><path class="h" d="M838.9 230l54-8 10 0"/><text x="908.9" y="226" class="val">会折断椎骨的那个拐角</text></svg><svg data-kbp="kb-know-your-equipment-jerk" class="kbd kbd-p dk dk-cp-jerk-p" viewBox="0 0 360 620" role="img" aria-labelledby="dk-cp-jerk-p-t dk-cp-jerk-p-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-cp-jerk-p-t">峰值G相同，加加速度却大不相同</title><desc id="dk-cp-jerk-p-d">座袋坠落测试的两条撞击曲线。左：泡沫或气囊，平滑上升到峰值。右：溃缩式护背，屈服之前一直平直，然后出现一个陡阶。峰值G相同；加加速度却大不相同。每条曲线下方是它的加加速度：即G值的变化率，由上方曲线推算得出。</desc><text x="44" y="24" class="lab">泡沫或气囊</text><text x="44" y="42" class="sub">上升平缓：加加速度低</text><path class="h" d="M44 184l290 0"/><path class="h" d="M44 184l0-120"/><text x="38" y="68" class="tb" text-anchor="end">G</text><path class="a" d="M44 184l1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.3 0 1.2-.1 1.2 0 1.2 0 1.2-.1 1.2 0 1.2-.1 1.2-.1 1.3 0 1.2-.1 1.2-.1 1.2-.1 1.2-.1 1.2-.1 1.2-.1 1.3-.1 1.2-.2 1.2-.1 1.2-.2 1.2-.2 1.2-.2 1.2-.2 1.2-.2 1.3-.3 1.2-.3 1.2-.3 1.2-.3 1.2-.4 1.2-.4 1.2-.4 1.3-.4 1.2-.5 1.2-.5 1.2-.6 1.2-.6 1.2-.6 1.2-.6 1.2-.8 1.3-.7 1.2-.8 1.2-.9 1.2-.9 1.2-.9 1.2-1 1.2-1.1 1.3-1.1 1.2-1.2 1.2-1.2 1.2-1.3 1.2-1.4 1.2-1.4 1.2-1.4 1.3-1.6 1.2-1.5 1.2-1.7 1.2-1.7 1.2-1.7 1.2-1.9 1.2-1.8 1.2-2 1.3-1.9 1.2-2 1.2-2.1 1.2-2.1 1.2-2.2 1.2-2.2 1.2-2.2 1.3-2.2 1.2-2.3 1.2-2.3 1.2-2.3 1.2-2.3 1.2-2.4 1.2-2.3 1.2-2.3 1.3-2.3 1.2-2.3 1.2-2.2 1.2-2.2 1.2-2.2 1.2-2.2 1.2-2.1 1.3-2 1.2-2 1.2-1.9 1.2-1.8 1.2-1.7 1.2-1.7 1.2-1.6 1.2-1.4 1.3-1.4 1.2-1.2 1.2-1.2 1.2-1 1.2-.9 1.2-.8 1.2-.7 1.3-.5 1.2-.4 1.2-.3 1.2-.1 1.2 0 1.2 .1 1.2 .3 1.2 .4 1.3 .5 1.2 .7 1.2 .8 1.2 .9 1.2 1 1.2 1.2 1.2 1.2 1.3 1.4 1.2 1.4 1.2 1.6 1.2 1.7 1.2 1.7 1.2 1.8 1.2 1.9 1.2 2 1.3 2 1.2 2.1 1.2 2.2 1.2 2.2 1.2 2.2 1.2 2.2 1.2 2.3 1.3 2.3 1.2 2.3 1.2 2.3 1.2 2.4 1.2 2.3 1.2 2.3 1.2 2.3 1.2 2.3 1.3 2.2 1.2 2.2 1.2 2.2 1.2 2.2 1.2 2.1 1.2 2.1 1.2 2 1.3 1.9 1.2 2 1.2 1.8 1.2 1.9 1.2 1.7 1.2 1.7 1.2 1.7 1.2 1.5 1.3 1.6 1.2 1.4 1.2 1.4 1.2 1.4 1.2 1.3 1.2 1.2 1.2 1.2 1.3 1.1 1.2 1.1 1.2 1 1.2 .9 1.2 .9 1.2 .9 1.2 .8 1.3 .7 1.2 .8 1.2 .6 1.2 .6 1.2 .6 1.2 .6 1.2 .5 1.2 .5 1.3 .4 1.2 .4 1.2 .4 1.2 .4 1.2 .3 1.2 .3 1.2 .3 1.3 .3 1.2 .2 1.2 .2 1.2 .2 1.2 .2 1.2 .2 1.2 .1 1.2 .2 1.3 .1 1.2 .1 1.2 .1 1.2 .1 1.2 .1 1.2 .1 1.2 .1 1.3 0 1.2 .1 1.2 .1 1.2 0 1.2 .1 1.2 0 1.2 0 1.2 .1 1.3 0 1.2 0 1.2 0 1.2 .1 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 .1 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0"/><path class="g" d="M44 74l290 0"/><text x="334" y="68" class="tb" text-anchor="end">峰值相同</text><path class="h" d="M44 264l290 0"/><text x="38" y="224" class="tb" text-anchor="end">加加速度</text><path class="d" d="M44 264l1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2-.1 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.3 0 1.2 0 1.2-.1 1.2 0 1.2-.1 1.2 0 1.2-.1 1.3 0 1.2-.1 1.2 0 1.2-.1 1.2-.1 1.2 0 1.2-.1 1.2-.1 1.3-.1 1.2-.1 1.2-.1 1.2-.1 1.2-.2 1.2-.1 1.2-.1 1.3-.2 1.2-.1 1.2-.2 1.2-.1 1.2-.2 1.2-.2 1.2-.2 1.2-.2 1.3-.2 1.2-.2 1.2-.2 1.2-.3 1.2-.2 1.2-.2 1.2-.3 1.3-.2 1.2-.3 1.2-.2 1.2-.3 1.2-.3 1.2-.2 1.2-.3 1.3-.3 1.2-.2 1.2-.3 1.2-.2 1.2-.3 1.2-.2 1.2-.3 1.2-.2 1.3-.2 1.2-.3 1.2-.2 1.2-.1 1.2-.2 1.2-.2 1.2-.1 1.3-.1 1.2-.1 1.2-.1 1.2 0 1.2-.1 1.2 0 1.2 0 1.2 .1 1.3 0 1.2 .1 1.2 .2 1.2 .1 1.2 .2 1.2 .2 1.2 .3 1.3 .2 1.2 .3 1.2 .4 1.2 .3 1.2 .4 1.2 .4 1.2 .4 1.2 .5 1.3 .4 1.2 .5 1.2 .6 1.2 .5 1.2 .5 1.2 .6 1.2 .6 1.3 .5 1.2 .6 1.2 .6 1.2 .6 1.2 .3 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0"/><text x="334" y="280" class="tb" text-anchor="end">时间</text><text x="44" y="314" class="lab">溃缩蜂窝</text><text x="44" y="332" class="sub">先无反应，然后陡升：加加速度高</text><path class="h" d="M44 474l290 0"/><path class="h" d="M44 474l0-120"/><text x="38" y="358" class="tb" text-anchor="end">G</text><path class="o" d="M44 471.8l1.2 0 1.2-.1 1.2 0 1.3 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.3 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.3 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.3 0 1.2-.1 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.3 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.3-.1 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.3-.1 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.3-.1 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.3-.1 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.3-.1 1.2 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.2-.1 1.3 0 1.2 0 1.2 0 1.2-.1 1.2 0 1.2 0 1.2 0 1.3-.1 1.2-11.4 1.2-10.9 1.2-11 1.2-10.9 1.2-10.9 1.2-10.9 1.2-11 1.3-10.9 1.2-10.9 1.2-6.6 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 .2 1.2 .4 1.2 .4 1.2 .7 1.2 .7 1.3 .9 1.2 1.1 1.2 1.2 1.2 1.3 1.2 1.4 1.2 1.6 1.2 1.6 1.2 1.8 1.3 1.8 1.2 2 1.2 2 1.2 2.2 1.2 2.1 1.2 2.3 1.2 2.3 1.3 2.3 1.2 2.4 1.2 2.4 1.2 2.5 1.2 2.4 1.2 2.5 1.2 2.5 1.2 2.4 1.3 2.5 1.2 2.4 1.2 2.4 1.2 2.4 1.2 2.4 1.2 2.3 1.2 2.2 1.3 2.3 1.2 2.1 1.2 2.1 1.2 2.1 1.2 2 1.2 1.9 1.2 1.9 1.2 1.8 1.3 1.8 1.2 1.7 1.2 1.6 1.2 1.5 1.2 1.5 1.2 1.4 1.2 1.4 1.3 1.2 1.2 1.3 1.2 1.1 1.2 1.1 1.2 1 1.2 1 1.2 .9 1.3 .9 1.2 .8 1.2 .8 1.2 .7 1.2 .6 1.2 .7 1.2 .5 1.2 .6 1.3 .5 1.2 .4 1.2 .4 1.2 .4 1.2 .4 1.2 .3 1.2 .3 1.3 .3 1.2 .3 1.2 .2 1.2 .2 1.2 .2 1.2 .2 1.2 .2 1.2 .1 1.3 .2 1.2 .1 1.2 .1 1.2 .1 1.2 .1 1.2 .1 1.2 0 1.3 .1 1.2 .1 1.2 0 1.2 .1 1.2 0 1.2 0 1.2 .1 1.2 0 1.3 0 1.2 0 1.2 .1 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 .1 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0"/><path class="g" d="M44 364l290 0"/><text x="334" y="358" class="tb" text-anchor="end">峰值相同</text><path class="h" d="M44 554l290 0"/><text x="38" y="514" class="tb" text-anchor="end">加加速度</text><path class="a" d="M44 554l1.2-.1 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3-25.5 1.2-24.4 1.2 1.1 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 9.8 1.2 24.4 1.2 14.7 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.2 0 1.3 0 1.2 0 1.2 0 1.2 0"/><text x="334" y="570" class="tb" text-anchor="end">时间</text><text x="159.6" y="508" class="val">会折断椎骨的</text><text x="159.6" y="524" class="val">那个拐角</text></svg><!--/kb--><figcaption class="bd-caps c2"><div><span>泡沫或气囊</span>渐进压缩，因此G值平滑上升。峰值可以和另一条曲线相同，但身体有时间承受载荷。</div><div><span>蜂窝溃缩结构</span>到达阈值之前纹丝不动，然后一下子全部垮掉。这个陡阶就是加加速度，弹射座椅研究正是把它与椎骨骨折联系在一起。</div><p class="bd-src">依据Zsolt Ero的讲述，<a href="../../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html#c10">第62集，第10章</a>和<a href="../../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html#c11">第11章</a>。示意图，非实测数据。每条曲线下方是它的加加速度：即G值的变化率，由曲线推算得出。</p></figcaption></figure></section><section class="k-sec bg" id="k-helmet"><div class="band"><div class="l"><span class="num">05</span><span class="kicker">头盔</span><h2>EN 966测什么，自行车头盔又栽在哪里</h2><p class="short">飞行头盔要从1.5米高处坠落，并且必须让头部承受的冲击低于250 G，必须让下落的尖锤停在距颅骨5 mm之外，而且外表不得有任何可能挂住伞绳的突出物。</p></div><div class="r"><p class="k-lead">Christian Ciech曾活跃在悬挂滑翔竞赛的最高水平，现在经营ICARO 2000，所以他既在极限状态下飞过，也造过在极限状态下保护你的东西。EN 966是现行标准：<strong>1.5米坠落测试</strong>，头模记录值须<strong>低于250 G</strong>；穿透测试，用带尖头的重锤，必须停在距头部至少<strong>5 mm</strong>处；下颌带要能让头盔不脱落；而且所有项目都要在零下20度、零上50度、紫外线照射和浸水处理之后重复进行。一顶好的新头盔能以170到180 G通过测试，而实现这一点的更软、更厚的内衬，<strong>用指尖一按就会凹下去</strong>。这是优点。</p><details class="v4-fold k-more"><summary>阅读更多</summary><p>摩托车头盔防护更强，却在两个方面过不了飞行这一关：戴着它在伞下飞几个小时太重；它的面罩和通风件突出超过了标准允许的<strong>5 mm</strong>，可能挂住伞绳。带通风孔的自行车头盔和攀岩头盔则<strong>直接过不了穿透测试</strong>。全盔防护更好；半盔视野更开阔。两者都没错，他自己飞行时戴半盔。头盔经历过任何像样的撞击后就该更换；五年期限应看作针对那些摔过、又被丢在一边的头盔的建议，而不是对一顶保养良好的头盔的硬性规定。相机支架是未经测试的领域，伞绳缠上它显然就是出问题的方式。</p></details><div class="chips"><span class="lab">起价</span><a href="../../episodes/helmet-safety-christian-ciech-icaro-2000.html">Christian Ciech</a></div></div></div><figure class="band-draw"><svg data-kb="kb-know-your-equipment-helmet" class="kbd has-p dk dk-cp-helmet" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="dk-cp-helmet-t dk-cp-helmet-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-cp-helmet-t">EN 966测什么</title><desc id="dk-cp-helmet-d">EN 966测什么，分三幅图：1.5米坠落，头模承受值须低于250 G（好的新头盔：170到180 G）；穿透测试，下落的尖锤必须停在距头部5 mm处；以及针对外壳上任何附件的5 mm规定。</desc><defs><radialGradient id="dk-cp-helmet-glow"><stop offset="0" stop-color="#ff7517" stop-opacity=".16"/><stop offset=".45" stop-color="#ff7517" stop-opacity=".05"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="600" cy="150" r="300" fill="url(#dk-cp-helmet-glow)"/><path class="f" d="M165.1 166.8l.5-4 .8-4.1 1.1-3.9 1.6-3.9 1.8-3.7 2.2-3.6 2.4-3.4 2.8-3.2 3-3 3.3-2.7 3.5-2.5 3.8-2.3 3.9-1.9 4-1.7 4.2-1.3 4.3-1 4.4-.8 4.5-.3 4.4-.1 4.4 .3 4.4 .6 4.4 1 4.2 1.2 4.1 1.6 4 1.8 3.7 2.2 3.6 2.4 3.4 2.7 3.1 3 2.8 3.1 2.6 3.4 2.2 3.5 2 3.7 1.6 3.8 1.2 3.9 .9 4 .6 4.1 .2 4.1-.2 4.1-.5 4z"/><path class="o" d="M165.1 166.8l.5-4 .8-4.1 1.1-3.9 1.6-3.9 1.8-3.7 2.2-3.6 2.4-3.4 2.8-3.2 3-3 3.3-2.7 3.5-2.5 3.8-2.3 3.9-1.9 4-1.7 4.2-1.3 4.3-1 4.4-.8 4.5-.3 4.4-.1 4.4 .3 4.4 .6 4.4 1 4.2 1.2 4.1 1.6 4 1.8 3.7 2.2 3.6 2.4 3.4 2.7 3.1 3 2.8 3.1 2.6 3.4 2.2 3.5 2 3.7 1.6 3.8 1.2 3.9 .9 4 .6 4.1 .2 4.1-.2 4.1-.5 4z"/><path class="g" d="M176.8 162.4l1-3.9 1.4-3.7 1.8-3.6 2.2-3.5 2.6-3.2 2.9-2.9 3.2-2.7 3.4-2.4 3.7-2.1 3.9-1.7 4.1-1.4 4.2-1 4.3-.6 4.3-.2 4.3 .2 4.3 .6 4.2 .9 4.1 1.4 3.9 1.6 3.7 2.1 3.5 2.3 3.2 2.7 3 3 2.5 3.2 2.3 3.4 1.8 3.6 1.5 3.7 1.1 3.9 .6 3.9 .2 4"/><path class="h" d="M187,173.8 a33,33 0 1,0 66,0 a33,33 0 1,0 -66,0"/><path class="a" d="M126.5 54.5l0 54.2"/><path class="fa" d="M126.5 115l-2.9-9 5.8 0z"/><path class="h" d="M112.8 54.5l27.4 0"/><path class="h" d="M112.8 126l27.4 0"/><text x="110" y="90.2" class="val" text-anchor="end">1.5 m</text><text x="220" y="226" class="lab" text-anchor="middle">跌落测试</text><text x="220" y="244" class="tv" text-anchor="middle">头模所受须低于250 G</text><text x="220" y="260" class="sub" text-anchor="middle">好的新头盔：170到180 G</text><path class="f" d="M555.1 166.8l.5-4 .8-4.1 1.1-3.9 1.6-3.9 1.8-3.7 2.2-3.6 2.4-3.4 2.8-3.2 3-3 3.3-2.7 3.5-2.5 3.8-2.3 3.9-1.9 4-1.7 4.2-1.3 4.3-1 4.4-.8 4.5-.3 4.4-.1 4.4 .3 4.4 .6 4.4 1 4.2 1.2 4.1 1.6 4 1.8 3.7 2.2 3.6 2.4 3.4 2.7 3.1 3 2.8 3.1 2.6 3.4 2.2 3.5 2 3.7 1.6 3.8 1.2 3.9 .9 4 .6 4.1 .2 4.1-.2 4.1-.5 4z"/><path class="o" d="M555.1 166.8l.5-4 .8-4.1 1.1-3.9 1.6-3.9 1.8-3.7 2.2-3.6 2.4-3.4 2.8-3.2 3-3 3.3-2.7 3.5-2.5 3.8-2.3 3.9-1.9 4-1.7 4.2-1.3 4.3-1 4.4-.8 4.5-.3 4.4-.1 4.4 .3 4.4 .6 4.4 1 4.2 1.2 4.1 1.6 4 1.8 3.7 2.2 3.6 2.4 3.4 2.7 3.1 3 2.8 3.1 2.6 3.4 2.2 3.5 2 3.7 1.6 3.8 1.2 3.9 .9 4 .6 4.1 .2 4.1-.2 4.1-.5 4z"/><path class="g" d="M566.8 162.4l1-3.9 1.4-3.7 1.8-3.6 2.2-3.5 2.6-3.2 2.9-2.9 3.2-2.7 3.4-2.4 3.7-2.1 3.9-1.7 4.1-1.4 4.2-1 4.3-.6 4.3-.2 4.3 .2 4.3 .6 4.2 .9 4.1 1.4 3.9 1.6 3.7 2.1 3.5 2.3 3.2 2.7 3 3 2.5 3.2 2.3 3.4 1.8 3.6 1.5 3.7 1.1 3.9 .6 3.9 .2 4"/><path class="h" d="M577,173.8 a33,33 0 1,0 66,0 a33,33 0 1,0 -66,0"/><path class="a" d="M610 117.8l-7.7-33 15.4 0z"/><path class="a" d="M610 46.2l0 24.7"/><path class="fa" d="M610 76.5l-2.6-8 5.2 0z"/><path class="a" d="M673.2 120.5l0 6.6"/><text x="678.8" y="126" class="val">间隙5 mm</text><text x="610" y="226" class="lab" text-anchor="middle">穿刺测试</text><text x="610" y="244" class="tv" text-anchor="middle">下落尖锥须停在距头部5 mm以外</text><text x="610" y="260" class="sub" text-anchor="middle">带通风孔的自行车盔和攀岩盔在此不合格</text><path class="f" d="M945.1 166.8l.5-4 .8-4.1 1.1-3.9 1.6-3.9 1.8-3.7 2.2-3.6 2.4-3.4 2.8-3.2 3-3 3.3-2.7 3.5-2.5 3.8-2.3 3.9-1.9 4-1.7 4.2-1.3 4.3-1 4.4-.8 4.5-.3 4.4-.1 4.4 .3 4.4 .6 4.4 1 4.2 1.2 4.1 1.6 4 1.8 3.7 2.2 3.6 2.4 3.4 2.7 3.1 3 2.8 3.1 2.6 3.4 2.2 3.5 2 3.7 1.6 3.8 1.2 3.9 .9 4 .6 4.1 .2 4.1-.2 4.1-.5 4z"/><path class="o" d="M945.1 166.8l.5-4 .8-4.1 1.1-3.9 1.6-3.9 1.8-3.7 2.2-3.6 2.4-3.4 2.8-3.2 3-3 3.3-2.7 3.5-2.5 3.8-2.3 3.9-1.9 4-1.7 4.2-1.3 4.3-1 4.4-.8 4.5-.3 4.4-.1 4.4 .3 4.4 .6 4.4 1 4.2 1.2 4.1 1.6 4 1.8 3.7 2.2 3.6 2.4 3.4 2.7 3.1 3 2.8 3.1 2.6 3.4 2.2 3.5 2 3.7 1.6 3.8 1.2 3.9 .9 4 .6 4.1 .2 4.1-.2 4.1-.5 4z"/><path class="g" d="M956.8 162.4l1-3.9 1.4-3.7 1.8-3.6 2.2-3.5 2.6-3.2 2.9-2.9 3.2-2.7 3.4-2.4 3.7-2.1 3.9-1.7 4.1-1.4 4.2-1 4.3-.6 4.3-.2 4.3 .2 4.3 .6 4.2 .9 4.1 1.4 3.9 1.6 3.7 2.1 3.5 2.3 3.2 2.7 3 3 2.5 3.2 2.3 3.4 1.8 3.6 1.5 3.7 1.1 3.9 .6 3.9 .2 4"/><path class="h" d="M967,173.8 a33,33 0 1,0 66,0 a33,33 0 1,0 -66,0"/><path class="f" d="M992.9 111.7h14.3v12.1h-14.3z"/><path class="a" d="M992.9 111.7h14.3v12.1h-14.3z"/><text x="1022" y="119.4" class="val">最多5 mm</text><path class="g" d="M868 71l121 42.9"/><text x="1000" y="226" class="lab" text-anchor="middle">无处可挂</text><text x="1000" y="244" class="tv" text-anchor="middle">盔壳部件、支架和相机：5 mm以内</text><text x="1000" y="260" class="sub" text-anchor="middle">伞绳缠住相机正是失效方式</text></svg><svg data-kbp="kb-know-your-equipment-helmet" class="kbd kbd-p dk dk-cp-helmet-p" viewBox="0 0 360 620" role="img" aria-labelledby="dk-cp-helmet-p-t dk-cp-helmet-p-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-cp-helmet-p-t">EN 966测什么</title><desc id="dk-cp-helmet-p-d">EN 966测什么，分三幅图：1.5米坠落，头模承受值须低于250 G（好的新头盔：170到180 G）；穿透测试，下落的尖锤必须停在距头部5 mm处；以及针对外壳上任何附件的5 mm规定。</desc><path class="f" d="M198.1 127.8l.3-2.8 .6-2.8 .8-2.7 1-2.7 1.3-2.5 1.5-2.5 1.7-2.4 1.9-2.2 2.1-2.1 2.2-1.9 2.5-1.7 2.6-1.5 2.7-1.4 2.8-1.1 2.9-1 2.9-.7 3.1-.5 3-.2 3.1 0 3.1 .2 3 .4 3 .6 2.9 .9 2.9 1.1 2.7 1.3 2.6 1.5 2.5 1.6 2.3 1.9 2.1 2 2 2.2 1.8 2.3 1.5 2.4 1.4 2.6 1.1 2.6 .8 2.7 .7 2.8 .4 2.8 .1 2.8-.1 2.9-.4 2.8z"/><path class="o" d="M198.1 127.8l.3-2.8 .6-2.8 .8-2.7 1-2.7 1.3-2.5 1.5-2.5 1.7-2.4 1.9-2.2 2.1-2.1 2.2-1.9 2.5-1.7 2.6-1.5 2.7-1.4 2.8-1.1 2.9-1 2.9-.7 3.1-.5 3-.2 3.1 0 3.1 .2 3 .4 3 .6 2.9 .9 2.9 1.1 2.7 1.3 2.6 1.5 2.5 1.6 2.3 1.9 2.1 2 2 2.2 1.8 2.3 1.5 2.4 1.4 2.6 1.1 2.6 .8 2.7 .7 2.8 .4 2.8 .1 2.8-.1 2.9-.4 2.8z"/><path class="g" d="M206.1 124.8l.7-2.7 1-2.6 1.3-2.5 1.5-2.4 1.8-2.2 2-2.1 2.2-1.8 2.4-1.7 2.5-1.4 2.7-1.2 2.8-.9 2.9-.7 3-.4 3-.2 3 .2 2.9 .3 2.9 .7 2.8 .9 2.8 1.2 2.5 1.4 2.4 1.6 2.3 1.9 2 2 1.8 2.2 1.5 2.4 1.3 2.5 1 2.6 .7 2.6 .5 2.8 .1 2.7"/><path class="h" d="M213.2,132.7 a22.8,22.8 0 1,0 45.6,0 a22.8,22.8 0 1,0 -45.6,0"/><path class="a" d="M171.4 50.2l0 35.5"/><path class="fa" d="M171.4 92l-2.9-9 5.8 0z"/><path class="h" d="M161.9 50.2l19 0"/><path class="h" d="M161.9 99.6l19 0"/><text x="160" y="74.9" class="val" text-anchor="end">1.5 m</text><text x="16" y="38" class="lab">跌落测试</text><text x="16" y="58" class="tv">头模所受须</text><text x="16" y="73" class="tv">低于250 G</text><text x="16" y="92" class="sub">好的新头盔：170</text><text x="16" y="106" class="sub">到180 G</text><path class="f" d="M198.1 327.8l.3-2.8 .6-2.8 .8-2.7 1-2.7 1.3-2.5 1.5-2.5 1.7-2.4 1.9-2.2 2.1-2.1 2.2-1.9 2.5-1.7 2.6-1.5 2.7-1.4 2.8-1.1 2.9-1 2.9-.7 3.1-.5 3-.2 3.1 0 3.1 .2 3 .4 3 .6 2.9 .9 2.9 1.1 2.7 1.3 2.6 1.5 2.5 1.6 2.3 1.9 2.1 2 2 2.2 1.8 2.3 1.5 2.4 1.4 2.6 1.1 2.6 .8 2.7 .7 2.8 .4 2.8 .1 2.8-.1 2.9-.4 2.8z"/><path class="o" d="M198.1 327.8l.3-2.8 .6-2.8 .8-2.7 1-2.7 1.3-2.5 1.5-2.5 1.7-2.4 1.9-2.2 2.1-2.1 2.2-1.9 2.5-1.7 2.6-1.5 2.7-1.4 2.8-1.1 2.9-1 2.9-.7 3.1-.5 3-.2 3.1 0 3.1 .2 3 .4 3 .6 2.9 .9 2.9 1.1 2.7 1.3 2.6 1.5 2.5 1.6 2.3 1.9 2.1 2 2 2.2 1.8 2.3 1.5 2.4 1.4 2.6 1.1 2.6 .8 2.7 .7 2.8 .4 2.8 .1 2.8-.1 2.9-.4 2.8z"/><path class="g" d="M206.1 324.8l.7-2.7 1-2.6 1.3-2.5 1.5-2.4 1.8-2.2 2-2.1 2.2-1.8 2.4-1.7 2.5-1.4 2.7-1.2 2.8-.9 2.9-.7 3-.4 3-.2 3 .2 2.9 .3 2.9 .7 2.8 .9 2.8 1.2 2.5 1.4 2.4 1.6 2.3 1.9 2 2 1.8 2.2 1.5 2.4 1.3 2.5 1 2.6 .7 2.6 .5 2.8 .1 2.7"/><path class="h" d="M213.2,332.7 a22.8,22.8 0 1,0 45.6,0 a22.8,22.8 0 1,0 -45.6,0"/><path class="a" d="M236 293.9l-5.3-22.8 10.6 0z"/><path class="a" d="M236 244.5l0 15.3"/><path class="fa" d="M236 265.4l-2.6-8 5.2 0z"/><path class="a" d="M279.7 295.8l0 4.6"/><text x="283.5" y="299.6" class="val">间隙5 mm</text><text x="16" y="238" class="lab">穿刺测试</text><text x="16" y="258" class="tv">下落尖锥须停在</text><text x="16" y="273" class="tv">距离5 mm以外，不触及</text><text x="16" y="288" class="tv">头部</text><text x="16" y="307" class="sub">带通风孔的自行车盔</text><text x="16" y="321" class="sub">和攀岩盔在此项</text><text x="16" y="335" class="sub">不合格</text><path class="f" d="M198.1 527.8l.3-2.8 .6-2.8 .8-2.7 1-2.7 1.3-2.5 1.5-2.5 1.7-2.4 1.9-2.2 2.1-2.1 2.2-1.9 2.5-1.7 2.6-1.5 2.7-1.4 2.8-1.1 2.9-1 2.9-.7 3.1-.5 3-.2 3.1 0 3.1 .2 3 .4 3 .6 2.9 .9 2.9 1.1 2.7 1.3 2.6 1.5 2.5 1.6 2.3 1.9 2.1 2 2 2.2 1.8 2.3 1.5 2.4 1.4 2.6 1.1 2.6 .8 2.7 .7 2.8 .4 2.8 .1 2.8-.1 2.9-.4 2.8z"/><path class="o" d="M198.1 527.8l.3-2.8 .6-2.8 .8-2.7 1-2.7 1.3-2.5 1.5-2.5 1.7-2.4 1.9-2.2 2.1-2.1 2.2-1.9 2.5-1.7 2.6-1.5 2.7-1.4 2.8-1.1 2.9-1 2.9-.7 3.1-.5 3-.2 3.1 0 3.1 .2 3 .4 3 .6 2.9 .9 2.9 1.1 2.7 1.3 2.6 1.5 2.5 1.6 2.3 1.9 2.1 2 2 2.2 1.8 2.3 1.5 2.4 1.4 2.6 1.1 2.6 .8 2.7 .7 2.8 .4 2.8 .1 2.8-.1 2.9-.4 2.8z"/><path class="g" d="M206.1 524.8l.7-2.7 1-2.6 1.3-2.5 1.5-2.4 1.8-2.2 2-2.1 2.2-1.8 2.4-1.7 2.5-1.4 2.7-1.2 2.8-.9 2.9-.7 3-.4 3-.2 3 .2 2.9 .3 2.9 .7 2.8 .9 2.8 1.2 2.5 1.4 2.4 1.6 2.3 1.9 2 2 1.8 2.2 1.5 2.4 1.3 2.5 1 2.6 .7 2.6 .5 2.8 .1 2.7"/><path class="h" d="M213.2,532.7 a22.8,22.8 0 1,0 45.6,0 a22.8,22.8 0 1,0 -45.6,0"/><path class="f" d="M231.1 489.7h9.9v8.4h-9.9z"/><path class="a" d="M231.1 489.7h9.9v8.4h-9.9z"/><text x="251.2" y="495" class="val">最多5 mm</text><path class="g" d="M144.8 461.6l83.6 29.6"/><text x="16" y="438" class="lab">无处可挂</text><text x="16" y="458" class="tv">盔壳部件、支架</text><text x="16" y="473" class="tv">和相机：5 mm</text><text x="16" y="488" class="tv">以内</text><text x="16" y="507" class="sub">伞绳缠住相机</text><text x="16" y="521" class="sub">就是失效方式</text></svg><!--/kb--><figcaption class="bd-caps c3"><div><span>坠落</span>从1.5米高处落到头模上，低于250 G。在高温、低温、浸湿和紫外线照射后重复测试。</div><div><span>穿透</span>尖头重锤必须停在5 mm之外。大通风孔过不了这一项，所以自行车和攀岩头盔不是飞行头盔。</div><div><span>无可钩挂</span>外壳上的任何东西突出不得超过5 mm。摩托车面罩和大多数相机支架都超出了这个范围。</div><p class="bd-src">依据Christian Ciech的讲述，<a href="../../episodes/helmet-safety-christian-ciech-icaro-2000.html#c3">第25集，第3章</a>、<a href="../../episodes/helmet-safety-christian-ciech-icaro-2000.html#c4">第4章</a>和<a href="../../episodes/helmet-safety-christian-ciech-icaro-2000.html#c5">第5章</a>。</p></figcaption></figure></section><section class="k-sec bg" id="takeaways"><div class="k-head"><h2>值得记住</h2><span class="kicker">每一条都链接到说出这番话的章节</span></div><div class="check"><div class="ck-l"><span class="kicker">在你需要它之前</span><h3>在模拟器上把它拉出来</h3><p>在Urs Haari的培训课上，飞行员在前一天晚上吊在模拟器里练习抛伞。十个人里有三个无法把备份伞从座袋里拉出来。这是这项运动里成本最低、最具决定性的装备测试，却几乎没人做。然后，如果可以，到水面上空真抛一次。</p><a class="src" href="../../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c7">Urs Haari<span>分析一次出错的开伞</span></a></div><div class="ck-n"><div><b>30<small>%</small></b><span>的飞行员在模拟器里无法把备份伞从座袋中拉出</span></div><div><b>4<small>个月</small></b><span>超过这个叠伞间隔，跳伞员就会被拒绝登机</span></div></div></div><div class="tk-row"><div class="tk-lab"><span class="kicker">01</span><h3>备份伞</h3></div><div class="cards"><div class="cardx"><span class="n">01</span><h3>买面积，别买轻量</h3><p>认证允许备份伞有1:1的滑翔比。一旦和滑翔伞连在一起，就会变成下俯对拉（downplane）。要么买大的，要么带两顶。</p><a class="src" href="../../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c6">Urs Haari<span>跳伞运动如何处理叠伞，而我们没有</span></a></div><div class="cardx"><span class="n">02</span><h3>如果它没打开，就动手</h3><p>抛完就干等的飞行员，正是永远等不到开伞的那些人。主动处理，然后抵消主伞的作用。</p><a class="src" href="../../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c7">Urs Haari<span>分析一次出错的开伞</span></a></div><div class="cardx"><span class="n">03</span><h3>圆形伞也能操控</h3><p>拉住一侧的伞绳，它就会往另一侧飘。做不到定点着陆，但足够避开电线。</p><a class="src" href="../../episodes/snippet-a-reserve-parachute-trick-every-pilot-should-know.html#c1">Urs Haari<span>简介</span></a></div></div></div><div class="tk-row"><div class="tk-lab"><span class="kicker">02</span><h3>防护</h3></div><div class="cards"><div class="cardx"><span class="n">04</span><h3>看曲线，不看峰值</h3><p>每份座袋报告都给出G值随时间变化的曲线。平滑上升是身体能承受的。阶跃式跳升就是加加速度。</p><a class="src" href="../../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html#c11">Zsolt Ero<span>解读座袋测试报告</span></a></div><div class="cardx"><span class="n">05</span><h3>内衬软是好迹象</h3><p>以170 G通过测试的新头盔，聚苯乙烯内衬更厚、更软。如果指尖一按就凹下去，说明它在起作用。</p><a class="src" href="../../episodes/helmet-safety-christian-ciech-icaro-2000.html#c8">Christian Ciech<span>判断头盔何时需要更换</span></a></div><div class="cardx"><span class="n">06</span><h3>自行车头盔不是飞行头盔</h3><p>通风孔过不了穿透测试，锋利的边缘还会挂住伞绳。要么是EN 966，要么就是凑合。</p><a class="src" href="../../episodes/helmet-safety-christian-ciech-icaro-2000.html#c5">Christian Ciech<span>徒步飞行中的攀岩头盔</span></a></div></div></div><div class="tk-row"><div class="tk-lab"><span class="kicker">03</span><h3>磨损</h3></div><div class="cards"><div class="cardx"><span class="n">07</span><h3>绝不要拿备份伞做地面操控</h3><p>在割过的草地上折腾两三下，就可能毁掉轻薄面料，而且看不出来。应改为挂在室内晾48小时。</p><a class="src" href="../../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c13">Urs Haari<span>协会应当在哪些方面介入</span></a></div><div class="cardx"><span class="n">08</span><h3>铝的疲劳悄无声息</h3><p>主锁用五年，特技飞行更短。20 kN的额定值完全说明不了循环载荷，也说明不了你看不见的裂纹。</p><a class="src" href="../../episodes/carabiner-fatigue-finsterwalder-charly.html#c3">Finsterwalder &amp; Charly<span>污垢、盐水、晾干与存放</span></a></div><div class="cardx"><span class="n">09</span><h3>新伞先快后慢</h3><p>首次充气时偏快10到15 mm，绳结收紧定型后归零，之后逐渐偏慢。如果飞得好，就别动它。</p><a class="src" href="../../episodes/technical-masterclass-by-brett-janaway-science-of.html#c8">Brett Janaway<span>在现场判断配平</span></a></div></div></div></section><section class="k-sec card" id="questions"><div class="faq"><div class="faq-l"><div class="fq-in"><span class="kicker">常见问题</span><h2>这些对话回答的问题</h2><p>每个回答都链接到节目中嘉宾讲到该内容的章节。</p><div class="fq-n"><div><b>10</b><span>个问题</span></div><div><b>8</b><span>节目</span></div></div></div></div><div class="faq-r"><details id="q-how-big-should-my-reserve-parachute-be" open><summary><h3>我的备份伞应该买多大？</h3></summary><p>比营销宣传暗示的要大。Urs Haari的检验标准是：无论滑翔伞怎么动，备份伞是否都能占据主导，他说对体重80 kg的飞行员来说，一顶20平方米的伞衣做不到这一点。认证允许1:1的滑翔比，所以小号备份伞靠滑翔通过认证，而一旦连着主伞，这种滑翔就变成下俯对拉。买面积；如果你非要用小号的，就带两顶。</p><a class="src" href="../../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c11">Urs Haari<span>挂在备份伞下，时速五十公里</span></a></details><details id="q-round-square-or-rogallo-which-reserve-is-safest"><summary><h3>圆形、方形还是罗加洛：哪种备份伞最安全？</h3></summary><p>Haari几乎测试过市面上的所有产品，他的回答是：都安全，也都不安全。圆形、方形和罗加洛各有好坏。区别在于这个设计是经过数百次真实开伞测试的，还是只在宣传册上描述过。可操控备份伞只有在你练习过操控的前提下才帮得上忙。</p><a class="src" href="../../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c9">Urs Haari<span>一次塌陷、摔断的背，和一套没用上的系统</span></a></details><details id="q-what-do-i-do-if-my-reserve-does-not-open"><summary><h3>如果备份伞没打开，我该怎么办？</h3></summary><p>主动处理。Haari说，抛完伞就干等的飞行员，正是永远看不到开伞的那些人；有一些办法可以帮助迟迟不开的伞衣，这些需要在出事之前就学会。备份伞充气时，用B失速或C失速抵消主伞的作用，让两顶伞不再互相较劲。做完这一步之后，如果还有高度，再去操控方向。</p><a class="src" href="../../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c7">Urs Haari<span>分析一次出错的开伞</span></a></details><details id="q-can-i-steer-a-non-steerable-reserve"><summary><h3>不可操控的备份伞能操控方向吗？</h3></summary><p>能稍微控制一点，而这可能就够了。把圆形或方形伞衣一侧的伞绳收进来，它就会往另一侧飘；Haari用这招来避开电线、房子或河流，而不是挑选降落点。有点风时效果更好。先在水面上空试试，因为第一次尝试不该是在真正需要的时候。</p><a class="src" href="../../episodes/snippet-a-reserve-parachute-trick-every-pilot-should-know.html#c1">Urs Haari<span>简介</span></a></details><details id="q-can-i-air-my-reserve-on-the-grass-before-repacking"><summary><h3>重新叠伞前，可以把备份伞摊在草地上晾吗？</h3></summary><p>不可以。备份伞的轻薄面料在刚割过的草地上折腾两三下就可能毁掉，而且要等伞衣挂在强光下才看得出损伤。Haari的做法是：在模拟器上把它拉出来，确认能拉得出；避开任何锋利边缘；把它用伞绳吊在室内晾48小时，然后按使用手册的方法叠好。</p><a class="src" href="../../episodes/urs-haari-the-real-truth-about-reserve-parachutes-a.html#c13">Urs Haari<span>协会应当在哪些方面介入</span></a></details><details id="q-is-a-thin-crumple-protector-as-safe-as-foam"><summary><h3>薄型溃缩式护背和泡沫护背一样安全吗？</h3></summary><p>Zsolt Ero认为，在关键的那一点上并不一样。它能通过峰值G坠落测试，但蜂窝结构在达到阈值之前毫无作用，然后一下子垮塌，以阶跃的形式把载荷传给身体。标准所依据的弹射座椅研究，把这种上升速率，即加加速度，与椎骨骨折联系在一起。泡沫和气囊是渐进压缩的，而较老的竞赛座袋都低于这个上限。</p><a class="src" href="../../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html#c10">Zsolt Ero<span>为什么平稳的缓停比强力的缓停更重要</span></a></details><details id="q-how-do-i-read-a-harness-test-report"><summary><h3>怎么看座袋测试报告？</h3></summary><p>每款认证座袋都公布了G值随时间变化的坠落测试曲线图。大多数飞行员查一下峰值就打住了。Ero建议看第一段上升的形状：平滑的曲线意味着弹簧式的护背，接近垂直的折角意味着溃缩结构，在垮掉之前什么也没做。峰值高低没有它来得多突然那么重要。</p><a class="src" href="../../episodes/watch-this-before-you-buy-a-paragliding-harness-a-talk.html#c11">Zsolt Ero<span>解读座袋测试报告</span></a></details><details id="q-can-i-fly-with-a-climbing-or-cycling-helmet"><summary><h3>可以戴攀岩头盔或骑行头盔飞行吗？</h3></summary><p>可以戴，但它不是飞行头盔。Christian Ciech说，让它们在徒步时保持凉爽的通风孔，直接过不了EN 966穿透测试，锋利的边缘还可能挂住伞绳。摩托车头盔不合适的原因则相反：飞几个小时太重，而且面罩和通风件的突出超过了标准允许的5 mm。</p><a class="src" href="../../episodes/helmet-safety-christian-ciech-icaro-2000.html#c5">Christian Ciech<span>徒步飞行中的攀岩头盔</span></a></details><details id="q-how-often-should-i-replace-my-helmet-and-carabiners"><summary><h3>头盔和主锁应该多久更换一次？</h3></summary><p>头盔：经历过任何真正的撞击后就要换；除此之外，五年期限是针对摔过又被丢在一边的头盔的建议，而不是对保养良好的头盔的硬性规定。主锁：铝材会在循环载荷下疲劳，且没有任何可见迹象，所以建议使用五年，特技飞行应更早更换，钢材也并非不会疲劳。接触含盐空气后要冲洗，存放在干燥处。</p><a class="src" href="../../episodes/carabiner-fatigue-finsterwalder-charly.html#c3">Finsterwalder &amp; Charly与Christian Ciech<span>污垢、盐水、晾干与存放</span></a></details><details id="q-why-does-a-paraglider-need-trimming-and-when"><summary><h3>滑翔伞为什么需要配平，什么时候做？</h3></summary><p>伞绳会随使用而缩短，分支绳结会收紧，所以一顶充气时偏快10到15 mm的新伞，会在最初几个小时里归零，之后逐渐偏慢。偏慢的竞赛伞爬升差，改出表现更差。Brett Janaway在飞行约20到30小时后做配平，待其稳定时再检查一次，而且绝不用螺旋俯冲给配平过的竞赛伞消高。如果伞飞得好，就别碰它。</p><a class="src" href="../../episodes/technical-masterclass-by-brett-janaway-science-of.html#c8">Brett Janaway<span>在现场判断配平</span></a></details></div></div></section><section class="k-sec bg k-next"><div class="nx"><a class="nx-main" href="meteorology.html"><span class="kicker">知识库下一篇</span><strong>气象</strong><em>飞行员如何在飞行前和飞行中读天：锋面、逆温、谷风和一天中的时机。</em><i>阅读 →</i></a><a class="nx-card" href="../library.html#s=Know%20Your%20Equipment"><span class="kicker">收听</span><strong>《了解你的装备》完整系列</strong><em>8期节目，共6小时39分钟，每期都有文字稿</em></a><a class="nx-card" href="risk-vs-reward.html"><span class="kicker">相关内容</span><strong>风险与回报</strong><em>何时抛备份伞，以及为什么要比你想的更早</em></a><a class="nx-card" href="flight-mechanics.html"><span class="kicker">相关内容</span><strong>飞行力学</strong><em>伞绳和配平究竟对伞翼起什么作用</em></a><a class="nx-card" href="mailto:aninder@paraglidingatlas.com?subject=Equipment%20question"><span class="kicker">提问</span><strong>有我们没回答到的问题？</strong><em>发给我们，在下一期AMA节目中解答</em></a></div></section>
+<script>
+/* Flight Mechanics: immersive layer. Ambient canvas, reading progress, reveal on
+   scroll, gentle parallax and a pointer light. Transform and opacity only, one
+   rAF per scroll, and it all stands down for prefers-reduced-motion. */
+(function () {
+  var d = document, root = d.documentElement;
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var atm = d.createElement("div"); atm.className = "kb-atmos"; atm.setAttribute("aria-hidden", "true");
+  atm.innerHTML = '<i class="g1"></i><i class="g2"></i><i class="g3"></i>'; d.body.insertBefore(atm, d.body.firstChild);
+  var bar = d.createElement("div"); bar.className = "kb-progress"; bar.setAttribute("aria-hidden", "true"); d.body.appendChild(bar);
+
+  if ("IntersectionObserver" in window && !reduce) {
+    root.classList.add("kr-on");
+    var groups = [".k-head", ".band .l", ".band .r", ".bf-q", ".band-draw", ".check", ".tk-lab", ".tk-row .cardx",
+                  ".faq-l", ".faq-r details", ".nx a", "#episodes .ep-tile"];
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var el = e.target; el.classList.add("in"); io.unobserve(el);
+        /* hand the element back to its own hover transforms once it has arrived */
+        setTimeout(function () { el.classList.remove("kr"); el.style.removeProperty("--d"); }, 1900);
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+    groups.forEach(function (sel) {
+      var list = d.querySelectorAll(sel), parents = [];
+      Array.prototype.forEach.call(list, function (el) {
+        var p = el.parentNode, i = parents.indexOf(p); if (i < 0) { parents.push(p); p._kri = 0; }
+        el.classList.add("kr"); el.style.setProperty("--d", Math.min(p._kri++ * 0.07, 0.42) + "s"); io.observe(el);
+      });
+    });
+    Array.prototype.forEach.call(d.querySelectorAll(".bf-media, .band-draw"), function (el) { el.classList.add("kr-wipe"); if (!el.classList.contains("kr")) { el.classList.add("kr"); io.observe(el); } });
+  }
+
+  var nums = Array.prototype.slice.call(d.querySelectorAll(".band .num")), ticking = false;
+  function frame() {
+    ticking = false;
+    var y = window.scrollY || root.scrollTop, vh = window.innerHeight, h = root.scrollHeight - vh;
+    root.style.setProperty("--p", h > 0 ? Math.min(1, y / h).toFixed(4) : 0);
+    if (reduce) return;
+    atm.style.setProperty("--gy", (-(y * 0.08) % 60).toFixed(1) + "px");
+    atm.style.setProperty("--g1", (Math.sin(y / 1300) * 22 * vh / 100).toFixed(1) + "px");
+    atm.style.setProperty("--g2", (Math.cos(y / 1700) * 18 * vh / 100 + y * 0.02 % 1).toFixed(1) + "px");
+    atm.style.setProperty("--g3", (Math.sin(y / 2100) * 12 * window.innerWidth / 100).toFixed(1) + "px");
+    if (y < vh * 1.2) { root.style.setProperty("--hy", (y * 0.16).toFixed(1) + "px"); root.style.setProperty("--hs", (1 + y * 0.00007).toFixed(4)); }
+    for (var i = 0; i < nums.length; i++) {
+      var r = nums[i].parentNode.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) continue;
+      nums[i].style.setProperty("--py", ((r.top - vh * 0.5) * -0.09).toFixed(1) + "px");
+    }
+  }
+  window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, { passive: true });
+  window.addEventListener("resize", frame, { passive: true }); frame();
+
+  d.addEventListener("pointermove", function (e) {
+    var c = e.target.closest && e.target.closest(".cardx, .nx a, .check"); if (!c) return;
+    var r = c.getBoundingClientRect(); c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px");
+  }, { passive: true });
+})();
+</script>
+
+<!--i18n--><div class="v4-i18n-note" role="note"><p>译自英文。 <a href="../../knowledge-base/know-your-equipment.html" hreflang="en" lang="en">阅读英文页面</a><span aria-hidden="true"> · </span><a href="../../corrections.html">报告翻译错误</a></p><p class="v4-i18n-bind">我们的条款、隐私和安全页面为英文版。 以英文版本为准。</p></div><!--/i18n-->
+</main>
+</div><!-- /.page-wrap -->
+
+<footer><!--v4f-->
+  <div class="footer-content v4f-on">
+  <div class="footer-top">
+    <div class="footer-col footer-brand">
+      <a href="../index.html" class="wordmark" aria-label="Paragliding Atlas，首页"><img src="../../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100" loading="lazy"></a>
+      <p class="footer-tagline">Touch The Sky With Glory</p>
+      <p class="footer-addr">Paragliding Atlas · Org. nr 937116934<br>Olav Troviks Vei M 68, 0864 Oslo, 挪威</p>
+    </div>
+    <div class="footer-col">
+      <h2>收听</h2>
+      <a href="../podcast.html">播客</a>
+      <a href="../library.html">节目库</a>
+      <a href="../tags.html">主题</a>
+      <a href="../knowledge-base.html">知识库</a>
+    </div>
+    <div class="footer-col">
+      <h2>和我们一起飞</h2>
+      <a href="../destinations/kenya.html">肯尼亚</a>
+      <a href="../destinations/india.html">印度</a>
+      <a href="../destinations/panchgani.html">Panchgani</a>
+      <a href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">预约通话</a>
+    </div>
+    <div class="footer-col">
+      <h2>Atlas</h2>
+      <a href="../about.html">关于</a>
+      <a href="../mission.html">使命</a>
+      <a href="../partners.html">与我合作</a>
+      <a href="../media.html">媒体</a>
+      <a href="../../safety-and-disclosure.html" hreflang="en" title="以英文版本为准。">安全与披露<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+    </div>
+    <div class="footer-col">
+      <h2>法律</h2>
+      <a href="../../terms.html" hreflang="en" title="以英文版本为准。">条款<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../../privacy-policy.html" hreflang="en" title="以英文版本为准。">隐私<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../../participant-agreement.html" hreflang="en" title="以英文版本为准。">参与者协议<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../corrections.html">更正</a>
+    </div>
+  </div>
+  <div class="v4f-k"><span class="footer-listen-label">收听平台</span></div>
+  <div class="footer-bottom v4f">
+    <div class="v4f-ls"><a href="https://www.youtube.com/@ParaglidingAtlas" target="_blank" rel="noopener">YouTube</a><a href="https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec" target="_blank" rel="noopener">Spotify</a><a href="https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445" target="_blank" rel="noopener">Castbox</a><a href="https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast" target="_blank" rel="noopener">Podbean</a><a href="https://www.patreon.com/cw/ParaglidingAtlas" target="_blank" rel="noopener">Patreon</a></div>
+    <div class="v4f-lg"><a href="../../cookie-policy.html" hreflang="en" title="以英文版本为准。">Cookie<span class="v4-en" lang="en" aria-hidden="true">EN</span></a><a href="../sitemap.html">网站地图</a><span>© Paragliding Atlas <span data-year>2026</span></span></div>
+  </div>
+  </div>
+<!--/v4f-->
+</footer>
+
+<script src="../../script.js?v=f322c4be"></script>
+<script src="../../episode-modal.js?v=686edaca"></script>
+<!-- nav-menu -->
+<script defer src="../../nav-menu.js?v=001fbbf6"></script>
+<!-- /nav-menu -->
+<!--v4e:open--><script>(function(){function open(){var id=decodeURIComponent(location.hash.slice(1)),el=id&&document.getElementById(id);if(el&&el.tagName==="DETAILS")el.open=true;}open();window.addEventListener("hashchange",open);})();</script><!--/v4e:open-->
+</body>
+</html>

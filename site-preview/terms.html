@@ -81,11 +81,73 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/dm-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css?v=1f73ef11">
-<link rel="stylesheet" href="styles.css?v=0f20df0d">
-<link rel="stylesheet" href="assets/v4/v2.css?v=bc2f01e8">
-<link rel="stylesheet" href="policies.css?v=255207ee">
+<link rel="stylesheet" href="styles.css?v=1801ed60">
+<link rel="stylesheet" href="assets/v4/v2.css?v=bb99878b">
+<link rel="stylesheet" href="policies.css?v=5ef7cc87">
+<!--v4p:polish--><style>html.v4-toc .pol-toc::after{content:"";position:absolute;left:-2px;top:0;width:2px;height:var(--f,0px);background:var(--orange);box-shadow:0 0 10px rgba(255,117,23,.5)}html.v4-toc .pol-toc a{transition:color .3s var(--ease)}html.v4-toc .pol-toc a.done{color:var(--gray-light)}html.v4-toc .pol-toc a.on{color:var(--white)}@media (max-width:59.99rem){html.v4-toc .pol-toc::after{display:none}}</style><script>(function () {
+  var d = document, html = d.documentElement;
+  /* below 60rem the list folds into "On this page · N sections" (policies.css): the class is set here, in the head,
+     before the page paints, so the long list never shows and then shuts; without this script the list stays open */
+  html.classList.add('v4-tocc');
+  function fold(toc, open) {
+    toc.classList.toggle('is-open', open);
+    var b = toc.querySelector('.pol-toc-b');
+    if (b) b.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  d.addEventListener('click', function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var b = t.closest('.pol-toc-b');
+    if (b) { fold(b.closest('.pol-toc'), !b.closest('.pol-toc').classList.contains('is-open')); return; }
+    /* a section picked from the open list: the list folds first, so the page lands on the section and not a list's
+       height above it */
+    var a = t.closest('.pol-toc a[href^="#"]');
+    if (a && a.closest('.pol-toc').classList.contains('is-open')) fold(a.closest('.pol-toc'), false);
+    /* Print / Save as PDF (the side column, the agreement): the browser's print, which offers Save as PDF */
+    if (t.closest('[data-print]')) { e.preventDefault(); window.print(); }
+  });
+  d.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var toc = d.querySelector('.pol-toc.is-open');
+    if (toc && toc.contains(d.activeElement)) { fold(toc, false); toc.querySelector('.pol-toc-b').focus(); }
+  });
+  function ready(f) { if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', f); else f(); }
+  ready(function () {
+    var toc = d.querySelector('.pol-toc'), body = d.querySelector('.pol-body');
+    var links = toc ? [].slice.call(toc.querySelectorAll('a[href^="#"]')) : [];
+    var heads = links.map(function (a) { return d.getElementById(a.getAttribute('href').slice(1)); });
+    if (!body || !links.length || heads.some(function (h) { return !h; })) return;
+    html.classList.add('v4-toc');
+    var raf = 0, cur = -2;
+    function tick() {
+      raf = 0;
+      var line = window.innerHeight * 0.35, i = -1, tops = heads.map(function (h) { return h.getBoundingClientRect().top; });
+      tops.forEach(function (tp, k) { if (tp <= line) i = k; });
+      var bb = body.getBoundingClientRect(), f;
+      if (i < 0) {
+        f = links[0].offsetTop * Math.min(1, Math.max(0, (line - bb.top) / Math.max(1, tops[0] - bb.top)));
+      } else {
+        var end = i + 1 < tops.length ? tops[i + 1] : bb.bottom;
+        var fr = Math.min(1, Math.max(0, (line - tops[i]) / Math.max(1, end - tops[i])));
+        var a = links[i], nx = links[i + 1];
+        f = a.offsetTop + fr * ((nx ? nx.offsetTop : toc.offsetHeight) - a.offsetTop);
+      }
+      toc.style.setProperty('--f', f.toFixed(1) + 'px');
+      if (i !== cur) {
+        links.forEach(function (a, k) {
+          a.classList.toggle('on', k === i); a.classList.toggle('done', k < i);
+          if (k === i) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+        });
+        cur = i;
+      }
+    }
+    window.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
+    window.addEventListener('resize', function () { if (!raf) raf = requestAnimationFrame(tick); });
+    tick();
+  });
+})();</script><!--/v4p:polish-->
 <!-- site-schema -->
 <script type="application/ld+json">
 {
@@ -138,8 +200,8 @@ setTimeout(show,500)})();</script><!--/v4ld-->
  ]
 }
 </script>
-<!-- /site-schema --><script src="assets/v4/v2.js?v=65d2113c"></script>
-<script src="assets/v4/v2-immersive.js?v=edb42602"></script>
+<!-- /site-schema --><script defer src="assets/v4/v2.js?v=f83a077a"></script>
+<script src="assets/v4/v2-immersive.js?v=5241f4af"></script>
 <!-- app --><link rel="manifest" href="assets/v4/manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -187,6 +249,8 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <div class="pol-wrap">
   <nav class="pol-toc" aria-label="On this page">
     <h2>On This Page</h2>
+    <button type="button" class="pol-toc-b" aria-expanded="false" aria-controls="pol-toc-l"><span>On this page</span><span class="pol-toc-n"><span aria-hidden="true">&middot; </span>15 sections</span></button>
+    <div class="pol-toc-l" id="pol-toc-l">
     <a href="#who">Who we are</a>
     <a href="#package">Package travel rights</a>
     <a href="#booking">Booking and payment</a>
@@ -202,11 +266,12 @@ setTimeout(show,500)})();</script><!--/v4ld-->
     <a href="#data">Your personal data</a>
     <a href="#law">Governing law</a>
     <a href="#changes">Changes to these terms</a>
+    </div>
   </nav>
   <div class="pol-body">
 
 <h2 id="who">1. Who We Are</h2>
-<p>Paragliding Atlas is a paragliding travel and media company registered in Norway. Organisasjonsnummer 937116934, Olav Troviks Vei M 68, Oslo, Norway. In these terms "we", "us" and "our" mean Paragliding Atlas, and "you" means the person making a booking and every participant named on it.</p>
+<p>Paragliding Atlas is a paragliding travel and media company registered in Norway. Organisasjonsnummer 937116934, Olav Troviks Vei M 68, Oslo, Norway. In these terms “we”, “us” and “our” mean Paragliding Atlas, and “you” means the person making a booking and every participant named on it.</p>
 <p>These terms apply to guided paragliding trips we organise. They do not restrict any right you have under Norwegian or EU consumer law that cannot be restricted by agreement.</p>
 
 <h2 id="package">2. Package Travel Rights</h2>
@@ -219,7 +284,7 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <ul>
   <li>A <strong>deposit is due with your registration materials</strong> and secures your place.</li>
   <li>The <strong>full balance is due 120 days before departure</strong>.</li>
-  <li>If the balance has not reached us by that 120 day deadline, you risk forfeiting your funds and your place on the tour.</li>
+  <li>If the balance has not reached us by that 120-day deadline, you risk forfeiting your funds and your place on the tour.</li>
 </ul>
 <p>You may pay by any lawful means. If you send money by electronic bank transfer you are responsible for the transfer fees, so that we receive the full amount shown on your invoice, in the currency shown on your invoice.</p>
 
@@ -273,7 +338,7 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <p><strong>Minimum requirement.</strong> Unless the trip page states otherwise, you need an IPPI 2, APPI or equivalent national rating, and you must be able to launch yourself and land out on your own. Tell us honestly about your experience, recency and fitness when you book. We may refuse or end participation if we judge, at our sole discretion, that a participant is not safe to fly with the group, is unfit, or is affecting the safety or enjoyment of others. Where we do that for good reason, no refund is due.</p>
 
 <h2 id="insurance">8. Insurance Is Mandatory</h2>
-<p>You must hold travel and accident insurance that covers paragliding as an activity, at the altitudes flown on the trip, and that includes helicopter search and rescue, mountain rescue, medical treatment and repatriation. Cover that excludes air sports is not sufficient, and a policy that covers "adventure sports" generally often excludes paragliding, so read the wording.</p>
+<p>You must hold travel and accident insurance that covers paragliding as an activity, at the altitudes flown on the trip, and that includes helicopter search and rescue, mountain rescue, medical treatment and repatriation. Cover that excludes air sports is not sufficient, and a policy that covers “adventure sports” generally often excludes paragliding, so read the wording.</p>
 <p>We may ask for proof of cover before departure and may refuse participation without it. You remain responsible for rescue and medical costs your policy does not meet.</p>
 
 <h2 id="liability">9. Our Responsibility To You</h2>
@@ -293,7 +358,7 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 
 <h2 id="complaints">12. If Something Goes Wrong</h2>
 <p>Tell your guide at the time, so we have the chance to fix it while you are still on the trip. If it cannot be resolved there, write to us at <a href="mailto:aninder@paraglidingatlas.com">aninder@paraglidingatlas.com</a> and we will reply within a reasonable time.</p>
-<p>If we cannot settle it between us, you can bring the matter to the Norwegian Package Travel Complaints Board, Pakkereisenemnda. If you live elsewhere in the EEA you may also use the European Commission's online dispute resolution platform, and you keep the right to bring proceedings in the courts of the country where you live.</p>
+<p>If we cannot settle it between us, you can bring the matter to the Norwegian Package Travel Complaints Board, Pakkereisenemnda. If you live elsewhere in the EEA you may also use the European Commission’s online dispute resolution platform, and you keep the right to bring proceedings in the courts of the country where you live.</p>
 
 <h2 id="data">13. Your Personal Data</h2>
 <p>How we handle your data is set out in our <a href="privacy-policy.html">Privacy Policy</a>. In short, we collect what we need to run your booking and to keep you safe on the trip, including emergency contact and relevant medical information, and we do not sell it to anyone.</p>
@@ -310,9 +375,25 @@ setTimeout(show,500)})();</script><!--/v4ld-->
   <p>Email <a href="mailto:aninder@paraglidingatlas.com">aninder@paraglidingatlas.com</a>, or write to Paragliding Atlas, Olav Troviks Vei M 68, Oslo, Norway.</p>
 </div>
   </div>
+  <!--v4p:side--><aside class="pol-side" aria-label="This document">
+    <dl class="pol-facts">
+      <div><dt>Last updated</dt><dd>11 September 2026</dd></div>
+      <div><dt>Contact</dt><dd><a href="mailto:aninder@paraglidingatlas.com">aninder@paraglidingatlas.com</a></dd></div>
+    </dl>
+    <button type="button" class="btn-lines pol-print" data-print>Print / Save as PDF</button>
+    <nav class="pol-docs" aria-label="Policies">
+      <h2>Policies</h2>
+      <a href="terms.html" aria-current="page">Terms</a>
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="cookie-policy.html">Cookies</a>
+      <a href="participant-agreement.html">Participant Agreement</a>
+      <a href="safety-and-disclosure.html">Safety &amp; Disclosure</a>
+      <a href="corrections.html">Corrections</a>
+    </nav>
+  </aside><!--/v4p:side-->
 </div>
 
-<section class="v4-next"><div class="v4-next-in"><span class="kit-kicker">Ready To Touch The Sky With Glory?</span><a class="v4-next-a" href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a free <span class="v4-nw">30-minute</span>, no obligation virtual call <i aria-hidden="true">&rarr;</i></a></div></section>
+<section class="v4-next"><div class="v4-next-in"><span class="kit-kicker">Ready To Touch The Sky With Glory?</span><a class="v4-next-a" href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a free <span class="v4-nw">30-minute</span>, no obligation virtual <span class="v4-nw">call&nbsp;<i aria-hidden="true">&rarr;</i></span></a></div></section>
 </main>
 </div><!-- /.page-wrap -->
 

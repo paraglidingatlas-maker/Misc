@@ -19,9 +19,10 @@
  *
  * The 13 episodes with no publish date are YouTube-only videos that never went
  * out on the podcast feed. On a date sort they are grouped at the end in both
- * directions rather than being treated as very old or very new, and the bar
- * says so, because silently scattering undated items through a date-ordered
- * list makes the order look wrong.
+ * directions rather than being treated as very old or very new, because
+ * scattering undated items through a date-ordered list makes the order look
+ * wrong. The bar no longer prints a note about them (audit 2.10: a note about
+ * the data, not something a visitor needs).
  */
 (function () {
   "use strict";
@@ -33,7 +34,6 @@
   if (items.length < 2) return;            // nothing to sort
 
   var dated = items.filter(function (li) { return li.getAttribute("data-date"); });
-  var undatedCount = items.length - dated.length;
   var canSortByDate = dated.length > 1;
 
   function val(li, attr) { return li.getAttribute(attr) || ""; }
@@ -88,15 +88,6 @@
     bar.appendChild(b);
     return b;
   });
-
-  if (canSortByDate && undatedCount > 0) {
-    var note = document.createElement("span");
-    note.className = "tg-sort-note";
-    note.textContent = undatedCount === 1
-      ? "1 episode has no publish date and stays last on date sorts"
-      : undatedCount + " episodes have no publish date and stay last on date sorts";
-    bar.appendChild(note);
-  }
 
   // A live region so a screen reader hears that the order changed. Without it
   // the reordering is completely silent and the buttons appear to do nothing.

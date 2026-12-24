@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<!--v4ld--><style>.v4ld{position:fixed;inset:0;z-index:2147483000;color:#f6f4f4;opacity:0;transition:opacity .3s cubic-bezier(.16,1,.3,1)}.v4ld.on{opacity:1}.v4ld svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.v4ld-a,.v4ld-b{position:absolute;left:0;right:0;background:#141519;transition:transform .75s cubic-bezier(.16,1,.3,1)}.v4ld-a{top:0}.v4ld-b{bottom:0}.v4ld.open .v4ld-a{transform:translateY(-101%)}.v4ld.open .v4ld-b{transform:translateY(101%)}.v4ld svg,.v4ld-n,.v4ld-p,.v4ld-w{transition:opacity .35s}.v4ld.open svg,.v4ld.open .v4ld-n,.v4ld.open .v4ld-p,.v4ld.open .v4ld-w{opacity:0}.v4ld-n{position:absolute;left:0;right:0;top:27%;text-align:center;padding:0 16px;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.5em;text-indent:.5em;text-transform:uppercase}.v4ld-n small{display:block;margin-top:1.1em;font-size:10px;letter-spacing:.32em;text-indent:.32em;color:#8d8c92}.v4ld-p{position:absolute;font:11px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;color:#c9c7cc;transform:translate(10px,-170%);font-variant-numeric:tabular-nums;white-space:nowrap}.v4ld-p i{font-style:normal;color:#8d8c92}.v4ld-w{position:absolute;left:0;right:0;top:12%;text-align:center;font:800 min(25vw,23rem)/1 Poppins,system-ui,sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(246,244,244,.32);white-space:nowrap}.v4ld-n{text-wrap:balance}@media (max-width:700px){.v4ld-w{top:18%}.v4ld-n{letter-spacing:.3em;text-indent:.3em}.v4ld-n small{letter-spacing:.2em;text-indent:.2em}}</style><script type="application/json" id="v4ld-c">{"k":"page","n":"Colabora conmigo"}</script><script>(function(){var d=document,w=window,C=JSON.parse(d.getElementById("v4ld-c").textContent);
+try{if(sessionStorage.getItem("v4ld"))return}catch(e){}
+var ready=false,tR=0,fi=null,el,t0,tl,raf=0,P=0,Pr=-1,reduce=w.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function go(){if(!ready){ready=true;tR=performance.now()}}
+function first(){var a=d.body?d.body.querySelectorAll("img,video[poster]"):[];for(var i=0;i<a.length;i++){var x=a[i];if(x.closest("nav")||(x.tagName=="IMG"&&x.loading=="lazy"))continue;return x}return null}
+function watch(){if(watch.on||d.readyState=="loading")return;watch.on=1;var x=first();if(!x){go();return}
+ if(x.tagName=="VIDEO"){fi=new Image();fi.src=x.poster}else fi=x;
+ if(fi.decode)fi.decode().then(go,go);else if(fi.complete)go();else{fi.addEventListener("load",go);fi.addEventListener("error",go)}}
+d.addEventListener("readystatechange",watch);w.addEventListener("load",go);watch();
+function share(){var im=d.images,n=0,k=0;for(var i=0;i<im.length;i++){if(im[i].loading=="lazy")continue;n++;if(im[i].complete)k++}
+ var f=d.fonts&&d.fonts.status=="loaded"?1:0;return Math.min(.9,(k+f+(d.readyState!="loading"?1:0))/(n+2))}
+function ns(t,a){var e=d.createElementNS("http://www.w3.org/2000/svg",t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function show(){if(ready)return;try{sessionStorage.setItem("v4ld","1")}catch(e){}
+ el=d.createElement("div");el.className="v4ld";el.setAttribute("role","status");el.setAttribute("aria-label","Loading");
+ var W=1000,H=600,s=ns("svg",{viewBox:"0 0 1000 600",preserveAspectRatio:"none","aria-hidden":"true"}),line,len=0,cols=[],tipY=360,x0=0,x1=1000;
+ if(C.k=="trip"){var pts=C.r||[],dd="";if(pts.length){for(var i=0;i<pts.length;i++)dd+=(i?"L":"M")+(i/(pts.length-1)*1000).toFixed(1)+" "+(400-pts[i]*150).toFixed(1)}else dd="M0 360L1000 360";
+  line=ns("path",{d:dd,fill:"none",stroke:"#ff7517","stroke-width":"1.2","stroke-linejoin":"round"});s.appendChild(line)}
+ else if(C.k=="home"){tipY=560;x0=50;x1=950;s.appendChild(ns("line",{x1:50,y1:560,x2:950,y2:560,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  line=ns("line",{x1:50,y1:560,x2:50,y2:560,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ else if(C.k=="listen"){tipY=520;x0=60;x1=940;s.appendChild(ns("line",{x1:60,y1:520,x2:940,y2:520,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  (C.c||[]).forEach(function(c){var l=ns("line",{x1:60+c[0]*880,x2:60+c[0]*880,y1:520,y2:520,stroke:"#ff7517","stroke-width":"1.2","vector-effect":"non-scaling-stroke"});l._h=c[1];l._x=60+c[0]*880;s.appendChild(l);cols.push(l)})}
+ else{tipY=360;x0=300;x1=700;line=ns("line",{x1:300,y1:360,x2:300,y2:360,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ var cut=(C.k=="trip"?400:tipY)/6,A=d.createElement("div"),B=d.createElement("div");A.className="v4ld-a";B.className="v4ld-b";A.style.height=cut+"%";B.style.height=(100-cut)+"%";el.appendChild(A);el.appendChild(B);
+ el.appendChild(s);
+ if(C.k=="home"&&C.w){var wd=d.createElement("div");wd.className="v4ld-w";wd.setAttribute("aria-hidden","true");wd.textContent=C.w;el.appendChild(wd)}
+ var nm=d.createElement("div");nm.className="v4ld-n";nm.textContent=C.n;if(C.f){var sm=d.createElement("small");sm.textContent=C.f;nm.appendChild(sm)}if(C.k!="home")el.appendChild(nm);
+ var pc=d.createElement("div");pc.className="v4ld-p";pc.setAttribute("aria-hidden","true");el.appendChild(pc);
+ (d.body||d.documentElement).appendChild(el);if(line&&line.getTotalLength&&C.k=="trip"){len=line.getTotalLength();line.style.strokeDasharray=len;line.style.strokeDashoffset=len}
+ el.addEventListener("click",out);requestAnimationFrame(function(){el.classList.add("on")});t0=tl=performance.now();
+ function frame(now){var t=now-t0,k=0,x;
+  if(!ready&&fi&&fi.complete&&fi.naturalWidth)go();
+  if(!ready){var a=Math.max(share(),.9*(1-Math.exp(-t/700)));P=reduce?a:P+(a-P)*(1-Math.exp(-Math.max(0,now-tl)/120))}
+  else{if(Pr<0)Pr=P;k=Math.min(1,Math.max(0,(now-tR)/300));P=reduce||k>=1?1:Pr+(1-Pr)*(1-Math.pow(1-k,3))}
+  tl=now;
+  if(C.k=="trip"){line.style.strokeDashoffset=(len*(1-P)).toFixed(1);var pt=line.getPointAtLength(len*P);x=pt.x;tipY=pt.y}
+  else if(C.k=="listen"){x=x0+(x1-x0)*P;cols.forEach(function(l){var k=Math.max(0,Math.min(1,(x-l._x)/80));l.setAttribute("y2",(520-l._h*170*(1-Math.pow(1-k,3))).toFixed(1))})}
+  else{x=x0+(x1-x0)*P;line.setAttribute("x2",x.toFixed(1))}
+  pc.style.left="min("+(x/10)+"%,calc(100% - 3.5rem))";pc.style.top=(tipY/6)+"%";pc.innerHTML=Math.round(P*100)+"<i>%</i>";
+  if((ready&&k>=1)||t>1500){out();return}raf=requestAnimationFrame(frame)}
+ raf=requestAnimationFrame(frame)}
+function out(){if(!el||el._out)return;el._out=1;cancelAnimationFrame(raf);
+ if(reduce)el.classList.remove("on");else el.classList.add("open");setTimeout(function(){if(el&&el.parentNode)el.parentNode.removeChild(el)},reduce?350:850)}
+setTimeout(show,500)})();</script><!--/v4ld-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colabora conmigo: Paragliding Atlas</title>
+<meta name="description" content="Patrocina el pódcast, el boletín, los vídeos o las expediciones de Paragliding Atlas y trabaja directamente con Aninder Singh para llegar a pilotos que vienen aquí a aprender.">
+<link rel="canonical" href="https://paraglidingatlas.com/es/partners.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Colabora conmigo">
+<meta property="og:description" content="Patrocina el pódcast, el boletín, los vídeos o las expediciones de Paragliding Atlas y trabaja directamente con Aninder Singh para llegar a pilotos que vienen aquí a aprender.">
+<meta property="og:image" content="https://paraglidingatlas.com/assets/images/pod-hero-gemona.jpg">
+<meta property="og:url" content="https://paraglidingatlas.com/es/partners.html">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://paraglidingatlas.com/partners.html#webpage",
+  "name": "Partner With Me",
+  "url": "https://paraglidingatlas.com/es/partners.html",
+  "description": "Sponsor the Paragliding Atlas podcast, newsletter, videos or expeditions, and work directly with Aninder Singh to reach pilots who come here to learn.",
+  "isPartOf": {
+    "@id": "https://paraglidingatlas.com/#website"
+  },
+  "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+  },
+  "inLanguage": "es",
+  "dateModified": "2026-09-25"
+}
+</script>
+<link rel="icon" type="image/png" href="../assets/v4/img/favicon-96.png">
+<link rel="apple-touch-icon" href="../assets/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#141519">
+<link rel="alternate" type="application/rss+xml" title="Pódcast de Paragliding Atlas" href="https://anchor.fm/s/ed1344d8/podcast/rss">
+<link rel="preload" href="../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts.css?v=1f73ef11">
+<link rel="stylesheet" href="../styles.css?v=1801ed60">
+<link rel="stylesheet" href="../assets/v4/v2.css?v=bb99878b"><!--v4u-css--><style>@media (max-width:760px){html body :is(.pw-node,.band .chips .lab){font-size:var(--fs-micro)}}</style><!--/v4u-css-->
+<style>/* v4p: Partner With Me, less but better (owner, 20 Oct 2026). tools/v4_partners.py writes this block whole.
+   One story: the handshake opens it, still; the four audience figures stand big and still on the page's dark,
+   the episodes wait in two still rows the visitor can swipe; the name
+   flies; the record attempt; then the flight line, the page's one moment, eased with weight, through the four
+   formats and the trust; the form closes it over the blurred handshake. One curve; numerals in the display
+   face; colours only through the tokens and color-mix(). */
+
+/* the site's time-of-day tokens: nothing on this page draws with them (the footer's glow is off, below), so
+   they change at once instead of blending for two seconds on arrival */
+:root{transition:none;}
+
+/* one curve: every transition and animation in the page and its footer eases on --ease (the header and the
+   menu keep their own); the :is() carries an id, so this outranks the class rules it corrects */
+:is(#v4-main,footer),:is(#v4-main,footer) *,:is(#v4-main,footer) *::before,:is(#v4-main,footer) *::after{transition-timing-function:var(--ease);animation-timing-function:var(--ease);}
+
+/* the opening: the handshake holds still, there at first paint, and dissolves into the page's dark on its
+   left, top and foot in eased steps; the hero is the first screen under the header (93px), so the figures
+   start below it */
+.pw-hero{--pw-top:93px;position:relative;min-height:calc(100svh - var(--pw-top));display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate;}
+.pw-hero-photo{position:absolute;inset:0 0 0 auto;width:66%;z-index:-1;overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,color-mix(in srgb,var(--bg) 4.3%,transparent) 3.5%,color-mix(in srgb,var(--bg) 15.6%,transparent) 7%,color-mix(in srgb,var(--bg) 31.6%,transparent) 10.5%,color-mix(in srgb,var(--bg) 50%,transparent) 14%,color-mix(in srgb,var(--bg) 68.4%,transparent) 17.5%,color-mix(in srgb,var(--bg) 84.4%,transparent) 21%,color-mix(in srgb,var(--bg) 95.7%,transparent) 24.5%,var(--bg) 28%),linear-gradient(180deg,transparent 0%,color-mix(in srgb,var(--bg) 4.3%,transparent) 2.75%,color-mix(in srgb,var(--bg) 15.6%,transparent) 5.5%,color-mix(in srgb,var(--bg) 31.6%,transparent) 8.25%,color-mix(in srgb,var(--bg) 50%,transparent) 11%,color-mix(in srgb,var(--bg) 68.4%,transparent) 13.75%,color-mix(in srgb,var(--bg) 84.4%,transparent) 16.5%,color-mix(in srgb,var(--bg) 95.7%,transparent) 19.25%,var(--bg) 22%),linear-gradient(0deg,transparent 0%,color-mix(in srgb,var(--bg) 4.3%,transparent) 5.25%,color-mix(in srgb,var(--bg) 15.6%,transparent) 10.5%,color-mix(in srgb,var(--bg) 31.6%,transparent) 15.75%,color-mix(in srgb,var(--bg) 50%,transparent) 21%,color-mix(in srgb,var(--bg) 68.4%,transparent) 26.25%,color-mix(in srgb,var(--bg) 84.4%,transparent) 31.5%,color-mix(in srgb,var(--bg) 95.7%,transparent) 36.75%,var(--bg) 42%);-webkit-mask-composite:source-in,source-in;
+  mask-image:linear-gradient(90deg,transparent 0%,color-mix(in srgb,var(--bg) 4.3%,transparent) 3.5%,color-mix(in srgb,var(--bg) 15.6%,transparent) 7%,color-mix(in srgb,var(--bg) 31.6%,transparent) 10.5%,color-mix(in srgb,var(--bg) 50%,transparent) 14%,color-mix(in srgb,var(--bg) 68.4%,transparent) 17.5%,color-mix(in srgb,var(--bg) 84.4%,transparent) 21%,color-mix(in srgb,var(--bg) 95.7%,transparent) 24.5%,var(--bg) 28%),linear-gradient(180deg,transparent 0%,color-mix(in srgb,var(--bg) 4.3%,transparent) 2.75%,color-mix(in srgb,var(--bg) 15.6%,transparent) 5.5%,color-mix(in srgb,var(--bg) 31.6%,transparent) 8.25%,color-mix(in srgb,var(--bg) 50%,transparent) 11%,color-mix(in srgb,var(--bg) 68.4%,transparent) 13.75%,color-mix(in srgb,var(--bg) 84.4%,transparent) 16.5%,color-mix(in srgb,var(--bg) 95.7%,transparent) 19.25%,var(--bg) 22%),linear-gradient(0deg,transparent 0%,color-mix(in srgb,var(--bg) 4.3%,transparent) 5.25%,color-mix(in srgb,var(--bg) 15.6%,transparent) 10.5%,color-mix(in srgb,var(--bg) 31.6%,transparent) 15.75%,color-mix(in srgb,var(--bg) 50%,transparent) 21%,color-mix(in srgb,var(--bg) 68.4%,transparent) 26.25%,color-mix(in srgb,var(--bg) 84.4%,transparent) 31.5%,color-mix(in srgb,var(--bg) 95.7%,transparent) 36.75%,var(--bg) 42%);mask-composite:intersect;}
+.pw-hero-photo picture{display:block;width:100%;height:100%;}
+.pw-hero-photo img{width:100%;height:100%;object-fit:cover;object-position:52% 40%;}
+/* one edge for the whole page, the logo's (audit 22 Dec 2026, 1.9: Partners used six, from 66 to 198px at 1440): each
+   column's padding sits inside its width, so the width is the measure plus the two paddings, and the words start on
+   var(--edge-x) at every width (with the measure alone they sat at 134px under a logo at 70 on a 1440 screen) */
+.pw-hero-copy{position:relative;max-width:calc(var(--measure) + 2 * var(--gutter));width:100%;margin:0 auto;padding:5.5rem var(--gutter) 2.2rem;}
+.pw-hero-copy .kicker{display:block;margin-bottom:1rem;}
+.pw-hero-copy h1{font-family:var(--font-display);font-weight:800;font-size:var(--fs-display);line-height:1.02;color:var(--white);margin:0 0 1.2rem;max-width:11ch;letter-spacing:-.01em;}
+.pw-hero-copy h1 em{font-style:normal;color:var(--orange);}
+.pw-hero-copy p{color:var(--gray-light);font-size:var(--fs-lead);line-height:1.75;max-width:30rem;margin:0 0 .9rem;}
+.pw-hero-copy p strong{color:var(--white);font-weight:500;}
+.pw-caption{position:absolute;right:var(--edge-x);bottom:var(--sp-5);z-index:1;text-align:right;color:var(--white);font-size:var(--fs-small);
+  text-shadow:0 1px 2px color-mix(in srgb,var(--bg) 85%,transparent);}
+.pw-caption span{display:block;color:var(--orange-lite);font-size:var(--fs-micro);letter-spacing:.16em;text-transform:uppercase;margin-bottom:.25rem;}
+
+/* the audience: four figures, big and still, each under a hairline with its label beneath (the record page's
+   .wr-stats); each sized to its own column, so 100,000+ stays on one line at every width, with the columns'
+   gap (3rem four across, 2rem two by two) clear between it and 130+; the labels in small capitals, as on the
+   pushed page */
+.pw-stats{max-width:calc(var(--measure) + 2 * var(--gutter));margin:0 auto;padding:var(--sp-4) var(--gutter) 0;}
+.pw-figs{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-4);}
+@media (min-width:1100px){.pw-figs{grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--sp-4) var(--sp-5);}}
+.pw-figs > div{container-type:inline-size;min-width:0;display:flex;flex-direction:column-reverse;justify-content:flex-end;padding-top:var(--sp-3);border-top:1px solid var(--edge);}
+.pw-figs dd{margin:0;font-family:var(--font-display);font-weight:700;font-size:calc(var(--fs-display) * .95);font-size:min(calc(var(--fs-display) * .95),22.6cqi);
+  line-height:1;letter-spacing:-.04em;color:var(--white);font-variant-numeric:tabular-nums;white-space:nowrap;}
+.pw-figs dt{margin-top:.75rem;font-size:var(--fs-micro);font-weight:600;line-height:1.4;letter-spacing:.14em;text-transform:uppercase;color:var(--gray-light);}
+/* two by two, every label keeps two lines' room, so the four figures' boxes are one height whichever label wraps
+   (6.10: LONG-FORM INTERVIEWS took two lines on a phone and the others one) */
+@media (max-width:1099.98px){.pw-figs dt{min-height:2.8em;}}
+/* a link inside a sentence keeps the line as it is and still takes a whole fingertip */
+.pw-note a,.pw-direct a{display:inline-block;padding:.75rem 0;margin:-.75rem 0;}
+
+/* the episodes: two still rows, each the visitor's own to swipe (a native scroll that snaps to a tile, its
+   bar hidden); nothing drifts. A tile takes its colour back under the pointer */
+.pw-reel{padding:clamp(2.2rem,5vw,3.4rem) 0 0;}
+.pw-reel-h{max-width:calc(var(--measure) + 2 * var(--gutter));margin:0 auto 1.2rem;padding:0 var(--gutter);display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;}
+.pw-reel-h p{margin:0;color:var(--gray-light);font-size:var(--fs-body-s);}
+.pw-reel-h a{color:var(--orange);font-size:var(--fs-small);text-decoration:none;}
+.pw-rows{display:flex;flex-direction:column;gap:8px;-webkit-mask-image:linear-gradient(90deg,transparent,var(--bg) 8%,var(--bg) 92%,transparent);mask-image:linear-gradient(90deg,transparent,var(--bg) 8%,var(--bg) 92%,transparent);}
+.pw-row{overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:var(--edge-x);scrollbar-width:none;}
+.pw-row::-webkit-scrollbar{display:none;}
+.pw-track{display:flex;gap:8px;width:max-content;padding-inline:var(--edge-x);}   /* the first tile on the edge */
+.pw-tile{flex:none;width:clamp(150px,15vw,240px);aspect-ratio:16/9;overflow:hidden;background:var(--card);border:1px solid var(--edge);scroll-snap-align:start;}
+.pw-tile img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) brightness(.75);transition:filter var(--dur-m) var(--ease);}
+.pw-tile:hover img,.pw-tile:focus-visible img{filter:none;}
+
+/* in the air: the Oslo festival photograph (owner, 28 Oct 2026), upright, so the band is a split: the words on
+   the page's dark at the left, the photograph standing on the right and dissolving into the dark at its left
+   edge; still, straight under the episodes (the rows' own 8px between), out of the page's dark at its top on a
+   short shade and back into it at its foot on a long one */
+.pw-air{position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:minmax(0,44fr) minmax(0,56fr);
+  align-items:end;min-height:clamp(560px,88vh,900px);margin-top:clamp(3rem,6vw,5rem);}
+/* the photograph dissolves into the dark at its left edge, and now at its top and foot too (audit 22 Dec 2026, 1.10:
+   it began and ended in straight lines under the reel and above the record) */
+.pw-air-photo{position:relative;grid-column:2;grid-row:1;align-self:stretch;z-index:-2;overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,var(--bg) 24%),linear-gradient(180deg,transparent,var(--bg) 12%,var(--bg) 88%,transparent);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,transparent 0,var(--bg) 24%),linear-gradient(180deg,transparent,var(--bg) 12%,var(--bg) 88%,transparent);mask-composite:intersect;}
+.pw-air-photo picture{display:block;width:100%;height:100%;}
+.pw-air-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 34%;display:block;}
+.pw-air::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(0deg,var(--bg) 0%,color-mix(in srgb,var(--bg) 95.7%,transparent) 3.25%,color-mix(in srgb,var(--bg) 84.4%,transparent) 6.5%,color-mix(in srgb,var(--bg) 68.4%,transparent) 9.75%,color-mix(in srgb,var(--bg) 50%,transparent) 13%,color-mix(in srgb,var(--bg) 31.6%,transparent) 16.25%,color-mix(in srgb,var(--bg) 15.6%,transparent) 19.5%,color-mix(in srgb,var(--bg) 4.3%,transparent) 22.75%,transparent 26%);}
+.pw-air-copy{grid-column:1;grid-row:1;width:100%;max-width:36rem;justify-self:end;padding:0 var(--gutter) clamp(2rem,6vw,4.5rem);}
+/* on a wide screen the band's words start on the edge, like every other section's (they stood at the right of their
+   column, at 122px under a logo at 70 on a 1440 screen): the grid is padded to the edge on its left, the words start
+   there; the photograph still runs to the right edge, and its caption ends on the page's edge (worked out on the
+   band's width, cqw, as the caption is in a column of its own) */
+@media (min-width:821px){
+  .pw-air{container-type:inline-size;padding-left:var(--edge-x);}
+  .pw-air .pw-air-copy{justify-self:start;padding-left:0;}
+  /* the band is padded by the edge on its left, so its own width (cqw) is the page's less that edge, and the edge
+     on the right works out to 100cqw less the measure */
+  .pw-air .pw-air-cap{padding-right:max(var(--gutter),calc(100cqw - var(--measure)));}
+}
+@media (min-width:1441px){ .pw-air .pw-air-cap{padding-right:var(--gutter);} }
+.pw-air-copy p+p{margin-top:.9rem;}
+.pw-air-cap{position:relative;z-index:1;grid-column:2;grid-row:2;margin:0;padding:.9rem var(--gutter) 0;text-align:right;color:var(--white);font-size:var(--fs-small);
+  text-shadow:0 1px 2px color-mix(in srgb,var(--bg) 85%,transparent);}
+.pw-air-cap span{display:block;color:var(--orange-lite);font-size:var(--fs-micro);letter-spacing:.16em;text-transform:uppercase;margin-bottom:.25rem;}
+.pw-air-copy .kicker{display:block;margin-bottom:.6rem;}
+.pw-air-copy h2{font-family:var(--font-display);font-weight:800;font-size:var(--fs-h1);line-height:1.05;color:var(--white);margin:0 0 .7rem;
+  text-shadow:0 2px 24px color-mix(in srgb,var(--bg) 45%,transparent);}
+.pw-air-copy p{color:var(--white);opacity:.85;font-size:var(--fs-lead);margin:0;max-width:34rem;text-shadow:0 1px 12px color-mix(in srgb,var(--bg) 60%,transparent);}
+
+/* the record attempt: type only, on the page's dark, every word the record page's own; the switch leaves it
+   out until the record page itself goes live (its mark in the markup, tools/v2_site.py). Room under it, so the
+   flight line, which starts below it, never meets its title or its button */
+.pw-rec{padding:var(--sp-section) 0 calc(var(--sp-section) + var(--sp-3));}
+.pw-rec-in{max-width:calc(var(--measure) + 2 * var(--gutter));margin:0 auto;padding:0 var(--gutter);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:var(--sp-3) clamp(2rem,6vw,6rem);align-items:end;}
+.pw-rec .kicker{display:flex;margin-bottom:var(--sp-2);}
+.pw-rec h2{margin:0;font-family:var(--font-display);font-weight:700;font-size:var(--fs-h1);line-height:1.02;letter-spacing:-.03em;color:var(--white);max-width:12ch;text-wrap:balance;}
+.pw-rec-in p{margin:0;max-width:30rem;font-size:var(--fs-lead);line-height:1.55;color:var(--gray-light);text-wrap:pretty;}
+.pw-rec-w{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.45rem 1rem;align-items:baseline;max-width:30rem;margin:var(--sp-2) 0 0;font-size:var(--fs-body-s);line-height:1.5;}
+.pw-rec-w dt{color:var(--gray-light);}
+.pw-rec-w dd{margin:0;font-weight:500;color:var(--white);font-variant-numeric:tabular-nums;}
+.pw-rec .btn-lines{display:inline-flex;align-items:center;min-height:44px;margin-top:var(--sp-3);}
+.pw-rec .btn-lines:hover{color:var(--orange);border-color:var(--orange);}
+
+/* the flight line, the page's one moment: one track down the page, a node at each chapter. Drawn whole by
+   default (no script, reduced motion); the script adds .pw-glide, which starts it where the scroll is and
+   eases it toward the scroll with weight, and lights a node when the line reaches it */
+.pw-journey{--jp:1;position:relative;max-width:calc(var(--measure) + 2 * var(--gutter));margin:0 auto;padding:0 var(--gutter);}
+.pw-journey::before,.pw-fill{content:"";position:absolute;left:calc(var(--gutter) + 13px);top:0;bottom:0;width:1px;}
+.pw-journey::before{background:linear-gradient(180deg,var(--rule),var(--rule) 90%,transparent);}
+.pw-fill{background:linear-gradient(180deg,transparent,var(--orange));transform-origin:50% 0;}
+.pw-glide .pw-fill{transform:scaleY(var(--jp));}
+.pw-chapter{position:relative;padding:var(--sp-section) 0 var(--sp-section) 4rem;}
+.pw-node{position:absolute;left:0;top:calc(var(--sp-section) - .1rem);width:27px;height:27px;border-radius:50%;border:1px solid var(--orange);background:var(--bg);
+  display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:.62rem;font-weight:600;color:var(--white);
+  box-shadow:0 0 0 5px color-mix(in srgb,var(--orange) 12%,transparent);
+  transition:border-color var(--dur-m) var(--ease),color var(--dur-m) var(--ease),box-shadow var(--dur-m) var(--ease);}
+.pw-glide .pw-chapter:not(.is-on) .pw-node{border-color:var(--edge);color:var(--gray);box-shadow:0 0 0 0 transparent;}
+.pw-still .pw-node{transition:none;}
+.pw-chapter > .kicker{display:block;margin-bottom:.7rem;}
+.pw-chapter h2{font-family:var(--font-display);font-weight:800;font-size:var(--fs-h1);line-height:1.05;color:var(--white);margin:0 0 1rem;max-width:18ch;}
+.pw-lead{color:var(--gray-light);font-size:var(--fs-lead);line-height:1.75;max-width:60ch;margin:0 0 var(--sp-4);}
+
+/* the four formats as the pushed page's editorial list: full-width rows under hairlines, the number, the
+   format in label type over its name, the sentence in a column on the right. The number plain, in the display
+   face; no arrow, and nothing moves under the pointer */
+.pw-list{border-top:1px solid var(--rule);}
+.pw-item{display:grid;grid-template-columns:4.5rem minmax(0,1fr) minmax(0,1.1fr);gap:1.2rem;align-items:center;padding:1.6rem .4rem;border-bottom:1px solid var(--rule);}
+.pw-item .n{font-family:var(--font-display);font-weight:600;font-size:2.4rem;line-height:1;letter-spacing:-.02em;color:var(--gray);font-variant-numeric:tabular-nums;}
+.pw-item h3{margin:0;font-family:var(--font-display);font-weight:700;font-size:var(--fs-h3);line-height:1.15;color:var(--white);}
+.pw-item h3 small{display:block;color:var(--orange);font-family:var(--font-body);font-weight:500;font-size:var(--fs-micro);letter-spacing:.14em;text-transform:uppercase;margin-bottom:.35rem;}
+.pw-item p{margin:0;color:var(--gray-light);font-size:var(--fs-body-s);line-height:1.65;}
+@media (max-width:1100px){.pw-item{grid-template-columns:3.6rem minmax(0,1fr);row-gap:.8rem;} .pw-item p{grid-column:2;}}
+@media (max-width:560px){.pw-item{grid-template-columns:2.8rem minmax(0,1fr);} .pw-item .n{font-size:1.8rem;}}
+.pw-act{margin:var(--sp-4) 0 0;}
+.pw-act .btn-lines{display:inline-flex;align-items:center;min-height:44px;}
+.pw-act .btn-lines:hover{color:var(--orange);border-color:var(--orange);}
+
+/* the trust: the policy as a statement, its numbers quiet, in the display face; the portrait as clear as the
+   photograph is, in a crisp frame with a hairline edge */
+.pw-trust{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(2rem,5vw,4.5rem);align-items:start;}
+.pw-rules{list-style:none;margin:0;padding:0;counter-reset:pw;}
+.pw-rules li{display:grid;grid-template-columns:2.2rem minmax(0,1fr);gap:.6rem;padding:1.05rem 0;border-bottom:1px solid var(--rule);color:var(--gray-light);line-height:1.6;font-size:var(--fs-body);}
+.pw-rules li:first-child{border-top:1px solid var(--rule);}
+.pw-rules li::before{content:counter(pw,decimal-leading-zero);counter-increment:pw;color:var(--gray);font-family:var(--font-display);font-weight:600;font-size:var(--fs-small);letter-spacing:.04em;font-variant-numeric:tabular-nums;padding-top:.2em;}
+.pw-sign{display:flex;align-items:center;gap:.8rem;margin-top:1.4rem;}
+.pw-sign img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 20%;background:var(--card);border:1px solid var(--edge);}
+.pw-sign span{color:var(--white);font-family:var(--font-display);font-weight:600;font-size:var(--fs-body-s);}
+.pw-sign span small{display:block;color:var(--gray);font-family:var(--font-body);font-weight:400;font-size:var(--fs-micro);letter-spacing:.1em;text-transform:uppercase;}
+.pw-note{color:var(--gray);font-size:var(--fs-small);margin:1rem 0 0;}
+.pw-note a{color:var(--gray-light);}
+.pw-portrait{margin:var(--sp-3) 0 0;max-width:22rem;position:relative;border:1px solid var(--edge);overflow:hidden;}
+.pw-portrait img{display:block;width:100%;height:auto;}
+
+/* the close: the card over the pushed page's blurred photograph of the handshake (a real photograph, blurred
+   and veiled so the form reads), which comes out of the page's dark and goes back into it in eased steps; a
+   hairline frame, no corner marks; the form as it was */
+.pw-contact{position:relative;isolation:isolate;overflow:hidden;padding:clamp(4rem,9vw,7rem) var(--gutter) clamp(3.5rem,8vw,6rem);}
+.pw-contact-bg{position:absolute;inset:-40px;z-index:-2;background:url('../assets/images/partners-coupe-icare-soft.webp') 58% 45%/cover no-repeat;filter:blur(16px) saturate(1.1);transform:scale(1.05);}
+.pw-contact::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,var(--bg) 0%,color-mix(in srgb,var(--bg) 95.7%,transparent) 3%,color-mix(in srgb,var(--bg) 84.4%,transparent) 6%,color-mix(in srgb,var(--bg) 68.4%,transparent) 9%,color-mix(in srgb,var(--bg) 50%,transparent) 12%,color-mix(in srgb,var(--bg) 31.6%,transparent) 15%,color-mix(in srgb,var(--bg) 15.6%,transparent) 18%,color-mix(in srgb,var(--bg) 4.3%,transparent) 21%,transparent 24%),linear-gradient(0deg,var(--bg) 0%,color-mix(in srgb,var(--bg) 95.7%,transparent) 3%,color-mix(in srgb,var(--bg) 84.4%,transparent) 6%,color-mix(in srgb,var(--bg) 68.4%,transparent) 9%,color-mix(in srgb,var(--bg) 50%,transparent) 12%,color-mix(in srgb,var(--bg) 31.6%,transparent) 15%,color-mix(in srgb,var(--bg) 15.6%,transparent) 18%,color-mix(in srgb,var(--bg) 4.3%,transparent) 21%,transparent 24%),linear-gradient(color-mix(in srgb,var(--bg) 70%,transparent),color-mix(in srgb,var(--bg) 70%,transparent));}
+.pw-contact-in{position:relative;max-width:var(--measure);margin:0 auto;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(2rem,5vw,4.5rem);
+  padding:clamp(1.8rem,4.5vw,3.4rem);border:1px solid color-mix(in srgb,var(--white) 10%,transparent);background:color-mix(in srgb,var(--bg) 66%,transparent);}
+/* above 1440 the measure is a share of the page (100% - 144px), which here is the band's own width inside its padding:
+   the card stood 144px in; it fills the band's width, so its frame is on the 72px edge (audit 22 Dec 2026, 1.9) */
+@media (min-width:1441px){ .pw-contact-in{max-width:none;} }
+.pw-contact-copy .kicker{display:block;margin-bottom:.8rem;}
+.pw-contact-copy h2{font-family:var(--font-display);font-weight:800;font-size:var(--fs-h2);line-height:1.12;color:var(--white);margin:0 0 1rem;}
+.pw-contact-copy > p{color:var(--gray-light);font-size:var(--fs-body);line-height:1.7;margin:0;}
+.pw-direct{margin-top:1.4rem!important;font-size:var(--fs-small)!important;color:var(--gray)!important;}
+.pw-direct a{color:var(--gray-light);}
+.pw-form{display:flex;flex-direction:column;gap:1.1rem;}
+.pw-row2{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;}
+.pw-field{display:flex;flex-direction:column;gap:.45rem;}
+.pw-field > span{font-size:var(--fs-micro);letter-spacing:.14em;text-transform:uppercase;color:var(--gray-light);}
+.pw-field > span em{font-style:normal;letter-spacing:0;text-transform:none;color:var(--gray);}
+.pw-field input,.pw-field textarea{width:100%;font:inherit;font-size:var(--fs-body);color:var(--white);background:color-mix(in srgb,var(--bg) 75%,transparent);border:1px solid var(--edge);
+  padding:.85rem .95rem;border-radius:0;outline:none;transition:border-color var(--dur-s) var(--ease),background var(--dur-s) var(--ease);}
+.pw-field textarea{resize:vertical;min-height:8.5rem;line-height:1.6;}
+.pw-field input::placeholder,.pw-field textarea::placeholder{color:var(--gray);}
+.pw-field input:focus,.pw-field textarea:focus{border-color:var(--live);background:color-mix(in srgb,var(--bg) 95%,transparent);}
+.pw-interest{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem;}
+.pw-interest legend{font-size:var(--fs-micro);letter-spacing:.14em;text-transform:uppercase;color:var(--gray-light);margin-bottom:.55rem;padding:0;}
+.pw-interest label{position:relative;cursor:pointer;}
+.pw-interest input{position:absolute;opacity:0;width:1px;height:1px;}
+.pw-interest span{display:inline-flex;align-items:center;min-height:44px;padding:.45rem .9rem;border:1px solid var(--edge);color:var(--gray-light);font-size:var(--fs-small);
+  background:color-mix(in srgb,var(--bg) 50%,transparent);transition:border-color var(--dur-s) var(--ease),color var(--dur-s) var(--ease),background var(--dur-s) var(--ease);}
+.pw-interest input:checked + span{border-color:var(--orange);color:var(--white);background:color-mix(in srgb,var(--orange) 14%,transparent);}
+.pw-interest input:focus-visible + span{outline:2px solid var(--orange);outline-offset:2px;}
+.pw-send{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap;margin-top:.3rem;}
+.pw-status{margin:0;font-size:var(--fs-small);color:var(--gray-light);flex:1;min-width:12rem;}
+.pw-status[data-state="bad"]{color:var(--orange);}
+
+/* the footer follows the form closely on the page's own dark: no drawn ridge, no glow left alone above it
+   (as on India); here alone, so the footer markup and every other page's footer are as they were */
+html footer{padding-top:0;background:none;}
+html footer .footer-content{padding-top:var(--sp-4);}
+html footer::after{display:none;}
+
+@media (max-width:820px){
+  /* phones: the photograph gets its own screen space at the top, the words follow beneath it */
+  .pw-hero{display:block;min-height:0;}
+  .pw-hero-photo{position:relative;inset:auto;width:auto;height:58svh;min-height:320px;
+    -webkit-mask-image:linear-gradient(0deg,transparent 0%,color-mix(in srgb,var(--bg) 4.3%,transparent) 5.75%,color-mix(in srgb,var(--bg) 15.6%,transparent) 11.5%,color-mix(in srgb,var(--bg) 31.6%,transparent) 17.25%,color-mix(in srgb,var(--bg) 50%,transparent) 23%,color-mix(in srgb,var(--bg) 68.4%,transparent) 28.75%,color-mix(in srgb,var(--bg) 84.4%,transparent) 34.5%,color-mix(in srgb,var(--bg) 95.7%,transparent) 40.25%,var(--bg) 46%);mask-image:linear-gradient(0deg,transparent 0%,color-mix(in srgb,var(--bg) 4.3%,transparent) 5.75%,color-mix(in srgb,var(--bg) 15.6%,transparent) 11.5%,color-mix(in srgb,var(--bg) 31.6%,transparent) 17.25%,color-mix(in srgb,var(--bg) 50%,transparent) 23%,color-mix(in srgb,var(--bg) 68.4%,transparent) 28.75%,color-mix(in srgb,var(--bg) 84.4%,transparent) 34.5%,color-mix(in srgb,var(--bg) 95.7%,transparent) 40.25%,var(--bg) 46%);}
+  .pw-hero-photo img{object-position:64% 40%;}
+  .pw-hero-copy{padding:0 var(--gutter) 2rem;margin-top:-3.2rem;}
+  .pw-caption{display:none;}
+  .pw-air{display:block;min-height:0;}
+  .pw-air-photo{aspect-ratio:9/10;-webkit-mask-image:linear-gradient(0deg,transparent 0,var(--bg) 26%,var(--bg) 90%,transparent);mask-image:linear-gradient(0deg,transparent 0,var(--bg) 26%,var(--bg) 90%,transparent);}
+  .pw-air-photo img{object-position:50% 40%;}
+  .pw-air-copy{max-width:none;margin-top:1.4rem;padding-bottom:2.5rem;}
+  .pw-air-cap{text-align:left;padding:.8rem var(--gutter) 0;}
+  .pw-rec-in{grid-template-columns:minmax(0,1fr);align-items:start;}
+  .pw-journey::before,.pw-fill{left:calc(var(--gutter) + 10px);}
+  .pw-chapter{padding-left:2.8rem;}
+  .pw-node{width:21px;height:21px;font-size:.55rem;}
+  .pw-trust,.pw-contact-in{grid-template-columns:1fr;}
+  .pw-portrait{max-width:none;}
+}
+@media (max-width:560px){ .pw-row2{grid-template-columns:1fr;} }
+@media (max-width:600px){
+  /* no flight line and no circles on a phone (audit 22 Dec 2026, 6.10): the chapter's number stands over its title,
+     lighting as the visitor reaches it, and the words take the full width */
+  .pw-journey::before,.pw-fill{display:none;}
+  .pw-chapter{padding-left:0;}
+  .pw-node{position:static;display:block;width:auto;height:auto;margin:0 0 .6rem;border:0;border-radius:0;background:none;box-shadow:none;
+    font-size:var(--fs-small);font-weight:600;letter-spacing:.08em;color:var(--orange);}
+  .pw-glide .pw-chapter:not(.is-on) .pw-node{color:var(--gray-light);box-shadow:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  :is(#v4-main,footer) *,:is(#v4-main,footer) *::before,:is(#v4-main,footer) *::after{transition:none;}
+}
+</style>
+<!-- site-schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://paraglidingatlas.com/#organization",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "email": "aninder@paraglidingatlas.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://paraglidingatlas.com/assets/logo/atlas-logo-white.png"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Aninder Singh"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Olav Troviks Vei M 68",
+    "postalCode": "0864",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+   },
+   "identifier": "937116934",
+   "sameAs": [
+    "https://www.youtube.com/@ParaglidingAtlas",
+    "https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803",
+    "https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec",
+    "https://www.patreon.com/cw/ParaglidingAtlas",
+    "https://www.instagram.com/anindersingh13",
+    "https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445",
+    "https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://paraglidingatlas.com/#website",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "inLanguage": "es",
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   }
+  }
+ ]
+}
+</script>
+<!-- /site-schema --><script defer src="../assets/v4/v2.js?v=f83a077a"></script>
+<script src="../assets/v4/v2-immersive.js?v=5241f4af"></script>
+<!--v4u-share--><link rel="stylesheet" href="../assets/v4/v4-share.css?v=13b99985"><script defer src="../assets/v4/v4-share.js?v=16cf5afc"></script><!--/v4u-share-->
+<!-- app --><link rel="manifest" href="../assets/v4/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/v4/img/app-180.png">
+<script defer src="../assets/v4/pwa.js?v=7c836a4a"></script><!-- /app -->
+<!--i18n-->
+<link rel="alternate" hreflang="en" href="https://paraglidingatlas.com/partners.html">
+<link rel="alternate" hreflang="de" href="https://paraglidingatlas.com/de/partners.html">
+<link rel="alternate" hreflang="fr" href="https://paraglidingatlas.com/fr/partners.html">
+<link rel="alternate" hreflang="es" href="https://paraglidingatlas.com/es/partners.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://paraglidingatlas.com/zh/partners.html">
+<link rel="alternate" hreflang="x-default" href="https://paraglidingatlas.com/partners.html">
+<link rel="stylesheet" href="../assets/v4/v4-i18n.css?v=ba8320ff">
+<script defer src="../assets/v4/v4-lang-hint.js?v=52f72baa"></script>
+<script type="application/json" id="v4-i18n-d">{"lang":"es","exact":{"Partner With Me":"Colabora conmigo","Partner With Me: Paragliding Atlas":"Colabora conmigo: Paragliding Atlas","Sponsor the Paragliding Atlas podcast, newsletter, videos or expeditions, and work directly with Aninder Singh to reach pilots who come here to learn.":"Patrocina el pódcast, el boletín, los vídeos o las expediciones de Paragliding Atlas y trabaja directamente con Aninder Singh para llegar a pilotos que vienen aquí a aprender.","Paragliding Atlas Podcast":"Pódcast de Paragliding Atlas","Expeditions":"Expediciones","Podcast":"Pódcast","Knowledge Base":"Base de conocimiento","About":"Quiénes somos","Speed Record":"Récord de velocidad","SRS 2027 Calendar":"Calendario SRS 2027","Calendar":"Calendario","Search":"Buscar","Enquire Now":"Consulta ahora","Aninder shaking hands with a brand representative at a harness test stand, camera in hand, at Coupe Icare":"Aninder dando la mano a un representante de una marca junto a un banco de pruebas de arneses, con la cámara en la mano, en la Coupe Icare","Meeting the people who build the gear, Coupe Icare":"Conociendo a quienes fabrican el equipo, Coupe Icare","I'm Aninder. I host the Paragliding Atlas podcast, build the knowledge base from those conversations, and guide small-group expeditions.":"Soy Aninder. Presento el pódcast de Paragliding Atlas, construyo la base de conocimiento a partir de esas conversaciones y guío expediciones en grupos reducidos.","Every episode, page and trip here is run by me, so a partnership is one conversation with one person, from first email to finished work.":"Cada episodio, página y viaje de aquí lo llevo yo, así que una colaboración es una sola conversación con una sola persona, desde el primer correo hasta el trabajo terminado.","Audience at a glance":"La audiencia de un vistazo","Podcast streams":"Escuchas del pódcast","Countries reached":"Países alcanzados","Long-form interviews":"Entrevistas en profundidad","Years flying":"Años volando","Some of the conversations":"Algunas de las conversaciones","Some of the conversations pilots come back to":"Algunas de las conversaciones a las que los pilotos vuelven","See every episode →":"Ver todos los episodios →","Navigating Colombia: Pal Takats":"Navegando por Colombia: Pal Takats","Navigating India: Eddie Colfox":"Navegando por India: Eddie Colfox","Navigating Panchgani (Pre PWC India) : Vistasp Kharas":"Navegando por Panchgani (Pre PWC India): Vistasp Kharas","Sky Gods : Flying to Win : Honorin Hamard":"Dioses del cielo: Volar para ganar: Honorin Hamard","From Cuba to Socotra: Inside the World’s Most Unique Paragliding Tours":"De Cuba a Socotra: así son por dentro los viajes de parapente más singulares del mundo","How to Fly With Your Dog | Explained by Shams":"Cómo volar con tu perro | Lo explica Shams","From Tents to Trophies: Understanding Acro Champion's Mindset on Ego, Glory & Drugs | Luke De Weert":"De las tiendas de campaña a los trofeos: la mentalidad de un campeón de acro sobre el ego, la gloria y las drogas | Luke De Weert","The Inside Story of Sports Racing Series (SRS) by Brett Janaway":"La historia desde dentro de la Sports Racing Series (SRS), por Brett Janaway","Shane Tighe’s Road to X-Alps : Engineering Conquests In The Sky from Australia’s Flatlands to the Pinnacle of Hike and Fly":"El camino de Shane Tighe hacia las X-Alps: ingeniando conquistas en el cielo, de las llanuras de Australia a la cima del hike&fly","PWC Lifestyle: Klaudia Bulgakow":"La vida en la PWC: Klaudia Bulgakow","Consequence Over Probability: Will Gadd on Why True Safety Lies in Clarity":"Las consecuencias antes que la probabilidad: Will Gadd explica por qué la verdadera seguridad está en la claridad","Navigating Australia : Godfrey Wenness":"Navegando por Australia: Godfrey Wenness","Navigating India: Jigish Gohil (Bonus Ep)":"Navegando por India: Jigish Gohil (episodio extra)","Pre PWC Kenya: Nikolay Yotov":"Pre-PWC de Kenia: Nikolay Yotov","Sky Gods : Flying 8000ers : Antoine Girard":"Dioses del cielo: Volando ochomiles: Antoine Girard","Sandrine Roy : Vol Biv & Freedom Unfiltered : A Human-Powered Odyssey By Paragliding, Biking & Sailing Around The Globe":"Sandrine Roy: vuelo vivac y libertad sin filtros: una odisea a fuerza humana en parapente, bici y vela alrededor del mundo","Living The Dream : Benjamin Jordan":"Viviendo el sueño: Benjamin Jordan","Scoring in Paragliding Competitions: A New Pilot's Guide to the GAP Formula & Strategy | Joerg Ewald":"La puntuación en las competiciones de parapente: guía para pilotos noveles sobre la fórmula GAP y la estrategia | Joerg Ewald","Bruce Goldsmith explains MRT scoring system and its impact on Paragliding Competitions":"Bruce Goldsmith explica el sistema de puntuación MRT y su efecto en las competiciones de parapente","The Resilience Equation: Erlend Ukvitne’s Unrelenting Path to X-Alps and the Brink of a World Record":"La ecuación de la resiliencia: el camino incansable de Erlend Ukvitne hacia las X-Alps y al borde de un récord del mundo","Kinga Masztalerz: Building a Healthy Relationship with the Skies: How to Master Fear, Build Resilience & Find Joy Through Paragliding":"Kinga Masztalerz: crear una relación sana con el cielo: cómo dominar el miedo, desarrollar resiliencia y encontrar la alegría con el parapente","In the air":"En el aire","A paraglider flying low over the OverOslo festival crowd at Grefsenkollen, Oslo, a forest behind":"Un parapente volando bajo sobre el público del festival OverOslo en Grefsenkollen, Oslo, con un bosque detrás","The Name Flies With Me":"El nombre vuela conmigo","Every flight carries the Paragliding Atlas name, on the harness and on camera.":"Cada vuelo lleva el nombre de Paragliding Atlas, en el arnés y en la cámara.","World Record Attempt · Kerio Valley, Kenya":"Intento de récord del mundo · Kerio Valley, Kenia","The Speed Record Attempt":"El intento de récord de velocidad","Window":"Ventana","Title Partner":"Patrocinador principal","Your mark on kit and on camera":"Tu marca en el equipo y en cámara","Partner on the attempt":"Colabora en el intento","Ways to work together":"Formas de colaborar","Four Places Your Brand Can Sit":"Cuatro lugares para tu marca","Every partnership is shaped around what you want pilots to know, and every one is clearly marked as sponsored.":"Cada colaboración se diseña según lo que quieras que sepan los pilotos, y todas se señalan claramente como patrocinadas.","A segment in a long-form episode, disclosed at the start, heard by pilots who stay for the whole conversation.":"Un espacio en un episodio largo, declarado al principio, que escuchan los pilotos que se quedan hasta el final de la conversación.","A sponsor slot in my newsletter, which goes out about four times a month with new episodes, trip updates and field notes.":"Un espacio para patrocinadores en mi boletín, que sale unas cuatro veces al mes con nuevos episodios, novedades de los viajes y notas de campo.","An integration in the video edition of an episode on my YouTube channel.":"Una integración en la versión en vídeo de un episodio en mi canal de YouTube.","Gear, instruments or services in the hands of pilots on my Kenya and India expeditions.":"Equipo, instrumentos o servicios en manos de los pilotos de mis expediciones a Kenia e India.","Start a conversation":"Inicia una conversación","How I work with sponsors":"Cómo trabajo con los patrocinadores","The Trust Is The Product":"La confianza es el producto","Pilots come here because the knowledge is honest. That is what makes a mention here worth something, so I protect it in every partnership.":"Los pilotos vienen aquí porque el conocimiento es honesto. Eso es lo que hace que una mención aquí valga algo, así que lo protejo en cada colaboración.","Aninder Singh standing on a green hillside in a Touch The Sky With Glory t-shirt":"Aninder Singh de pie en una ladera verde con una camiseta de Touch The Sky With Glory","I clearly mark sponsored episodes and segments and disclose them at the start of the episode.":"Señalo claramente los episodios y espacios patrocinados y los declaro al principio del episodio.","I only partner with brands and products I believe in and that align with my values.":"Solo colaboro con marcas y productos en los que creo y que encajan con mis valores.","Editorial independence stays with me. When I review a product, I say if it was provided free and disclose any relationship with the manufacturer.":"La independencia editorial sigue siendo mía. Cuando analizo un producto, digo si me lo han dado gratis y declaro cualquier relación con el fabricante.","Affiliate relationships are disclosed in the episode description.":"Las relaciones de afiliación se declaran en la descripción del episodio.","Tell Me About Your Brand And Who You Want To Reach":"Háblame de tu marca y de a quién quieres llegar","Write a few lines here. I will reply with current audience numbers and the formats that fit what you have in mind.":"Escribe aquí unas líneas. Te responderé con las cifras de audiencia actuales y los formatos que encajen con lo que tienes en mente.","Your name":"Tu nombre","Email":"Correo electrónico","Brand or company":"Marca o empresa","https://":"https://","Interested in":"Te interesa","Newsletter":"Boletín","Video":"Vídeo","Not sure yet":"Aún no lo sé","Your message":"Tu mensaje","What you make, who you want to reach, and any timing I should know about.":"Qué fabricas, a quién quieres llegar y cualquier plazo que deba conocer.","Send Enquiry":"Enviar consulta","Paragliding Atlas, home":"Paragliding Atlas, inicio","Listen":"Escuchar","Episode Library":"Biblioteca de episodios","Topics":"Temas","Fly With Us":"Vuela con nosotros","Kenya":"Kenia","India":"India","Book a Call":"Reserva una llamada","Mission":"Misión","Media":"Medios","Safety & Disclosure":"Seguridad y transparencia","Legal":"Legal","Terms":"Condiciones","Privacy":"Privacidad","Participant Agreement":"Acuerdo del participante","Corrections":"Correcciones","Listen on":"Escuchar en","Castbox":"Castbox","Podbean":"Podbean","Cookies":"Cookies","Sitemap":"Mapa del sitio","Skip to content":"Saltar al contenido","Share":"Compartir","Copy link":"Copiar enlace","Copy this link":"Copiar este enlace","Link copied":"Enlace copiado","Install the app":"Instalar la app","Wind sound":"Sonido del viento","Loading":"Cargando","Next one starts today":"La próxima empieza hoy","Next one starts tomorrow":"La próxima empieza mañana","a second view of Kenya":"una segunda vista de Kenia","footage from Bir Billing":"imágenes de Bir Billing","the canyons seen through it":"los cañones vistos a través de él","the coast seen through it":"la costa vista a través de él","the plateau seen through it":"la meseta vista a través de él","Pause: stay on this place":"Pausa: quedarse en este lugar","Play: go on to the next places":"Reproducir: pasar a los siguientes lugares","Planned":"Previsto","See dates":"Ver fechas","Play the film":"Reproducir el vídeo","Resume the film":"Reanudar el vídeo","Watched":"Visto","Watch again":"Volver a ver","See the photos":"Ver las fotos","Copied":"Copiado","Copy name":"Copiar nombre","Download":"Descargar","Downloaded":"Descargada","Getting it":"Obteniéndola","Ready: tap to save":"Lista: toca para guardar","Saved to Files":"Guardada en Archivos","flying today, photos tonight":"hoy se vuela, fotos esta noche","photos coming":"fotos próximamente","Sending…":"Enviando…","That did not go through.":"No se ha podido enviar.","Send it from your own email app instead":"Envíalo en su lugar desde tu propia app de correo","Task days, or a rough window":"Días de manga o un periodo aproximado","Your Event":"Tu evento","(optional)":"(opcional)","Close menu":"Cerrar el menú","Search episodes, the knowledge base and trips":"Buscar en los episodios, la base de conocimiento y los viajes","Library":"Biblioteca","Mission Statement":"Declaración de misión","Now playing":"Reproduciendo ahora","Back 15 seconds":"Retroceder quince segundos","Forward 15 seconds":"Avanzar quince segundos","Play":"Reproducir","Pause":"Pausa","Close the player":"Cerrar el reproductor","Southbound, back to land":"Rumbo sur, de vuelta para aterrizar","Could not reach the live feed right now. Every episode is in the":"Ahora mismo no se ha podido acceder al feed en directo. Todos los episodios están en la","library":"biblioteca","Play episode":"Reproducir episodio","Series":"Series","Episode":"Episodio","Runtime":"Duración","Chapters":"Capítulos","In series":"En la serie","// Inside":"// Dentro","// Topics":"// Temas","Open the episode":"Abrir el episodio","Share this episode":"Compartir este episodio","Open this episode on the globe":"Abrir este episodio en el globo","Audio episode. This one was never filmed.":"Episodio de audio. Este no se llegó a grabar en vídeo.","Full episode details and show notes coming soon.":"Pronto estarán los detalles completos y las notas del episodio.","Copy failed":"No se ha podido copiar","Sort episodes":"Ordenar episodios","Sort":"Ordenar","Newest":"Más reciente","Oldest":"Más antiguos","A to Z":"De la A a la Z","Z to A":"De la Z a la A","No conversations match":"Ninguna conversación coincide","clear":"quitar","Nothing matches":"Sin coincidencias","Conversation":"Conversación","Hear them say it":"Escúchalo de viva voz","Read it in the episode":"Léelo en el episodio","Playing the clip":"Reproduciendo el fragmento","Hear it again":"Volver a escuchar","Keep listening from the start, in the episode":"Sigue escuchando desde el principio, en el episodio","Another draw":"Otra selección","Show all":"Ver todo","Open menu":"Abrir el menú"},"pat":[["Above the OverOslo festival in {1#}, a whole crowd looked up at once. A brand in the air reaches people in a way no feed can.","Sobre el festival OverOslo en {1}, todo el público miró hacia arriba a la vez. Una marca en el aire llega a la gente como ningún feed puede hacerlo."],["Thank you, your enquiry is with us. We read every one and usually reply within a couple of days, to {1}.","Gracias, hemos recibido tu consulta. Las leemos todas y solemos responder en un par de días, a {1}."],["Robert (Robbie) Whittall: {1#} mins of Unhinged conversations with The Man Behind Ozone Paragliders","Robert (Robbie) Whittall: {1} minutos de conversaciones sin filtros con el hombre detrás de Ozone Paragliders"],["Opening your email app. If nothing happens, your device may have no mail client set up: email {1}","Abriendo tu app de correo. Si no pasa nada, puede que tu dispositivo no tenga un cliente de correo configurado: escribe a {1}"],["That message is a little long for an email link. Please shorten it, or send it straight to {1}.","Ese mensaje es un poco largo para un enlace de correo. Acórtalo o envíalo directamente a {1}."],["Two world records for speed: {1#} km and {2#} km, out and return.","Dos récords del mundo de velocidad: {1} km y {2} km, ida y vuelta."],["{1#} episodes have no publish date and stay last on date sorts","{1} episodios no tienen fecha de publicación y quedan al final al ordenar por fecha"],["{1#} conversations, the first {2#} here, all in the rows below","{1} conversaciones, las primeras {2} aquí, todas en las filas de abajo"],["{1#} episode has no publish date and stays last on date sorts","{1} episodio no tiene fecha de publicación y queda al final al ordenar por fecha"],["Risk Vs Reward {1#} : Gabriel Orsini (partytillimpact)","Riesgo frente a recompensa {1}: Gabriel Orsini (partytillimpact)"],["Hear {1} say it at {2}, a clip of {3#} seconds","Escucha a {1} decirlo en el minuto {2}, un fragmento de {3} segundos"],["{1}, {2}, {3} photos and the highlights film","{1}, {2}, {3} fotos y el vídeo resumen"],["See {1}, {2} photos and the highlights film","Ver {1}, {2} fotos y el vídeo resumen"],["{1}, {2}, {3} photo and the highlights film","{1}, {2}, {3} foto y el vídeo resumen"],["Keep listening from {1}, in the episode","Sigue escuchando desde el minuto {1}, en el episodio"],["{1}, {2}, flying today, photos tonight","{1}, {2}, hoy se vuela, fotos esta noche"],["Hear {1} say it at {2}, in the episode","Escucha a {1} decirlo en el minuto {2}, en el episodio"],["Risk Vs Reward {1#} : Philipp Zellner","Riesgo frente a recompensa {1}: Philipp Zellner"],["{1#} conversations, in the rows below","{1} conversaciones, en las filas de abajo"],["Risk Vs Reward {1#} : Raúl Rodríguez","Riesgo frente a recompensa {1}: Raúl Rodríguez"],["Risk Vs Reward {1#} : Manfred Ruhmer","Riesgo frente a recompensa {1}: Manfred Ruhmer"],["{1#} conversation, in the rows below","{1} conversación, en las filas de abajo"],["{1}, {2}, cancelled, no task flown","{1}, {2}, cancelada, no se voló ninguna manga"],["Risk Vs Reward {1#} : Subir Sidhu","Riesgo frente a recompensa {1}: Subir Sidhu"],["{1}, Mexico · photos and videos","{1}, México · fotos y vídeos"],["{1} of {2} constellations found","{1} de {2} constelaciones encontradas"],["Hear {1} say it, in the episode","Escucha a {1} decirlo, en el episodio"],["Episode {1#} · {2} · {3#} min","Episodio {1} · {2} · {3} min"],["Read it at {1} in the episode","Léelo en el minuto {1} del episodio"],["All {1} constellations found","Encontradas las {1} constelaciones"],["{1#} episodes, sorted by {2}","{1} episodios, ordenados por {2}"],["{1#} conversations for “{2}”","{1} conversaciones para «{2}»"],["{1#} conversations with {2}","{1} conversaciones con {2}"],["{1#} conversation for “{2}”","{1} conversación para «{2}»"],["{1#} conversation with {2}","{1} conversación con {2}"],["Watch the film again, {1}","Volver a ver el vídeo, {1}"],["Northbound, into Turn {1}","Rumbo norte, hacia el viraje {1}"],["{1#} conversations in {2}","{1} conversaciones en la estantería {2}"],["{1#} conversations on {2}","{1} conversaciones sobre el tema {2}"],["Resume the film from {1}","Reanudar el vídeo desde {1}"],["Open listening mode: {1}","Abrir el modo de escucha: {1}"],["{1#} conversation in {2}","{1} conversación en la estantería {2}"],["{1#} conversation on {2}","{1} conversación sobre el tema {2}"],["{1}, {2}, photos coming","{1}, {2}, fotos próximamente"],["Point at the name: {1}","Señala el nombre: {1}"],["All {1#} conversations","Las {1} conversaciones"],["Show {1#} more of {2#}","Ver {1} más de {2}"],["Episode {1#}, {2}, {3}","Episodio {1}, {2}, {3}"],["Hear it again, at {1}","Volver a escuchar, en el minuto {1}"],["Next one in {1} days","La próxima, en {1} días"],["Playing on from {1}.","Reproduciendo desde {1}."],["{1}, {2}, {3} photos","{1}, {2}, {3} fotos"],["See {1}, {2} photos","Ver {1}, {2} fotos"],["{1}, {2}, {3} photo","{1}, {2}, {3} foto"],["Partners, row {1#}","Colaboradores, fila {1}"],["See all {1} photos","Ver las {1} fotos"],["Episode {1#} · {2}","Episodio {1} · {2}"],["Tap the name: {1}","Toca el nombre: {1}"],["{1}, {2}, to come","{1}, {2}, por venir"],["Episode {1#}, {2}","Episodio {1}, {2}"],["{1}, Kenya · {2}","{1}, Kenia · {2}"],["{1}, on YouTube","{1}, en YouTube"],["Hear {1} say it","Escucha a {1} decirlo"],["Paused at {1}","En pausa en {1}"],["Our {1} trip","Nuestro viaje a {1}"],["{1#} chapter","{1} capítulo"],["{1#} of {2#}","{1} de {2}"],["Photo: {1}","Foto: {1}"],["Turn {1}","Viraje {1}"],["{1} min","{1} min"],["Mon {1}","Lun. {1}"],["Tue {1}","Mar. {1}"],["Wed {1}","Mié. {1}"],["Thu {1}","Jue. {1}"],["Fri {1}","Vie. {1}"],["Sat {1}","Sáb. {1}"],["Sun {1}","Dom. {1}"],["at {1}","en el minuto {1}"]]}</script>
+<script src="../assets/v4/v4-i18n.js?v=a5bc1c58"></script>
+<!--/i18n-->
+</head>
+<body data-v2="pg">
+
+<div class="page-wrap">
+
+<nav>
+  <span class="nav-corner-l"></span>
+  <span class="nav-corner-r"></span>
+  <span class="nav-coords">59.9139°N · 10.7522°E</span>
+  <a href="index.html" class="wordmark"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100"></a>
+  <div class="nav-links v4-nav">
+    <a href="expeditions.html">Expediciones</a>
+    <span class="nav-sep">|</span>
+    <a href="podcast.html">Pódcast</a>
+    <span class="nav-sep">|</span>
+    <a href="knowledge-base.html">Base de conocimiento</a>
+    <span class="nav-sep">|</span>
+    <a href="about.html" aria-current="page" class="is-here">Quiénes somos</a>
+    <span class="nav-sep">|</span>
+    <a class="v4-wr" href="record-attempt.html" title="Récord de velocidad"><svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M6 1.5h9"/><path d="M2 5h13"/><path d="M8 8.5h7"/></svg>Récord de velocidad</a>
+    <!-- v4:live --><span class="nav-sep">|</span>
+    <a class="v4-live v4-cal" href="srs-2027-calendar.html" title="Calendario SRS 2027"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">Calendario SRS 2027</span><span class="v4-live-s" aria-hidden="true">Calendario</span></a><!-- /v4:live -->
+  </div>
+  <!--i18n--><details class="v4-lang"><summary aria-label="Idioma: Español"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>ES</span></summary><ul><li><a href="../partners.html" hreflang="en" lang="en">English</a></li><li><a href="../de/partners.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../fr/partners.html" hreflang="fr" lang="fr">Français</a></li><li><a href="partners.html" hreflang="es" lang="es" aria-current="true">Español</a></li><li><a href="../zh/partners.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details><!--/i18n-->
+  <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="Buscar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Buscar</span></button><!-- /v4:search -->
+  <a href="enquire.html" class="nav-cta" data-hover><span>Consulta ahora</span></a>
+</nav>
+<div class="nav-chevron"></div>
+<main id="v4-main">
+
+<header class="pw-hero" id="pwHero">
+  <div class="pw-hero-photo" id="photo-partners-coupe-icare-wide">
+    <picture><source type="image/webp" srcset="../assets/images/partners-coupe-icare-wide.webp"><img src="../assets/images/partners-coupe-icare-wide.jpg" width="1920" height="1372" alt="Aninder dando la mano a un representante de una marca junto a un banco de pruebas de arneses, con la cámara en la mano, en la Coupe Icare" fetchpriority="high"></picture>
+  </div><button type="button" class="v4sh-ph pw-hero-share" data-share data-share-url="#photo-partners-coupe-icare-wide" data-share-title="Conociendo a quienes fabrican el equipo, Coupe Icare"></button>
+  <div class="pw-caption"><span>Coupe Icare</span>Conociendo a quienes fabrican el equipo.</div>
+  <div class="pw-hero-copy">
+    <span class="kicker">Colabora conmigo</span>
+    <h1>Llega a los pilotos que vienen aquí a <em>aprender</em></h1>
+    <p>Soy Aninder. Presento el pódcast de Paragliding Atlas, construyo la base de conocimiento a partir de esas conversaciones y guío expediciones en grupos reducidos.</p>
+    <p><strong>Cada episodio, página y viaje de aquí lo llevo yo, así que una colaboración es una sola conversación con una sola persona, desde el primer correo hasta el trabajo terminado.</strong></p>
+  </div>
+<!--v4p:figures--></header>
+
+<section class="pw-stats" aria-label="La audiencia de un vistazo">
+  <dl class="pw-figs">
+    <div><dt>Escuchas del pódcast</dt><dd>100.000+</dd></div>
+    <div><dt>Países alcanzados</dt><dd>130+</dd></div>
+    <div><dt>Entrevistas en profundidad</dt><dd>80</dd></div>
+    <div><dt>Años volando</dt><dd>10+</dd></div>
+  </dl>
+</section><!--/v4p:figures-->
+
+<section class="pw-reel" aria-label="Algunas de las conversaciones">
+  <div class="pw-reel-h">
+    <p>Algunas de las conversaciones a las que los pilotos vuelven</p>
+    <a href="library.html">Ver todos los episodios →</a>
+  </div>
+  <!--v4p:reel--><div class="pw-rows">
+    <div class="pw-row" tabindex="0" role="region" aria-label="Colaboradores, fila 1"><div class="pw-track"><a class="pw-tile" href="../episodes/navigating-colombia-pal-takats.html" title="Navegando por Colombia: Pal Takats" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/kOgDYSvfUuo/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/navigating-india-eddie-colfox.html" title="Navegando por India: Eddie Colfox" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/TO6gW69d7YE/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/navigating-panchgani-vistasp-kharas.html" title="Navegando por Panchgani (Pre PWC India): Vistasp Kharas" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/0VPg7TZ9hK0/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/sky-gods-flying-to-win-honorin-hamard.html" title="Dioses del cielo: Volar para ganar: Honorin Hamard" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/QmprO-5qkR8/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/robert-whittall-113-mins-of-unhinged-conversations-with.html" title="Robert (Robbie) Whittall: 113 minutos de conversaciones sin filtros con el hombre detrás de Ozone Paragliders" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/aGiisCcG5v8/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/from-cuba-to-socotra-inside-the-worlds-most-unique.html" title="De Cuba a Socotra: así son por dentro los viajes de parapente más singulares del mundo" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/ylj8CZgqLyM/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/how-to-fly-with-your-dog-explained-by-shams.html" title="Cómo volar con tu perro | Lo explica Shams" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/yNNqjTpQkRQ/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/from-tents-to-trophies-understanding-acro-champion-s.html" title="De las tiendas de campaña a los trofeos: la mentalidad de un campeón de acro sobre el ego, la gloria y las drogas | Luke De Weert" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/Kdd1R8x36vU/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/the-inside-story-of-sports-racing-series-by-brett-janaway.html" title="La historia desde dentro de la Sports Racing Series (SRS), por Brett Janaway" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/i9z4MyL6KgQ/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/shane-tighes-road-to-x-alps-engineering-conquests-in-the.html" title="El camino de Shane Tighe hacia las X-Alps: ingeniando conquistas en el cielo, de las llanuras de Australia a la cima del hike&amp;fly" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/cnizMhvNQrM/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/pwc-lifestyle-klaudia-bulgakow.html" title="La vida en la PWC: Klaudia Bulgakow" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/ZjSojM_Ao0U/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/risk-vs-reward-2-subir-sidhu.html" title="Riesgo frente a recompensa 2: Subir Sidhu" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/J8visA4lxys/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/risk-vs-reward-4-raul-rodriguez.html" title="Riesgo frente a recompensa 4: Raúl Rodríguez" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/MFYb9KmT15s/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/consequence-over-probability-will-gadd-on-why-true-safety.html" title="Las consecuencias antes que la probabilidad: Will Gadd explica por qué la verdadera seguridad está en la claridad" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/VqkYy6YhXcY/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a></div></div>
+    <div class="pw-row" tabindex="0" role="region" aria-label="Colaboradores, fila 2"><div class="pw-track"><a class="pw-tile" href="../episodes/navigating-australia-godfrey-wenness.html" title="Navegando por Australia: Godfrey Wenness" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/xXSGK8oB4Oc/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/navigating-india-jigish-gohil.html" title="Navegando por India: Jigish Gohil (episodio extra)" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/_apo1PNabZI/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/pre-pwc-kenya-nikolay-yotov.html" title="Pre-PWC de Kenia: Nikolay Yotov" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/UVLF8l0qFlA/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/sky-gods-flying-8000ers-antoine-girard.html" title="Dioses del cielo: Volando ochomiles: Antoine Girard" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/Q2oTFoQcrGw/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/sandrine-roy-vol-biv-freedom-unfiltered-a-human-powered.html" title="Sandrine Roy: vuelo vivac y libertad sin filtros: una odisea a fuerza humana en parapente, bici y vela alrededor del mundo" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/qZRa_Ozz0Hg/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/touch-the-sky-with-glory.html" title="Touch The Sky With Glory" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="../assets/v4/img/partners/touch-the-sky-480.webp" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/living-the-dream-benjamin-jordan.html" title="Viviendo el sueño: Benjamin Jordan" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/bDJ1zRG90cs/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/scoring-in-paragliding-competitions-a-new-pilot-s-guide-to.html" title="La puntuación en las competiciones de parapente: guía para pilotos noveles sobre la fórmula GAP y la estrategia | Joerg Ewald" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/CYVrlWuls6o/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/bruce-goldsmith-explains-mrt-scoring-system-and-its-impact.html" title="Bruce Goldsmith explica el sistema de puntuación MRT y su efecto en las competiciones de parapente" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/nlgbMKLNNk4/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/the-resilience-equation-erlend-ukvitnes-unrelenting-path.html" title="La ecuación de la resiliencia: el camino incansable de Erlend Ukvitne hacia las X-Alps y al borde de un récord del mundo" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/rFC56EjtXCY/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/risk-vs-reward-1-philipp-zellner.html" title="Riesgo frente a recompensa 1: Philipp Zellner" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/md9ls8OtBiA/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/risk-vs-reward-3-manfred-ruhmer.html" title="Riesgo frente a recompensa 3: Manfred Ruhmer" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/njoPDwe457w/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/risk-vs-reward-5-gabriel-orsini.html" title="Riesgo frente a recompensa 5: Gabriel Orsini (partytillimpact)" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/DmyYSA6NeMw/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a><a class="pw-tile" href="../episodes/kinga-masztalerz-building-a-healthy-relationship-with-the.html" title="Kinga Masztalerz: crear una relación sana con el cielo: cómo dominar el miedo, desarrollar resiliencia y encontrar la alegría con el parapente" tabindex="-1" aria-hidden="true"><img width="320" height="180" src="https://i.ytimg.com/vi/pFxe7oZTH2E/mqdefault.jpg" alt="" loading="lazy" decoding="async"></a></div></div>
+  </div><!--/v4p:reel-->
+</section>
+
+<!--v4p:air--><section class="pw-air" aria-label="En el aire">
+  <div class="pw-air-photo" id="photo-oslo-festival-1600"><picture><source type="image/webp" srcset="../assets/v4/img/partners/oslo-festival-900.webp 900w, ../assets/v4/img/partners/oslo-festival-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 56vw"><img src="../assets/v4/img/partners/oslo-festival-1600.jpg" srcset="../assets/v4/img/partners/oslo-festival-900.jpg 900w, ../assets/v4/img/partners/oslo-festival-1600.jpg 1600w" sizes="(max-width: 820px) 100vw, 56vw" width="1600" height="1777" loading="lazy" alt="Un parapente volando bajo sobre el público del festival OverOslo en Grefsenkollen, Oslo, con un bosque detrás"></picture><button type="button" class="v4sh-ph pw-air-share" data-share data-share-url="#photo-oslo-festival-1600" data-share-title="OverOslo, junio de 2025: sobre el público del festival"></button></div>
+  <p class="pw-air-cap"><span>OverOslo, junio de 2025</span>Sobre el público del festival</p>
+  <div class="pw-air-copy">
+    <span class="kicker">En el aire</span>
+    <h2>El nombre vuela conmigo</h2>
+    <p>Cada vuelo lleva el nombre de Paragliding Atlas, en el arnés y en la cámara.</p>
+    <p>Sobre el festival OverOslo en 2025, todo el público miró hacia arriba a la vez. Una marca en el aire llega a la gente como ningún feed puede hacerlo.</p>
+  </div>
+</section><!--/v4p:air-->
+<!--v4p:record-->
+<section class="pw-rec" aria-labelledby="pwRecord">
+  <div class="pw-rec-in">
+    <div>
+      <span class="kicker">Intento de récord del mundo · Kerio Valley, Kenia</span>
+      <h2 id="pwRecord">El intento de récord de velocidad</h2>
+    </div>
+    <div>
+      <p>Dos récords del mundo de velocidad: 100 km y 200 km, ida y vuelta.</p>
+      <dl class="pw-rec-w"><dt>Ventana</dt><dd>18 ene – 12 feb 2028</dd><dt>Patrocinador principal</dt><dd>Tu marca en el equipo y en cámara</dd></dl>
+      <a class="btn-lines" href="record-attempt.html">Colabora en el intento</a>
+    </div>
+  </div>
+</section>
+<!--/v4p:record-->
+<div class="pw-journey" id="pwJourney">
+  <span class="pw-fill" aria-hidden="true"></span>
+
+  <section class="pw-chapter">
+    <span class="pw-node" aria-hidden="true">01</span>
+    <span class="kicker">Formas de colaborar</span>
+    <h2>Cuatro lugares para tu marca</h2>
+    <p class="pw-lead">Cada colaboración se diseña según lo que quieras que sepan los pilotos, y todas se señalan claramente como patrocinadas.</p>
+    <!--v4p:formats--><div class="pw-list">
+      <div class="pw-item"><span class="n">01</span><h3><small>Pódcast</small>Espacios patrocinados</h3><p>Un espacio en un episodio largo, declarado al principio, que escuchan los pilotos que se quedan hasta el final de la conversación.</p></div>
+      <div class="pw-item"><span class="n">02</span><h3><small>Boletín</small>La lista de Atlas</h3><p>Un espacio para patrocinadores en mi boletín, que sale unas cuatro veces al mes con nuevos episodios, novedades de los viajes y notas de campo.</p></div>
+      <div class="pw-item"><span class="n">03</span><h3><small>Vídeo</small>Episodios en YouTube</h3><p>Una integración en la versión en vídeo de un episodio en mi canal de YouTube.</p></div>
+      <div class="pw-item"><span class="n">04</span><h3><small>Expediciones</small>Colaboradores de los viajes</h3><p>Equipo, instrumentos o servicios en manos de los pilotos de mis expediciones a Kenia e India.</p></div>
+    </div>
+    <p class="pw-act"><a class="btn-lines" href="#enquire">Inicia una conversación</a></p><!--/v4p:formats-->
+  </section>
+
+  <section class="pw-chapter">
+    <span class="pw-node" aria-hidden="true">02</span>
+    <div class="pw-trust">
+      <div>
+        <span class="kicker">Cómo trabajo con los patrocinadores</span>
+        <h2>La confianza es el producto</h2>
+        <p class="pw-lead">Los pilotos vienen aquí porque el conocimiento es honesto. Eso es lo que hace que una mención aquí valga algo, así que lo protejo en cada colaboración.</p>
+        <figure class="pw-portrait" id="photo-partners-aninder"><picture><source type="image/webp" srcset="../assets/images/partners-aninder.webp"><img src="../assets/images/partners-aninder.jpg" width="720" height="900" loading="lazy" alt="Aninder Singh de pie en una ladera verde con una camiseta de Touch The Sky With Glory"></picture><button type="button" class="v4sh-ph" data-share data-share-url="#photo-partners-aninder" data-share-title="Aninder Singh"></button></figure>
+      </div>
+      <div>
+        <ol class="pw-rules">
+          <li>Señalo claramente los episodios y espacios patrocinados y los declaro al principio del episodio.</li>
+          <li>Solo colaboro con marcas y productos en los que creo y que encajan con mis valores.</li>
+          <li>La independencia editorial sigue siendo mía. Cuando analizo un producto, digo si me lo han dado gratis y declaro cualquier relación con el fabricante.</li>
+          <li>Las relaciones de afiliación se declaran en la descripción del episodio.</li>
+        </ol>
+        <div class="pw-sign"><img src="../assets/v4/img/partners/host-aninder-96.webp" srcset="../assets/v4/img/partners/host-aninder-96.webp 96w, ../assets/v4/img/partners/host-aninder-144.webp 144w" sizes="44px" alt="" width="44" height="44" loading="lazy"><span>Aninder Singh<small>Presentador, Paragliding Atlas</small></span></div>
+        <p class="pw-note">La política completa está en la página de <a href="../safety-and-disclosure.html" hreflang="en" title="La versión en inglés es la vinculante.">Seguridad y transparencia<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<section class="pw-contact" id="enquire">
+  <!--v4p:close--><div class="pw-contact-bg" aria-hidden="true"></div>
+  <!--/v4p:close--><div class="pw-contact-in">
+    <div class="pw-contact-copy">
+      <span class="kicker">Inicia una conversación</span>
+      <h2>Háblame de tu marca y de a quién quieres llegar</h2>
+      <p>Escribe aquí unas líneas. Te responderé con las cifras de audiencia actuales y los formatos que encajen con lo que tienes en mente.</p>
+      <div class="pw-sign"><img src="../assets/v4/img/partners/host-aninder-96.webp" srcset="../assets/v4/img/partners/host-aninder-96.webp 96w, ../assets/v4/img/partners/host-aninder-144.webp 144w" sizes="44px" alt="" width="44" height="44" loading="lazy"><span>Aninder Singh<small>Responde en persona</small></span></div>
+      <p class="pw-direct">¿Prefieres tu propio correo? <a href="mailto:aninder@paraglidingatlas.com?subject=Sponsorship%20Enquiry">aninder@paraglidingatlas.com</a></p>
+    </div>
+    <form class="pw-form" id="pwForm" novalidate>
+      <div class="pw-row2">
+        <label class="pw-field" for="pw-name"><span>Tu nombre</span><input type="text" id="pw-name" name="name" autocomplete="name" required></label>
+        <label class="pw-field" for="pw-email"><span>Correo electrónico</span><input type="email" id="pw-email" name="email" autocomplete="email" required></label>
+      </div>
+      <div class="pw-row2">
+        <label class="pw-field" for="pw-brand"><span>Marca o empresa</span><input type="text" id="pw-brand" name="brand" autocomplete="organization" required></label>
+        <label class="pw-field" for="pw-site"><span>Sitio web <em>(opcional)</em></span><input type="url" id="pw-site" name="site" inputmode="url" placeholder="https://"></label>
+      </div>
+      <fieldset class="pw-interest">
+        <legend>Te interesa</legend>
+        <label for="pw-int-1"><input id="pw-int-1" type="checkbox" name="interest" value="Podcast"><span>Pódcast</span></label>
+        <label for="pw-int-2"><input id="pw-int-2" type="checkbox" name="interest" value="Newsletter"><span>Boletín</span></label>
+        <label for="pw-int-3"><input id="pw-int-3" type="checkbox" name="interest" value="Video"><span>Vídeo</span></label>
+        <label for="pw-int-4"><input id="pw-int-4" type="checkbox" name="interest" value="Expeditions"><span>Expediciones</span></label>
+        <label for="pw-int-5"><input id="pw-int-5" type="checkbox" name="interest" value="Not sure yet"><span>Aún no lo sé</span></label>
+      </fieldset>
+      <label class="pw-field" for="pw-message"><span>Tu mensaje</span><textarea id="pw-message" name="message" rows="5" required placeholder="Qué fabricas, a quién quieres llegar y cualquier plazo que deba conocer."></textarea></label>
+      <div class="pw-send">
+        <button type="submit" class="btn-solid" data-hover><span>Enviar consulta</span></button>
+        <p class="pw-status" id="pwStatus" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<script>
+/* The enquiry opens a ready-written email to Aninder, the same way the trip enquiry
+   form works: no third-party form service, nothing stored on the site. */
+(function(){
+  var form=document.getElementById('pwForm'), status=document.getElementById('pwStatus'); if(!form) return;
+  var TO='aninder@paraglidingatlas.com';
+  function say(t,bad){ status.textContent=t; status.setAttribute('data-state',bad?'bad':'ok'); }
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=form.elements, name=f.name.value.trim(), email=f.email.value.trim(), brand=f.brand.value.trim(), site=f.site.value.trim(), msg=f.message.value.trim();
+    var picks=[].slice.call(form.querySelectorAll('input[name="interest"]:checked')).map(function(x){return x.value;});
+    if(!name||!brand){ say('Please add your name and your brand or company.',true); return; }
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ say('That email address looks incomplete.',true); f.email.focus(); return; }
+    if(msg.length<10){ say('Please write a line or two about what you have in mind.',true); f.message.focus(); return; }
+    var body=['Partnership enquiry from paraglidingatlas.com','','Name: '+name,'Email: '+email,'Brand: '+brand,'Website: '+(site||'not given'),'Interested in: '+(picks.join(', ')||'not specified'),'','Message:',msg].join('\n');
+    var href='mailto:'+TO+'?subject='+encodeURIComponent('Sponsorship Enquiry: '+brand)+'&body='+encodeURIComponent(body);
+    if(href.length>1900){ say('That message is a little long for an email link. Please shorten it, or send it straight to '+TO+'.',true); return; }
+    say('Opening your email app with your enquiry ready to send. If nothing happens, email '+TO+' directly.');
+    window.location.href=href;
+  });
+})();
+</script>
+<!--v4p:motion--><script>
+/* The flight line, the page's one moment (tools/v4_partners.py). One loop eases --jp toward the scroll: each
+   frame closes a share of the gap by the time passed, so a flick of the wheel becomes a glide with weight that
+   settles, and the loop stops once it has arrived; the next scroll starts it again. A chapter's node lights
+   when the line reaches it. Without this script, and with reduced motion, the line is drawn whole and both
+   nodes lit (.pw-glide is added only here). Nothing else on the page moves on its own. */
+(function(){
+  var j=document.getElementById('pwJourney');
+  if(!j||!window.requestAnimationFrame||matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  var cs=[].slice.call(j.querySelectorAll('.pw-chapter')), top=0, h=1, vh=1, at=[], now=-1, raf=0, last=0;
+  function measure(){
+    var y=scrollY, r=j.getBoundingClientRect(); top=r.top+y; h=Math.max(1,r.height); vh=innerHeight;
+    at=cs.map(function(c){ var n=c.querySelector('.pw-node'), b=(n||c).getBoundingClientRect(); return (b.top+y+b.height/2-top)/h; });
+  }
+  function frame(t){
+    raf=0; var dt=last?Math.min(64,Math.max(1,t-last)):16; last=t;
+    var to=Math.max(0,Math.min(1,(scrollY+vh*.6-top)/h));
+    var v=(now<0||Math.abs(to-now)<.0005)?to:now+(to-now)*(1-Math.exp(-dt/140));
+    if(v!==now){ now=v; j.style.setProperty('--jp',v.toFixed(4)); cs.forEach(function(c,i){ c.classList.toggle('is-on',v>=at[i]); }); }
+    if(v!==to) raf=requestAnimationFrame(frame); else last=0;
+  }
+  function go(){ if(!raf) raf=requestAnimationFrame(frame); }
+  function again(){ measure(); last=0; go(); }
+  /* the line starts where the scroll is, its nodes already as they should be: no transition on arrival */
+  measure(); j.classList.add('pw-glide','pw-still'); frame(performance.now()); void j.offsetWidth; j.classList.remove('pw-still');
+  addEventListener('scroll',go,{passive:true});
+  addEventListener('resize',again,{passive:true});
+  addEventListener('load',again);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(again);
+})();
+</script>
+<!--/v4p:motion--><!--i18n--><div class="v4-i18n-note" role="note"><p>Traducido del inglés. <a href="../partners.html" hreflang="en" lang="en">Leer la página en inglés</a><span aria-hidden="true"> · </span><a href="../corrections.html">Informar de un error de traducción</a></p><p class="v4-i18n-bind">Nuestras páginas de condiciones, privacidad y seguridad están en inglés. La versión en inglés es la vinculante.</p></div><!--/i18n-->
+</main>
+</div><!-- /.page-wrap -->
+
+<footer><!--v4f-->
+  <div class="footer-content v4f-on">
+  <div class="footer-top">
+    <div class="footer-col footer-brand">
+      <a href="index.html" class="wordmark" aria-label="Paragliding Atlas, inicio"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100" loading="lazy"></a>
+      <p class="footer-tagline">Touch The Sky With Glory</p>
+      <p class="footer-addr">Paragliding Atlas · Org. nr 937116934<br>Olav Troviks Vei M 68, 0864 Oslo, Noruega</p>
+    </div>
+    <div class="footer-col">
+      <h2>Escuchar</h2>
+      <a href="podcast.html">Pódcast</a>
+      <a href="library.html">Biblioteca de episodios</a>
+      <a href="tags.html">Temas</a>
+      <a href="knowledge-base.html">Base de conocimiento</a>
+    </div>
+    <div class="footer-col">
+      <h2>Vuela con nosotros</h2>
+      <a href="destinations/kenya.html">Kenia</a>
+      <a href="destinations/india.html">India</a>
+      <a href="destinations/panchgani.html">Panchgani</a>
+      <a href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Reserva una llamada</a>
+    </div>
+    <div class="footer-col">
+      <h2>Atlas</h2>
+      <a href="about.html">Quiénes somos</a>
+      <a href="mission.html">Misión</a>
+      <a href="partners.html">Colabora conmigo</a>
+      <a href="media.html">Medios</a>
+      <a href="../safety-and-disclosure.html" hreflang="en" title="La versión en inglés es la vinculante.">Seguridad y transparencia<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+    </div>
+    <div class="footer-col">
+      <h2>Legal</h2>
+      <a href="../terms.html" hreflang="en" title="La versión en inglés es la vinculante.">Condiciones<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../privacy-policy.html" hreflang="en" title="La versión en inglés es la vinculante.">Privacidad<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../participant-agreement.html" hreflang="en" title="La versión en inglés es la vinculante.">Acuerdo del participante<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="corrections.html">Correcciones</a>
+    </div>
+  </div>
+  <div class="v4f-k"><span class="footer-listen-label">Escuchar en</span></div>
+  <div class="footer-bottom v4f">
+    <div class="v4f-ls"><a href="https://www.youtube.com/@ParaglidingAtlas" target="_blank" rel="noopener">YouTube</a><a href="https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec" target="_blank" rel="noopener">Spotify</a><a href="https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445" target="_blank" rel="noopener">Castbox</a><a href="https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast" target="_blank" rel="noopener">Podbean</a><a href="https://www.patreon.com/cw/ParaglidingAtlas" target="_blank" rel="noopener">Patreon</a></div>
+    <div class="v4f-lg"><a href="../cookie-policy.html" hreflang="en" title="La versión en inglés es la vinculante.">Cookies<span class="v4-en" lang="en" aria-hidden="true">EN</span></a><a href="sitemap.html">Mapa del sitio</a><span>© Paragliding Atlas <span data-year>2026</span></span></div>
+  </div>
+  </div>
+<!--/v4f-->
+</footer>
+
+<script src="../script.js?v=f322c4be"></script>
+<!-- nav-menu -->
+<script defer src="../nav-menu.js?v=001fbbf6"></script>
+<!-- /nav-menu -->
+</body>
+</html>

@@ -38,7 +38,9 @@ function drawTitle(M, bright) {
   // each look comes in over the last, which stays at full strength until it is covered: the letters never thin out on the way
   const ka = Math.min(1, 2 * wa), kb = Math.min(1, 2 * wb), kc = Math.min(1, 2 * wc);
   const font = `700 ${fs}px Poppins`, spc = (ls * fs) + 'px';
-  const words = [['wa', 'WORLD', -1], ['wd', 'ATTEMPT', 1]].map(([id, t, side]) => ({ t, x: pos[id][0] + side * exitK * W * .6, y: pos[id][1] + fs * .78 }));
+  // the words come from the page's own spans, so a translated page draws its own words (chat 36)
+  const lang = document.documentElement.lang || 'en';
+  const words = [['wa', -1], ['wd', 1]].map(([id, side]) => ({ t: $(id).textContent.trim().toLocaleUpperCase(lang), x: pos[id][0] + side * exitK * W * .6, y: pos[id][1] + fs * .78 }));
   const text = (cx, stroke) => { cx.font = font; try { cx.letterSpacing = spc; } catch (e) {} cx.textBaseline = 'alphabetic'; for (const q of words) stroke ? cx.strokeText(q.t, q.x, q.y) : cx.fillText(q.t, q.x, q.y); };
   const buf = id => {
     const b = drawTitle[id] || (drawTitle[id] = document.createElement('canvas')); if (b.width !== w || b.height !== h) { b.width = w; b.height = h; }
@@ -65,7 +67,8 @@ function drawTitle(M, bright) {
     c.font = font; try { c.letterSpacing = spc; } catch (e) {}
     const tw = words.map(q => c.measureText(q.t).width);
     const b = fill(x => { x.filter = 'brightness(.7) sepia(.35) saturate(1.35) contrast(1.15)'; words.forEach((q, i) => x.drawImage(TIMG, 260, 560, 900, 260, q.x - 4, q.y - fs * .78, tw[i] + 8, fs * .86)); x.filter = 'none'; });
-    c.globalAlpha = fade * kc; c.drawImage(b, 0, 0, W, H); c.lineWidth = 1.1; c.strokeStyle = 'rgba(255,178,112,.9)'; text(c, true);
+    // a thin light outline, so the photograph inside the letters never melts into the photograph around them (6.5)
+    c.globalAlpha = fade * kc; c.drawImage(b, 0, 0, W, H); c.lineWidth = 1.2; c.strokeStyle = 'rgba(255,246,236,.82)'; text(c, true);
   }
   c.globalAlpha = 1;
   if (wb > .003 && M) {   // while out of focus they sit behind the wing: its shape is cut out of them
@@ -84,7 +87,13 @@ const lerpLog = (a, b, t) => Math.exp(lerp(Math.log(a), Math.log(b), t));
 const A = { open: .8, glide: .4, trans: .4, out: 1.15, turn: .5, ret: .85, hand: .3 };     // 4.4 screen heights in all
 const U_OPEN = A.open, U_GLIDE = U_OPEN + A.glide, U_TRANS = U_GLIDE + A.trans, U_ORB = U_TRANS + A.out, U_TURN = U_ORB + A.turn, U_FLY = U_TURN + A.ret, U_END = U_FLY + A.hand;
 const hero = document.getElementById('wr-goal'), stage = $('stage');
-if (LIVE) hero.style.height = `calc(${(U_END + 1) * 100}vh)`;
+if (LIVE) hero.style.height = `calc(${(U_END + 1) * 100}vh)`;     // record-hero.css sets the same before the first paint (audit 6.2)
+/* the opening opens by itself (audit 22 Dec 2026, 6.1): once the photograph is there, the frame opens from the slit to
+   the widescreen slot within about 1.6 s with no scroll (it opened on black until the visitor scrolled); the scroll
+   still drives the rest, and takes it the whole way open. tLoad is when the photograph arrived */
+const OPEN_MS = 1600, OPEN_TO = .42;
+let tLoad = 0, FONTS = false;
+function photoReady() { if (!tLoad) { tLoad = performance.now(); kick(); } }
 
 /* ---------- the photograph ---------- */
 const PW = 1920, PH = 1080;
@@ -95,9 +104,11 @@ const WING_M = 10.5;
 let W = 0, H = 0, dpr = 1, phone = false, L = {};
 function layout() {
   W = innerWidth; H = innerHeight; dpr = Math.min(devicePixelRatio || 1, 2);
-  // the site's menu sits in the page's flow above the hero: the hero slides up under it, so the curtain fills the first screen
+  // the site's menu sits in the page's flow above the hero: the hero slides up under it, so the curtain fills the first
+  // screen. record-hero.css pulls it up by the menu's usual height before the first paint (audit 6.2: the page jumped
+  // 93px as this ran); this only corrects a menu of another height
   const nav = document.querySelector('.page-wrap > nav');
-  if (nav && !nav.classList.contains('v2-nav-pinned')) hero.style.marginTop = -nav.offsetHeight + 'px';
+  if (nav && !nav.classList.contains('v2-nav-pinned')) { const m = -nav.offsetHeight + 'px'; if (hero.style.marginTop !== m && getComputedStyle(hero).marginTop !== m) hero.style.marginTop = m; }
   phone = W < 720 || W / H < .9;
   for (const c of [$('rig'), $('fx')]) { c.width = Math.round(W * dpr); c.height = Math.round(H * dpr); }
   // the photograph covers the screen; on a phone it is framed on the pilot's line, the wing's tips run off the edges
@@ -109,12 +120,15 @@ function layout() {
   // the wordmark: each word's width in em at its final tracking, measured once
   const em = {};
   for (const id of ['wa', 'wb', 'wc', 'wd']) { const el = $(id); el.style.fontSize = '100px'; el.style.letterSpacing = '-.025em'; em[id] = (el.offsetWidth + 2.5) / 100; }
-  const g = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--gut')) || 24, SP = .3;
-  const line = em.wa + em.wb + em.wc + em.wd + 2 * SP;
-  // in the slit: one small line; open: one line edge to edge on a wide screen, four stacked lines on a phone
+  // the title keeps to the page's edge, the logo's (audit 22 Dec 2026, 6.5 and 1.9): the readouts' own left, which
+  // record-hero.css sets from --edge-x (it read an unset --gut and fell back to 24px, 46px outside a 1440 page's edge)
+  const g = parseFloat(getComputedStyle($('read')).left) || 24, SP = .3;
+  const line = em.wa + em.wb + em.wc + em.wd + 3 * SP;
+  // in the slit: one small line; open: one line from edge to edge on a wide screen, one word space between every two
+  // words (6.5: SPEED and RECORD stood apart by a gap three times that), four stacked lines on a phone
   const ls0 = phone ? .3 : .5, chars = 25;
   L.fs0 = phone ? Math.min(W * .05, (W / 2 - g - 20) / (Math.max(em.wa, em.wb, em.wc, em.wd) + ls0 * 7)) : Math.min(W * .026, 38, (W - 2 * g - 40) / (line + ls0 * chars)); L.ls0 = ls0;
-  L.fs = phone ? Math.min(W * .16, (W - 2 * g) / Math.max(em.wa, em.wb, em.wc, em.wd)) : Math.min(H * .17, (W - 2 * g - W * .08) / line);
+  L.fs = phone ? Math.min(W * .16, (W - 2 * g) / Math.max(em.wa, em.wb, em.wc, em.wd)) : Math.min(H * .17, (W - 2 * g) / line);
   L.em = em; L.g = g; L.SP = SP;
 }
 
@@ -400,9 +414,13 @@ async function init3D() {
     fragmentShader: `varying float vS, vA; void main(){ gl_FragColor = vec4(1.,.46,.09, vA * exp(-vS*vS*3.2) * .55); }` }));
   glow.frustumCulled = false; scene.add(glow);
 
-  /* the time warp: the scenery is drawn to a target, then streaked toward the vanishing point; the wing goes on top */
+  /* the time warp: the scenery is drawn to a target, then streaked toward the vanishing point; the wing goes on top.
+     A phone blurs in one colour: each tap reads one point for all three channels, so no red, green and blue fringes
+     (audit 22 Dec 2026, 6.4), and fewer taps */
   const rt = new THREE.WebGLRenderTarget(Math.round(W * PR), Math.round(H * PR), { depthBuffer: true });
-  const NS = phone ? 7 : 12;
+  const NS = phone ? 6 : 12;
+  const TAP = phone ? 'c += texture2D(tex, uv - o).rgb;'
+    : 'c.r += texture2D(tex, uv - o * (1. + e * 6.) - d * e * .5).r; c.g += texture2D(tex, uv - o).g; c.b += texture2D(tex, uv - o * (1. - e * 6.) + d * e * .5).b;';
   const post = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({
     depthTest: false, depthWrite: false,
     uniforms: { tex: { value: rt.texture }, vp: { value: new THREE.Vector2(.5, .55) }, k: { value: 0 }, ca: { value: 0 }, asp: { value: W / H }, zoom: { value: 0 }, dof: { value: 0 }, lin: { value: 0 }, ldir: { value: new THREE.Vector2(1, 0) } },
@@ -416,7 +434,7 @@ async function init3D() {
         float e = smoothstep(.35, .95, r) * ca;
         vec3 c = vec3(0.);
         for (int i = 0; i < ${NS}; i++) { float t = float(i) / float(${NS - 1}); vec2 o = d * m * t + vec2(cos(float(i) * 2.4), sin(float(i) * 2.4) * asp) * dof * sqrt(t + .08);
-          c.r += texture2D(tex, uv - o * (1. + e * 6.) - d * e * .5).r; c.g += texture2D(tex, uv - o).g; c.b += texture2D(tex, uv - o * (1. - e * 6.) + d * e * .5).b; }
+          ${TAP} }
         gl_FragColor = vec4(c / float(${NS}), 1.);
       }`
   }));
@@ -583,17 +601,24 @@ const about = (c, k, th) => { const co = Math.cos(th) * k, si = Math.sin(th) * k
 
 let uT = 0, uS = 0, uV = 0, sPrev = -1, vel = 0, motion = 0, last = performance.now(), raf = 0;
 function readScroll() { const r = hero.getBoundingClientRect(), tot = hero.offsetHeight - innerHeight; uT = clamp(-r.top / Math.max(1, tot)) * U_END; }
-function kick() { if (!raf) { last = performance.now(); raf = requestAnimationFrame(frame); } }
+// still frames (no motion, or no script) draw nothing: a scroll used to start the loop there too, and the title's canvas,
+// never sized, threw on every frame
+function kick() { if (LIVE && !raf) { last = performance.now(); raf = requestAnimationFrame(frame); } }
 addEventListener('scroll', () => { readScroll(); kick(); }, { passive: true });
 function onResize() {
   layout(); readScroll();
   if (G) { G.renderer.setSize(W, H, false); G.rt.setSize(Math.round(W * G.PR), Math.round(H * G.PR)); G.camera.aspect = W / H; G.camera.updateProjectionMatrix(); G.post.material.uniforms.asp.value = W / H; G.dirty = true; }
   kick();
 }
-addEventListener('resize', onResize);
+addEventListener('resize', () => { if (LIVE) onResize(); });
 
+let WEAK = false, gfxN = 0, gfxT = 0, rendered = false;
 function frame(now) {
-  raf = 0; const dt = Math.min(.05, (now - last) / 1000); last = now;
+  raf = 0; const raw = now - last, dt = Math.min(.05, raw / 1000); last = now;
+  // a phone whose graphics cannot keep up with the run (frames coming slower than about 18 a second, measured from one
+  // drawn frame to the next): WEAK, and the run back holds a still frame (6.4)
+  if (phone && rendered && !WEAK && raw > 0) { gfxT = gfxN ? gfxT + (raw - gfxT) * .15 : raw; if (++gfxN > 24 && gfxT > 55) WEAK = true; }
+  rendered = false;
   // the scroll drives a critically damped spring, stepped finely, so a big jump is followed smoothly at any frame rate
   for (let t = dt; t > 1e-6; t -= 1 / 120) { const h = Math.min(t, 1 / 120), OM = 7.5; uV += (OM * OM * (uT - uS) - 2 * OM * uV) * h; uS += uV * h; }
   if ((Math.abs(uT - uS) < 2e-4 && Math.abs(uV) < 2e-3) || window.__snap) { uS = uT; uV = 0; }     // __snap: for stills only
@@ -603,16 +628,23 @@ function frame(now) {
   /* the opening: a widescreen frame opening out, a thin slit, then 2.39:1, then the whole screen; flares along its edges,
      the exposure rising from dark; the push-in is the photograph's own depth move (below), so the frame never shows its edges */
   $('cue').style.opacity = 1 - seg(eO, .02, .12);
+  // the frame and the light follow the further of the scroll and the clock since the photograph arrived (6.1)
+  const opening = tLoad > 0 && now - tLoad < OPEN_MS + 50;
+  const eOb = Math.max(eO, tLoad ? OPEN_TO * io(clamp((now - tLoad) / OPEN_MS)) : 0);
   {
-    const slit = H * (phone ? .03 : .04), lb = Math.min(H, W / 2.39);
-    const h = lerp(lerp(slit, lb, ss(seg(eO, 0, .42))), H, io(seg(eO, .38, 1)));
-    const bar = Math.max(0, (H - h) / 2);
-    for (const id of ['lbt', 'lbb']) { const el = $(id); el.style.display = 'block'; el.style.height = bar + 'px'; el.style.visibility = bar > 0 ? 'visible' : 'hidden'; }
-    const fl = (1 - seg(eO, .8, 1)) * (.55 + .45 * ss(seg(eO, 0, .3)));
+    /* the bars keep one height, half the stage, and move with a transform (audit 6.2: their height changed every frame,
+       and the lower one's top edge counted as the page jumping); their edge's light moves with them, unsquashed. The
+       stage's own height, as record-hero.css's first paint draws the slit with it */
+    const Hs = stage.clientHeight || H, slit = Hs * (phone ? .03 : .04), lb = Math.min(Hs, W / 2.39);
+    const h = lerp(lerp(slit, lb, ss(seg(eOb, 0, .42))), Hs, io(seg(eOb, .38, 1)));
+    const half = Math.min(Hs, h) / 2;
+    $('lbt').style.transform = `translate3d(0,${(-half).toFixed(2)}px,0)`; $('lbb').style.transform = `translate3d(0,${half.toFixed(2)}px,0)`;
+    for (const id of ['lbt', 'lbb']) $(id).style.visibility = h < Hs ? 'visible' : 'hidden';
+    const fl = (1 - seg(eOb, .8, 1)) * (.55 + .45 * ss(seg(eOb, 0, .3)));
     for (const el of document.querySelectorAll('.srh-lb i, .srh-lb em')) el.style.opacity = fl;
     $('grain').style.opacity = eT < 1 ? .09 : 0; $('grain').style.backgroundPosition = `${(u * 9137) % 200}px ${(u * 5651) % 200}px`;
   }
-  const push = 1, bright = lerp(.3, 1, ss(seg(eO, .03, .95)));
+  const push = 1, bright = lerp(.3, 1, ss(seg(eOb, .03, .95)));
   $('photo').style.filter = eO < 1 ? `brightness(${bright.toFixed(3)})` : 'none';
   $('plate').style.transform = `translate3d(${L.tx}px,${L.ty}px,0) scale(${L.s})`;
   // the words: grow from the slit, tracking tightens, the halves ride out to the edges
@@ -622,19 +654,21 @@ function frame(now) {
     const ids = ['wa', 'wb', 'wc', 'wd'], w = {}, pos = {};
     const measure = f => { for (const id of ids) { const el = $(id); el.style.fontSize = f + 'px'; el.style.letterSpacing = ls + 'em'; w[id] = el.offsetWidth - ls * f; } };
     measure(fs);
-    if (!phone) {        // the line never runs wider than the screen, at any moment of the opening
-      const tot = w.wa + w.wb + w.wc + w.wd + 2 * sp + 28 + W * .04, avail = W - 2 * g;
+    if (!phone) {        // the line never runs wider than the page's column, at any moment of the opening
+      const tot = w.wa + w.wb + w.wc + w.wd + 2 * sp + Math.max(sp, 28), avail = W - 2 * g;
       if (tot > avail) { fs *= avail / tot; sp *= avail / tot; measure(fs); }
     }
     const k = io(seg(eO, .05, 1)), exitK = io(seg(eT, 0, .6));
     if (!phone) {
-      // one line: WORLD SPEED | RECORD ATTEMPT, the seam between the halves; the halves ride to the edges
+      // one line: WORLD SPEED | RECORD ATTEMPT. In the slit the seam between the halves is the screen's middle; open, it
+      // closes to one word space, so the four words read as one line, centred on the page's column, edge to edge
+      // when the width sets the size (they used to ride out to the two edges, leaving a gap in the middle; 6.5)
       const y = lerp(H * .5, H * .6, io(eO)) - fs * .43;
       let cB = W / 2 - 14 - w.wb, cC = W / 2 + 14;
       const ovR = cC + w.wc + sp + w.wd - (W - g); if (ovR > 0) { cB -= ovR; cC -= ovR; }     // the longer right half: the whole line slides to fit
       const ovL = g - (cB - sp - w.wa); if (ovL > 0) { cB += ovL; cC += ovL; }
-      const oA = g, oD = W - g - w.wd;
-      let xb = lerp(cB, oA + w.wa + sp, k), xa = xb - sp - w.wa, xc = lerp(cC, oD - sp - w.wc, k), xd = xc + w.wc + sp;
+      const one = w.wa + w.wb + w.wc + w.wd + 3 * sp, fA = Math.max(g, (W - one) / 2), fB = fA + w.wa + sp, fC = fB + w.wb + sp;
+      let xb = lerp(cB, fB, k), xa = xb - sp - w.wa, xc = lerp(cC, fC, k), xd = xc + w.wc + sp;
       const dl = Math.max(0, g - xa); xa += dl; xb += dl;
       const dr = Math.min(0, W - g - (xd + w.wd)); xc += dr; xd += dr;
       Object.assign(pos, { wa: [xa, y], wb: [xb, y], wc: [xc, y], wd: [xd, y] });
@@ -650,6 +684,8 @@ function frame(now) {
       const side = id === 'wa' || id === 'wb' ? -1 : 1, x = pos[id][0] + side * exitK * W * .6, y = pos[id][1];
       const el = $(id); el.style.transform = `translate3d(${x}px,${y}px,0)`; el.style.opacity = 1 - exitK;
     }
+    // the words wait unseen (record-hero.css) until they stand where this put them, in their own face (6.2)
+    if (FONTS && !stage.classList.contains('is-set')) stage.classList.add('is-set');
     TPOS = { fs, ls, pos, exitK, eO };
   }
 
@@ -681,18 +717,26 @@ function frame(now) {
   vel += (Math.abs(s - sPrev) * 30 / Math.max(dt, 1e-3) - vel) * (1 - Math.exp(-dt / .2)); sPrev = s;
   const moving = eT >= 1 && eE < 1 ? clamp(vel / 2500) : 0;
   motion += (moving - motion) * (1 - Math.exp(-dt / .25)); if (motion < .003 && moving === 0) motion = 0;
-  // the warp: rises along the run, fully on while the visitor scrolls, a calm trace of it at rest
+  // the warp: rises along the run, fully on while the visitor scrolls, a calm trace of it at rest. The meter shows it as
+  // time compressed; what the picture does with it is `blur`
   const warp = eT >= 1 ? warpPos * (.35 + .65 * motion) * (1 - seg(eE, 0, .7)) : 0;
+  /* a phone (audit 22 Dec 2026, 6.4): no long streaking run back and no red, green and blue fringes; a short blur in one
+     colour over the run's last stretch (0.4 of a screen of scrolling: from a quarter of a screen before the hand-off to
+     halfway through it), then the cross-fade to the photograph. A phone that cannot keep up (WEAK) holds the run back
+     still on its last frame instead, with no blur at all */
+  const blur = !phone ? warp : eT >= 1 && F && F.act === 2 && !WEAK ? ss(seg(u, U_FLY - .25, U_FLY - .13)) * (1 - seg(eE, 0, .5)) * (.45 + .55 * motion) : 0;
   const flyA = seg(eT, .55, 1) * (1 - seg(eE, 0, .45));
   $('read').style.opacity = flyA; $('leg').style.opacity = flyA; $('warpT').style.opacity = flyA * seg(warpPos, .1, .4);
   $('warpM').style.transform = `scaleX(${warp.toFixed(3)})`;
-  { const a = seg(eE, .3, .85); $('srend').style.opacity = a; $('srend').classList.toggle('is-on', a > .5); $('credit').style.opacity = a; }
+  // the end's words come only once the clock and its readouts have gone (audit 6.3: they crossed for a while); the
+  // terrain's credit now lives in "About these numbers" (a page built before that still carries #srh-credit)
+  { const a = seg(eE, .45, .9), cr = $('credit'); $('srend').style.opacity = a; $('srend').classList.toggle('is-on', a > .5); if (cr) cr.style.opacity = a; }
   // the hand-off to the sky below (record-hero.css, audit 1.10 repair): the photograph's foot fades over its last 28vh as
   // the visitor scrolls through the last frame, read from the scroll itself (uT, not the spring's uS), so the fade is
   // whole by the time the stage starts to scroll away, however quick the scroll, and runs the same both ways
   { const fb = ss(seg(uT, U_FLY + A.hand * .25, U_END)); stage.style.setProperty('--srh-fb', (fb * 28).toFixed(2) + 'vh'); stage.classList.toggle('is-fb', fb > 0); }
   $('veil').style.background = eE > 0 ? `linear-gradient(180deg,rgba(10,12,16,.4) 0%,rgba(10,12,16,0) 22%,rgba(10,12,16,0) ${lerp(56, 40, eE)}%,rgba(10,12,16,${lerp(.6, .82, eE).toFixed(2)}) 100%)` : '';
-  $('vig').style.opacity = clamp(warp * .9);
+  $('vig').style.opacity = clamp(blur * .9);
   if (PATH) {
     $('legT').textContent = F.act === 0 ? 'Northbound, into Turn 2' : F.act === 1 ? 'Turn 2' : 'Southbound, back to land';
     { const gk = GAP.at(s); $('ghostb').style.opacity = gk > 150 && eT >= 1 ? flyA * (1 - Math.max(F.sw, F.cw)) : 0; $('gbk').textContent = (gk / 1000).toFixed(1); }
@@ -706,10 +750,11 @@ function frame(now) {
   { const gl = $('ghostl'), a = eT >= 1 && GHOSTXY && live3D ? flyA : 0; gl.style.opacity = a; if (GHOSTXY) gl.style.transform = `translate3d(${(GHOSTXY[0] + 10).toFixed(1)}px,${(GHOSTXY[1] - 4).toFixed(1)}px,0)`; }
   { const el = $('mel'), a = eT >= 1 && MEXY && F ? flyA * ss(seg(Math.max(F.sw, F.cw), .5, .9)) : 0; el.style.opacity = a; if (MEXY) el.style.transform = `translate3d(${(MEXY[0] + 10).toFixed(1)}px,${(MEXY[1] - 4).toFixed(1)}px,0)`; }
   let busy = false;
-  if (ready && live3D) busy = render3D(eT < 1 ? flightAt(U_TRANS) : F, eT, warp, dt);
-  else if (ready) { const R = fpRig(flightAt(U_TRANS)); G.manage(R.cam[0], R.cam[2], [[R.p[0], R.p[2]]]); G.dirty = false; CAM = null; }
-  drawFx(warp, live3D && eT >= 1 && F ? (F.act === 2 ? 1 : F.sw > .02 ? 2 : 0) : 0, F ? F.sw : 0);
-  if (Math.abs(uT - uS) > 1e-4 || uV !== 0 || motion > 0 || busy || (G && G.dirty)) raf = requestAnimationFrame(frame);
+  const hold = phone && WEAK && eT >= 1 && F && F.act === 2;      // the still frame (6.4): nothing more is drawn until it is left
+  if (ready && live3D && !hold) { busy = render3D(eT < 1 ? flightAt(U_TRANS) : F, eT, blur, dt); rendered = true; }
+  else if (ready && !live3D) { const R = fpRig(flightAt(U_TRANS)); G.manage(R.cam[0], R.cam[2], [[R.p[0], R.p[2]]]); G.dirty = false; CAM = null; }
+  drawFx(blur, live3D && eT >= 1 && F && !hold ? (F.act === 2 ? 1 : F.sw > .02 ? 2 : 0) : 0, F ? F.sw : 0);
+  if (Math.abs(uT - uS) > 1e-4 || uV !== 0 || motion > 0 || busy || (G && G.dirty && !hold) || opening) raf = requestAnimationFrame(frame);
 }
 
 function drawRig(M, push, a) {      // the lines on the photograph's wing, 0.6 px at rest, thickening only as the push closes in
@@ -850,7 +895,7 @@ function render3D(F, eT, warp, dt) {
   // scenery, then the streak pass, then the wing on top
   const U = G.post.material.uniforms;
   U.lin.value = sw; U.ldir.value.set(SDIR[0], SDIR[1] * W / H);         // a unit step along the ridge on the screen, in the picture's own units
-  U.vp.value.set(VP[0], VP[1]); U.k.value = .16 * Math.pow(warp, 1.3); U.ca.value = .006 * ss(seg(warp, .6, 1)); U.zoom.value = .025 * warp; U.dof.value = phone ? .0012 : .0016;
+  U.vp.value.set(VP[0], VP[1]); U.k.value = .16 * Math.pow(warp, 1.3); U.ca.value = phone ? 0 : .006 * ss(seg(warp, .6, 1)); U.zoom.value = .025 * warp; U.dof.value = phone ? .0012 : .0016;
   renderer.setRenderTarget(G.rt); renderer.clear(); renderer.render(scene, camera);
   renderer.setRenderTarget(null); renderer.autoClear = true; renderer.render(G.postScene, G.postCam);
   renderer.autoClear = false; renderer.clearDepth(); renderer.render(front, camera); renderer.autoClear = true;
@@ -910,8 +955,11 @@ function drawFx(w, mode, sw) {
 if (LIVE) {
   layout(); readScroll(); kick();
   try { initPhoto(); } catch (e) { console.error(e); }
+  { const pl = $('plate'); if (pl.complete && pl.naturalWidth) photoReady(); else pl.addEventListener('load', photoReady, { once: true }); }
   loadPath().then(kick);
   const go3D = () => init3D().catch(e => console.error(e));
   if (document.readyState === 'complete') setTimeout(go3D, 200); else addEventListener('load', () => setTimeout(go3D, 200), { once: true });
-  document.fonts && document.fonts.ready.then(() => { layout(); kick(); });
+  const fontsIn = () => { if (!FONTS) { FONTS = true; layout(); kick(); } };
+  if (document.fonts) document.fonts.ready.then(fontsIn, fontsIn); else fontsIn();
+  setTimeout(fontsIn, 1500);          // a face that never arrives: the words show in the fallback
 }

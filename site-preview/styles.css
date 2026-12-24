@@ -328,6 +328,10 @@ img{max-width:100%;display:block;}
    the orange), and the page's font, not the system one. Size and weight stay the
    class's own, so a <button> and a link look the same. */
 button.btn-solid{border:0;font-family:inherit;line-height:inherit;-webkit-appearance:none;appearance:none;cursor:pointer;}
+/* The same for a <button> drawn as the lines button (the documents' Print / Save as PDF): no browser box
+   behind it, no side borders, the page's font. */
+button.btn-lines{background:none;border-left:0;border-right:0;border-radius:0;font-family:inherit;line-height:inherit;
+  -webkit-appearance:none;appearance:none;cursor:pointer;}
 .btn-solid span{display:inline-block;transform:skewX(10deg);}
 .btn-solid:hover{transform:skewX(-10deg) translateY(-2px);}
 .btn-lines{

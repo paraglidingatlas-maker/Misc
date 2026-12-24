@@ -10,13 +10,15 @@
   var C;
   try { C = JSON.parse(el.textContent); } catch (e) { return; }
   var LANG = C.lang, EX = C.exact || {}, PAT = [];
+  // {1} stands for any part; {1#} (chat 36) for a number only, as a page's own segment with numbers in it
   (C.pat || []).forEach(function (p) {
-    var parts = p[0].split(/\{(\d+)\}/), rx = "^", order = [];
-    for (var i = 0; i < parts.length; i++) {
-      if (i % 2) { rx += "(.+?)"; order.push(+parts[i]); }
-      else rx += parts[i].replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    var re = /\{(\d+)(#?)\}/g, rx = "^", order = [], last = 0, m;
+    var esc = function (x) { return x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); };
+    while ((m = re.exec(p[0]))) {
+      rx += esc(p[0].slice(last, m.index)) + (m[2] ? "(\\d[\\d.,:]*)" : "(.*?)");   // a part may be empty ("Task 1, , 48 photos")
+      order.push(+m[1]); last = re.lastIndex;
     }
-    PAT.push([new RegExp(rx + "$"), order, p[1]]);
+    PAT.push([new RegExp(rx + esc(p[0].slice(last)) + "$"), order, p[1]]);
   });
   var MON = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11 };
   var MRX = "(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)";
@@ -47,6 +49,11 @@
     s = s.replace(MONEY, function (m, c, n) { hit = true; return c + f.format(+n.replace(/,/g, "")); });
     return hit ? s : null;
   }
+  // a number with English thousands commas ("1,147"), as a slot of a pattern: the language's own grouping
+  function group(v) {
+    if (!/^\d{1,3}(,\d{3})+$/.test(v)) return null;
+    try { return new Intl.NumberFormat(LANG).format(+v.replace(/,/g, "")); } catch (e) { return null; }
+  }
   function one(s, deep) {
     if (EX.hasOwnProperty(s)) return EX[s];
     for (var i = 0; i < PAT.length; i++) {
@@ -56,7 +63,7 @@
       out = out.replace(/\{(\d+)\}/g, function (_, n) {
         var k = PAT[i][1].indexOf(+n), v = k >= 0 ? m[k + 1] : "";
         var t = deep < 3 ? one(v, deep + 1) : null;
-        return t != null ? t : (dates(v) || v);
+        return t != null ? t : (dates(v) || group(v) || v);
       });
       if (ok) return out;
     }
@@ -84,8 +91,15 @@
     var r = tr(n.data);
     if (r != null) n.data = r;
   }
+  // a link a script writes to a page that is not translated (chat 37: the episode popup's library link): to the English
+  var LINKS = C.links || {};
+  function link(e) {
+    var h = e.getAttribute("href"), m = h && /^([^?#]*)(.*)$/.exec(h);
+    if (m && LINKS.hasOwnProperty(m[1])) e.setAttribute("href", LINKS[m[1]] + m[2]);
+  }
   function attrs(e) {
     if (e.closest && e.closest(".v4-lang")) return;
+    if (e.nodeName === "A") link(e);
     for (var i = 0; i < ATTR.length; i++) {
       var v = e.getAttribute(ATTR[i]);
       if (v) { var r = tr(v); if (r != null) e.setAttribute(ATTR[i], r); }

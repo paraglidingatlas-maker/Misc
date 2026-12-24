@@ -80,10 +80,10 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <link rel="preload" href="../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../assets/fonts/dm-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../fonts.css?v=1f73ef11">
-<link rel="stylesheet" href="../styles.css?v=0f20df0d">
-<link rel="stylesheet" href="../assets/v4/v2.css?v=bc2f01e8"><!--v4u-css--><style>.v4u-hold + .kit-intro{margin-top:var(--sp-4)}.v4u-hold{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-3) var(--sp-4);margin:var(--sp-4) 0 0;padding:var(--sp-3) 0 0;border-top:1px solid var(--edge);max-width:44rem}@media (min-width:700px){.v4u-hold{grid-template-columns:repeat(4,minmax(0,auto))}}.v4u-hold[hidden]{display:none}.v4u-hold p{margin:0}.v4u-hold .l{display:block;font-size:var(--fs-micro);font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin-bottom:.35rem}.v4u-hold .v{display:block;font-family:var(--font-display);font-weight:600;color:var(--white);font-size:var(--fs-body);line-height:1.35}html.v4u-holding .enq-wrap>div{display:flex;flex-direction:column}html.v4u-holding .enq-quick{order:2;margin-top:var(--sp-5)}html.v4u-holding #enqForm{margin-top:0 !important}.enq-err{margin:.45rem 0 0;color:var(--orange);font-size:var(--fs-small);line-height:1.5}html .enq-field :is(input,select,textarea)[aria-invalid=true]{border-color:var(--orange)}html .enq-consent:has(input[aria-invalid=true]) + .enq-err{margin-top:-.4rem}</style><!--/v4u-css-->
+<link rel="stylesheet" href="../styles.css?v=1801ed60">
+<link rel="stylesheet" href="../assets/v4/v2.css?v=bb99878b"><!--v4u-css--><style>.v4u-hold + .kit-intro{margin-top:var(--sp-4)}.v4u-hold{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-3) var(--sp-4);margin:var(--sp-4) 0 0;padding:var(--sp-3) 0 0;border-top:1px solid var(--edge);max-width:44rem}@media (min-width:700px){.v4u-hold{grid-template-columns:repeat(4,minmax(0,auto))}}.v4u-hold[hidden]{display:none}.v4u-hold p{margin:0}.v4u-hold .l{display:block;font-size:var(--fs-micro);font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin-bottom:.35rem}.v4u-hold .v{display:block;font-family:var(--font-display);font-weight:600;color:var(--white);font-size:var(--fs-body);line-height:1.35}html.v4u-holding .enq-wrap>div{display:flex;flex-direction:column}html.v4u-holding .enq-quick{order:2;margin-top:var(--sp-5)}html.v4u-holding #enqForm{margin-top:0 !important}.enq-err{margin:.45rem 0 0;color:var(--orange);font-size:var(--fs-small);line-height:1.5}html .enq-field :is(input,select,textarea)[aria-invalid=true]{border-color:var(--orange)}html .enq-consent:has(input[aria-invalid=true]) + .enq-err{margin-top:-.4rem}</style><!--/v4u-css-->
 <style>
 /* Enquiry page. Tokens and chrome come from styles.css.
    The form deliberately has no backend and no third party form service: it
@@ -147,12 +147,14 @@ legend{font-family:var(--font-display);font-weight:600;color:var(--white);font-s
   outline:none;border-color:var(--orange);}
 .enq-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:0 1.1rem;}
 
-.enq-consent{display:flex;gap:.75rem;align-items:flex-start;border:0;border-top:1px solid;
+/* the consent: the box and its sentence are one label, so a tap anywhere on the sentence ticks it, and the box is
+   22px, on the sentence's first line (audit 22 Dec 2026, 4.6) */
+.enq-consent{display:flex;gap:.85rem;align-items:flex-start;border:0;border-top:1px solid;cursor:pointer;
   border-image:linear-gradient(90deg,var(--rule),transparent) 1;
   background:radial-gradient(120% 140% at 0% 0%,rgba(180,180,180,.05),transparent 75%);
   padding:1.1rem 1.2rem;margin:0 0 1.5rem;}
-.enq-consent input{margin-top:.25rem;flex:0 0 auto;width:1rem;height:1rem;accent-color:var(--orange);}
-.enq-consent label{color:var(--gray-light);font-size:.88rem;line-height:1.7;}
+.enq-consent input{margin:.05rem 0 0;flex:0 0 auto;width:22px;height:22px;accent-color:var(--orange);cursor:pointer;}
+.enq-consent-t{color:var(--gray-light);font-size:.88rem;line-height:1.7;}
 .enq-consent a{color:var(--orange);}
 .enq-status{color:var(--gray-light);font-size:.9rem;line-height:1.7;margin:1rem 0 0;min-height:1.2rem;}
 .enq-status.bad{color:var(--orange);}
@@ -230,8 +232,8 @@ legend{font-family:var(--font-display);font-weight:600;color:var(--white);font-s
  ]
 }
 </script>
-<!-- /site-schema --><script src="../assets/v4/v2.js?v=65d2113c"></script>
-<script src="../assets/v4/v2-immersive.js?v=edb42602"></script>
+<!-- /site-schema --><script defer src="../assets/v4/v2.js?v=f83a077a"></script>
+<script src="../assets/v4/v2-immersive.js?v=5241f4af"></script>
 <!--v4u-holding--><script>/[?&]trip=/.test(location.search) && /[?&]when=/.test(location.search) && document.documentElement.classList.add('v4u-holding');</script><!--/v4u-holding-->
 <!-- app --><link rel="manifest" href="../assets/v4/manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -247,9 +249,10 @@ legend{font-family:var(--font-display);font-weight:600;color:var(--white);font-s
 <link rel="alternate" hreflang="es" href="https://paraglidingatlas.com/es/enquire.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://paraglidingatlas.com/zh/enquire.html">
 <link rel="alternate" hreflang="x-default" href="https://paraglidingatlas.com/enquire.html">
-<link rel="stylesheet" href="../assets/v4/v4-i18n.css?v=5b6b7865">
-<script type="application/json" id="v4-i18n-d">{"lang":"zh-Hans","exact":{"Enquire":"咨询","Expeditions":"远征","Podcast":"播客","Knowledge Base":"知识库","About":"关于","Speed Record":"速度纪录","Calendar":"日历","Search":"搜索","Book a Call":"预约通话","Get In Touch":"联系我们","Destination":"目的地","Dates":"日期","Duration":"时长","Price":"价格","If You Would Rather Just Talk":"如果你更想直接聊聊","About you":"关于你","So we know who we are replying to.":"让我们知道在回复谁。","Your name":"你的姓名","Email":"电子邮箱","Which trip":"哪个行程","What you are asking about":"你想咨询什么","Not sure yet is a perfectly good answer, and often the right one.":"“还不确定”完全可以，而且往往是正确的回答。","Media coverage of a race or a series. To ask about a trip instead, choose it here.":"赛事或系列赛的媒体报道。如果想咨询行程，请在这里选择。","Enquiry":"咨询内容","Not sure yet, help me choose":"还不确定，帮我选","Kenya":"肯尼亚","Peru":"秘鲁","Kazakhstan":"哈萨克斯坦","Media coverage":"媒体报道","When you are hoping to travel":"你希望何时出行","(optional)":"（选填）","A season or a rough window is fine":"填一个季节或大致时间段即可","Your event":"你的赛事","Its name is enough to start. The dates, the place and the package help us reply about availability.":"先填名称就够了。日期、地点和套餐能帮助我们回复档期情况。","Event":"赛事","Its name":"赛事名称","Site and country":"场地和国家","Package":"套餐","Daily":"按天","Full Event":"整场赛事","Season":"季节","Not sure yet":"还不确定","Your flying":"你的飞行","This is the part that decides whether a trip is right for you, so please be straight with us. It is used to answer your enquiry, nothing else.":"这部分决定一个行程是否适合你，所以请如实告诉我们。这些信息仅用于回复你的咨询，别无他用。","Licence or rating":"执照或等级","Total airtime":"总飞行时间","Hours, roughly":"大致小时数","Wing you fly":"你飞的伞","Make, model, EN class":"品牌、型号、EN 级别","What you want from it":"你希望从中得到什么","Anything else":"其他","Anything you would like us to know, and anything you would like to ask.":"任何你希望我们了解的情况，以及任何你想问的问题。","Anything we should know about the event, and anything you would like to ask.":"任何我们应该了解的赛事情况，以及任何你想问的问题。","Your message":"你的留言","Edit":"编辑","Leave this empty":"此处请留空","Send enquiry":"发送咨询","What happens to this":"这些信息会怎样处理","What we do with it":"我们如何处理","Before you book":"预订之前","Building something for the sport?":"正在为这项运动打造什么吗？","Not ready to enquire?":"还没准备好咨询？","Not ready to send?":"还没准备好发送？","Listen":"收听","Episode Library":"节目库","Topics":"主题","Fly With Us":"和我们一起飞","India":"印度","Mission":"使命","Partner With Me":"与我合作","Media":"媒体","Safety & Disclosure":"安全与披露","Legal":"法律","Terms":"条款","Privacy":"隐私","Participant Agreement":"参与者协议","Corrections":"更正","Listen on":"收听平台","Castbox":"Castbox","Podbean":"Podbean","Cookies":"Cookie","Sitemap":"网站地图","Skip to content":"跳到正文","Share":"分享","Copy link":"复制链接","Copy this link":"复制此链接","Link copied":"链接已复制","Install the app":"安装应用","Wind sound":"风声","Loading":"加载中","Next one starts today":"下一团今天出发","Next one starts tomorrow":"下一团明天出发","a second view of Kenya":"再看一眼肯尼亚","footage from Bir Billing":"Bir Billing 的影像","the canyons seen through it":"透过它看峡谷","the coast seen through it":"透过它看海岸","the plateau seen through it":"透过它看高原","Pause: stay on this place":"暂停：停留在此地点","Play: go on to the next places":"播放：继续前往下一个地点","Planned":"计划中","See dates":"查看日期","Play the film":"播放视频","Resume the film":"继续播放视频","Watched":"已观看","Watch again":"再看一遍","See the photos":"查看照片","Copied":"已复制","Copy name":"复制名称","Download":"下载","Downloaded":"已下载","Getting it":"正在获取","Ready: tap to save":"已就绪：点按保存","Saved to Files":"已保存到“文件”","flying today, photos tonight":"今日飞行，今晚发布照片","photos coming":"照片即将发布","Sending…":"正在发送…","That did not go through.":"发送没有成功。","Send it from your own email app instead":"改用你自己的邮件应用发送","Task days, or a rough window":"任务日，或大致时间段","Your Event":"你的赛事","Close menu":"关闭菜单","Search episodes, the knowledge base and trips":"搜索节目、知识库和行程","Library":"节目库","Mission Statement":"使命宣言"},"pat":[["Ask about a {1} trip. Book a free {2} minute call, message on {3}, or send the details of your flying and what you are after.","咨询{1}行程。预约一次免费的{2}分钟通话，通过{3}发消息，或者把你的飞行情况和需求发给我们。"],["If it cannot get through, the page will tell you and offer to open your own email app instead, or you can use {1}.","如果无法发送，页面会提示你，并提供打开你自己邮件应用的选项，你也可以改用{1}。"],["If your device has no email app set up, the button will tell you, and you can copy the text or use {1} instead.","如果你的设备没有设置邮件应用，按钮会提示你，你可以复制文字，或改用{1}。"],["A {1} minute call, no obligation and nothing to prepare, is usually faster than any form. So is a message.","一次{1}分钟的通话，没有任何义务，也无需任何准备，通常比填任何表格都快。发消息也一样。"],["Thank you, your enquiry is with us. We read every one and usually reply within a couple of days, to {1}.","谢谢，我们已收到你的咨询。每一封我们都会阅读，通常在一两天内回复到{1}。"],["Opening your email app. If nothing happens, your device may have no mail client set up: email {1}","正在打开你的邮件应用。如果没有反应，可能是你的设备没有设置邮件客户端：请发邮件至{1}"],["That message is a little long for an email link. Please shorten it, or send it straight to {1}.","这条留言对邮件链接来说有点长。请缩短一些，或直接发送到{1}。"],["Longest flight, any {1} courses, thermalling comfort","最远一次飞行、上过的{1}课程、盘热气流的熟练程度"],["See {1}, {2} photos and the highlights film","查看{1}，{2}张照片及精彩集锦视频"],["{1}, Mexico · photos and videos","{1}，墨西哥 · 照片与视频"],["{1} {2}, {3}, national licence","{1} {2}，{3}，国家执照"],["Hours in the last {1} months","最近{1}个月的飞行小时"],["Watch the film again, {1}","再看一遍视频，{1}"],["Resume the film from {1}","从{1}继续播放视频"],["Point at the name: {1}","指向名称：{1}"],["Next one in {1} days","下一团{1}天后出发"],["Playing on from {1}.","从{1}继续播放。"],["See {1}, {2} photos","查看{1}，{2}张照片"],["See all {1} photos","查看全部{1}张照片"],["Tap the name: {1}","点按名称：{1}"],["{1} {2} Calendar","{1} {2}日历"],["{1}, Kenya · {2}","{1}，肯尼亚 · {2}"],["{1}, on YouTube","{1}，在 YouTube 上"],["Enquire | {1}","咨询 | {1}"],["Paused at {1}","暂停于{1}"],["Our {1} trip","我们的{1}行程"],["{1} Podcast","{1}播客"],["India ({1})","印度（{1}）"],["Photo: {1}","摄影：{1}"],["{1}, home","{1}，首页"],["{1} min","{1}分钟"]]}</script>
-<script src="../assets/v4/v4-i18n.js?v=a27902b6"></script>
+<link rel="stylesheet" href="../assets/v4/v4-i18n.css?v=ba8320ff">
+<script defer src="../assets/v4/v4-lang-hint.js?v=52f72baa"></script>
+<script type="application/json" id="v4-i18n-d">{"lang":"zh-Hans","exact":{"Enquire":"咨询","Enquire | Paragliding Atlas":"咨询 | Paragliding Atlas","Ask about a Paragliding Atlas trip. Book a free 30 minute call, message on WhatsApp, or send the details of your flying and what you are after.":"咨询Paragliding Atlas行程。预约一次免费的30分钟通话，通过WhatsApp发消息，或者把你的飞行情况和需求发给我们。","Paragliding Atlas Podcast":"Paragliding Atlas播客","Expeditions":"远征","Podcast":"播客","Knowledge Base":"知识库","About":"关于","Speed Record":"速度纪录","SRS 2027 Calendar":"SRS 2027日历","Calendar":"日历","Search":"搜索","Book a Call":"预约通话","Get In Touch":"联系我们","Destination":"目的地","Dates":"日期","Duration":"时长","Price":"价格","If You Would Rather Just Talk":"如果你更想直接聊聊","About you":"关于你","So we know who we are replying to.":"让我们知道在回复谁。","Your name":"你的姓名","Email":"电子邮箱","Which trip":"哪个行程","What you are asking about":"你想咨询什么","Not sure yet is a perfectly good answer, and often the right one.":"“还不确定”完全可以，而且往往是正确的回答。","Media coverage of a race or a series. To ask about a trip instead, choose it here.":"赛事或系列赛的媒体报道。如果想咨询行程，请在这里选择。","Enquiry":"咨询内容","Not sure yet, help me choose":"还不确定，帮我选","Kenya":"肯尼亚","India (Bir Billing)":"印度（Bir Billing）","Kazakhstan":"哈萨克斯坦","Norway":"挪威","Peru":"秘鲁","Media coverage":"媒体报道","When you are hoping to travel":"你希望何时出行","(optional)":"（选填）","A season or a rough window is fine":"填一个季节或大致时间段即可","Your event":"你的赛事","Its name is enough to start. The dates, the place and the package help us reply about availability.":"先填名称就够了。日期、地点和套餐能帮助我们回复档期情况。","Event":"赛事","Its name":"赛事名称","Site and country":"场地和国家","Package":"套餐","Daily":"按天","Full Event":"整场赛事","Season":"季节","Not sure yet":"还不确定","Your flying":"你的飞行","This is the part that decides whether a trip is right for you, so please be straight with us. It is used to answer your enquiry, nothing else.":"这部分决定一个行程是否适合你，所以请如实告诉我们。这些信息仅用于回复你的咨询，别无他用。","Licence or rating":"执照或等级","IPPI 2, APPI, national licence":"IPPI 2，APPI，国家执照","Total airtime":"总飞行时间","Hours, roughly":"大致小时数","Wing you fly":"你飞的伞","Make, model, EN class":"品牌、型号、EN 级别","Longest flight, any SIV courses, thermalling comfort":"最远一次飞行、上过的SIV课程、盘热气流的熟练程度","What you want from it":"你希望从中得到什么","Anything else":"其他","Anything you would like us to know, and anything you would like to ask.":"任何你希望我们了解的情况，以及任何你想问的问题。","Anything we should know about the event, and anything you would like to ask.":"任何我们应该了解的赛事情况，以及任何你想问的问题。","Your message":"你的留言","Edit":"编辑","Leave this empty":"此处请留空","Send enquiry":"发送咨询","What happens to this":"这些信息会怎样处理","If your device has no email app set up, the button will tell you, and you can copy the text or use WhatsApp instead.":"如果你的设备没有设置邮件应用，按钮会提示你，你可以复制文字，或改用WhatsApp。","If it cannot get through, the page will tell you and offer to open your own email app instead, or you can use WhatsApp.":"如果无法发送，页面会提示你，并提供打开你自己邮件应用的选项，你也可以改用WhatsApp。","What we do with it":"我们如何处理","Before you book":"预订之前","Building something for the sport?":"正在为这项运动打造什么吗？","Not ready to enquire?":"还没准备好咨询？","Not ready to send?":"还没准备好发送？","Paragliding Atlas, home":"Paragliding Atlas，首页","Listen":"收听","Episode Library":"节目库","Topics":"主题","Fly With Us":"和我们一起飞","India":"印度","Mission":"使命","Partner With Me":"与我合作","Media":"媒体","Safety & Disclosure":"安全与披露","Legal":"法律","Terms":"条款","Privacy":"隐私","Participant Agreement":"参与者协议","Corrections":"更正","Listen on":"收听平台","Castbox":"Castbox","Podbean":"Podbean","Cookies":"Cookie","Sitemap":"网站地图","Skip to content":"跳到正文","Share":"分享","Copy link":"复制链接","Copy this link":"复制此链接","Link copied":"链接已复制","Install the app":"安装应用","Wind sound":"风声","Loading":"加载中","Next one starts today":"下一团今天出发","Next one starts tomorrow":"下一团明天出发","a second view of Kenya":"再看一眼肯尼亚","footage from Bir Billing":"Bir Billing 的影像","the canyons seen through it":"透过它看峡谷","the coast seen through it":"透过它看海岸","the plateau seen through it":"透过它看高原","Pause: stay on this place":"暂停：停留在此地点","Play: go on to the next places":"播放：继续前往下一个地点","Planned":"计划中","See dates":"查看日期","Play the film":"播放视频","Resume the film":"继续播放视频","Watched":"已观看","Watch again":"再看一遍","See the photos":"查看照片","Copied":"已复制","Copy name":"复制名称","Download":"下载","Downloaded":"已下载","Getting it":"正在获取","Ready: tap to save":"已就绪：点按保存","Saved to Files":"已保存到“文件”","flying today, photos tonight":"今日飞行，今晚发布照片","photos coming":"照片即将发布","Sending…":"正在发送…","That did not go through.":"发送没有成功。","Send it from your own email app instead":"改用你自己的邮件应用发送","Task days, or a rough window":"任务日，或大致时间段","Your Event":"你的赛事","Close menu":"关闭菜单","Search episodes, the knowledge base and trips":"搜索节目、知识库和行程","Library":"节目库","Mission Statement":"使命宣言","Now playing":"正在播放","Back 15 seconds":"后退十五秒","Forward 15 seconds":"前进十五秒","Play":"播放","Pause":"暂停","Close the player":"关闭播放器","Southbound, back to land":"向南飞行，返航降落","Could not reach the live feed right now. Every episode is in the":"暂时无法连接实时订阅源。每一集节目都收录在","library":"节目库","Play episode":"播放节目","Series":"系列","Episode":"节目","Runtime":"时长","Chapters":"章节","In series":"所属系列","// Inside":"// 本期内容","// Topics":"// 话题","Open the episode":"打开本期节目","Share this episode":"分享本期节目","Open this episode on the globe":"在地球仪上打开本期节目","Audio episode. This one was never filmed.":"音频节目。本期从未拍摄视频。","Full episode details and show notes coming soon.":"完整的节目详情和节目笔记即将公布。","Copy failed":"复制失败","Sort episodes":"节目排序","Sort":"排序","Newest":"最新","Oldest":"最早","A to Z":"A到Z","Z to A":"Z到A","No conversations match":"没有匹配的对话","clear":"清除","Nothing matches":"没有匹配结果","Conversation":"对话","Hear them say it":"听亲口讲述","Read it in the episode":"在节目中阅读","Playing the clip":"正在播放片段","Hear it again":"再听一遍","Keep listening from the start, in the episode":"在节目中从头继续收听","Another draw":"换一批","Show all":"显示全部","Open menu":"打开菜单"},"pat":[["A {1#} minute call, no obligation and nothing to prepare, is usually faster than any form. So is a message.","一次{1}分钟的通话，没有任何义务，也无需任何准备，通常比填任何表格都快。发消息也一样。"],["Thank you, your enquiry is with us. We read every one and usually reply within a couple of days, to {1}.","谢谢，我们已收到你的咨询。每一封我们都会阅读，通常在一两天内回复到{1}。"],["Opening your email app. If nothing happens, your device may have no mail client set up: email {1}","正在打开你的邮件应用。如果没有反应，可能是你的设备没有设置邮件客户端：请发邮件至{1}"],["That message is a little long for an email link. Please shorten it, or send it straight to {1}.","这条留言对邮件链接来说有点长。请缩短一些，或直接发送到{1}。"],["{1#} episodes have no publish date and stay last on date sorts","{1}期节目没有发布日期，按日期排序时始终排在最后"],["{1#} conversations, the first {2#} here, all in the rows below","{1}场对话，此处显示前{2}场，全部见下方列表"],["{1#} episode has no publish date and stays last on date sorts","{1}期节目没有发布日期，按日期排序时始终排在最后"],["Hear {1} say it at {2}, a clip of {3#} seconds","在{2}处听{1}亲口讲述，片段时长{3}秒"],["{1}, {2}, {3} photos and the highlights film","{1}，{2}，{3}张照片及精彩集锦视频"],["See {1}, {2} photos and the highlights film","查看{1}，{2}张照片及精彩集锦视频"],["{1}, {2}, {3} photo and the highlights film","{1}，{2}，{3}张照片及精彩集锦视频"],["Keep listening from {1}, in the episode","在节目中从{1}处继续收听"],["{1}, {2}, flying today, photos tonight","{1}，{2}，今日飞行，今晚发布照片"],["Hear {1} say it at {2}, in the episode","在节目{2}处听{1}亲口讲述"],["{1#} conversations, in the rows below","{1}场对话，见下方列表"],["{1#} conversation, in the rows below","{1}场对话，见下方列表"],["{1}, {2}, cancelled, no task flown","{1}，{2}，已取消，没有飞任务"],["{1}, Mexico · photos and videos","{1}，墨西哥 · 照片与视频"],["{1} of {2} constellations found","已找到{2}个星座中的{1}个"],["Hear {1} say it, in the episode","在节目中听{1}亲口讲述"],["Hours in the last {1#} months","最近{1}个月的飞行小时"],["Episode {1#} · {2} · {3#} min","第{1}期 · {2} · {3}分钟"],["Read it at {1} in the episode","在节目{1}处阅读"],["All {1} constellations found","{1}个星座已全部找到"],["{1#} episodes, sorted by {2}","共{1}期节目，排序方式：{2}"],["{1#} conversations for “{2}”","与“{2}”相关的{1}场对话"],["{1#} conversations with {2}","与{2}的{1}场对话"],["{1#} conversation for “{2}”","与“{2}”相关的{1}场对话"],["{1#} conversation with {2}","与{2}的{1}场对话"],["Watch the film again, {1}","再看一遍视频，{1}"],["Northbound, into Turn {1}","向北飞行，进入第{1}个转弯"],["{1#} conversations in {2}","{2}书架中的{1}场对话"],["{1#} conversations on {2}","关于{2}的{1}场对话"],["Resume the film from {1}","从{1}继续播放视频"],["Open listening mode: {1}","打开收听模式：{1}"],["{1#} conversation in {2}","{2}书架中的{1}场对话"],["{1#} conversation on {2}","关于{2}的{1}场对话"],["{1}, {2}, photos coming","{1}，{2}，照片即将发布"],["Point at the name: {1}","指向名称：{1}"],["All {1#} conversations","全部{1}场对话"],["Show {1#} more of {2#}","再显示{1}场（共{2}场）"],["Episode {1#}, {2}, {3}","第{1}期，{2}，{3}"],["Hear it again, at {1}","在{1}处再听一遍"],["Next one in {1} days","下一团{1}天后出发"],["Playing on from {1}.","从{1}继续播放。"],["{1}, {2}, {3} photos","{1}，{2}，{3}张照片"],["See {1}, {2} photos","查看{1}，{2}张照片"],["{1}, {2}, {3} photo","{1}，{2}，{3}张照片"],["See all {1} photos","查看全部{1}张照片"],["Episode {1#} · {2}","第{1}期 · {2}"],["Tap the name: {1}","点按名称：{1}"],["{1}, {2}, to come","{1}，{2}，尚未进行"],["Episode {1#}, {2}","第{1}期，{2}"],["{1}, Kenya · {2}","{1}，肯尼亚 · {2}"],["{1}, on YouTube","{1}，在 YouTube 上"],["Hear {1} say it","听{1}亲口讲述"],["Paused at {1}","暂停于{1}"],["Our {1} trip","我们的{1}行程"],["{1#} chapter","{1}个章节"],["{1#} of {2#}","第{1}项，共{2}项"],["Photo: {1}","摄影：{1}"],["Turn {1}","第{1}个转弯"],["{1} min","{1}分钟"],["Mon {1}","周一{1}"],["Tue {1}","周二{1}"],["Wed {1}","周三{1}"],["Thu {1}","周四{1}"],["Fri {1}","周五{1}"],["Sat {1}","周六{1}"],["Sun {1}","周日{1}"],["at {1}","在{1}处"]]}</script>
+<script src="../assets/v4/v4-i18n.js?v=a5bc1c58"></script>
 <!--/i18n-->
 </head>
 <body class="enq" data-v2="pg">
@@ -262,17 +265,17 @@ legend{font-family:var(--font-display);font-weight:600;color:var(--white);font-s
   <span class="nav-coords">59.9139&deg;N &middot; 10.7522&deg;E</span>
   <a href="index.html" class="wordmark"><img src="../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100"></a>
   <div class="nav-links v4-nav">
-    <a href="../expeditions.html" aria-current="page" class="is-here">远征</a>
+    <a href="expeditions.html" aria-current="page" class="is-here">远征</a>
     <span class="nav-sep">|</span>
-    <a href="../podcast.html">播客</a>
+    <a href="podcast.html">播客</a>
     <span class="nav-sep">|</span>
-    <a href="../knowledge-base.html">知识库</a>
+    <a href="knowledge-base.html">知识库</a>
     <span class="nav-sep">|</span>
-    <a href="../about.html">关于</a>
+    <a href="about.html">关于</a>
     <span class="nav-sep">|</span>
-    <a class="v4-wr" href="../record-attempt.html" title="速度纪录"><svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M6 1.5h9"/><path d="M2 5h13"/><path d="M8 8.5h7"/></svg>速度纪录</a>
+    <a class="v4-wr" href="record-attempt.html" title="速度纪录"><svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M6 1.5h9"/><path d="M2 5h13"/><path d="M8 8.5h7"/></svg>速度纪录</a>
     <!-- v4:live --><span class="nav-sep">|</span>
-    <a class="v4-live v4-cal" href="../srs-2027-calendar.html" title="SRS 2027日历"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">SRS 2027日历</span><span class="v4-live-s" aria-hidden="true">日历</span></a><!-- /v4:live -->
+    <a class="v4-live v4-cal" href="srs-2027-calendar.html" title="SRS 2027日历"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">SRS 2027日历</span><span class="v4-live-s" aria-hidden="true">日历</span></a><!-- /v4:live -->
   </div>
   <!--i18n--><details class="v4-lang"><summary aria-label="语言: 简体中文"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>中文</span></summary><ul><li><a href="../enquire.html" hreflang="en" lang="en">English</a></li><li><a href="../de/enquire.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../fr/enquire.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../es/enquire.html" hreflang="es" lang="es">Español</a></li><li><a href="enquire.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li></ul></details><!--/i18n-->
   <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="搜索"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>搜索</span></button><!-- /v4:search -->
@@ -340,8 +343,9 @@ if (/[?&]trip=media(?:&|$)/i.test(location.search)) { document.documentElement.c
             <option value="Kenya" data-en="Kenya">肯尼亚</option>
             <option value="Panchgani" data-en="Panchgani">Panchgani</option>
             <option value="India (Bir Billing)" data-en="India (Bir Billing)">印度（Bir Billing）</option>
-            <option value="Peru" data-en="Peru">秘鲁</option>
             <option value="Kazakhstan" data-en="Kazakhstan">哈萨克斯坦</option>
+            <option value="Norway" data-en="Norway">挪威</option>
+            <option value="Peru" data-en="Peru">秘鲁</option>
             <option value="media" data-en="Media coverage">媒体报道</option>
           </select>
         </div>
@@ -418,10 +422,10 @@ if (/[?&]trip=media(?:&|$)/i.test(location.search)) { document.documentElement.c
         </div>
       </fieldset>
 
-      <div class="enq-consent">
+      <label class="enq-consent" for="consent">
         <input type="checkbox" id="consent" name="consent" required>
-        <label for="consent">我同意Paragliding Atlas使用这些信息回复我的咨询。我了解<span data-enq="trip">如果最终没有预订</span><span data-enq="media">如果未达成报道协议</span>，这些信息最多保留24个月，不会出售或为营销目的而分享，并且我可以随时要求删除。详见<a href="../privacy-policy.html">隐私政策</a>。</label>
-      </div>
+        <span class="enq-consent-t">我同意Paragliding Atlas使用这些信息回复我的咨询。我了解<span data-enq="trip">如果最终没有预订</span><span data-enq="media">如果未达成报道协议</span>，这些信息最多保留24个月，不会出售或为营销目的而分享，并且我可以随时要求删除。详见<a href="../privacy-policy.html" hreflang="en" title="以英文版本为准。">隐私政策<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>。</span>
+      </label>
       <!-- Media mode, arriving from the Media page's dates form with the event already filled: the second of two steps -->
       <div class="enq-step" id="enqStep" hidden>
         <p><b>第2步，共2步。</b>你的赛事信息已从媒体页面自动填入：请核对，勾选方框后发送。</p>
@@ -450,23 +454,23 @@ if (/[?&]trip=media(?:&|$)/i.test(location.search)) { document.documentElement.c
     <p data-mode="post" hidden>如果无法发送，页面会提示你，并提供打开你自己邮件应用的选项，你也可以改用WhatsApp。</p>
 
     <h3>我们如何处理</h3>
-    <p>我们会阅读并回复，通常在一两天之内。我们不会因为你的咨询就把你加入邮件列表，也不会把你的信息转给任何人。详情请见<a href="../privacy-policy.html">隐私政策</a>。</p>
+    <p>我们会阅读并回复，通常在一两天之内。我们不会因为你的咨询就把你加入邮件列表，也不会把你的信息转给任何人。详情请见<a href="../privacy-policy.html" hreflang="en" title="以英文版本为准。">隐私政策<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>。</p>
 
     <h3 data-enq="trip">预订之前</h3>
-    <p data-enq="trip">无论如何都值得一读：<a href="../terms.html">预订条款</a>，以及每位飞行员在出行前都要填写的<a href="../participant-agreement.html">参与者协议</a>。两者都已完整公开，不会事后突然摆到你面前。</p>
+    <p data-enq="trip">无论如何都值得一读：<a href="../terms.html" hreflang="en" title="以英文版本为准。">预订条款<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>，以及每位飞行员在出行前都要填写的<a href="../participant-agreement.html" hreflang="en" title="以英文版本为准。">参与者协议<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>。两者都已完整公开，不会事后突然摆到你面前。</p>
 
     <h3 data-enq="trip">正在为这项运动打造什么吗？</h3>
-    <p data-enq="trip">如果你做出了一件装备、一项技术，或一个能为这个圈子带来积极改变的大胆冒险新构想，我们很想听听。我们在节目中设有付费推介环节：你可以触达遍布136个国家的听众，同时也帮助播客维持运营、保持免费。赞助环节一律在节目开头声明，具体见我们的<a href="../safety-and-disclosure.html">披露声明</a>。</p>
+    <p data-enq="trip">如果你做出了一件装备、一项技术，或一个能为这个圈子带来积极改变的大胆冒险新构想，我们很想听听。我们在节目中设有付费推介环节：你可以触达遍布136个国家的听众，同时也帮助播客维持运营、保持免费。赞助环节一律在节目开头声明，具体见我们的<a href="../safety-and-disclosure.html" hreflang="en" title="以英文版本为准。">披露声明<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>。</p>
 
     <h3 data-enq="trip">还没准备好咨询？</h3>
-    <p data-enq="trip"><a href="../library.html">节目库</a>收录了86期与飞行员、设计师和教练的对话，附文字稿。<a href="../destinations/kenya.html">肯尼亚</a>是介绍最详细的行程页面。</p>
+    <p data-enq="trip"><a href="library.html">节目库</a>收录了86期与飞行员、设计师和教练的对话，附文字稿。<a href="destinations/kenya.html">肯尼亚</a>是介绍最详细的行程页面。</p>
 
     <h3 data-enq="media">还没准备好发送？</h3>
-    <p data-enq="media">先看看我们的报道：2026的13段比赛视频在<a href="../media.html#watch">媒体页面</a>播放，还有SRS Piedrahita的照片。</p>
+    <p data-enq="media">先看看我们的报道：2026的13段比赛视频在<a href="media.html#watch">媒体页面</a>播放，还有SRS Piedrahita的照片。</p>
   </aside>
 </div>
 
-<!--i18n--><div class="v4-i18n-note" role="note"><p>译自英文。 <a href="../enquire.html" hreflang="en" lang="en">阅读英文页面</a><span aria-hidden="true"> · </span><a href="../corrections.html">报告翻译错误</a></p></div><!--/i18n-->
+<!--i18n--><div class="v4-i18n-note" role="note"><p>译自英文。 <a href="../enquire.html" hreflang="en" lang="en">阅读英文页面</a><span aria-hidden="true"> · </span><a href="../corrections.html">报告翻译错误</a></p><p class="v4-i18n-bind">我们的条款、隐私和安全页面为英文版。 以英文版本为准。</p></div><!--/i18n-->
 </main>
 </div><!-- /.page-wrap -->
 
@@ -480,38 +484,38 @@ if (/[?&]trip=media(?:&|$)/i.test(location.search)) { document.documentElement.c
     </div>
     <div class="footer-col">
       <h2>收听</h2>
-      <a href="../podcast.html">播客</a>
-      <a href="../library.html">节目库</a>
-      <a href="../tags.html">主题</a>
-      <a href="../knowledge-base.html">知识库</a>
+      <a href="podcast.html">播客</a>
+      <a href="library.html">节目库</a>
+      <a href="tags.html">主题</a>
+      <a href="knowledge-base.html">知识库</a>
     </div>
     <div class="footer-col">
       <h2>和我们一起飞</h2>
-      <a href="../destinations/kenya.html">肯尼亚</a>
-      <a href="../destinations/india.html">印度</a>
-      <a href="../destinations/panchgani.html">Panchgani</a>
+      <a href="destinations/kenya.html">肯尼亚</a>
+      <a href="destinations/india.html">印度</a>
+      <a href="destinations/panchgani.html">Panchgani</a>
       <a href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">预约通话</a>
     </div>
     <div class="footer-col">
       <h2>Atlas</h2>
-      <a href="../about.html">关于</a>
-      <a href="../mission.html">使命</a>
-      <a href="../partners.html">与我合作</a>
-      <a href="../media.html">媒体</a>
-      <a href="../safety-and-disclosure.html">安全与披露</a>
+      <a href="about.html">关于</a>
+      <a href="mission.html">使命</a>
+      <a href="partners.html">与我合作</a>
+      <a href="media.html">媒体</a>
+      <a href="../safety-and-disclosure.html" hreflang="en" title="以英文版本为准。">安全与披露<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
     </div>
     <div class="footer-col">
       <h2>法律</h2>
-      <a href="../terms.html">条款</a>
-      <a href="../privacy-policy.html">隐私</a>
-      <a href="../participant-agreement.html">参与者协议</a>
-      <a href="../corrections.html">更正</a>
+      <a href="../terms.html" hreflang="en" title="以英文版本为准。">条款<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../privacy-policy.html" hreflang="en" title="以英文版本为准。">隐私<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../participant-agreement.html" hreflang="en" title="以英文版本为准。">参与者协议<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="corrections.html">更正</a>
     </div>
   </div>
   <div class="v4f-k"><span class="footer-listen-label">收听平台</span></div>
   <div class="footer-bottom v4f">
     <div class="v4f-ls"><a href="https://www.youtube.com/@ParaglidingAtlas" target="_blank" rel="noopener">YouTube</a><a href="https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec" target="_blank" rel="noopener">Spotify</a><a href="https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445" target="_blank" rel="noopener">Castbox</a><a href="https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast" target="_blank" rel="noopener">Podbean</a><a href="https://www.patreon.com/cw/ParaglidingAtlas" target="_blank" rel="noopener">Patreon</a></div>
-    <div class="v4f-lg"><a href="../cookie-policy.html">Cookie</a><a href="../sitemap.html">网站地图</a><span>© Paragliding Atlas <span data-year>2026</span></span></div>
+    <div class="v4f-lg"><a href="../cookie-policy.html" hreflang="en" title="以英文版本为准。">Cookie<span class="v4-en" lang="en" aria-hidden="true">EN</span></a><a href="sitemap.html">网站地图</a><span>© Paragliding Atlas <span data-year>2026</span></span></div>
   </div>
   </div>
 <!--/v4f-->
@@ -834,7 +838,7 @@ if (/[?&]trip=media(?:&|$)/i.test(location.search)) { document.documentElement.c
   });
 })();
 </script>
-<!--v4u-hold--><script type="application/json" id="v4uHoldData">{"india":{"len":"10 days","deps":[{"title":"India Tour 1","when":"15 to 24 March 2027","label":"Per pilot","price":"€1,300"},{"title":"India Tour 2","when":"25 March to 3 April 2027","label":"Per pilot","price":"€1,300"},{"title":"India Tour 3","when":"21 to 30 October 2027","label":"Per pilot","price":"€1,300"},{"title":"India Tour 4","when":"3 to 12 November 2027","label":"Per pilot","price":"€1,300"}]},"kenya":{"len":"12 days","deps":[{"title":"Kenya Tour 1","when":"18 to 29 January 2028","label":"Starting from","price":"US$2,100"},{"title":"Kenya Tour 2","when":"1 to 12 February 2028","label":"Starting from","price":"US$2,100"}]},"panchgani":{"len":"8 days","deps":[{"title":"Panchgani Tour","when":"14 to 21 February 2028","label":"Starting from","price":"即将推出"}]},"norway":{"len":"11 days","deps":[{"title":"Norway Tour","when":"June 2027","label":"Starting from","price":"即将推出"}]}}</script>
+<!--v4u-hold--><script type="application/json" id="v4uHoldData">{"india":{"len":"10 days","deps":[{"title":"India Tour 1","when":"15 to 24 March 2027","label":"Per pilot","price":"€1,300"},{"title":"India Tour 2","when":"25 March to 3 April 2027","label":"Per pilot","price":"€1,300"},{"title":"India Tour 3","when":"21 to 30 October 2027","label":"Per pilot","price":"€1,300"},{"title":"India Tour 4","when":"3 to 12 November 2027","label":"Per pilot","price":"€1,300"}]},"kenya":{"len":"12 days","deps":[{"title":"Kenya Tour 1","when":"18 to 29 January 2028","label":"Starting from","price":"US$2,100"},{"title":"Kenya Tour 2","when":"1 to 12 February 2028","label":"Starting from","price":"US$2,100"}]},"panchgani":{"len":"8 days","deps":[{"title":"Panchgani Tour","when":"14 to 21 February 2028","label":"Price","price":"To follow"}]},"norway":{"len":"11 days","deps":[{"title":"Norway Tour","when":"7 to 17 June 2027","label":"Price","price":"To follow"}]}}</script>
 <script>
 /* v4, the usability pass (4): arriving from "Hold a place" (?trip=..&when=..), the
    page opens on that departure: the trip, its dates, its length and its price as
@@ -856,9 +860,9 @@ if (/[?&]trip=media(?:&|$)/i.test(location.search)) { document.documentElement.c
   put('trip', dep.title + (place ? ' (' + place + ')' : ''));
   put('when', dep.when);
   put('len', t.len);
-  put('price', /from$/i.test(dep.label) ? 'From ' + dep.price : dep.price + ' ' + dep.label.toLowerCase());
-  /* a price the owner has still to give (Panchgani) shows as the site's to-supply mark, not as a price */
-  if (dep.price === '即将推出') box.querySelector('[data-k="price"]').innerHTML = '<i class="v2-tbd">即将推出</i>';
+  /* a price the owner has still to give (Norway, Panchgani: no figure in it) reads "To follow" under the box's "Price",
+     as on the trip's own departure card (audit 2.3) */
+  put('price', !/\d/.test(dep.price) ? 'To follow' : /from$/i.test(dep.label) ? 'From ' + dep.price : dep.price + ' ' + dep.label.toLowerCase());
   box.hidden = false;
   var m = document.getElementById('message'), lab = document.querySelector('label[for="message"]');
   if (m) m.required = false;

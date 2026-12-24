@@ -8,7 +8,9 @@
 .ev .ev-open{height:auto;min-height:clamp(380px,60svh,560px);padding-bottom:.4rem}
 @media (min-width:821px){.ev .ev-open{min-height:clamp(480px,63vh,700px);padding-bottom:.6rem}}
 .ev .ev-open::after{background:linear-gradient(180deg,rgba(20,21,25,.72) 0%,rgba(20,21,25,.12) 26%,rgba(20,21,25,.1) 46%,rgba(20,21,25,.74) 80%,var(--bg) 100%)}
-.ev-name{font-size:clamp(3rem,14.2vw,11.5rem)}
+/* the name and its year are one unit (a non-breaking space ties them, audit 22 Dec 2026, 5.10, media-23), so the name
+   keeps shrinking with the screen below 338px instead of stopping at 3rem: "Piedrahita 2026" fits a 280px phone */
+.ev-name{font-size:clamp(2rem,14.2vw,11.5rem)}
 @media (min-width:821px){.ev-name{font-size:clamp(5rem,12.5vw,11.5rem)}}
 .ev-read,.ev-have{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem;margin-top:.2rem;font-size:var(--fs-small);color:rgba(246,244,244,.84);font-variant-numeric:tabular-nums}
 .ev-read b{font-weight:600;color:var(--white)}
@@ -33,6 +35,10 @@
   .ev-open--film .gf-lead-media img{filter:saturate(.8) brightness(.8)}
   .ev .ev-open--film::after{inset:0 0 auto;height:calc(100vw * 9 / 16);background:linear-gradient(180deg,rgba(20,21,25,.7) 0%,rgba(20,21,25,0) 40%,rgba(20,21,25,0) 78%,var(--bg) 100%)}
   .ev-open--film .ev-copy{margin-top:.2rem;padding:0 var(--edge-x,var(--gutter))}
+  /* a frame with a mark burned into its corner (Coupe Icare's ATLAS, top right) is drawn larger from its foot, so the
+     mark falls outside the 16:9 frame (tools/v4_comp_gallery.py lead_zoom; audit 22 Dec 2026, 5.10) */
+  .ev-open--film .gf-lead-media{overflow:hidden}
+  .ev-open--film .gf-lead-media img[style*="--lz"]{transform:scale(var(--lz));transform-origin:50% 100%}
 }
 @media (min-width:821px){.ev-open--film .gf-lead-media img{object-position:45% 40%}}
 
@@ -52,7 +58,7 @@
 .ev-sh{display:none}
 .ev-strip{position:absolute;left:0;right:0;top:calc(var(--ly) - 26px);height:34px}
 .ev-rule{position:absolute;left:0;right:0;top:26px;height:1px;background:var(--edge)}
-.ev-bar{position:absolute;left:calc(var(--x) * 100%);width:max(4px,calc(var(--w) * 100%));top:-1px;height:3px;border-radius:2px;background:var(--gray-light)}
+.ev-bar{position:absolute;left:calc(var(--x) * 100%);width:max(4px,calc(var(--w) * 100%));top:-1px;height:3px;border-radius:var(--r-1);background:var(--gray-light)}
 .ev-bar.is-now{background:var(--white)}
 .ev-bar.is-lit{background:var(--orange);top:-2px;height:5px}
 .ev-names{position:absolute;inset:0 0 auto;height:24px}
@@ -118,7 +124,7 @@
   .ev-ch-f{padding-bottom:.4rem}
 }
 /* a missing film: a dashed slot the shape of a film (E), so the jump from Task 2 to Task 4 is not a mystery */
-.ev-none{display:grid;place-content:center;gap:.4rem;aspect-ratio:16/9;max-height:62vh;border:1px dashed var(--edge-hi);border-radius:3px;padding:var(--sp-3);text-align:center;color:var(--gray-light);font-size:var(--fs-body-s)}
+.ev-none{display:grid;place-content:center;gap:.4rem;aspect-ratio:16/9;max-height:62vh;border:1px dashed var(--edge-hi);border-radius:var(--r-1);padding:var(--sp-3);text-align:center;color:var(--gray-light);font-size:var(--fs-body-s)}
 .ev-none-t{font-family:var(--font-display);font-weight:600;font-size:clamp(1.2rem,3vw,1.7rem);color:var(--white)}
 .ev-none p+p{max-width:30rem;margin:0 auto}
 .ev-films .gf-df{display:flex;justify-content:space-between;gap:1rem;margin-top:.6rem}
@@ -130,21 +136,20 @@
 .ev-foot-h{font-family:var(--font-display);font-weight:700;font-size:clamp(1.6rem,4vw,2.2rem);letter-spacing:-.01em;color:var(--white);margin:0 0 var(--sp-2)}
 .ev-rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .ev-row{position:relative;display:grid;grid-template-columns:6.5rem minmax(0,1fr);grid-template-areas:"p d" "p n" "p m" "p go";gap:.1rem 1rem;padding:.95rem 0 .9rem;border-bottom:1px solid var(--line)}
-.ev-row-pic{grid-area:p;align-self:start;aspect-ratio:16/9;overflow:hidden;border-radius:2px;background:var(--card)}
+.ev-row-pic{grid-area:p;align-self:start;aspect-ratio:16/9;overflow:hidden;border-radius:var(--r-1);background:var(--card)}
 .ev-row-pic img{display:block;width:100%;height:100%;object-fit:cover;filter:brightness(.82) saturate(.85);transition:filter .45s var(--ease-out),transform .9s var(--ease-out)}
 .ev-row:hover .ev-row-pic img,.ev-row:focus-within .ev-row-pic img{filter:none;transform:scale(1.03)}
 .ev-row-d{grid-area:d;font-size:var(--fs-small);color:var(--gray-light);font-variant-numeric:tabular-nums}
 .ev-now{display:none;color:var(--white);font-weight:600}
 .ev-row.is-now .ev-now{display:inline}
 .ev-tally{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--orange);margin-right:.45rem;vertical-align:.05em}
-.ev-row-n{grid-area:n;display:grid;min-width:0}
+.ev-row-n{grid-area:n;display:grid;min-width:0;container-type:inline-size}
 .ev-row-n b{font-family:var(--font-display);font-weight:600;font-size:1.1rem;color:var(--white)}
 .ev-row-n small{font-size:var(--fs-small);color:var(--gray)}
+/* where the column cannot hold the edition and the place on one line, each takes its own line and the middot goes,
+   so no line ends or starts on it (as the Media page's season rows, audit 1.14 and 5.9) */
+@container (max-width:22.5rem){.ev-row-n small span{display:block}.ev-row-n small .ev-row-sep{display:none}}
 .ev-row-m{grid-area:m;font-size:var(--fs-small);color:var(--gray-light)}
-.ev-row-bar{position:absolute;left:0;right:0;bottom:-2px;height:3px;pointer-events:none}   /* its dates on the row's own rule, where the season line has them */
-.ev-row-bar i{position:absolute;left:calc(var(--x) * 100%);width:max(4px,calc(var(--w) * 100%));top:-1px;height:3px;border-radius:2px;background:var(--gray)}
-.ev-row.is-here .ev-row-bar i{background:var(--orange)}
-.ev-row.is-now .ev-row-bar i{background:var(--white)}
 .ev-row-go{grid-area:go;justify-self:start;display:inline-flex;align-items:center;gap:.35rem;min-height:40px;font-size:var(--fs-small);font-weight:600;color:var(--white);text-decoration:none;white-space:nowrap}
 .ev-row-go i{font-style:normal;transition:transform .3s var(--ease-out)}
 a.ev-row-go::after{content:"";position:absolute;inset:0;z-index:1}   /* the whole row opens it */
@@ -152,18 +157,27 @@ a.ev-row-go::after{content:"";position:absolute;inset:0;z-index:1}   /* the whol
 .ev-row-go:hover,.ev-row-go:focus-visible{color:var(--orange)}
 .ev-row-go:hover i,.ev-row-go:focus-visible i{transform:translateX(4px)}
 .ev-row-go.is-here{color:var(--orange);font-weight:500}
-.ev-row.is-here{background:linear-gradient(90deg,rgba(255,117,23,.06),transparent 60%)}
-.ev-rows-f{margin-top:var(--sp-2);font-size:var(--fs-micro);color:var(--gray);max-width:46rem}
-.ev-rows-m{margin-top:.4rem;font-size:var(--fs-small)}
+/* the page's own row: a warm tint that starts on the content's edge, as the rows' pictures do, and fades out to the
+   right (audit 22 Dec 2026, 5.8: it reached .75rem past the edge on a laptop) */
+.ev-row.is-here{background:linear-gradient(90deg,rgba(255,117,23,.07),rgba(255,117,23,0) 60%)}
+.ev-rows-m{margin-top:var(--sp-2);font-size:var(--fs-small)}
 .ev-rows-m a{display:inline-flex;align-items:center;gap:.35rem;min-height:44px;color:var(--gray-light);text-decoration:none}
 .ev-rows-m a:hover,.ev-rows-m a:focus-visible{color:var(--white)}
 .ev-rows-m i{font-style:normal}
 @media (min-width:821px){
   .ev-row{grid-template-columns:9rem 12.5rem minmax(0,1.3fr) minmax(0,1fr) 10rem;grid-template-areas:"p d n m go";align-items:center;padding:1rem 0}
   .ev-row-go{justify-self:end}
-  .ev-row.is-here{padding-left:.75rem;margin-left:-.75rem}
-  .ev-row.is-here .ev-row-bar{left:.75rem}
 }
+
+/* a translated copy built before 24 Dec 2026 keeps the season's date bars and their footnote until it is rebuilt from the
+   English page (audit 22 Dec 2026, 5.8 took them off): drawn as they were, on the row's own rule; remove these once no
+   page carries .ev-row-bar */
+.ev-row-bar{position:absolute;left:0;right:0;bottom:-2px;height:3px;pointer-events:none}
+.ev-row-bar i{position:absolute;left:calc(var(--x) * 100%);width:max(4px,calc(var(--w) * 100%));top:-1px;height:3px;border-radius:var(--r-1);background:var(--gray)}
+.ev-row.is-here .ev-row-bar i{background:var(--orange)}
+.ev-row.is-now .ev-row-bar i{background:var(--white)}
+.ev-foot .ev-rows-f{margin-top:var(--sp-3);font-size:var(--fs-micro);line-height:1.6;color:var(--gray);max-width:46rem}
+.ev-foot .ev-rows-f+.ev-rows-m{margin-top:.4rem}
 
 /* ---------------------------------------------------------------- reduced motion: the finished page, still */
 @media (prefers-reduced-motion:reduce){.ev-fan,.gf-track,.ev-row-pic img,.ev-row-go i{transition:none!important;animation:none!important}}

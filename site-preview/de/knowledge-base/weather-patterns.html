@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<!--v4ld--><style>.v4ld{position:fixed;inset:0;z-index:2147483000;color:#f6f4f4;opacity:0;transition:opacity .3s cubic-bezier(.16,1,.3,1)}.v4ld.on{opacity:1}.v4ld svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.v4ld-a,.v4ld-b{position:absolute;left:0;right:0;background:#141519;transition:transform .75s cubic-bezier(.16,1,.3,1)}.v4ld-a{top:0}.v4ld-b{bottom:0}.v4ld.open .v4ld-a{transform:translateY(-101%)}.v4ld.open .v4ld-b{transform:translateY(101%)}.v4ld svg,.v4ld-n,.v4ld-p,.v4ld-w{transition:opacity .35s}.v4ld.open svg,.v4ld.open .v4ld-n,.v4ld.open .v4ld-p,.v4ld.open .v4ld-w{opacity:0}.v4ld-n{position:absolute;left:0;right:0;top:27%;text-align:center;padding:0 16px;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.5em;text-indent:.5em;text-transform:uppercase}.v4ld-n small{display:block;margin-top:1.1em;font-size:10px;letter-spacing:.32em;text-indent:.32em;color:#8d8c92}.v4ld-p{position:absolute;font:11px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;color:#c9c7cc;transform:translate(10px,-170%);font-variant-numeric:tabular-nums;white-space:nowrap}.v4ld-p i{font-style:normal;color:#8d8c92}.v4ld-w{position:absolute;left:0;right:0;top:12%;text-align:center;font:800 min(25vw,23rem)/1 Poppins,system-ui,sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(246,244,244,.32);white-space:nowrap}.v4ld-n{text-wrap:balance}@media (max-width:700px){.v4ld-w{top:18%}.v4ld-n{letter-spacing:.3em;text-indent:.3em}.v4ld-n small{letter-spacing:.2em;text-indent:.2em}}</style><script type="application/json" id="v4ld-c">{"k":"page","n":"Wie liest man eine Wettervorhersage fürs Gleitschirmfliegen?"}</script><script>(function(){var d=document,w=window,C=JSON.parse(d.getElementById("v4ld-c").textContent);
+try{if(sessionStorage.getItem("v4ld"))return}catch(e){}
+var ready=false,tR=0,fi=null,el,t0,tl,raf=0,P=0,Pr=-1,reduce=w.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function go(){if(!ready){ready=true;tR=performance.now()}}
+function first(){var a=d.body?d.body.querySelectorAll("img,video[poster]"):[];for(var i=0;i<a.length;i++){var x=a[i];if(x.closest("nav")||(x.tagName=="IMG"&&x.loading=="lazy"))continue;return x}return null}
+function watch(){if(watch.on||d.readyState=="loading")return;watch.on=1;var x=first();if(!x){go();return}
+ if(x.tagName=="VIDEO"){fi=new Image();fi.src=x.poster}else fi=x;
+ if(fi.decode)fi.decode().then(go,go);else if(fi.complete)go();else{fi.addEventListener("load",go);fi.addEventListener("error",go)}}
+d.addEventListener("readystatechange",watch);w.addEventListener("load",go);watch();
+function share(){var im=d.images,n=0,k=0;for(var i=0;i<im.length;i++){if(im[i].loading=="lazy")continue;n++;if(im[i].complete)k++}
+ var f=d.fonts&&d.fonts.status=="loaded"?1:0;return Math.min(.9,(k+f+(d.readyState!="loading"?1:0))/(n+2))}
+function ns(t,a){var e=d.createElementNS("http://www.w3.org/2000/svg",t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function show(){if(ready)return;try{sessionStorage.setItem("v4ld","1")}catch(e){}
+ el=d.createElement("div");el.className="v4ld";el.setAttribute("role","status");el.setAttribute("aria-label","Loading");
+ var W=1000,H=600,s=ns("svg",{viewBox:"0 0 1000 600",preserveAspectRatio:"none","aria-hidden":"true"}),line,len=0,cols=[],tipY=360,x0=0,x1=1000;
+ if(C.k=="trip"){var pts=C.r||[],dd="";if(pts.length){for(var i=0;i<pts.length;i++)dd+=(i?"L":"M")+(i/(pts.length-1)*1000).toFixed(1)+" "+(400-pts[i]*150).toFixed(1)}else dd="M0 360L1000 360";
+  line=ns("path",{d:dd,fill:"none",stroke:"#ff7517","stroke-width":"1.2","stroke-linejoin":"round"});s.appendChild(line)}
+ else if(C.k=="home"){tipY=560;x0=50;x1=950;s.appendChild(ns("line",{x1:50,y1:560,x2:950,y2:560,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  line=ns("line",{x1:50,y1:560,x2:50,y2:560,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ else if(C.k=="listen"){tipY=520;x0=60;x1=940;s.appendChild(ns("line",{x1:60,y1:520,x2:940,y2:520,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  (C.c||[]).forEach(function(c){var l=ns("line",{x1:60+c[0]*880,x2:60+c[0]*880,y1:520,y2:520,stroke:"#ff7517","stroke-width":"1.2","vector-effect":"non-scaling-stroke"});l._h=c[1];l._x=60+c[0]*880;s.appendChild(l);cols.push(l)})}
+ else{tipY=360;x0=300;x1=700;line=ns("line",{x1:300,y1:360,x2:300,y2:360,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ var cut=(C.k=="trip"?400:tipY)/6,A=d.createElement("div"),B=d.createElement("div");A.className="v4ld-a";B.className="v4ld-b";A.style.height=cut+"%";B.style.height=(100-cut)+"%";el.appendChild(A);el.appendChild(B);
+ el.appendChild(s);
+ if(C.k=="home"&&C.w){var wd=d.createElement("div");wd.className="v4ld-w";wd.setAttribute("aria-hidden","true");wd.textContent=C.w;el.appendChild(wd)}
+ var nm=d.createElement("div");nm.className="v4ld-n";nm.textContent=C.n;if(C.f){var sm=d.createElement("small");sm.textContent=C.f;nm.appendChild(sm)}if(C.k!="home")el.appendChild(nm);
+ var pc=d.createElement("div");pc.className="v4ld-p";pc.setAttribute("aria-hidden","true");el.appendChild(pc);
+ (d.body||d.documentElement).appendChild(el);if(line&&line.getTotalLength&&C.k=="trip"){len=line.getTotalLength();line.style.strokeDasharray=len;line.style.strokeDashoffset=len}
+ el.addEventListener("click",out);requestAnimationFrame(function(){el.classList.add("on")});t0=tl=performance.now();
+ function frame(now){var t=now-t0,k=0,x;
+  if(!ready&&fi&&fi.complete&&fi.naturalWidth)go();
+  if(!ready){var a=Math.max(share(),.9*(1-Math.exp(-t/700)));P=reduce?a:P+(a-P)*(1-Math.exp(-Math.max(0,now-tl)/120))}
+  else{if(Pr<0)Pr=P;k=Math.min(1,Math.max(0,(now-tR)/300));P=reduce||k>=1?1:Pr+(1-Pr)*(1-Math.pow(1-k,3))}
+  tl=now;
+  if(C.k=="trip"){line.style.strokeDashoffset=(len*(1-P)).toFixed(1);var pt=line.getPointAtLength(len*P);x=pt.x;tipY=pt.y}
+  else if(C.k=="listen"){x=x0+(x1-x0)*P;cols.forEach(function(l){var k=Math.max(0,Math.min(1,(x-l._x)/80));l.setAttribute("y2",(520-l._h*170*(1-Math.pow(1-k,3))).toFixed(1))})}
+  else{x=x0+(x1-x0)*P;line.setAttribute("x2",x.toFixed(1))}
+  pc.style.left="min("+(x/10)+"%,calc(100% - 3.5rem))";pc.style.top=(tipY/6)+"%";pc.innerHTML=Math.round(P*100)+"<i>%</i>";
+  if((ready&&k>=1)||t>1500){out();return}raf=requestAnimationFrame(frame)}
+ raf=requestAnimationFrame(frame)}
+function out(){if(!el||el._out)return;el._out=1;cancelAnimationFrame(raf);
+ if(reduce)el.classList.remove("on");else el.classList.add("open");setTimeout(function(){if(el&&el.parentNode)el.parentNode.removeChild(el)},reduce?350:850)}
+setTimeout(show,500)})();</script><!--/v4ld-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wie man eine Gleitschirm-Wettervorhersage liest | Paragliding Atlas</title>
+<meta name="description" content="So liest du eine Gleitschirm-Vorhersage: die Wahl zwischen Wettermodellen, von Millibar zu Metern, Höhenwind, Temps und Wolkenbasis und lokale Effekte, die Modelle übersehen.">
+<link rel="canonical" href="https://paraglidingatlas.com/de/knowledge-base/weather-patterns.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wie liest man eine Wettervorhersage fürs Gleitschirmfliegen?">
+<meta property="og:description" content="So liest du eine Gleitschirm-Vorhersage: die Wahl zwischen Wettermodellen, von Millibar zu Metern, Höhenwind, Temps und Wolkenbasis und lokale Effekte, die Modelle übersehen.">
+<meta property="og:image" content="https://paraglidingatlas.com/assets/images/kb-weather-patterns.jpg">
+<meta property="og:url" content="https://paraglidingatlas.com/de/knowledge-base/weather-patterns.html">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://paraglidingatlas.com/knowledge-base/weather-patterns.html#webpage",
+  "name": "How Do You Read a Weather Forecast for Paragliding?",
+  "url": "https://paraglidingatlas.com/de/knowledge-base/weather-patterns.html",
+  "description": "How to read a paragliding forecast: choosing between weather models, millibars to metres, wind at height, soundings and cloud base, and local effects models miss.",
+  "image": "https://paraglidingatlas.com/assets/images/kb-weather-patterns.jpg",
+  "isPartOf": {
+    "@id": "https://paraglidingatlas.com/#website"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "url": "https://paraglidingatlas.com/episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html",
+        "name": "Meteorology 101: A beginner’s Guide to Understanding Weather Apps and Decoding Endless Forecasting Options"
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+  },
+  "inLanguage": "de",
+  "dateModified": "2026-09-25"
+}
+</script>
+<link rel="icon" type="image/png" href="../../assets/v4/img/favicon-96.png">
+<link rel="apple-touch-icon" href="../../assets/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#141519">
+<link rel="alternate" type="application/rss+xml" title="Paragliding Atlas Podcast" href="https://anchor.fm/s/ed1344d8/podcast/rss">
+<link rel="preload" href="../../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/dm-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts.css?v=1f73ef11">
+<link rel="stylesheet" href="../../styles.css?v=1801ed60">
+<link rel="stylesheet" href="../../assets/v4/v2.css?v=bb99878b"><!--v4u-css--><style>@media (max-width:760px){html [data-v2="kb"] #episodes{padding-top:var(--sp-4);padding-bottom:var(--sp-4)}html [data-v2="kb"] #episodes .k-head{margin-bottom:var(--sp-3)}html [data-v2="kb"] #episodes .ep-grid{display:flex;gap:.75rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0 calc(-1 * clamp(1.5rem,5vw,4rem));padding:0 clamp(1.5rem,5vw,4rem) .25rem;scroll-padding-inline:clamp(1.5rem,5vw,4rem)}html [data-v2="kb"] #episodes .ep-grid::-webkit-scrollbar{display:none}html [data-v2="kb"] #episodes .ep-tile{flex:0 0 min(78vw,20rem);scroll-snap-align:start;grid-template-columns:7.5rem minmax(0,1fr);grid-template-rows:auto 1fr auto;padding:.6rem;row-gap:.25rem}html [data-v2="kb"] #episodes .ep-tile .ep-th{grid-row:1 / 4}html [data-v2="kb"] #episodes .ep-tile :is(.ep-stamp,.ep-foot){padding:0;min-height:0;border:0}html [data-v2="kb"] #episodes .ep-tile .ep-tile-body{padding:0}html [data-v2="kb"] #episodes .ep-tile .ep-tile-title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden}html [data-v2="kb"] #episodes .ep-tile .ep-tile-guest{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}html .v4u-jump{position:sticky;top:0;z-index:15;background:rgba(20,21,25,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}html .v4u-jump .dst-jump-in{display:flex;align-items:center;gap:.2rem;overflow-x:auto;padding:0 var(--edge-x);scrollbar-width:none;-webkit-overflow-scrolling:touch}html .v4u-jump .dst-jump-in::-webkit-scrollbar{display:none}html .v4u-jump a{white-space:nowrap;color:var(--gray-light);text-decoration:none;font-size:.86rem;padding:1rem .95rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}html .v4u-jump a:first-child{padding-left:0}html .v4u-jump a:hover,html .v4u-jump a:focus-visible{color:var(--white);border-bottom-color:var(--orange)}@media (pointer:coarse){html .v4u-jump a{min-height:44px;display:inline-flex;align-items:center}}html [data-v2="kb"] :is(.k-sec,.band-fig){scroll-margin-top:3.75rem}html [data-v2="kb"] :is(.faq-r details p,.k-more p,.band .short,.check p,.k-hero p){font-size:var(--fs-body);max-width:31rem}html [data-v2="kb"] .bd-src{max-width:28rem}@media (max-width:760px){html body :is(.band .chips a,.band .chips .lab,.bf-q .cap,.ep-tile .ep-foot,.cardx .n,.ep-audio){font-size:var(--fs-micro)}}</style><!--/v4u-css-->
+<style> and body,
+  and replaces the episode grid with the freshly generated one so episodes stay current.
+-->
+<style>
+
+  .cat-hero{padding:clamp(3.5rem,8vw,5.5rem) clamp(1.5rem,5vw,4rem) clamp(2.5rem,6vw,3.5rem);background:var(--bg);}
+  .breadcrumb{color:var(--gray);font-size:0.8rem;margin-bottom:1.2rem;}
+  .breadcrumb a{color:var(--gray-light);text-decoration:none;}
+  .breadcrumb a:hover{color:var(--orange);}
+  .cat-hero h1{font-family:var(--font-display);font-weight:800;font-size:clamp(1.9rem,4vw,2.8rem);color:var(--white);margin-bottom:1rem;}
+  .cat-hero p{color:var(--gray-light);line-height:1.7;max-width:700px;margin-bottom:1.5rem;}
+  .point-row{display:flex;flex-wrap:wrap;gap:1.5rem;}
+  .point-row span{color:var(--gray-light);font-size:0.82rem;position:relative;padding-left:1rem;}
+  .point-row span::before{content:"▸";position:absolute;left:0;color:var(--orange);}
+  .ep-body{padding:0 clamp(1.5rem,5vw,4rem) clamp(4rem,9vw,6rem);background:var(--bg);}
+  /* Series page figures. Real counts, computed at build time from the episodes
+     actually on the page, so they cannot drift from what is shown below them. */
+  .ep-stats{display:flex;gap:2rem;flex-wrap:wrap;padding:0.85rem 0;margin:0 0 1.2rem;
+    border-top:1px solid rgba(180,180,180,0.16);border-bottom:1px solid rgba(180,180,180,0.16);}
+  .ep-stats span{color:var(--gray);font-size:0.78rem;}
+  .ep-stats b{color:var(--white);font-family:var(--font-display);font-weight:600;
+    font-size:0.95rem;margin-right:0.35rem;font-variant-numeric:tabular-nums;}
+
+  /* The tile. It replaced a flat #8a1c1c gradient box that carried a title and a
+     guest and nothing else, while the data behind it held a still, a runtime and
+     a chapter count. The red was not in the palette either. */
+  .ep-grid{display:grid;grid-template-columns:repeat(auto-fill, minmax(278px, 1fr));gap:1.3rem;max-width:1300px;margin:0 auto;}
+  .ep-tile{
+    display:flex;flex-direction:column;position:relative;cursor:pointer;text-decoration:none;
+    background:var(--card);border:1px solid rgba(180,180,180,0.22);
+    transition:border-color 0.2s ease, var(--t-press);
+  }
+  /* The rise and the brackets are shared: see Feedback in styles.css. */
+  .ep-tile:hover{border-color:rgba(255,117,23,0.45);}
+  .ep-tile::before{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;z-index:4;
+    border-top:2px solid var(--orange);border-left:2px solid var(--orange);}
+  .ep-stamp{display:flex;justify-content:space-between;padding:0.42rem 1rem;font-size:0.6rem;
+    letter-spacing:0.11em;text-transform:uppercase;color:var(--gray);font-variant-numeric:tabular-nums;}
+  .ep-stamp i{font-style:normal;}
+  .ep-th{display:block;position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;
+    border-top:1px solid rgba(180,180,180,0.16);border-bottom:1px solid rgba(180,180,180,0.16);}
+  .ep-th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+  /* Eight episodes were never filmed and carry the placeholder artwork. Labelling
+     them stops that placeholder reading as an image that failed to load. */
+  .ep-audio{position:absolute;z-index:3;top:0.6rem;right:0.6rem;font-size:0.55rem;letter-spacing:0.11em;
+    text-transform:uppercase;color:var(--gray-light);background:rgba(12,13,16,0.8);
+    border:1px solid rgba(180,180,180,0.16);padding:0.16rem 0.4rem;}
+  .ep-tile-body{display:block;padding:0.85rem 1rem 0.7rem;flex:1;}
+  /* Clamped to two lines: titles on this site run from 30 to 133 characters, and
+     without this one card in a row is twice the height of its neighbour. */
+  .ep-tile-title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+    font-family:var(--font-display);font-weight:600;font-size:0.88rem;color:var(--white);line-height:1.32;}
+  .ep-tile-guest{display:block;color:var(--gray-light);font-size:0.78rem;margin-top:0.3rem;}
+  .ep-foot{display:flex;justify-content:space-between;align-items:center;padding:0.5rem 1rem 0.8rem;
+    color:var(--gray);font-size:0.72rem;margin-top:auto;}
+  .ep-foot .dim{opacity:0.55;}
+  .ep-foot i{font-style:normal;color:var(--orange);display:inline-flex;transition:transform 0.18s ease;}
+  .ep-foot i svg{width:14px;height:14px;}
+  .ep-tile:hover .ep-foot i{transform:scale(1.15);}
+  .ep-empty{background:var(--card);border:1px solid rgba(255,117,23,0.2);border-left:3px solid var(--orange);padding:2rem;max-width:1300px;margin:0 auto;color:var(--gray-light);font-size:0.92rem;}
+
+  .cat-hero .kicker{display:block;font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:0.9rem;}
+  .kb-ed,.kb-take,.kb-faq{padding:0 clamp(1.5rem,5vw,4rem);background:var(--bg);}
+  .kb-ed{padding-bottom:clamp(2rem,5vw,3rem);}
+  .kb-ed h2,.kb-take h2,.kb-faq h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.25rem,2.4vw,1.6rem);
+    color:var(--white);max-width:760px;margin:0 0 1rem;}
+  .kb-ed p{color:var(--gray-light);line-height:1.75;font-size:0.98rem;max-width:760px;margin:0 0 1.1rem;}
+  .kb-take{padding-bottom:clamp(3rem,7vw,4.5rem);}
+  .kb-take ol{list-style:none;counter-reset:take;max-width:760px;margin:0;padding:0;}
+  .kb-take li{counter-increment:take;position:relative;padding:1rem 0 1rem 3rem;border-top:1px solid var(--line);}
+  .kb-take li:last-child{border-bottom:1px solid var(--line);}
+  .kb-take li::before{content:counter(take,decimal-leading-zero);position:absolute;left:0;top:1.05rem;
+    font-family:var(--font-display);font-weight:600;font-size:0.8rem;color:var(--orange);font-variant-numeric:tabular-nums;}
+  .kb-take li p{color:var(--gray-light);line-height:1.65;font-size:0.95rem;margin:0 0 0.45rem;}
+  .kb-src{display:inline-block;color:var(--gray);font-size:0.78rem;text-decoration:none;}
+  .kb-src span{color:var(--orange);}
+  .kb-src span::before{content:"\2192  ";}
+
+  .kb-faq{padding-top:clamp(3rem,7vw,4.5rem);padding-bottom:clamp(4rem,9vw,6rem);}
+  .kb-faq h2{margin-bottom:1.5rem;}
+  .kb-qa{max-width:760px;margin:0;padding:1.1rem 0 1.2rem;border-top:1px solid var(--line);}
+  .kb-qa:last-child{border-bottom:1px solid var(--line);}
+  .kb-qa h3{font-family:var(--font-display);font-weight:600;font-size:1.02rem;color:var(--white);margin:0 0 0.5rem;}
+  .kb-qa p{color:var(--gray-light);line-height:1.7;font-size:0.95rem;margin:0 0 0.45rem;}
+  .ep-body .kb-grid-head{max-width:1300px;margin:0 auto 1rem;font-family:var(--font-display);font-weight:700;
+    font-size:clamp(1.25rem,2.4vw,1.6rem);color:var(--white);}
+
+
+  .src{display:inline-block;color:var(--gray);font-size:0.76rem;text-decoration:none;margin-top:.5rem;}
+  .src span{color:var(--orange);} .src span::before{content:"\2192  ";}
+  .k-hero{position:relative;min-height:62vh;display:flex;align-items:flex-end;}
+  .k-hero-media{position:absolute;inset:0;z-index:-2;} .k-hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;}
+  .k-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,21,25,.25) 0%,rgba(20,21,25,1) 100%);}
+  .k-hero-copy{padding:0 clamp(1.5rem,5vw,4rem) 2.4rem;max-width:860px;}
+  .k-hero-copy .breadcrumb{margin-bottom:1.6rem;}
+  .k-hero-copy .kicker{display:block;color:var(--orange);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:.9rem;}
+  .k-hero-copy h1{font-family:var(--font-display);font-weight:800;font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.08;color:var(--white);margin-bottom:1rem;}
+  .k-hero-copy p.lead{color:var(--gray-light);font-size:1.02rem;line-height:1.7;max-width:640px;margin-bottom:1.4rem;}
+  .k-stats{display:flex;gap:2.2rem;flex-wrap:wrap;padding:.9rem 0 0;border-top:1px solid rgba(180,180,180,.16);}
+  .k-stats span{color:var(--gray);font-size:.76rem;} .k-stats b{color:var(--white);font-family:var(--font-display);font-weight:600;font-size:1rem;margin-right:.35rem;font-variant-numeric:tabular-nums;}
+  .k-sec{padding:clamp(3rem,7vw,5rem) clamp(1.5rem,5vw,4rem);} .k-sec.card{background:var(--card);} .k-sec.bg{background:var(--bg);}
+  .k-sec + .k-sec{border-top:1px solid var(--rule);}
+  .k-head{display:flex;align-items:baseline;justify-content:space-between;gap:2rem;max-width:1300px;margin:0 auto 1.6rem;}
+  .k-head h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--white);margin:0;}
+  .k-head .kicker{color:var(--gray);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:1.2rem;max-width:1300px;margin:0 auto;}
+  .cardx{position:relative;background:var(--card);border:1px solid var(--edge);padding:1.5rem 1.4rem 1.3rem;display:flex;flex-direction:column;}
+  .k-sec.card .cardx{background:var(--bg);}
+  .cardx::before{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;border-top:2px solid var(--orange);border-left:2px solid var(--orange);}
+  .cardx .n{font-family:var(--font-display);font-weight:600;font-size:.72rem;color:var(--orange);letter-spacing:.12em;margin-bottom:.8rem;font-variant-numeric:tabular-nums;}
+  .cardx p{color:var(--gray-light);line-height:1.62;font-size:.93rem;margin:0 0 .4rem;flex:1;}
+  .faq{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,2.2fr);gap:3rem;}
+  .faq-l h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--white);margin:0 0 .8rem;position:sticky;top:6rem;}
+  .faq-l p{color:var(--gray);font-size:.85rem;line-height:1.6;}
+  details{border-top:1px solid var(--line);} details:last-child{border-bottom:1px solid var(--line);}
+  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;font-family:var(--font-display);font-weight:600;font-size:1rem;color:var(--white);}
+  summary::-webkit-details-marker{display:none;} summary::after{content:"+";color:var(--orange);font-weight:400;font-size:1.3rem;line-height:1;}
+  details[open] summary::after{content:"\2212";}
+  details p{color:var(--gray-light);line-height:1.7;font-size:.95rem;margin:0 0 .3rem;} details .src{margin:0 0 1.1rem;}
+  @media(max-width:820px){.faq{grid-template-columns:1fr;gap:1rem;} .faq-l h2{position:static;}}
+
+  .band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(2rem,6vw,5rem);max-width:1300px;margin:0 auto;align-items:start;}
+  .band .kicker{display:block;color:var(--orange);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:.8rem;}
+  .band h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.15;color:var(--white);margin:0;}
+  .band p{color:var(--gray-light);line-height:1.78;font-size:1rem;margin:0;}
+  .band-img{position:relative;min-height:46vh;background:#000;}
+  .band-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85;}
+  .band-img .cap{position:absolute;left:clamp(1.5rem,5vw,4rem);bottom:1.6rem;color:var(--gray-light);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;background:rgba(20,21,25,.7);padding:.4rem .7rem;}
+  @media(max-width:820px){.band{grid-template-columns:1fr;gap:1rem;}}
+
+  .k-hero::after{background:linear-gradient(180deg,rgba(20,21,25,.15) 0%,rgba(20,21,25,.55) 45%,rgba(20,21,25,1) 100%),
+    radial-gradient(60% 55% at 12% 100%,rgba(255,117,23,.22) 0%,rgba(255,117,23,0) 70%);}
+  .k-hero-copy h1{font-size:clamp(2.2rem,5.2vw,3.8rem);max-width:820px;}
+  .k-hero-copy p.lead{font-size:1.08rem;color:var(--white);opacity:.9;}
+  .k-hero-copy .sub{color:var(--gray-light);font-size:.95rem;max-width:600px;margin:-.6rem 0 1.4rem;}
+  .k-sec.card{position:relative;overflow:hidden;}
+  .k-sec.card::before{content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(50% 60% at 100% 0%,rgba(255,117,23,.07) 0%,rgba(255,117,23,0) 70%);}
+  .band{position:relative;}
+  .band .num{position:absolute;left:-.1em;top:-.55em;font-family:var(--font-display);font-weight:800;font-size:7rem;line-height:1;
+    color:transparent;-webkit-text-stroke:1px rgba(180,180,180,.13);pointer-events:none;user-select:none;}
+  .band .l{position:relative;padding-top:1.6rem;}
+  .band .kicker{color:var(--orange);}
+  .band .short{color:var(--white);font-size:1.02rem;line-height:1.6;margin:1.1rem 0 0;font-weight:500;max-width:30rem;}
+  .band .r p{color:var(--gray-light);line-height:1.8;font-size:1.02rem;margin:0 0 1.1rem;max-width:44rem;}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.4rem;}
+  .chips a{font-size:.74rem;letter-spacing:.04em;color:var(--gray-light);text-decoration:none;border:1px solid var(--edge);padding:.32rem .7rem;transition:border-color .2s,color .2s,var(--t-press);}
+  .chips a:hover{border-color:var(--live);color:var(--white);}
+  .chips .lab{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);align-self:center;margin-right:.3rem;}
+  .band-img{min-height:52vh;}
+  .band-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,21,25,.65) 0%,rgba(20,21,25,0) 60%);}
+  .band-img .q{position:absolute;left:clamp(1.5rem,5vw,4rem);bottom:2.4rem;z-index:1;max-width:520px;color:var(--white);font-family:var(--font-display);font-weight:600;font-size:clamp(1.1rem,2.2vw,1.55rem);line-height:1.3;}
+  .band-img .q small{display:block;color:var(--orange);font-family:var(--font-body);font-weight:500;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;margin-top:.7rem;}
+  .cardx h3{font-family:var(--font-display);font-weight:600;font-size:1rem;color:var(--white);margin:0 0 .5rem;line-height:1.3;}
+  .cardx{transition:border-color .2s,var(--t-press);} .cardx:hover{border-color:var(--live);}
+  .cardx .n{margin-bottom:.6rem;}
+  details[open]{border-left:2px solid var(--orange);padding-left:1rem;margin-left:-1.15rem;}
+  details[open] summary{color:var(--orange);}
+  @media(max-width:820px){.band .num{font-size:5rem;} .band-img .q{font-size:1.1rem;bottom:1.4rem;}}
+
+  .band-fig{position:relative;margin:0;background:var(--bg);border-top:1px solid var(--rule);overflow:hidden;}
+  .bf-media{position:relative;aspect-ratio:12/5;max-height:640px;width:100%;}
+  .bf-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center;}
+  .bf-q{position:absolute;left:clamp(1.5rem,5vw,4rem);top:50%;transform:translateY(-50%);width:min(34%,440px);}
+  .bf-q .kicker{display:block;color:var(--orange);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:1rem;}
+  .bf-q .qt{font-family:var(--font-display);font-weight:600;font-size:clamp(1.15rem,1.9vw,1.6rem);line-height:1.32;color:var(--white);margin:0 0 1rem;}
+  .bf-q .qt::before{content:"\201C";color:var(--orange);margin-right:.08em;} .bf-q .qt::after{content:"\201D";color:var(--orange);margin-left:.04em;}
+  .bf-q .who{color:var(--gray-light);font-size:.85rem;margin:0 0 1.2rem;} .bf-q .who a{color:var(--orange);text-decoration:none;display:block;width:fit-content;margin-top:.2rem;font-size:.78rem;}
+  .bf-q .cap{color:var(--gray);font-size:.74rem;line-height:1.55;border-top:1px solid var(--line);padding-top:.8rem;margin:0;}
+  @media(max-width:900px){.bf-media{aspect-ratio:auto;height:62vw;} .bf-media img{object-fit:cover;object-position:80% center;} .bf-q{position:static;transform:none;width:auto;padding:1.4rem clamp(1.5rem,5vw,4rem) 2.4rem;}}
+
+  .band .r strong{color:var(--white);font-weight:600;}
+  .band-draw{max-width:1300px;margin:clamp(2rem,4vw,3rem) auto 0;}
+  .band-draw img{display:block;width:100%;height:auto;}
+  .bd-caps{display:grid;gap:1.4rem;margin-top:.4rem;}
+  .bd-caps.c3{grid-template-columns:repeat(3,1fr);} .bd-caps.c2{grid-template-columns:repeat(2,1fr);}
+  .bd-caps div{color:var(--gray-light);font-size:.9rem;line-height:1.6;padding-right:1rem;}
+  .bd-caps div span{display:block;font-family:var(--font-display);font-weight:600;color:var(--white);font-size:.95rem;margin-bottom:.3rem;}
+  .bd-caps div span::before{content:"";display:inline-block;width:18px;height:2px;background:var(--orange);vertical-align:middle;margin-right:.6rem;}
+  .bd-src{grid-column:1/-1;color:var(--gray);font-size:.76rem;margin:.2rem 0 0;border-top:1px solid var(--line);padding-top:.8rem;}
+  .bd-src a{color:var(--orange);text-decoration:none;}
+  .check{max-width:1300px;margin:0 auto 2.6rem;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:2rem;align-items:center;
+    position:relative;background:linear-gradient(120deg,rgba(255,117,23,.12) 0%,rgba(255,117,23,.03) 55%,rgba(255,117,23,0) 100%),var(--card);
+    border:1px solid rgba(255,117,23,.35);border-left:3px solid var(--orange);padding:1.8rem 2rem;}
+  .check h3{font-family:var(--font-display);font-weight:700;font-size:clamp(1.25rem,2.2vw,1.6rem);color:var(--white);margin:.4rem 0 .6rem;}
+  .check .kicker{color:var(--orange);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;}
+  .check p{color:var(--gray-light);line-height:1.65;font-size:.95rem;margin:0 0 .4rem;max-width:36rem;}
+  .ck-n{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;}
+  .ck-n div{border-left:1px solid var(--edge);padding-left:1.2rem;}
+  .ck-n b{display:block;font-family:var(--font-display);font-weight:800;font-size:clamp(2.6rem,5vw,3.8rem);line-height:1;color:var(--white);font-variant-numeric:tabular-nums;}
+  .ck-n b small{font-size:.38em;font-weight:600;color:var(--orange);margin-left:.15em;}
+  .ck-n span{display:block;color:var(--gray-light);font-size:.82rem;line-height:1.5;margin-top:.5rem;}
+  .tk-row{max-width:1300px;margin:0 auto 1.4rem;display:grid;grid-template-columns:170px minmax(0,1fr);gap:1.6rem;align-items:start;}
+  .tk-lab{padding-top:1.3rem;border-top:1px solid var(--edge-hi);}
+  .tk-lab .kicker{color:var(--orange);font-size:.7rem;letter-spacing:.14em;}
+  .tk-lab h3{font-family:var(--font-display);font-weight:700;font-size:1.1rem;color:var(--white);margin:.3rem 0 0;}
+  .tk-row .cards{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .faq-l h2{position:static;}
+  .fq-in{position:sticky;top:6rem;}
+  .fq-n{display:flex;gap:2rem;margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid var(--line);}
+  .fq-n b{display:block;font-family:var(--font-display);font-weight:800;font-size:2.2rem;line-height:1;color:var(--white);}
+  .fq-n span{color:var(--gray);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;}
+  .k-next{padding-top:clamp(3rem,6vw,4.5rem);padding-bottom:clamp(3rem,6vw,4.5rem);}
+  .nx{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem;} .nx-main{grid-column:span 2;}
+  .nx a{position:relative;display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--edge);background:var(--card);padding:1.6rem 1.5rem;transition:border-color .2s,var(--t-press);}
+  .nx a:hover{border-color:var(--live);}
+  .nx a::before{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;border-top:2px solid var(--orange);border-left:2px solid var(--orange);}
+  .nx .kicker{color:var(--gray);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.8rem;}
+  .nx strong{font-family:var(--font-display);font-weight:700;color:var(--white);font-size:1.15rem;line-height:1.25;margin-bottom:.5rem;}
+  .nx em{font-style:normal;color:var(--gray-light);font-size:.88rem;line-height:1.55;}
+  .nx-main{background:linear-gradient(135deg,rgba(255,117,23,.14) 0%,rgba(255,117,23,0) 60%),var(--card)!important;}
+  .nx-main strong{font-size:clamp(1.5rem,2.8vw,2.1rem);}
+  .nx-main .kicker{color:var(--orange);}
+  .nx-main i{font-style:normal;color:var(--orange);font-weight:600;font-size:.9rem;margin-top:auto;padding-top:1.2rem;}
+  @media(max-width:980px){.check{grid-template-columns:1fr;} .tk-row{grid-template-columns:1fr;gap:.8rem;} .tk-row .cards{grid-template-columns:1fr;} .nx{grid-template-columns:1fr 1fr;} .nx-main{grid-column:1/-1;}} @media(max-width:600px){.nx{grid-template-columns:1fr;}}
+  @media(max-width:760px){.bd-caps.c3,.bd-caps.c2{grid-template-columns:1fr;gap:1rem;} .band-draw{overflow-x:auto;} .band-draw picture{display:block;min-width:720px;}}
+.k-hero{min-height:clamp(470px,37.5vw,680px);align-items:center;}
+ .k-hero-media{background:var(--bg);} .k-hero-media img{object-fit:contain;object-position:right center;}
+ .k-hero-copy{padding-top:2rem;padding-bottom:2rem;max-width:640px;} .k-hero-copy p.lead,.k-hero-copy .sub{max-width:470px;}
+ .k-hero-copy h1{font-size:clamp(2rem,3.5vw,3.3rem);max-width:520px;}
+ .k-hero::after{background:linear-gradient(90deg,rgba(20,21,25,.95) 0%,rgba(20,21,25,.75) 30%,rgba(20,21,25,0) 46%),linear-gradient(180deg,rgba(20,21,25,0) 80%,rgba(20,21,25,1) 100%);}
+ @media(max-width:980px){.k-hero{align-items:flex-end;min-height:78vh;} .k-hero-media img{object-fit:cover;object-position:62% center;} .k-hero::after{background:linear-gradient(180deg,rgba(20,21,25,.5) 0%,rgba(20,21,25,.82) 45%,rgba(20,21,25,1) 100%);}}
+  summary h3{font:inherit;color:inherit;margin:0;display:inline;}
+
+  /* ===================== immersive pass ===================== */
+  /* One continuous canvas: no section switches colour; depth comes from a fixed
+     blueprint grid and slow ambient light that drift as you read. */
+  .kb-atmos{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;}
+  .kb-atmos::before{content:"";position:absolute;inset:-60px;
+    background-image:linear-gradient(rgba(180,180,180,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(180,180,180,.045) 1px,transparent 1px);
+    background-size:60px 60px;transform:translate3d(0,var(--gy,0px),0);
+    -webkit-mask-image:radial-gradient(ellipse 80% 75% at 62% 45%,#000 15%,transparent 78%);mask-image:radial-gradient(ellipse 80% 75% at 62% 45%,#000 15%,transparent 78%);}
+  .kb-atmos i{position:absolute;border-radius:50%;will-change:transform;}
+  .kb-atmos .g1{width:80vmax;height:80vmax;left:-38vmax;top:18vh;background:radial-gradient(circle,rgba(255,117,23,.11) 0%,rgba(255,117,23,.03) 35%,rgba(255,117,23,0) 62%);transform:translate3d(0,var(--g1,0px),0);}
+  .kb-atmos .g2{width:70vmax;height:70vmax;right:-34vmax;top:-10vh;background:radial-gradient(circle,rgba(255,154,82,.07) 0%,rgba(255,154,82,0) 60%);transform:translate3d(0,var(--g2,0px),0);}
+  .kb-atmos .g3{width:60vmax;height:60vmax;left:35vw;top:55vh;background:radial-gradient(circle,rgba(170,185,210,.045) 0%,rgba(170,185,210,0) 60%);transform:translate3d(var(--g3,0px),0,0);}
+  .k-sec,.k-sec.bg,.k-sec.card,.band-fig{background:transparent!important;border-top:0!important;}
+  .k-sec{position:relative;}
+  .k-sec.card::before{background:radial-gradient(ellipse 70% 60% at 50% 50%,rgba(255,255,255,.022) 0%,rgba(255,255,255,0) 72%)!important;}
+  .k-sec.card .cardx{background:var(--card);}
+  /* sections are separated by a soft hairline that fades out at both ends */
+  .k-sec + .k-sec::after,.band-fig + .k-sec::after,.k-sec + .band-fig::after{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);
+    width:min(1100px,86%);height:1px;background:linear-gradient(90deg,rgba(180,180,180,0),rgba(180,180,180,.13) 50%,rgba(180,180,180,0));pointer-events:none;}
+  /* the hero hands off into the canvas instead of ending on an edge */
+  #episodes{position:relative;}
+  #episodes::before{content:"";position:absolute;left:0;right:0;top:0;height:240px;background:linear-gradient(180deg,var(--bg) 0%,rgba(20,21,25,0) 100%);pointer-events:none;}
+  #episodes > *{position:relative;}
+  .k-next{position:relative;}
+  /* .k-next::before, a 220px fade to the solid ground, is gone: it ended in a straight line across the page's glow, above the footer's ridge (audit 22 Dec 2026, 1.10, knowledge-1) */
+  .k-next .nx{position:relative;}
+  /* diagrams dissolve into the canvas: the grid shows through their background */
+  .bf-media img,.band-draw img{mix-blend-mode:lighten;}
+  .bf-media{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);}
+  /* reading progress */
+  .kb-progress{position:fixed;top:0;left:0;right:0;height:2px;transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:9999;pointer-events:none;
+    background:linear-gradient(90deg,var(--orange),var(--orange-lite));box-shadow:0 0 12px rgba(255,117,23,.55);}
+  /* reveal on scroll (only when JS is running, so nothing is hidden without it) */
+  .kr-on .kr{opacity:0;transform:translate3d(0,26px,0);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s);}
+  .kr-on .kr.in{opacity:1;transform:none;}
+  .kr-on .kr-wipe img{clip-path:inset(0 100% 0 0);transition:clip-path 1.8s cubic-bezier(.65,0,.2,1) .15s;}
+  .kr-on .kr-wipe.in img{clip-path:inset(0 0 0 0);}
+  .band .l .kicker::before{content:"";display:inline-block;vertical-align:middle;height:1px;width:22px;margin-right:.6rem;background:var(--orange);transition:width .8s ease .35s,margin .8s ease .35s;}
+  .kr-on .band .l.kr:not(.in) .kicker::before{width:0;margin-right:0;}
+  /* depth: ghost numerals and the hero drawing move at their own pace */
+  .band .num{transform:translate3d(0,var(--py,0px),0);will-change:transform;}
+  .k-hero{overflow:hidden;}
+  .k-hero-media img{transform:translate3d(0,var(--hy,0px),0) scale(var(--hs,1));transform-origin:70% 50%;will-change:transform;}
+  /* a soft light follows the pointer across cards */
+  .cardx,.nx a,.check{background-image:radial-gradient(280px circle at var(--mx,50%) var(--my,-60%),rgba(255,117,23,.10),rgba(255,117,23,0) 65%);}
+  .check{background-image:radial-gradient(360px circle at var(--mx,20%) var(--my,-60%),rgba(255,117,23,.12),rgba(255,117,23,0) 65%),linear-gradient(120deg,rgba(255,117,23,.12) 0%,rgba(255,117,23,.03) 55%,rgba(255,117,23,0) 100%);}
+  @media(prefers-reduced-motion:reduce){
+    .kr-on .kr{opacity:1;transform:none;transition:none;} .kr-on .kr-wipe img{clip-path:none;transition:none;}
+    .band .num,.k-hero-media img,.kb-atmos::before,.kb-atmos i{transform:none!important;}
+  }
+
+  /* ===== Horizon (PROJECT_HANDOFF.md 68, 75) ================================
+     Light is never cut, lines fade at their ends, panels are lit rather than
+     boxed. A lighter section fades in and out instead of being a grey slab
+     with two cut edges; section rules fade; cards are lit from the bracket
+     corner; the "check" box is lit from its orange edge with no drawn frame. */
+  .k-sec.card{background:linear-gradient(180deg,transparent 0%,var(--card) 16%,var(--card) 84%,transparent 100%);}
+  .k-sec + .k-sec,.band-fig{border-image:linear-gradient(90deg,transparent,var(--rule) 12%,var(--rule) 88%,transparent) 1;}
+  .kb-take li,.kb-qa,details{border-image:linear-gradient(90deg,var(--line),var(--line) 70%,transparent) 1;}
+  .cardx,.k-sec.card .cardx,.nx a{
+    background:radial-gradient(120% 120% at 0% 0%,rgba(180,180,180,.075) 0%,rgba(180,180,180,.025) 45%,transparent 78%);
+    border:0;border-top:1px solid;border-image:linear-gradient(90deg,var(--edge-hi),var(--line) 55%,transparent) 1;}
+  .nx a:hover{background:radial-gradient(120% 120% at 0% 0%,rgba(255,117,23,.09) 0%,rgba(180,180,180,.03) 45%,transparent 78%);}
+  .check{background:radial-gradient(90% 160% at 0% 50%,rgba(255,117,23,.13) 0%,rgba(255,117,23,.04) 50%,transparent 85%);
+    border:0;border-left:3px solid var(--orange);}
+</style>
+<!--v4p:polish--><style>html body .k-hero{overflow:hidden}@media (min-width:1200px){html body .k-hero-media:not(:has(text)){transform:scale(1.28);transform-origin:88% 50%}html body .k-hero-copy h1{font-size:clamp(2.6rem,4.6vw,4.4rem);max-width:15ch}}@media (min-width:761px) and (max-width:1199px){html body .k-hero-media{transform:scale(.72);transform-origin:100% 50%}}@media (min-width:1200px) and (max-width:1439px){html body .k-hero-media:has(text){transform:scale(.86);transform-origin:100% 50%}}html body .faq-r summary{padding:1.35rem 0;font-size:clamp(1.08rem,1.5vw,1.3rem);line-height:1.35}html body .faq-r details[open]{padding-left:1.5rem;margin-left:-1.625rem}html body[data-v2] .faq .faq-r details p{font-size:clamp(1rem,.55vw + .8rem,1.1rem);line-height:1.7;max-width:46rem}html body .faq-r details{border-image:linear-gradient(90deg,var(--line),var(--line) 92%,transparent) 1}html body .faq-r details[open]{border-image:none;border-top-color:transparent;border-left:2px solid var(--orange);background:linear-gradient(90deg,var(--line),var(--line) 92%,transparent) border-box 0 0/100% 1px no-repeat}html body .faq-r details[open]:last-child{border-bottom-color:transparent;background:linear-gradient(90deg,var(--line),var(--line) 92%,transparent) border-box 0 0/100% 1px no-repeat,linear-gradient(90deg,var(--line),var(--line) 92%,transparent) border-box 0 100%/100% 1px no-repeat}html body .faq-r details .src{font-size:var(--fs-body)}html body .faq-r details .src span{font-size:inherit}html body .faq-r details .src{display:inline-block;margin-bottom:1.3rem}html body .faq .faq-l p{font-size:var(--fs-body);line-height:1.65;color:var(--gray-light)}@media (max-width:760px){html body .faq-r details[open]{margin-left:0;padding-left:1rem}html body .faq-r details .src{display:block;margin:0 0 .5rem}html body .faq-r details .src + .src{margin-left:0}html body .faq-r details .src:last-of-type{margin-bottom:1.3rem}}html.v4-kbc .k-hero-media{perspective:1200px}html.v4-kbc .k-hero-media>:is(svg,canvas){transform:translate3d(0,var(--py,0px),0) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .9s var(--ease);will-change:transform}html.v4-kbc .faq-r details{overflow:hidden}</style><script>(function () {
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var html = document.documentElement; html.classList.add('v4-kbc');
+  function ready(f) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', f); else f(); }
+  ready(function () {
+    /* the hero drawing (or the encyclopedia's moving wing): drifts slower than the page, and on a desktop leans towards the mouse */
+    var media = document.querySelector('.k-hero-media'), art = media && media.querySelector(':scope > svg, :scope > canvas'), raf = 0;
+    function tick() {
+      raf = 0; if (!art) return;
+      var y = Math.min(window.scrollY, window.innerHeight);
+      art.style.setProperty('--py', (y * 0.25).toFixed(1) + 'px');
+    }
+    if (art) {
+      window.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
+      if (window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        var hero = document.querySelector('.k-hero');
+        hero.addEventListener('pointermove', function (e) {
+          if (e.pointerType !== 'mouse') return;
+          var r = hero.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, yy = (e.clientY - r.top) / r.height - 0.5;
+          art.style.setProperty('--ry', (x * 6).toFixed(2) + 'deg'); art.style.setProperty('--rx', (-yy * 4).toFixed(2) + 'deg');
+        });
+        hero.addEventListener('pointerleave', function () { art.style.removeProperty('--rx'); art.style.removeProperty('--ry'); });
+      }
+    }
+    /* the questions glide open and closed */
+    var EASE = 'cubic-bezier(.2,.8,.2,1)';
+    document.querySelectorAll('.faq-r details').forEach(function (d) {
+      var sum = d.querySelector('summary'); if (!sum || !d.animate) return;
+      var anim = null;
+      sum.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (anim) anim.cancel();
+        var start = d.offsetHeight;
+        if (d.open) {
+          var end = sum.offsetHeight;
+          anim = d.animate({ height: [start + 'px', end + 'px'] }, { duration: 380, easing: EASE });
+          anim.onfinish = function () { d.open = false; anim = null; d.style.height = ''; };
+        } else {
+          d.style.height = start + 'px'; d.open = true;
+          var full = d.scrollHeight; d.style.height = '';
+          anim = d.animate({ height: [start + 'px', full + 'px'] }, { duration: 460, easing: EASE });
+          anim.onfinish = function () { anim = null; };
+          var kids = [].slice.call(d.children).filter(function (k) { return k !== sum; });
+          kids.forEach(function (k, i) { k.animate({ opacity: [0, 1], transform: ['translateY(6px)', 'none'] }, { duration: 420, delay: 80 + i * 40, easing: EASE, fill: 'backwards' }); });
+        }
+      });
+    });
+  });
+})();</script><!--/v4p:polish-->
+<!-- site-schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://paraglidingatlas.com/#organization",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "email": "aninder@paraglidingatlas.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://paraglidingatlas.com/assets/logo/atlas-logo-white.png"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Aninder Singh"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Olav Troviks Vei M 68",
+    "postalCode": "0864",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+   },
+   "identifier": "937116934",
+   "sameAs": [
+    "https://www.youtube.com/@ParaglidingAtlas",
+    "https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803",
+    "https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec",
+    "https://www.patreon.com/cw/ParaglidingAtlas",
+    "https://www.instagram.com/anindersingh13",
+    "https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445",
+    "https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://paraglidingatlas.com/#website",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "inLanguage": "de",
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://paraglidingatlas.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Knowledge Base",
+     "item": "https://paraglidingatlas.com/knowledge-base.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Meteorology & Weather Analysis",
+     "item": "https://paraglidingatlas.com/knowledge-base/meteorology.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Weather Patterns",
+     "item": "https://paraglidingatlas.com/knowledge-base/weather-patterns.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why does Windy show several different weather models?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because no single model is best at everything, says Ivelin Kalushkov. Different agencies build models for different jobs, some to forecast rain for farming, others wind for aviation, some global and some regional, and each calculates the same data in its own way. For most places in Europe more than 15 models exist, and apps show only a few of them. Some models average the others."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which weather model is best for paragliding?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no universal model, but Ivelin Kalushkov has his habits. He starts with Meteoblue's multimodel view to see how far the models agree, uses its NEMS model for wind and ICON for cloud and rain, then turns to SkySight, built for gliding, for the sounding, thermal strength, cloud cover, convergence lines, rain, cloud base and the potential flight distance for the day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How far ahead can you trust a weather forecast for flying?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "About three days at most, says Ivelin Kalushkov. Model errors grow exponentially with time, so in his aviation experience anything beyond 72 hours is a wild guess. In spring and autumn, when the weather is more dynamic, a forecast can be wrong after 12 or 24 hours; in a settled summer it may hold longer. Check when your model updates, because a recalculation can change everything."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it worth paying for a paragliding weather service?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not necessarily. Ivelin Kalushkov thinks the average pilot can manage without paid services, and on a tight budget entirely with free ones. The only one he pays for is SkySight, because it focuses on flying weather such as thermals and convergence, and he has found it very accurate in some respects, sometimes placing rain within a kilometre or two. He uses Windy mainly for its live radar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does resolution mean in a weather model?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is the area each forecast point covers, as Ivelin Kalushkov explains it. If a model with a 22 kilometre resolution forecasts rain in central London and it rains anywhere within 22 kilometres, the model counts itself right. Pilots care about local effects, so finer is better. His figures: GFS about 22 kilometres, ECMWF about 9, and Meteoblue's NEMS down to 4."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you convert millibars to altitude?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use Ivelin Kalushkov's rule of thumb: 1,000 millibars at sea level, then about 1,000 metres higher for every 100 millibars less. So 900 millibars is about 1,000 metres, 800 about 2,000 and 700 about 3,000, the range most flying forecasts need. Forecasts give the wind at a pressure rather than a height because weather balloons report their data that way."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you read wind barbs on a weather chart?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The stick shows where the wind comes from, and the barbs show its strength in knots, says Ivelin Kalushkov. One short barb is about five knots, a long one ten, a long and a short fifteen, and no barb means less than five. For a rough figure in kilometres per hour, double the knots: five knots is about ten kilometres per hour."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you spot an inversion on a sounding?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Look for the temperature line leaning the wrong way, so the air gets warmer with height. Ivelin Kalushkov calls inversions thermal killers. They are normal early in the day, because cold air sinks into valleys overnight. Step the forecast through the morning and watch it shrink: at Manilla one still capped the climbs at about 1,200 metres at 10 o'clock and had gone by noon."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you find cloud base from a sounding?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Find where the dew point line comes within about three or four degrees of the temperature line, says Ivelin Kalushkov; that is where condensation starts. In his Manilla example the first wisps were expected around 2,000 metres and cloud base at about 2,200 to 2,300. If the lines never come that close it will be a blue day; if they run together very high, expect storms or rain."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a convergence line in paragliding?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A line where two winds meet and push air upwards, says Ivelin Kalushkov. On SkySight's map it can add up to about a metre per second of lift without any thermal, and for paragliders it usually means stacked clouds or cloud streets and easier climbs along the line. Darker areas are divergence, where the air moves apart: expect strong sink and broken thermals there."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- /site-schema --><script defer src="../../assets/v4/v2.js?v=f83a077a"></script>
+<script src="../../assets/v4/v2-immersive.js?v=5241f4af"></script>
+<!--v4u-share--><link rel="stylesheet" href="../../assets/v4/v4-share.css?v=13b99985"><script defer src="../../assets/v4/v4-share.js?v=16cf5afc"></script><!--/v4u-share-->
+<!-- app --><link rel="manifest" href="../../assets/v4/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/v4/img/app-180.png">
+<script defer src="../../assets/v4/pwa.js?v=7c836a4a"></script><!-- /app -->
+<!--i18n-->
+<link rel="alternate" hreflang="en" href="https://paraglidingatlas.com/knowledge-base/weather-patterns.html">
+<link rel="alternate" hreflang="de" href="https://paraglidingatlas.com/de/knowledge-base/weather-patterns.html">
+<link rel="alternate" hreflang="fr" href="https://paraglidingatlas.com/fr/knowledge-base/weather-patterns.html">
+<link rel="alternate" hreflang="es" href="https://paraglidingatlas.com/es/knowledge-base/weather-patterns.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://paraglidingatlas.com/zh/knowledge-base/weather-patterns.html">
+<link rel="alternate" hreflang="x-default" href="https://paraglidingatlas.com/knowledge-base/weather-patterns.html">
+<link rel="stylesheet" href="../../assets/v4/v4-i18n.css?v=ba8320ff">
+<script defer src="../../assets/v4/v4-lang-hint.js?v=52f72baa"></script>
+<script type="application/json" id="v4-i18n-d">{"lang":"de","exact":{"How Do You Read a Weather Forecast for Paragliding?":"Wie liest man eine Wettervorhersage fürs Gleitschirmfliegen?","How to Read a Paragliding Weather Forecast | Paragliding Atlas":"Wie man eine Gleitschirm-Wettervorhersage liest | Paragliding Atlas","Paragliding Atlas Podcast":"Paragliding Atlas Podcast","Expeditions":"Expeditionen","Podcast":"Podcast","Knowledge Base":"Wissensdatenbank","About":"Über uns","Speed Record":"Geschwindigkeitsrekord","SRS 2027 Calendar":"SRS-Kalender 2027","Calendar":"Kalender","Search":"Suchen","Enquire Now":"Jetzt anfragen","A sounding, read the simple way":"Ein Temp, einfach gelesen","temperature":"Temperatur","an inversion, the thermal killer":"eine Inversion, der Thermikkiller","cloud base":"Wolkenbasis","the kink: climbs stop here":"der Knick: hier endet das Steigen","midday: the more it leans,":"mittags: je schräger,","the better the thermals":"desto besser die Thermik","dew point":"Taupunkt","Schematic, after the Manilla forecast in the conversation":"Schematisch, nach der Manilla-Vorhersage im Gespräch","Weather Patterns":"Wettermuster","How Do You Read A Weather Forecast For Paragliding?":"Wie liest man eine Wettervorhersage zum Gleitschirmfliegen?","On this page":"Auf dieser Seite","The Conversation":"Das Gespräch","Models":"Modelle","Wind":"Wind","The sounding":"Der Temp","Local knowledge":"Ortskenntnis","Worth Remembering":"Gut zu merken","FAQ":"FAQ","Open it for chapters, quotes and links":"Öffnen für Kapitel, Zitate und Links","Ivelin Kalushkov":"Ivelin Kalushkov","Introduction":"Einführung","Welcome, and how life is":"Willkommen, und wie das Leben so läuft","Why five forecast models on one app":"Warum fünf Vorhersagemodelle in einer App","Who runs these models":"Wer diese Modelle betreibt","Which is best long term, which short":"Welches ist langfristig am besten, welches kurzfristig","Weather":"Wetter","Local Knowledge":"Ortskenntnis","Paragliding":"Gleitschirmfliegen","Why Every App Shows A Different Forecast":"Warum jede App eine andere Vorhersage zeigt","Read more":"Weiterlesen","From":"Ab","What a model's resolution means":"Was die Auflösung eines Modells bedeutet","GFS":"GFS","ECMWF":"ECMWF","NEMS":"NEMS","rain here still counts":"Regen hier zählt noch","as a correct forecast for the centre":"als richtige Prognose für die Mitte","Rain anywhere inside the circle still":"Regen irgendwo im Kreis zählt noch als","counts as a correct forecast for the centre.":"richtige Prognose für die Mitte.","Wind At The Height You Will Fly":"Wind in der Höhe, in der du fliegen wirst","Millibars to metres":"Von Millibar zu Metern","pressure":"Luftdruck","height":"Höhe","sea level":"Meereshöhe","the range most flying forecasts need":"der Bereich, den die meisten Flugprognosen brauchen","flying forecasts need":"meisten Flugprognosen brauchen","Reading A Sounding Without The Jargon":"Einen Temp ohne Fachjargon lesen","The Keepit blue hole":"Das blaue Loch von Keepit","Lake Keepit":"Lake Keepit","wind off the lake":"Wind vom See","Manilla":"Manilla","Mount Borah launch":"Startplatz Mount Borah","the Keepit blue hole":"das blaue Loch von Keepit","cool air, broken thermals":"kühle Luft, zerrissene Thermik","Lake Keepit, southwest of Manilla: a local effect that none of the models predict. Schematic.":"Lake Keepit, südwestlich von Manilla: ein lokaler Effekt, den keines der Modelle vorhersagt. Schematisch.","What The Models Cannot See":"Was die Modelle nicht sehen","Each one links to the chapter where it is said":"Jeder Punkt führt zu dem Kapitel, in dem es gesagt wird","On the rain radar":"Auf dem Regenradar","What the colours mean for pilots":"Was die Farben für Piloten bedeuten","millimetres of rain an hour where the radar shows yellow":"Millimeter Regen pro Stunde, wo das Radar Gelb zeigt","millimetres an hour in the red core he pointed to: heavy rain":"Millimeter pro Stunde im roten Kern, auf den er zeigte: starker Regen","Choosing a forecast":"Eine Vorhersage wählen","Three days is the limit":"Drei Tage sind die Grenze","Know when your model updates":"Du solltest wissen, wann dein Modell aktualisiert wird","One recalculation can change the longer-range picture completely.":"Eine einzige Neuberechnung kann das längerfristige Bild völlig verändern.","Find the model that fits your area":"Finde das Modell, das zu deiner Gegend passt","Compare the models with what happens for a few days or weeks, then lean on the best.":"Vergleiche die Modelle ein paar Tage oder Wochen lang mit dem, was passiert, und stütz dich dann auf das beste.","Reading it":"So liest du es","Count millibars in thousands of metres":"Millibar in Schritten von tausend Metern zählen","Look for the kink":"Such den Knick","Thermals stop where the temperature line bends, and an inversion stops them early.":"Thermik endet dort, wo die Temperaturkurve abknickt, und eine Inversion beendet sie vorzeitig.","Cloud base is where the lines meet":"Die Wolkenbasis liegt dort, wo sich die Kurven treffen","Expect cloud where the dew point comes within three or four degrees of the air temperature.":"Rechne mit Wolken, wo sich der Taupunkt der Lufttemperatur bis auf drei oder vier Grad annähert.","On the day":"Am Flugtag","Check the wind where you will fly":"Prüf den Wind dort, wo du fliegen wirst","Watch the live radar":"Behalte das Live-Radar im Blick","Windy's rain radar is close to live and shows which way showers are moving.":"Das Regenradar von Windy ist nahezu live und zeigt, in welche Richtung die Schauer ziehen.","Ask the locals":"Frag die Einheimischen","Forecasts miss local effects such as Manilla's Keepit blue hole.":"Vorhersagen übersehen lokale Effekte wie das blaue Loch von Keepit in Manilla.","Questions This Conversation Answers":"Fragen, die dieses Gespräch beantwortet","Each answer links to the chapter of the episode where the guest says it.":"Jede Antwort führt zu dem Kapitel der Folge, in dem der Gast es sagt.","questions":"Fragen","episodes":"Folgen","Why does Windy show several different weather models?":"Warum zeigt Windy mehrere verschiedene Wettermodelle an?","Which weather model is best for paragliding?":"Welches Wettermodell ist zum Gleitschirmfliegen am besten?","How far ahead can you trust a weather forecast for flying?":"Wie weit im Voraus kannst du einer Wettervorhersage fürs Fliegen trauen?","Is it worth paying for a paragliding weather service?":"Lohnt es sich, für einen Gleitschirm-Wetterdienst zu bezahlen?","What does resolution mean in a weather model?":"Was bedeutet die Auflösung bei einem Wettermodell?","How do you convert millibars to altitude?":"Wie rechnet man Millibar in Höhe um?","How do you read wind barbs on a weather chart?":"Wie liest man Windfiedern auf einer Wetterkarte?","How do you spot an inversion on a sounding?":"Wie erkennst du eine Inversion im Temp?","How do you find cloud base from a sounding?":"Wie findest du die Wolkenbasis im Temp?","What is a convergence line in paragliding?":"Was ist eine Konvergenzlinie beim Gleitschirmfliegen?","Next in the Knowledge Base":"Als Nächstes in der Wissensdatenbank","Flight Mechanics":"Flugmechanik","How a paraglider actually flies, from lift and drag to collapses and recovery.":"Wie ein Gleitschirm wirklich fliegt, von Auftrieb und Widerstand bis zu Einklappern und Wiederöffnung.","Read it →":"Lesen →","Listen":"Hören","The full Weather Patterns series":"Die ganze Serie Wettermuster","The whole forecast walk-through, transcribed":"Der komplette Durchgang durch die Vorhersage als Transkript","Related":"Verwandte Themen","Navigators":"Navigators","Locals on flying their home sites, Manilla included":"Einheimische über das Fliegen in ihren Heimatfluggebieten, auch in Manilla","Resources, Tools & Tips":"Ressourcen, Werkzeuge & Tipps","Staying calm, focused and well prepared":"Ruhig, konzentriert und gut vorbereitet bleiben","Ask":"Frage stellen","A question we did not answer?":"Eine Frage, die wir nicht beantwortet haben?","Send it in for the next AMA episode":"Schick sie für die nächste AMA-Folge ein","Paragliding Atlas, home":"Paragliding Atlas, Startseite","Episode Library":"Folgenarchiv","Topics":"Themen","Fly With Us":"Flieg mit uns","Kenya":"Kenia","India":"Indien","Book a Call":"Gespräch buchen","Mission":"Mission","Partner With Me":"Partner werden","Media":"Medien","Safety & Disclosure":"Sicherheit & Offenlegung","Legal":"Rechtliches","Terms":"AGB","Privacy":"Datenschutz","Participant Agreement":"Teilnahmevereinbarung","Corrections":"Korrekturen","Listen on":"Hören auf","Castbox":"Castbox","Podbean":"Podbean","Cookies":"Cookies","Sitemap":"Sitemap","Skip to content":"Zum Inhalt springen","Share":"Teilen","Copy link":"Link kopieren","Copy this link":"Diesen Link kopieren","Link copied":"Link kopiert","Install the app":"App installieren","Wind sound":"Windgeräusch","Loading":"Wird geladen","Next one starts today":"Die nächste beginnt heute","Next one starts tomorrow":"Die nächste beginnt morgen","a second view of Kenya":"ein zweiter Blick auf Kenia","footage from Bir Billing":"Aufnahmen aus Bir Billing","the canyons seen through it":"die Canyons durch ihn gesehen","the coast seen through it":"die Küste durch ihn gesehen","the plateau seen through it":"das Plateau durch ihn gesehen","Pause: stay on this place":"Pause: bei diesem Ort bleiben","Play: go on to the next places":"Abspielen: weiter zu den nächsten Orten","Planned":"Geplant","See dates":"Termine ansehen","Play the film":"Film abspielen","Resume the film":"Film fortsetzen","Watched":"Angesehen","Watch again":"Nochmal ansehen","See the photos":"Fotos ansehen","Copied":"Kopiert","Copy name":"Namen kopieren","Download":"Herunterladen","Downloaded":"Heruntergeladen","Getting it":"Wird geholt","Ready: tap to save":"Fertig: zum Speichern tippen","Saved to Files":"In Dateien gesichert","flying today, photos tonight":"heute wird geflogen, Fotos heute Abend","photos coming":"Fotos folgen","Sending…":"Wird gesendet…","That did not go through.":"Das hat nicht geklappt.","Send it from your own email app instead":"Stattdessen aus deiner eigenen E-Mail-App senden","Task days, or a rough window":"Task-Tage oder ein grober Zeitraum","Your Event":"Deine Veranstaltung","(optional)":"(optional)","Close menu":"Menü schließen","Search episodes, the knowledge base and trips":"Folgen, Wissensdatenbank und Reisen durchsuchen","Library":"Archiv","Mission Statement":"Leitbild","Now playing":"Läuft gerade","Back 15 seconds":"Fünfzehn Sekunden zurück","Forward 15 seconds":"Fünfzehn Sekunden vor","Play":"Abspielen","Pause":"Pause","Close the player":"Player schließen","Southbound, back to land":"Nach Süden, zurück zum Landen","Could not reach the live feed right now. Every episode is in the":"Der Live-Feed ist gerade nicht erreichbar. Alle Folgen findest du im","library":"Archiv","Play episode":"Folge abspielen","Series":"Serie","Episode":"Folge","Runtime":"Laufzeit","Chapters":"Kapitel","In series":"In der Serie","// Inside":"// Inhalt","// Topics":"// Themen","Open the episode":"Folge öffnen","Share this episode":"Folge teilen","Open this episode on the globe":"Diese Folge auf dem Globus öffnen","Audio episode. This one was never filmed.":"Audio-Folge. Diese wurde nie gefilmt.","Full episode details and show notes coming soon.":"Alle Details zur Folge und die Shownotes folgen in Kürze.","Copy failed":"Kopieren fehlgeschlagen","Sort episodes":"Folgen sortieren","Sort":"Sortieren","Newest":"Neueste","Oldest":"Älteste","A to Z":"A bis Z","Z to A":"Z bis A","No conversations match":"Keine passenden Gespräche","clear":"zurücksetzen","Nothing matches":"Keine Treffer","Conversation":"Gespräch","Hear them say it":"Im Originalton anhören","Read it in the episode":"In der Folge nachlesen","Playing the clip":"Ausschnitt läuft","Hear it again":"Noch einmal hören","Keep listening from the start, in the episode":"Von Anfang an weiterhören, in der Folge","Another draw":"Neu mischen","Show all":"Alle anzeigen","Open menu":"Menü öffnen"},"pat":[["Episode still: Meteorology {1#}: A Beginner’s Guide to Understanding Weather Apps and Decoding Endless Forecasting Options","Standbild zur Folge: Meteorologie {1}: Ein Einsteiger-Leitfaden, um Wetter-Apps zu verstehen und die endlosen Prognoseoptionen zu entschlüsseln"],["Meteorology {1#}: A Beginner’s Guide to Understanding Weather Apps and Decoding Endless Forecasting Options","Meteorologie {1}: Ein Einsteiger-Leitfaden, um Wetter-Apps zu verstehen und die endlosen Prognoseoptionen zu entschlüsseln"],["Thank you, your enquiry is with us. We read every one and usually reply within a couple of days, to {1}.","Danke, deine Anfrage ist bei uns angekommen. Wir lesen jede einzelne und antworten meist innerhalb von ein paar Tagen, an {1}."],["Beyond about {1#} hours a forecast is a guess; in spring and autumn, trust it for {2#} to {3#} hours.","Jenseits von etwa {1} Stunden ist eine Vorhersage geraten; im Frühling und Herbst kannst du ihr {2} bis {3} Stunden trauen."],["Opening your email app. If nothing happens, your device may have no mail client set up: email {1}","Deine E-Mail-App wird geöffnet. Wenn nichts passiert, ist auf deinem Gerät vielleicht kein E-Mail-Programm eingerichtet: Schreib an {1}"],["That message is a little long for an email link. Please shorten it, or send it straight to {1}.","Diese Nachricht ist für einen E-Mail-Link etwas zu lang. Bitte kürze sie oder schick sie direkt an {1}."],["Look at around {1#} m as well as the ground, and at how it changes through the day.","Schau dir neben dem Bodenwind auch den Wind auf etwa {1} m an und wie er sich im Tagesverlauf ändert."],["{1#} episodes have no publish date and stay last on date sorts","{1} Folgen haben kein Veröffentlichungsdatum und bleiben bei Sortierung nach Datum am Ende"],["{1#} conversations, the first {2#} here, all in the rows below","{1} Gespräche, die ersten {2} hier, alle unten in den Reihen"],["{1#} episode has no publish date and stays last on date sorts","{1} Folge hat kein Veröffentlichungsdatum und bleibt bei Sortierung nach Datum am Ende"],["{1#} is about {2#} m, {3#} about {4#} and {5#} about {6#}.","{1} sind etwa {2} m, {3} etwa {4} und {5} etwa {6}."],["every {1#} millibars less is about {2#} metres higher","je {1} Millibar weniger sind etwa {2} Meter höher"],["Hear {1} say it at {2}, a clip of {3#} seconds","Hör, wie {1} es bei {2} sagt, ein Ausschnitt von {3} Sekunden"],["cool air, broken thermals from about {1#} pm","kühle Luft, zerrissene Thermik ab etwa {1} Uhr nachmittags"],["{1}, {2}, {3} photos and the highlights film","{1}, {2}, {3} Fotos und Highlight-Film"],["See {1}, {2} photos and the highlights film","{1} ansehen, {2} Fotos und Highlight-Film"],["{1}, {2}, {3} photo and the highlights film","{1}, {2}, {3} Foto und Highlight-Film"],["Keep listening from {1}, in the episode","Ab {1} weiterhören, in der Folge"],["{1}, {2}, flying today, photos tonight","{1}, {2}, heute wird geflogen, Fotos heute Abend"],["Hear {1} say it at {2}, in the episode","Hör, wie {1} es bei {2} sagt, in der Folge"],["{1#} conversations, in the rows below","{1} Gespräche, unten in den Reihen"],["{1#} conversation, in the rows below","{1} Gespräch, unten in den Reihen"],["{1}, {2}, cancelled, no task flown","{1}, {2}, abgesagt, kein Task geflogen"],["lines within {1#} to {2#} degrees","Linien innerhalb von {1} bis {2} Grad"],["{1#} am: warmer above than below","{1} Uhr: oben wärmer als unten"],["{1#} to {2#} mb: the range most","{1} bis {2} mb: der Bereich, den die"],["{1}, Mexico · photos and videos","{1}, Mexiko · Fotos und Videos"],["{1} of {2} constellations found","{1} von {2} Sternbildern gefunden"],["Hear {1} say it, in the episode","Hör, wie {1} es sagt, in der Folge"],["dry adiabats: {1#}° per {2#} m","Trockenadiabaten: {1}° pro {2} m"],["Episode {1#} · {2} · {3#} min","Folge {1} · {2} · {3} Min."],["Read it at {1} in the episode","Bei {1} in der Folge nachlesen"],["All {1} constellations found","Alle {1} Sternbilder gefunden"],["{1#} episodes, sorted by {2}","{1} Folgen, sortiert nach {2}"],["{1#} conversations for “{2}”","{1} Gespräche zu „{2}“"],["{1#} conversations with {2}","{1} Gespräche mit {2}"],["{1#} conversation for “{2}”","{1} Gespräch zu „{2}“"],["{1#} conversation with {2}","{1} Gespräch mit {2}"],["Watch the film again, {1}","Film noch einmal ansehen, {1}"],["Northbound, into Turn {1}","Nach Norden, zu Wendepunkt {1}"],["{1#} conversations in {2}","{1} Gespräche im Regal {2}"],["{1#} conversations on {2}","{1} Gespräche zum Thema {2}"],["Resume the film from {1}","Film ab {1} fortsetzen"],["Open listening mode: {1}","Hörmodus öffnen: {1}"],["{1#} conversation in {2}","{1} Gespräch im Regal {2}"],["{1#} conversation on {2}","{1} Gespräch zum Thema {2}"],["{1}, {2}, photos coming","{1}, {2}, Fotos folgen"],["Point at the name: {1}","Zeig auf den Namen: {1}"],["All {1#} conversations","Alle {1} Gespräche"],["Show {1#} more of {2#}","{1} weitere von {2} anzeigen"],["Episode {1#}, {2}, {3}","Folge {1}, {2}, {3}"],["Hear it again, at {1}","Noch einmal hören, bei {1}"],["Next one in {1} days","Die nächste in {1} Tagen"],["Playing on from {1}.","Weiter ab {1}."],["{1}, {2}, {3} photos","{1}, {2}, {3} Fotos"],["See {1}, {2} photos","{1} ansehen, {2} Fotos"],["{1}, {2}, {3} photo","{1}, {2}, {3} Foto"],["from about {1#} pm","ab etwa {1} Uhr nachmittags"],["See all {1} photos","Alle {1} Fotos ansehen"],["Episode {1#} · {2}","Folge {1} · {2}"],["Tap the name: {1}","Tipp auf den Namen: {1}"],["{1}, {2}, to come","{1}, {2}, folgt noch"],["Episode {1#}, {2}","Folge {1}, {2}"],["standard: {1#} m","Standard: {1} m"],["{1}, Kenya · {2}","{1}, Kenia · {2}"],["down to {1#} km","bis hinab zu {1} km"],["{1}, on YouTube","{1}, auf YouTube"],["Hear {1} say it","Hör, wie {1} es sagt"],["{1#} chapters","{1} Kapitel"],["about {1#} km","etwa {1} km"],["Paused at {1}","Pausiert bei {1}"],["Episode {1#}","Folge {1}"],["about {1#} m","etwa {1} m"],["Our {1} trip","Unsere {1}-Reise"],["{1#} chapter","{1} Kapitel"],["{1#} of {2#}","{1} von {2}"],["{1#}h {2#}m","{1} h {2} min"],["Photo: {1}","Foto: {1}"],["{1#} min","{1} Min."],["Turn {1}","Wendepunkt {1}"],["{1} min","{1} Min."],["Mon {1}","Mo. {1}"],["Tue {1}","Di. {1}"],["Wed {1}","Mi. {1}"],["Thu {1}","Do. {1}"],["Fri {1}","Fr. {1}"],["Sat {1}","Sa. {1}"],["Sun {1}","So. {1}"],["at {1}","bei {1}"]]}</script>
+<script src="../../assets/v4/v4-i18n.js?v=a5bc1c58"></script>
+<!--/i18n-->
+</head>
+<body data-v2="kb">
+
+<div class="page-wrap">
+
+<nav>
+  <span class="nav-corner-l"></span>
+  <span class="nav-corner-r"></span>
+  <span class="nav-coords">59.9139°N · 10.7522°E</span>
+  <a href="../index.html" class="wordmark"><img src="../../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100"></a>
+  <div class="nav-links v4-nav">
+    <a href="../expeditions.html">Expeditionen</a>
+    <span class="nav-sep">|</span>
+    <a href="../podcast.html">Podcast</a>
+    <span class="nav-sep">|</span>
+    <a href="../knowledge-base.html" aria-current="page" class="is-here">Wissensdatenbank</a>
+    <span class="nav-sep">|</span>
+    <a href="../about.html">Über uns</a>
+    <span class="nav-sep">|</span>
+    <a class="v4-wr" href="../record-attempt.html" title="Geschwindigkeitsrekord"><svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M6 1.5h9"/><path d="M2 5h13"/><path d="M8 8.5h7"/></svg>Geschwindigkeitsrekord</a>
+    <!-- v4:live --><span class="nav-sep">|</span>
+    <a class="v4-live v4-cal" href="../srs-2027-calendar.html" title="SRS-Kalender 2027"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">SRS-Kalender 2027</span><span class="v4-live-s" aria-hidden="true">Kalender</span></a><!-- /v4:live -->
+  </div>
+  <!--i18n--><details class="v4-lang"><summary aria-label="Sprache: Deutsch"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>DE</span></summary><ul><li><a href="../../knowledge-base/weather-patterns.html" hreflang="en" lang="en">English</a></li><li><a href="weather-patterns.html" hreflang="de" lang="de" aria-current="true">Deutsch</a></li><li><a href="../../fr/knowledge-base/weather-patterns.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../es/knowledge-base/weather-patterns.html" hreflang="es" lang="es">Español</a></li><li><a href="../../zh/knowledge-base/weather-patterns.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details><!--/i18n-->
+  <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="Suchen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Suchen</span></button><!-- /v4:search -->
+  <a href="../enquire.html" class="nav-cta" data-hover><span>Jetzt anfragen</span></a>
+</nav>
+<div class="nav-chevron"></div>
+<main id="v4-main">
+
+<header class="k-hero"><div class="k-hero-media"><svg data-kb="kb-weather-patterns" class="kbd kbd-hero dk dk-pt-wph" viewBox="0 0 1600 600" preserveAspectRatio="xMaxYMid meet" role="img" aria-labelledby="dk-pt-wph-t dk-pt-wph-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-pt-wph-t">Ein Temp, einfach gelesen</title><desc id="dk-pt-wph-d">Ein Temp, einfach gelesen, nach Ivelin Kalushkovs Beispiel aus Manilla: Temperatur über der Höhe. Die Kurve vom frühen Morgen biegt in Bodennähe zurück: oben wärmer als unten, eine Inversion, der Thermikkiller. Die Mittagskurve neigt sich stetig bis zu einem Knick, an dem das Steigen endet; die Taupunktkurve kommt ihr an der Wolkenbasis bis auf drei oder vier Grad nahe. Dahinter die Trockenadiabaten, berechnet mit 9,8 Grad je 1.000 m: die Rate, mit der sich aufsteigende trockene Luft abkühlt. Schematisch.</desc><defs><radialGradient id="pt-wph-g" gradientUnits="userSpaceOnUse" cx="1249.2" cy="237.6" r="300"><stop offset="0" stop-color="#ff7517" stop-opacity="0.12"/><stop offset="0.4" stop-color="#ff7517" stop-opacity="0.041999999999999996"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="1249.2" cy="237.6" r="300" fill="url(#pt-wph-g)"/><clipPath id="pt-wph-c"><rect x="706.7" y="73.3" width="826.7" height="460"/></clipPath><path class="g" d="M758.3 533.3l0-460"/><text x="758.3" y="551.3" class="tb" text-anchor="middle">0°</text><path class="g" d="M887.5 533.3l0-460"/><text x="887.5" y="551.3" class="tb" text-anchor="middle">5°</text><path class="g" d="M1016.7 533.3l0-460"/><text x="1016.7" y="551.3" class="tb" text-anchor="middle">10°</text><path class="g" d="M1145.8 533.3l0-460"/><text x="1145.8" y="551.3" class="tb" text-anchor="middle">15°</text><path class="g" d="M1275 533.3l0-460"/><text x="1275" y="551.3" class="tb" text-anchor="middle">20°</text><path class="g" d="M1404.2 533.3l0-460"/><text x="1404.2" y="551.3" class="tb" text-anchor="middle">25°</text><path class="g" d="M1533.3 533.3l0-460"/><text x="1533.3" y="551.3" class="tb" text-anchor="middle">30°</text><path class="h" d="M706.7 533.3l826.6 0"/><path class="g" d="M706.7 467.6l826.6 0"/><text x="696.7" y="471.6" class="tb" text-anchor="end">500 <tspan class="u">m</tspan></text><path class="g" d="M706.7 401.9l826.6 0"/><text x="696.7" y="405.9" class="tb" text-anchor="end">1,000 <tspan class="u">m</tspan></text><path class="g" d="M706.7 336.2l826.6 0"/><text x="696.7" y="340.2" class="tb" text-anchor="end">1,500 <tspan class="u">m</tspan></text><path class="g" d="M706.7 270.5l826.6 0"/><text x="696.7" y="274.5" class="tb" text-anchor="end">2,000 <tspan class="u">m</tspan></text><path class="g" d="M706.7 204.8l826.6 0"/><text x="696.7" y="208.8" class="tb" text-anchor="end">2,500 <tspan class="u">m</tspan></text><path class="g" d="M706.7 139l826.6 0"/><text x="696.7" y="143" class="tb" text-anchor="end">3,000 <tspan class="u">m</tspan></text><path class="g" d="M706.7 73.3l826.6 0"/><text x="696.7" y="77.3" class="tb" text-anchor="end">3,500 <tspan class="u">m</tspan></text><text x="1533.3" y="571.3" class="tb" text-anchor="end">Temperatur</text><g clip-path="url(#pt-wph-c)"><path d="M758.3 533.3l-886-460" fill="none" stroke="#ff7517" stroke-opacity=".14" stroke-width=".75" vector-effect="non-scaling-stroke"/><path d="M887.5,533.3 L1.4,73.3" fill="none" stroke="#ff7517" stroke-opacity=".14" stroke-width=".75" vector-effect="non-scaling-stroke"/><path d="M1016.7 533.3l-886.1-460" fill="none" stroke="#ff7517" stroke-opacity=".14" stroke-width=".75" vector-effect="non-scaling-stroke"/><path d="M1145.8 533.3l-886-460" fill="none" stroke="#ff7517" stroke-opacity=".14" stroke-width=".75" vector-effect="non-scaling-stroke"/><path d="M1275 533.3l-886.1-460" fill="none" stroke="#ff7517" stroke-opacity=".14" stroke-width=".75" vector-effect="non-scaling-stroke"/><path d="M1404.2 533.3l-886.1-460" fill="none" stroke="#ff7517" stroke-opacity=".14" stroke-width=".75" vector-effect="non-scaling-stroke"/><path d="M1533.3 533.3l-886.1-460" fill="none" stroke="#ff7517" stroke-opacity=".14" stroke-width=".75" vector-effect="non-scaling-stroke"/><path d="M1662.5 533.3l-886.1-460" fill="none" stroke="#ff7517" stroke-opacity=".14" stroke-width=".75" vector-effect="non-scaling-stroke"/><path d="M1791.7 533.3l-886.1-460" fill="none" stroke="#ff7517" stroke-opacity=".14" stroke-width=".75" vector-effect="non-scaling-stroke"/><path d="M1920.8 533.3l-886-460" fill="none" stroke="#ff7517" stroke-opacity=".14" stroke-width=".75" vector-effect="non-scaling-stroke"/><path d="M2050 533.3l-886.1-460" fill="none" stroke="#ff7517" stroke-opacity=".14" stroke-width=".75" vector-effect="non-scaling-stroke"/><path d="M2179.2 533.3l-886.1-460" fill="none" stroke="#ff7517" stroke-opacity=".14" stroke-width=".75" vector-effect="non-scaling-stroke"/><path d="M2308.3 533.3l-886.1-460" fill="none" stroke="#ff7517" stroke-opacity=".14" stroke-width=".75" vector-effect="non-scaling-stroke"/><path d="M2437.5 533.3l-886.1-460" fill="none" stroke="#ff7517" stroke-opacity=".14" stroke-width=".75" vector-effect="non-scaling-stroke"/><path d="M2566.7 533.3l-886.1-460" fill="none" stroke="#ff7517" stroke-opacity=".14" stroke-width=".75" vector-effect="non-scaling-stroke"/></g><text x="1520.4" y="125.9" class="sub" text-anchor="end">Trockenadiabaten: 9,8° pro 1.000 m</text><path class="d" d="M1171.7 533.3l-77.5-105.1 25.8-32.9-56.8-85.4" style="stroke-dasharray:5 4"/><g class="kn"><path class="h" d="M1125 395.3l170.8-13.1"/></g><text x="1300.8" y="380.2" class="tv">8 Uhr: oben wärmer als unten</text><text x="1300.8" y="396.2" class="sub">eine Inversion, der Thermikkiller</text><path d="M1468.8 533.3l-168-92-167.9-92-160.1-92-77.6-59.1 13-32.9-85.3-92" fill="none" stroke="#ff7517" stroke-opacity="1" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path d="M1068.3 533.3l-43.9-131.4-38.7-92-87.9-72.3-87.8-52.6-90.4-59.1-12.9-52.6" fill="none" stroke="#f6f4f4" stroke-opacity="0.85" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path class="h" d="M706.7 237.6l826.6 0" style="stroke-dasharray:2 5"/><circle cx="1249.2" cy="214.6" r="31" fill="#f6f4f4" fill-opacity=".1"/><circle cx="1216.2" cy="225.6" r="23" fill="#f6f4f4" fill-opacity=".1"/><circle cx="1282.2" cy="224.6" r="25" fill="#f6f4f4" fill-opacity=".1"/><circle cx="1236.2" cy="198.6" r="23" fill="#f6f4f4" fill-opacity=".1"/><circle cx="1268.2" cy="202.6" r="20" fill="#f6f4f4" fill-opacity=".1"/><text x="1309.2" y="217.6" class="lab">Wolkenbasis</text><text x="1309.2" y="233.6" class="sub">Linien innerhalb von 3 bis 4 Grad</text><path class="a" d="M887.2,198.2 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0"/><g class="kn"><path class="h" d="M904.2 194.2l71-22"/></g><text x="981.2" y="176.2" class="val">der Knick: hier endet das Steigen</text><text x="1197.5" y="296.8" class="tv">mittags: je schräger,</text><text x="1197.5" y="311.8" class="sub">desto besser die Thermik</text><text x="1014.4" y="393.9" class="tv" text-anchor="end">Taupunkt</text><text x="1533.3" y="53.3" class="sub" text-anchor="end">Schematisch, nach der Manilla-Vorhersage im Gespräch</text></svg><!--/kb--></div><div class="k-hero-copy"><p class="breadcrumb"><a href="../knowledge-base.html">Wissensdatenbank</a> / <a href="meteorology.html">Meteorologie &amp; Wetteranalyse</a> / Wettermuster</p><span class="kicker">Wettermuster</span><h1>Wie liest man eine Wettervorhersage zum Gleitschirmfliegen?</h1><p class="lead">Der Wetter-Briefer eines Clubs geht eine echte Vorhersage durch: warum sich die Apps widersprechen, wie weit im Voraus man ihnen trauen kann, wie man den Wind in Flughöhe abliest, die Thermikobergrenze und die Wolkenbasis im Temp findet, und welche lokalen Effekte kein Modell sieht.</p><p class="sub">Ein Gespräch mit Ivelin Kalushkov vom Club Sky Nomad in Zentralbulgarien, der seit etwa fünfzehn Jahren morgendliche Wetterbriefings für Piloten hält, aufgebaut rund um eine Live-Vorhersage für Manilla in Australien.</p><div class="k-stats"><span><b>1</b>Gespräch</span><span><b>1 h 11 min</b></span><span><b>13</b>Kapitel</span><span><b>14.195</b>Wörter transkribiert</span></div></div></header>
+<div class="dst-jump v4u-jump" role="navigation" aria-label="Auf dieser Seite">
+  <div class="dst-jump-in">
+    <a href="#episodes">Das Gespräch</a>
+    <a href="#k-models">Modelle</a>
+    <a href="#k-wind">Wind</a>
+    <a href="#k-the-sounding">Der Temp</a>
+    <a href="#k-local-knowledge">Ortskenntnis</a>
+    <a href="#takeaways">Gut zu merken</a>
+    <a href="#questions">FAQ</a>
+  </div>
+</div>
+<section class="k-sec bg" id="episodes"><div class="k-head"><h2>Das Gespräch</h2><span class="kicker">Öffnen für Kapitel, Zitate und Links</span></div><div class="ep-grid">
+    <a class="ep-tile" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html" data-ep-index="0" data-title="Meteorology 101: A Beginner’s Guide to Understanding Weather Apps and Decoding Endless Forecasting Options" data-guest="Ivelin Kalushkov" data-desc="Ivelin Kalushkov of Sky Nomad in central Bulgaria walks through how he actually reads weather apps, and how to cut through the number of forecasting options a pilot is faced with." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">Folge 42<i>71 Min.</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/DIHf30B2NoY/maxresdefault.jpg" alt="Standbild zur Folge: Meteorologie 101: Ein Einsteiger-Leitfaden, um Wetter-Apps zu verstehen und die endlosen Prognoseoptionen zu entschlüsseln" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/DIHf30B2NoY/mqdefault.jpg&#39;"><span class="md-play" aria-hidden="true"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1.2v7.6c0 .5.5.8.9.5l5.9-3.8c.4-.2.4-.8 0-1L2.9.7C2.5.4 2 .7 2 1.2z"/></svg></span></span><span class="ep-tile-body"><span class="ep-tile-title">Meteorologie 101: Ein Einsteiger-Leitfaden, um Wetter-Apps zu verstehen und die endlosen Prognoseoptionen zu entschlüsseln</span><span class="ep-tile-guest">Ivelin Kalushkov</span></span><span class="ep-foot">13 Kapitel<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span><span class="ep-desc">Ivelin Kalushkov von Sky Nomad in Zentralbulgarien zeigt Schritt für Schritt, wie er Wetter-Apps tatsächlich liest und wie man sich durch die vielen Prognoseangebote schlägt, vor denen ein Pilot steht.</span></a>
+    <button type="button" class="ep-share" data-share data-share-url="https://www.youtube.com/watch?v=DIHf30B2NoY" data-share-title="Meteorologie 101: Ein Einsteiger-Leitfaden, um Wetter-Apps zu verstehen und die endlosen Prognoseoptionen zu entschlüsseln"></button>
+  </div>
+  <script type="application/json" id="kbEpisodes">[{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/101993570/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-30%2F399356176-44100-2-34f57e06b1bf1.mp3","mb":65,"fmt":"MP3"},"slug":"meteorology-101-a-beginners-guide-to-understanding-weather","page":"../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html","title":"Meteorologie 101: Ein Einsteiger-Leitfaden, um Wetter-Apps zu verstehen und die endlosen Prognoseoptionen zu entschlüsseln","guest":"Ivelin Kalushkov","quote":"Egal, was die Vorhersagen sagen, egal, was du siehst: Eines können Vorhersagen nicht gut, und das ist, die Ortskenntnis zu berücksichtigen","summary":"Ivelin Kalushkov von Sky Nomad in Zentralbulgarien zeigt, wie er Wetter-Apps tatsächlich liest und wie man sich durch die vielen Vorhersagemöglichkeiten kämpft, vor denen ein Pilot steht. Die Folge spielt ein reales Beispiel von Anfang bis Ende durch: eine Vorhersage für Manilla in Australien, eines seiner liebsten Fluggelände.","video":"DIHf30B2NoY","epno":"Folge 42","date":"1. Mai 2025","dur":"71 Min.","series":"Wettermuster","seriesPage":"weather-patterns.html","pos":1,"nser":1,"nchapters":13,"chapters":[{"at":"00:00:00","title":"Einführung","anchor":null},{"at":"00:00:02","title":"Willkommen, und wie das Leben so läuft","anchor":"c2"},{"at":"00:04:47","title":"Warum fünf Vorhersagemodelle in einer App","anchor":"c3"},{"at":"00:08:25","title":"Wer diese Modelle betreibt","anchor":"c4"},{"at":"00:12:54","title":"Welches ist langfristig am besten, welches kurzfristig","anchor":"c5"}],"tags":[{"name":"Wetter","page":"tags/weather.html"},{"name":"Ortskenntnis","page":null},{"name":"Gleitschirmfliegen","page":"tags/paragliding.html"}],"lon":10.75,"lat":59.91,"shareUrl":"https://paraglidingatlas.com/episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html","spotify":"","artwork":""}]</script></section><section class="k-sec bg" id="k-models"><div class="band"><div class="l"><span class="num">01</span><span class="kicker">Modelle</span><h2>Warum jede App eine andere Vorhersage zeigt</h2><p class="short">Wettermodelle werden von verschiedenen Diensten für verschiedene Zwecke gebaut, und jedes liest dieselben Daten auf seine Weise. Ivelin Kalushkov vergleicht sie nebeneinander, traut keiner Vorhersage über drei Tage hinaus und weiß, wann sein Modell aktualisiert wird.</p></div><div class="r"><p class="k-lead">Ivelin Kalushkov stellt seit etwa 15 Jahren morgendliche Wetterbriefings für seinen Club <strong>Sky Nomad</strong> in Zentralbulgarien zusammen. Anfangs hieß das, rund zehn Websites zu kombinieren, eine gut beim Wind, eine andere beim Regen; heute läuft vieles automatisch, und ein Pilot kann aus ein oder zwei Seiten eine detaillierte Vorhersage erstellen. Für fast jeden Ort in Europa gibt es <strong>mehr als 15 Modelle</strong>, sagt er. Die Dienste bauen sie für verschiedene Zwecke, manche, um Regen für die Landwirtschaft vorherzusagen, andere den Wind für die Luftfahrt, manche global und manche regional, und jedes rechnet anders, also liest jedes dieselben Daten ein wenig anders. Es gibt <strong>kein universelles Modell</strong>, auch wenn manche den Mittelwert der anderen bilden. Auch die <strong>Auflösung</strong> zählt: Die Vorhersage für einen Punkt gilt für das Gebiet rundherum, und wenn irgendwo darin Regen fällt, wertet das Modell das als Treffer. Nach seinen Zahlen deckt GFS etwa 22 Kilometer ab, ECMWF etwa 9 und NEMS von Meteoblue bis hinunter zu 4, und für die lokalen Effekte, die Piloten interessieren, gilt: je feiner, desto besser.</p><details class="v4-fold k-more"><summary>Weiterlesen</summary><p>Am meisten zählt die Zeit. Keine Vorhersage ist über etwa <strong>72 Stunden</strong> hinaus genau, sagt er, weil Modellfehler exponentiell wachsen; in den wechselhaften Jahreszeiten, Frühling und Herbst, kann eine Vorhersage schon nach <strong>12 oder 24 Stunden</strong> falsch sein, in einem stabilen Sommer hält sie vielleicht länger. Du solltest wissen, wann dein Modell <strong>neu rechnet</strong>, denn ein Update kann den längeren Zeitraum völlig verändern. Er beginnt mit der <strong>Multimodel</strong>-Ansicht von Meteoblue, die alle für einen Ort verfügbaren Modelle zeigt, etwa zehn rund um Manilla in Australien und viel mehr in Europa, mit ihrem Mittelwert als gepunkteter Linie, die meist am genauesten ist. Verwirf Modelle, die weit vom Rest abweichen, und beobachte über ein paar Tage oder Wochen, welche zu dem passen, was wirklich passiert, dann stütz dich auf diese. Der einzige Dienst, für den er bezahlt, ist <strong>SkySight</strong>, gemacht für den Segelflug; der durchschnittliche Pilot, sagt er, kommt ohne kostenpflichtige Dienste aus.</p></details><div class="chips"><span class="lab">Ab</span><a href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html">Ivelin Kalushkov</a></div></div></div><figure class="band-draw"><svg data-kb="kb-weather-patterns-resolution" class="kbd has-p dk dk-cs-res" viewBox="0 0 1200 360" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="dk-cs-res-t dk-cs-res-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-cs-res-t">Was die Auflösung eines Modells bedeutet</title><desc id="dk-cs-res-d">Was die Auflösung eines Modells bedeutet, wie Ivelin Kalushkov es erklärt: Die Vorhersage für einen Punkt gilt für das Gebiet rundherum; wenn irgendwo darin Regen fällt, wertet das Modell das als Treffer. Seine Zahlen: GFS etwa 22 km, ECMWF etwa 9 km, NEMS bis hinunter zu 4 km. Jeder Kreis hat so viele Kilometer Durchmesser, alle im selben Maßstab.</desc><defs><radialGradient id="dk-cs-res-glow"><stop offset="0" stop-color="#ff7517" stop-opacity=".16"/><stop offset=".45" stop-color="#ff7517" stop-opacity=".05"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="300" cy="170" r="260" fill="url(#dk-cs-res-glow)"/><circle cx="300" cy="160" r="110" class="fa" style="fill-opacity:.08"/><path class="a" d="M190,160 a110,110 0 1,0 220,0 a110,110 0 1,0 -220,0"/><circle class="fw" cx="300" cy="160" r="3.5"/><text x="300" y="296" class="lab" text-anchor="middle">GFS</text><text x="300" y="314" class="val" text-anchor="middle">etwa 22 km</text><circle cx="700" cy="160" r="45" class="fa" style="fill-opacity:.08"/><path class="a" d="M655,160 a45,45 0 1,0 90,0 a45,45 0 1,0 -90,0"/><circle class="fw" cx="700" cy="160" r="3.5"/><text x="700" y="231" class="lab" text-anchor="middle">ECMWF</text><text x="700" y="249" class="val" text-anchor="middle">etwa 9 km</text><circle cx="960" cy="160" r="20" class="fa" style="fill-opacity:.08"/><path class="a" d="M940,160 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"/><circle class="fw" cx="960" cy="160" r="3.5"/><text x="960" y="216" class="lab" text-anchor="middle">NEMS</text><text x="960" y="234" class="val" text-anchor="middle">bis hinab zu 4 km</text><path class="f" d="M366,94 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0"/><path class="h" d="M366,94 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0"/><path class="f" d="M359,99 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0"/><path class="h" d="M359,99 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0"/><path class="f" d="M378.5,99 a8.5,8.5 0 1,0 17,0 a8.5,8.5 0 1,0 -17,0"/><path class="h" d="M378.5,99 a8.5,8.5 0 1,0 17,0 a8.5,8.5 0 1,0 -17,0"/><path class="h" d="M368 110l-2 9"/><path class="h" d="M374 110l-2 9"/><path class="h" d="M380 110l-2 9"/><path class="h" d="M386 110l-2 9"/><path class="h" d="M393 88l54-30 14 0"/><text x="467" y="56" class="lab">Regen hier zählt noch</text><text x="467" y="72" class="sub">als richtige Prognose für die Mitte</text><path class="o" d="M1080 300l100 0"/><text x="1130" y="320" class="tb" text-anchor="middle">10 <tspan class="u">km</tspan></text></svg><svg data-kbp="kb-weather-patterns-resolution" class="kbd kbd-p dk dk-cs-res-p" viewBox="0 0 360 560" role="img" aria-labelledby="dk-cs-res-p-t dk-cs-res-p-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-cs-res-p-t">Was die Auflösung eines Modells bedeutet</title><desc id="dk-cs-res-p-d">Was die Auflösung eines Modells bedeutet, wie Ivelin Kalushkov es erklärt: Die Vorhersage für einen Punkt gilt für das Gebiet rundherum; wenn irgendwo darin Regen fällt, wertet das Modell das als Treffer. Seine Zahlen: GFS etwa 22 km, ECMWF etwa 9 km, NEMS bis hinunter zu 4 km. Jeder Kreis hat so viele Kilometer Durchmesser, alle im selben Maßstab.</desc><circle cx="150" cy="150" r="99" class="fa" style="fill-opacity:.08"/><path class="a" d="M51,150 a99,99 0 1,0 198,0 a99,99 0 1,0 -198,0"/><circle class="fw" cx="150" cy="150" r="3.2"/><text x="150" y="271" class="lab" text-anchor="middle">GFS</text><text x="150" y="289" class="val" text-anchor="middle">etwa 22 km</text><circle cx="90" cy="330" r="40.5" class="fa" style="fill-opacity:.08"/><path class="a" d="M49.5,330 a40.5,40.5 0 1,0 81,0 a40.5,40.5 0 1,0 -81,0"/><circle class="fw" cx="90" cy="330" r="3.2"/><text x="90" y="392.5" class="lab" text-anchor="middle">ECMWF</text><text x="90" y="410.5" class="val" text-anchor="middle">etwa 9 km</text><circle cx="250" cy="330" r="18" class="fa" style="fill-opacity:.08"/><path class="a" d="M232,330 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0"/><circle class="fw" cx="250" cy="330" r="3.2"/><text x="250" y="376" class="lab" text-anchor="middle">NEMS</text><text x="250" y="394" class="val" text-anchor="middle">bis hinab zu 4 km</text><path class="f" d="M210.3,88.6 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0"/><path class="h" d="M210.3,88.6 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0"/><path class="f" d="M203.3,93.6 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0"/><path class="h" d="M203.3,93.6 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0"/><path class="f" d="M222.8,93.6 a8.5,8.5 0 1,0 17,0 a8.5,8.5 0 1,0 -17,0"/><path class="h" d="M222.8,93.6 a8.5,8.5 0 1,0 17,0 a8.5,8.5 0 1,0 -17,0"/><path class="h" d="M212.3 104.6l-2 9"/><path class="h" d="M218.3 104.6l-2 9"/><path class="h" d="M224.3 104.6l-2 9"/><path class="h" d="M230.3 104.6l-2 9"/><text x="16" y="470" class="sub">Regen irgendwo im Kreis zählt noch als</text><text x="16" y="486" class="sub">richtige Prognose für die Mitte.</text><path class="o" d="M16 520l90 0"/><text x="114" y="524" class="tb">10 <tspan class="u">km</tspan></text></svg><!--/kb--><figcaption class="bd-caps c2"><div><span>Was Auflösung bedeutet</span>Die Vorhersage für einen Punkt gilt für das Gebiet rundherum. Regen irgendwo darin zählt als Treffer.</div><div><span>Feiner ist besser</span>Piloten brauchen die lokalen Effekte, deshalb sagt ein 4-km-Modell mehr als ein 22-km-Modell.</div><p class="bd-src">Nach Ivelin Kalushkov, <a href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c4">Folge 42, Kapitel 4</a>. Auflösungen nach seinen Angaben; jeder Kreis hat so viele Kilometer Durchmesser, alle im selben Maßstab.</p></figcaption></figure></section><section class="k-sec card" id="k-wind"><div class="band"><div class="l"><span class="num">02</span><span class="kicker">Wind</span><h2>Wind in der Höhe, in der du fliegen wirst</h2><p class="short">Der Bodenwind ist nur der Anfang. Vorhersagen geben den Höhenwind nach Druck statt nach Höhe an, also lern die Millibar-Regel, lies die Windfiedern und achte auf Änderungen mit der Höhe, die Windscherung bedeuten.</p></div><div class="r"><p class="k-lead">Fang mit dem Wind an, sagt Ivelin Kalushkov, denn er verrät dir, <strong>ob ein Tag überhaupt fliegbar ist</strong>; dann schau dir den Himmel und die Luft an. Prüf den Wind nicht nur am Boden, sondern auch in der Höhe, in der du voraussichtlich fliegst: An einem normalen Tag in Manilla kommst du auf 3.000 Meter, deshalb schaut er auf <strong>rund 2.000</strong>. Vorhersagen geben den Wind für einen Druck an statt für eine Höhe, weil <strong>Wetterballons</strong> ihn so melden, und seine Faustregel ist einfach: 1.000 Millibar auf Meereshöhe, dann etwa 1.000 Meter je <strong>100 Millibar</strong> weniger, also sind 900 etwa 1.000 Meter, 800 etwa 2.000 und 700 etwa 3.000. Für die meisten Flugvorhersagen braucht man nur <strong>900 bis 700</strong>. Wenn der Höhenwind im Tagesverlauf zunimmt, rechne damit, dass er auch die unteren Schichten erreicht, und ein starker Seitenwind früh am Tag kann einen Streckenflug von seiner Route in schlechteres Gelände abdrängen.</p><details class="v4-fold k-more"><summary>Weiterlesen</summary><p>Für den Wind in jeder Höhe über den ganzen Tag liest er ein <strong>Windgramm</strong>. Bei einem Windpfeil zeigt der Schaft, woher der Wind kommt; jede kurze Fieder steht für etwa <strong>fünf Knoten</strong> und eine lange für zehn, keine Fieder heißt unter fünf, und wenn du die Knoten verdoppelst, hast du einen groben Wert in Kilometern pro Stunde. Eine Schicht, in der sich Richtung oder Geschwindigkeit sprunghaft ändert, ist eine <strong>Windscherung</strong>, was meist Turbulenz bedeutet und zerrissene Thermik, der man schwerer folgen kann. In seinem Beispiel aus Manilla blieb der Wind bis 3.000 Meter gleichmäßig, sollte am späten Nachmittag aber in Böen 30 km/h erreichen, also riet er, <strong>vor 3 Uhr nachmittags</strong> in der Luft zu sein. SkySight gibt auch den mittleren Wind durch die gesamte Thermikschicht an, an diesem Tag etwa 12 km/h: eine einzige Zahl, die es erspart, jede Höhe einzeln zu lesen.</p></details><div class="chips"><span class="lab">Ab</span><a href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html">Ivelin Kalushkov</a></div></div></div><figure class="band-draw"><svg data-kb="kb-weather-patterns-millibars" class="kbd has-p dk dk-cs-mb" viewBox="0 0 1200 330" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="dk-cs-mb-t dk-cs-mb-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-cs-mb-t">Von Millibar zu Metern</title><desc id="dk-cs-mb-d">Von Millibar zu Metern, die Faustregel: Beginne mit 1.000 Millibar auf Meereshöhe; je 100 Millibar weniger liegt man etwa 1.000 Meter höher: 900 sind etwa 1.000 m, 800 etwa 2.000 m und 700 etwa 3.000 m. Daneben jeweils die Höhe der Standardatmosphäre für diesen Druck: etwa 110, 990, 1.950 und 3.010 m. Vorhersagen geben den Wind für einen Druck an, weil Ballons ihn so melden.</desc><defs><radialGradient id="dk-cs-mb-glow"><stop offset="0" stop-color="#ff7517" stop-opacity=".16"/><stop offset=".45" stop-color="#ff7517" stop-opacity=".05"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="700" cy="160" r="300" fill="url(#dk-cs-mb-glow)"/><path class="h" d="M150 110l970 0"/><path class="h" d="M150 200l970 0"/><text x="136" y="114" class="tb" text-anchor="end">Luftdruck</text><text x="136" y="204" class="tb" text-anchor="end">Höhe</text><path class="a" d="M170 110l34.4 90"/><circle class="fa" cx="170" cy="110" r="5"/><circle class="fw" cx="204.4" cy="200" r="4.5"/><text x="170" y="90" class="lab" text-anchor="middle">1000 <tspan class="u">mb</tspan></text><text x="204.4" y="226" class="tv" text-anchor="middle">Meereshöhe</text><text x="204.4" y="244" class="sub" text-anchor="middle">Standard: 110 m</text><path class="a" d="M480 110l-3.6 90"/><circle class="fa" cx="480" cy="110" r="5"/><circle class="fw" cx="476.4" cy="200" r="4.5"/><text x="480" y="90" class="lab" text-anchor="middle">900 <tspan class="u">mb</tspan></text><text x="476.4" y="226" class="val" text-anchor="middle">etwa 1.000 m</text><text x="476.4" y="244" class="sub" text-anchor="middle">Standard: 990 m</text><path class="a" d="M790 110l-15.8 90"/><circle class="fa" cx="790" cy="110" r="5"/><circle class="fw" cx="774.2" cy="200" r="4.5"/><text x="790" y="90" class="lab" text-anchor="middle">800 <tspan class="u">mb</tspan></text><text x="774.2" y="226" class="val" text-anchor="middle">etwa 2.000 m</text><text x="774.2" y="244" class="sub" text-anchor="middle">Standard: 1.950 m</text><path class="a" d="M1100 110l3.8 90"/><circle class="fa" cx="1100" cy="110" r="5"/><circle class="fw" cx="1103.8" cy="200" r="4.5"/><text x="1100" y="90" class="lab" text-anchor="middle">700 <tspan class="u">mb</tspan></text><text x="1103.8" y="226" class="val" text-anchor="middle">etwa 3.000 m</text><text x="1103.8" y="244" class="sub" text-anchor="middle">Standard: 3.010 m</text><text x="635" y="50" class="sub" text-anchor="middle">je 100 Millibar weniger sind etwa 1.000 Meter höher</text><rect class="fa" x="480" y="272" width="620" height="6" style="fill-opacity:0.35"/><text x="790" y="298" class="sub" text-anchor="middle">der Bereich, den die meisten Flugprognosen brauchen</text></svg><svg data-kbp="kb-weather-patterns-millibars" class="kbd kbd-p dk dk-cs-mb-p" viewBox="0 0 360 470" role="img" aria-labelledby="dk-cs-mb-p-t dk-cs-mb-p-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-cs-mb-p-t">Von Millibar zu Metern</title><desc id="dk-cs-mb-p-d">Von Millibar zu Metern, die Faustregel: Beginne mit 1.000 Millibar auf Meereshöhe; je 100 Millibar weniger liegt man etwa 1.000 Meter höher: 900 sind etwa 1.000 m, 800 etwa 2.000 m und 700 etwa 3.000 m. Daneben jeweils die Höhe der Standardatmosphäre für diesen Druck: etwa 110, 990, 1.950 und 3.010 m. Vorhersagen geben den Wind für einen Druck an, weil Ballons ihn so melden.</desc><text x="16" y="24" class="vw">every 100 <tspan class="u">mb</tspan> less</text><text x="16" y="40" class="vw">is about 1,000 <tspan class="u">m</tspan> higher</text><path class="h" d="M110 410l0-340"/><path class="fh" d="M110 64l2.6 8-5.2 0z"/><circle class="fw" cx="110" cy="388.5" r="4.5"/><text x="96" y="392.5" class="lab" text-anchor="end">1000 <tspan class="u">mb</tspan></text><text x="126" y="388.5" class="tv">Meereshöhe</text><text x="126" y="404.5" class="sub">Standard: 110 m</text><circle class="fa" cx="110" cy="297.9" r="4.5"/><text x="96" y="301.9" class="lab" text-anchor="end">900 <tspan class="u">mb</tspan></text><text x="126" y="297.9" class="val">etwa 1.000 m</text><text x="126" y="313.9" class="sub">Standard: 990 m</text><circle class="fa" cx="110" cy="198.6" r="4.5"/><text x="96" y="202.6" class="lab" text-anchor="end">800 <tspan class="u">mb</tspan></text><text x="126" y="198.6" class="val">etwa 2.000 m</text><text x="126" y="214.6" class="sub">Standard: 1.950 m</text><circle class="fa" cx="110" cy="88.7" r="4.5"/><text x="96" y="92.7" class="lab" text-anchor="end">700 <tspan class="u">mb</tspan></text><text x="126" y="88.7" class="val">etwa 3.000 m</text><text x="126" y="104.7" class="sub">Standard: 3.010 m</text><rect class="fa" x="104" y="88.7" width="3" height="209.1" style="fill-opacity:0.5"/><text x="16" y="440" class="sub">900 bis 700 mb: der Bereich, den die</text><text x="16" y="456" class="sub">meisten Flugprognosen brauchen</text></svg><!--/kb--><figcaption class="bd-caps c2"><div><span>Die Faustregel</span>Je 100 Millibar weniger liegt man etwa 1.000 Meter höher, ausgehend von 1.000 auf Meereshöhe.</div><div><span>Was du brauchst</span>Flugvorhersagen nutzen meist 900 bis 700 Millibar, etwa 1.000 bis 3.000 Meter. In der Grafik liegt jeder Druck auch dort, wo ihn die Standardatmosphäre einordnet.</div><p class="bd-src">Nach Ivelin Kalushkov, <a href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c7">Folge 42, Kapitel 7</a> und <a href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c8">8</a>.</p></figcaption></figure></section><section class="k-sec bg" id="k-the-sounding"><div class="band"><div class="l"><span class="num">03</span><span class="kicker">Der Temp</span><h2>Einen Temp ohne Fachjargon lesen</h2><p class="short">Ivelin Kalushkov liest einen Temp anhand von zwei Kurven: wie sich die Temperatur mit der Höhe ändert und wie nahe ihr der Taupunkt kommt. Die erste verrät dir, wie hoch die Thermik geht, die zweite, wo die Wolken sein werden.</p></div><div class="r"><p class="k-lead">Beim Temp liest man zuerst die Temperaturkurve. Je stärker sie sich mit der Höhe <strong>zur Seite neigt</strong>, desto besser ist der Temperaturgradient und desto schneller steigt die Thermik; steht sie senkrecht, gewinnt eine Thermikblase nichts gegenüber der umgebenden Luft; neigt sie sich in die andere Richtung, ist das eine Inversion, die er einen <strong>Thermikkiller</strong> nennt. Am frühen Morgen zeigt sich meist eine, weil über Nacht kalte Luft ins Tal absinkt: In seinem Beispiel aus Manilla waren es 16 Grad am Boden und 13 auf 800 Metern, darüber wieder wärmer, sodass eine Thermikblase wärmer als <strong>23 Grad</strong> hätte sein müssen, um durchzubrechen. Geh die Vorhersage durch den Vormittag Schritt für Schritt durch, und du kannst zusehen, wie sie verschwindet. Um 10 Uhr lag noch eine Inversion auf etwa <strong>1.200 Metern</strong>, darunter fliegbar, aber sie deckelte das Steigen; um 11 Uhr reichte das Steigen bis etwa 1.600; bis Mittag war sie weg. Wie hoch die Thermik geht, hängt davon ab, wo die Kurve <strong>knickt</strong>, denn schon eine kleine Änderung stoppt sie, und um 2 Uhr nachmittags war das bei etwa 2.500 bis 2.600 Metern.</p><details class="v4-fold k-more"><summary>Weiterlesen</summary><p>Die Taupunktkurve verrät dir etwas über die Wolken. Die Kondensation beginnt dort, wo der Taupunkt der Lufttemperatur auf etwa <strong>drei oder vier Grad</strong> nahekommt: Auf 1.400 Metern hatte die Luft an diesem Tag 16,5 Grad und der Taupunkt lag bei 9,3, weit auseinander, aber weiter oben näherten sie sich an, mit den ersten Wolkenfetzen um 2.000 Meter und einer Wolkenbasis von etwa <strong>2.200 bis 2.300</strong>. Wenn sich die beiden Kurven nie so nahe kommen, rechne mit einem <strong>Blauthermiktag</strong>. Laufen sie über eine große Höhe zusammen, können die Wolken hoch genug für Gewitter oder Regen wachsen, wie an einer Warmfront; ein Taupunkt, der scharf ausschert, markiert eine <strong>sehr trockene Schicht</strong>, die verhindert, dass sich die Wolken überentwickeln. Wiederhole die Ablesung <strong>entlang deiner Route</strong>: In Manilla stieg die Wolkenbasis weiter nördlich auf etwa 2.600 Meter.</p></details><div class="chips"><span class="lab">Ab</span><a href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html">Ivelin Kalushkov</a></div></div></div></section><figure class="band-fig"><div class="bf-media"><svg data-kb="kb-weather-patterns-section" class="kbd has-p dk dk-pt-wps" viewBox="0 0 1600 667" preserveAspectRatio="xMaxYMid slice" role="img" aria-labelledby="dk-pt-wps-t dk-pt-wps-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-pt-wps-t">Das blaue Loch von Keepit</title><desc id="dk-pt-wps-d">Das blaue Loch von Keepit: ein Plan des Tals vor dem Startplatz von Manilla am Mount Borah, mit dem Lake Keepit im Südwesten. Wenn der Wind vom See her weht, schiebt er ab etwa ein Uhr mittags kühle Luft durchs Tal und zerreißt die Thermik. Beschriftet sind nur die im Gespräch genannten Orte. Schematisch.</desc><defs><radialGradient id="pt-wps-sun" gradientUnits="userSpaceOnUse" cx="1333.3" cy="280" r="346.7"><stop offset="0" stop-color="#ff7517" stop-opacity="0.12"/><stop offset="0.4" stop-color="#ff7517" stop-opacity="0.041999999999999996"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient><radialGradient id="pt-wps-lk" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#3d4a5a"/><stop offset="1" stop-color="#1e252e"/></radialGradient><radialGradient id="pt-wps-t" gradientUnits="userSpaceOnUse" cx="1100" cy="440" r="253.3"><stop offset="0" stop-color="#9fb4c8" stop-opacity=".22"/><stop offset="1" stop-color="#9fb4c8" stop-opacity=".04"/></radialGradient><radialGradient id="pt-wps-th2100" gradientUnits="userSpaceOnUse" cx="1400" cy="333.3" r="34"><stop offset="0" stop-color="#ff7517" stop-opacity="0.3"/><stop offset="0.4" stop-color="#ff7517" stop-opacity="0.105"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient><radialGradient id="pt-wps-th2200" gradientUnits="userSpaceOnUse" cx="1466.7" cy="453.3" r="34"><stop offset="0" stop-color="#ff7517" stop-opacity="0.3"/><stop offset="0.4" stop-color="#ff7517" stop-opacity="0.105"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient><radialGradient id="pt-wps-th1420" gradientUnits="userSpaceOnUse" cx="946.7" cy="306.7" r="34"><stop offset="0" stop-color="#ff7517" stop-opacity="0.3"/><stop offset="0.4" stop-color="#ff7517" stop-opacity="0.105"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="1333.3" cy="280" r="346.7" fill="url(#pt-wps-sun)"/><path d="M1000 173.3l6.7-3.1 6.6-3.2 6.7-3.1 6.7-3.1 6.6-3.1 6.7-3 6.7-3 6.6-2.9 6.7-2.9 6.7-2.8 6.6-2.7 6.7-2.6 6.7-2.6 6.6-2.4 6.7-2.4 6.7-2.2 6.6-2.1 6.7-2 6.7-1.9 6.6-1.8 6.7-1.6 6.7-1.5 6.6-1.4 6.7-1.3 6.7-1.1 6.6-.9 6.7-.9 6.7-.7 6.6-.5 6.7-.4 6.7-.3 6.6-.1 6.7-.1 6.7 .2 6.6 .2 6.7 .4 6.7 .4 6.6 .6 6.7 .7 6.7 .9 6.6 .9 6.7 1 6.7 1 6.6 1.2 6.7 1.2 6.7 1.4 6.6 1.3 6.7 1.4 6.7 1.5 6.6 1.5 6.7 1.5 6.7 1.5 6.6 1.6 6.7 1.5 6.7 1.6 6.6 1.5 6.7 1.5 6.7 1.5 6.6 1.5 6.7 1.4 6.7 1.3 6.6 1.3 6.7 1.2 6.7 1.2 6.6 1 6.7 1 6.7 .9 6.6 .8 6.7 .7 6.7 .6 6.6 .4 6.7 .4 6.7 .2 6.6 .1 6.7-.1 6.7-.1 6.6-.3 6.7-.5 6.7-.6 6.6-.7 6.7-.8 6.7-1 6.6-1.1 6.7-1.3 6.7-1.4" fill="none" stroke="#c9ccd3" stroke-opacity="0.35" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path d="M1000 203.3l6.7-3.1 6.6-3.2 6.7-3.1 6.7-3.1 6.6-3.1 6.7-3 6.7-3 6.6-2.9 6.7-2.9 6.7-2.8 6.6-2.7 6.7-2.6 6.7-2.6 6.6-2.4 6.7-2.4 6.7-2.2 6.6-2.1 6.7-2 6.7-1.9 6.6-1.8 6.7-1.6 6.7-1.5 6.6-1.4 6.7-1.3 6.7-1.1 6.6-.9 6.7-.9 6.7-.7 6.6-.5 6.7-.4 6.7-.3 6.6-.1 6.7-.1 6.7 .2 6.6 .2 6.7 .4 6.7 .4 6.6 .6 6.7 .7 6.7 .9 6.6 .9 6.7 1 6.7 1 6.6 1.2 6.7 1.2 6.7 1.4 6.6 1.3 6.7 1.4 6.7 1.5 6.6 1.5 6.7 1.5 6.7 1.5 6.6 1.6 6.7 1.5 6.7 1.6 6.6 1.5 6.7 1.5 6.7 1.5 6.6 1.5 6.7 1.4 6.7 1.3 6.6 1.3 6.7 1.2 6.7 1.2 6.6 1 6.7 1 6.7 .9 6.6 .8 6.7 .7 6.7 .6 6.6 .4 6.7 .4 6.7 .2 6.6 .1 6.7-.1 6.7-.1 6.6-.3 6.7-.5 6.7-.6 6.6-.7 6.7-.8 6.7-1 6.6-1.1 6.7-1.3 6.7-1.4" fill="none" stroke="#c9ccd3" stroke-opacity="0.25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path d="M1000 233.3l6.7-3.1 6.6-3.2 6.7-3.1 6.7-3.1 6.6-3.1 6.7-3 6.7-3 6.6-2.9 6.7-2.9 6.7-2.8 6.6-2.7 6.7-2.6 6.7-2.6 6.6-2.4 6.7-2.4 6.7-2.2 6.6-2.1 6.7-2 6.7-1.9 6.6-1.8 6.7-1.6 6.7-1.5 6.6-1.4 6.7-1.3 6.7-1.1 6.6-.9 6.7-.9 6.7-.7 6.6-.5 6.7-.4 6.7-.3 6.6-.1 6.7-.1 6.7 .2 6.6 .2 6.7 .4 6.7 .4 6.6 .6 6.7 .7 6.7 .9 6.6 .9 6.7 1 6.7 1 6.6 1.2 6.7 1.2 6.7 1.4 6.6 1.3 6.7 1.4 6.7 1.5 6.6 1.5 6.7 1.5 6.7 1.5 6.6 1.6 6.7 1.5 6.7 1.6 6.6 1.5 6.7 1.5 6.7 1.5 6.6 1.5 6.7 1.4 6.7 1.3 6.6 1.3 6.7 1.2 6.7 1.2 6.6 1 6.7 1 6.7 .9 6.6 .8 6.7 .7 6.7 .6 6.6 .4 6.7 .4 6.7 .2 6.6 .1 6.7-.1 6.7-.1 6.6-.3 6.7-.5 6.7-.6 6.6-.7 6.7-.8 6.7-1 6.6-1.1 6.7-1.3 6.7-1.4" fill="none" stroke="#c9ccd3" stroke-opacity="0.18" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path d="M886.7 532l2.4 2.5 2.2 2 1.7 1.6 1.3 1 .7 .7 .3 .4-.4 .2-1 0-1.7 .1-2.3 .2-2.9 .3-3.6 .6-4.2 1-4.7 1.3-5.3 1.8-5.8 2.2-6.2 2.6-6.6 2.9-6.9 3.3-7 3.5-7.2 3.6-7.3 3.7-7.3 3.5-7.1 3.4-7 3.1-6.8 2.7-6.5 2.2-6.2 1.6-5.9 1-5.4 .3-5-.3-4.6-1-4.2-1.6-3.8-2.2-3.4-2.7-3-3.1-2.7-3.4-2.5-3.5-2.1-3.7-2-3.6-1.9-3.5-1.8-3.3-1.7-2.9-1.7-2.6-1.9-2.2-1.9-1.8-2-1.3-2.2-1-2.3-.6-2.6-.3-2.7-.2-2.8-.1-3 0-3.2-.2-3.1-.4-3.3-.7-3.1-1-3.1-1.6-3-2-2.7-2.5-2.5-3.1-2.1-3.5-1.8-4-1.2-4.5-.8-4.7-.2-5 .4-5.1 1-5 1.6-5 2.3-4.8 2.9-4.4 3.6-4 4.2-3.4 4.8-2.9 5.3-2.3 5.8-1.7 6.2-1 6.5-.5 6.9 .1 7.1 .6 7.2 1 7.2 1.2 7.3 1.5 7.2 1.5 7 1.5 6.8 1.4 6.5 1.1 6.2 .9 5.8 .6 5.4 .2 5.1-.2 4.6-.6 4.2-.9 3.7-1.1 3.4-1.4 3.1-1.5 2.7-1.5 2.4-1.5 2.2-1.2 2-1 1.8-.6 1.8-.1 1.7 .5 1.8 1 1.8 1.7 1.9 2.3 2 2.9 2.2 3.4 2.4 4 2.5 4.4 2.7 4.8 2.9 5 3 5 3.1 5.1 3.2 5 3.2 4.7 3.2 4.5 3.1 4 2.9 3.5z" fill="url(#pt-wps-lk)"/><path d="M886.7 532l2.4 2.5 2.2 2 1.7 1.6 1.3 1 .7 .7 .3 .4-.4 .2-1 0-1.7 .1-2.3 .2-2.9 .3-3.6 .6-4.2 1-4.7 1.3-5.3 1.8-5.8 2.2-6.2 2.6-6.6 2.9-6.9 3.3-7 3.5-7.2 3.6-7.3 3.7-7.3 3.5-7.1 3.4-7 3.1-6.8 2.7-6.5 2.2-6.2 1.6-5.9 1-5.4 .3-5-.3-4.6-1-4.2-1.6-3.8-2.2-3.4-2.7-3-3.1-2.7-3.4-2.5-3.5-2.1-3.7-2-3.6-1.9-3.5-1.8-3.3-1.7-2.9-1.7-2.6-1.9-2.2-1.9-1.8-2-1.3-2.2-1-2.3-.6-2.6-.3-2.7-.2-2.8-.1-3 0-3.2-.2-3.1-.4-3.3-.7-3.1-1-3.1-1.6-3-2-2.7-2.5-2.5-3.1-2.1-3.5-1.8-4-1.2-4.5-.8-4.7-.2-5 .4-5.1 1-5 1.6-5 2.3-4.8 2.9-4.4 3.6-4 4.2-3.4 4.8-2.9 5.3-2.3 5.8-1.7 6.2-1 6.5-.5 6.9 .1 7.1 .6 7.2 1 7.2 1.2 7.3 1.5 7.2 1.5 7 1.5 6.8 1.4 6.5 1.1 6.2 .9 5.8 .6 5.4 .2 5.1-.2 4.6-.6 4.2-.9 3.7-1.1 3.4-1.4 3.1-1.5 2.7-1.5 2.4-1.5 2.2-1.2 2-1 1.8-.6 1.8-.1 1.7 .5 1.8 1 1.8 1.7 1.9 2.3 2 2.9 2.2 3.4 2.4 4 2.5 4.4 2.7 4.8 2.9 5 3 5 3.1 5.1 3.2 5 3.2 4.7 3.2 4.5 3.1 4 2.9 3.5 2.8 3.1" fill="none" stroke="#c9ccd3" stroke-opacity="0.5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/><text x="786.7" y="527.3" class="lab" text-anchor="middle">Lake Keepit</text><path class="d" d="M673.3 620l56.2-43.7"/><path class="fh" d="M733.3 573.3l-4.1 6.1-2.8-3.5z"/><path class="d" d="M693.3 593.3l56.2-43.6"/><path class="fh" d="M753.3 546.7l-4.1 6-2.8-3.5z"/><path class="d" d="M713.3 566.7l56.2-43.7"/><path class="fh" d="M773.3 520l-4.1 6.1-2.8-3.6z"/><path class="d" d="M733.3 540l56.2-43.7"/><path class="fh" d="M793.3 493.3l-4.1 6.1-2.8-3.5z"/><text x="640" y="640" class="sub">Wind vom See</text><path class="g" d="M866.7 493.3c6.6-20 75.5-46.6 120-66.6 44.4-20 102.2-44.5 146.6-53.4 44.5-8.9 91.1-6.6 120 0 28.9 6.7 56.7 24.5 53.4 40-3.4 15.6-37.8 37.8-73.4 53.4-35.5 15.5-92.2 26.6-140 40-47.7 13.3-108.9 42.2-146.6 40-37.8-2.3-86.7-33.4-80-53.4z"/><path d="M866.7 493.3c6.6-20 75.5-46.6 120-66.6 44.4-20 102.2-44.5 146.6-53.4 44.5-8.9 91.1-6.6 120 0 28.9 6.7 56.7 24.5 53.4 40-3.4 15.6-37.8 37.8-73.4 53.4-35.5 15.5-92.2 26.6-140 40-47.7 13.3-108.9 42.2-146.6 40-37.8-2.3-86.7-33.4-80-53.4z" fill="url(#pt-wps-t)"/><path class="h" d="M946.7 493.3l48.9-24.4"/><path class="fh" d="M1000 466.7l-5.3 5.1-2-4z"/><path class="h" d="M1033.3 463.3l49-24.4"/><path class="fh" d="M1086.7 436.7l-5.3 5.1-2-4z"/><path class="h" d="M1120 433.3l49-24.4"/><path class="fh" d="M1173.3 406.7l-5.2 5.1-2-4z"/><path class="g" d="M1104.3 440c0 2.6-1.4 5.9-3.2 7.8-1.8 1.8-5.2 3.2-7.8 3.2-2.6 0-5.9-1.4-7.7-3.2-1.9-1.9-3.3-5.2-3.3-7.8 0-2.6 1.4-5.9 3.3-7.8 1.8-1.8 5.1-3.2 7.7-3.2 2.6 0 6 1.4 7.8 3.2 1.8 1.9 3.2 5.2 3.2 7.8z"/><path class="g" d="M1197.7 413.3c0 2.6-1.4 6-3.3 7.8-1.8 1.8-5.1 3.2-7.7 3.2-2.6 0-6-1.4-7.8-3.2-1.8-1.8-3.2-5.2-3.2-7.8 0-2.6 1.4-5.9 3.2-7.7 1.8-1.9 5.2-3.3 7.8-3.3 2.6 0 5.9 1.4 7.7 3.3 1.9 1.8 3.3 5.1 3.3 7.7z"/><path class="g" d="M1037.7 480c0 2.6-1.4 5.9-3.3 7.8-1.8 1.8-5.1 3.2-7.7 3.2-2.6 0-6-1.4-7.8-3.2-1.8-1.9-3.2-5.2-3.2-7.8 0-2.6 1.4-5.9 3.2-7.8 1.8-1.8 5.2-3.2 7.8-3.2 2.6 0 5.9 1.4 7.7 3.2 1.9 1.9 3.3 5.2 3.3 7.8z"/><circle cx="1400" cy="333.3" r="34" fill="url(#pt-wps-th2100)"/><path class="a" d="M1389,346.7 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0"/><path class="a" d="M1400 334.7l0-29.1"/><path class="fa" d="M1400 300l2.6 8-5.2 0z"/><circle cx="1466.7" cy="453.3" r="34" fill="url(#pt-wps-th2200)"/><path class="a" d="M1455.7,466.7 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0"/><path class="a" d="M1466.7 454.7l0-29.1"/><path class="fa" d="M1466.7 420l2.5 8-5.1 0z"/><circle cx="946.7" cy="306.7" r="34" fill="url(#pt-wps-th1420)"/><path class="a" d="M935.7,320 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0"/><path class="a" d="M946.7 308l0-29.1"/><path class="fa" d="M946.7 273.3l2.5 8-5.1 0z"/><circle class="fw" cx="1173.3" cy="546.7" r="4.5"/><text x="1184" y="550.7" class="lab">Manilla</text><path class="fa" d="M1253.3 253.3l13.4-20 13.3 20z"/><text x="1290" y="249.3" class="lab">Startplatz Mount Borah</text><text x="1146.7" y="346.7" class="lab" text-anchor="middle">das blaue Loch von Keepit</text><text x="1146.7" y="362.7" class="sub" text-anchor="middle">kühle Luft, zerrissene Thermik ab etwa 1 Uhr nachmittags</text><path class="d" d="M1533.3 633.3l0-41"/><path class="fh" d="M1533.3 586.7l2.6 8-5.1 0z"/><text x="1533.3" y="574.7" class="sub" text-anchor="middle">N</text></svg><svg data-kbp="kb-weather-patterns-section" class="kbd kbd-p dk dk-pt-wps-p" viewBox="0 0 340 330" role="img" aria-labelledby="dk-pt-wps-p-t dk-pt-wps-p-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-pt-wps-p-t">Das blaue Loch von Keepit</title><desc id="dk-pt-wps-p-d">Das blaue Loch von Keepit: ein Plan des Tals vor dem Startplatz von Manilla am Mount Borah, mit dem Lake Keepit im Südwesten. Wenn der Wind vom See her weht, schiebt er ab etwa ein Uhr mittags kühle Luft durchs Tal und zerreißt die Thermik. Beschriftet sind nur die im Gespräch genannten Orte. Schematisch.</desc><defs><radialGradient id="pt-wps-psun" gradientUnits="userSpaceOnUse" cx="250.2" cy="56.7" r="150"><stop offset="0" stop-color="#ff7517" stop-opacity="0.12"/><stop offset="0.4" stop-color="#ff7517" stop-opacity="0.041999999999999996"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient><linearGradient id="pt-wps-pf-g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="340" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.1" stop-color="#fff"/><stop offset="0.9" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="pt-wps-pf" maskUnits="userSpaceOnUse" x="0" y="-330" width="340" height="990"><rect y="-330" width="340" height="990" fill="url(#pt-wps-pf-g)"/></mask><radialGradient id="pt-wps-plk" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#3d4a5a"/><stop offset="1" stop-color="#1e252e"/></radialGradient><radialGradient id="pt-wps-pt" gradientUnits="userSpaceOnUse" cx="167.6" cy="159.9" r="110"><stop offset="0" stop-color="#9fb4c8" stop-opacity=".22"/><stop offset="1" stop-color="#9fb4c8" stop-opacity=".04"/></radialGradient><radialGradient id="pt-wps-pth2100" gradientUnits="userSpaceOnUse" cx="273.8" cy="93.7" r="20"><stop offset="0" stop-color="#ff7517" stop-opacity="0.3"/><stop offset="0.4" stop-color="#ff7517" stop-opacity="0.105"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient><radialGradient id="pt-wps-pth2200" gradientUnits="userSpaceOnUse" cx="297.4" cy="171.1" r="20"><stop offset="0" stop-color="#ff7517" stop-opacity="0.3"/><stop offset="0.4" stop-color="#ff7517" stop-opacity="0.105"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient><radialGradient id="pt-wps-pth1420" gradientUnits="userSpaceOnUse" cx="113.3" cy="76.5" r="20"><stop offset="0" stop-color="#ff7517" stop-opacity="0.3"/><stop offset="0.4" stop-color="#ff7517" stop-opacity="0.105"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="250.2" cy="56.7" r="150" fill="url(#pt-wps-psun)"/><path d="M132.2-12.1l2.3-2 2.4-2.1 2.3-2 2.4-2 2.4-2 2.3-1.9 2.4-1.9 2.3-1.9 2.4-1.9 2.4-1.8 2.3-1.7 2.4-1.7 2.3-1.7 2.4-1.5 2.4-1.6 2.3-1.4 2.4-1.4 2.3-1.3 2.4-1.2 2.4-1.1 2.3-1.1 2.4-1 2.3-.9 2.4-.8 2.4-.7 2.3-.6 2.4-.5 2.3-.5 2.4-.3 2.4-.3 2.3-.2 2.4-.1 2.3 0 2.4 .1 2.4 .2 2.3 .2 2.4 .3 2.3 .4 2.4 .4 2.4 .6 2.3 .5 2.4 .7 2.3 .7 2.4 .7 2.4 .8 2.3 .9 2.4 .9 2.3 .9 2.4 .9 2.4 1 2.3 .9 2.4 1 2.3 1 2.4 1 2.4 1 2.3 1 2.4 1 2.3 1 2.4 .9 2.4 .9 2.3 .9 2.4 .8 2.3 .8 2.4 .7 2.4 .7 2.3 .7 2.4 .5 2.3 .5 2.4 .5 2.4 .3 2.3 .3 2.4 .3 2.3 .1 2.4 .1 2.4-.1 2.3-.1 2.4-.2 2.3-.2 2.4-.4 2.4-.5 2.3-.5 2.4-.7 2.3-.7 2.4-.8 2.4-.9" fill="none" stroke="#c9ccd3" stroke-opacity="0.35" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" mask="url(#pt-wps-pf)"/><path d="M132.2 7.2l2.3-2 2.4-2 2.3-2 2.4-2 2.4-2 2.3-2 2.4-1.9 2.3-1.9 2.4-1.8 2.4-1.8 2.3-1.8 2.4-1.7 2.3-1.6 2.4-1.6 2.4-1.5 2.3-1.5 2.4-1.3 2.3-1.3 2.4-1.3 2.4-1.1 2.3-1 2.4-1 2.3-.9 2.4-.8 2.4-.7 2.3-.6 2.4-.6 2.3-.4 2.4-.4 2.4-.2 2.3-.2 2.4-.1 2.3 0 2.4 0 2.4 .2 2.3 .2 2.4 .3 2.3 .4 2.4 .5 2.4 .5 2.3 .6 2.4 .6 2.3 .7 2.4 .8 2.4 .8 2.3 .8 2.4 .9 2.3 .9 2.4 1 2.4 .9 2.3 1 2.4 1 2.3 1 2.4 1 2.4 1 2.3 1 2.4 1 2.3 .9 2.4 .9 2.4 .9 2.3 .9 2.4 .9 2.3 .7 2.4 .8 2.4 .7 2.3 .6 2.4 .6 2.3 .5 2.4 .4 2.4 .4 2.3 .3 2.4 .2 2.3 .2 2.4 0 2.4 0 2.3-.1 2.4-.2 2.3-.3 2.4-.4 2.4-.4 2.3-.6 2.4-.6 2.3-.7 2.4-.9 2.4-.9" fill="none" stroke="#c9ccd3" stroke-opacity="0.25" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" mask="url(#pt-wps-pf)"/><path d="M132.2 26.6l2.3-2 2.4-2.1 2.3-2 2.4-2 2.4-2 2.3-1.9 2.4-1.9 2.3-1.9 2.4-1.9 2.4-1.8 2.3-1.7 2.4-1.7 2.3-1.7 2.4-1.5 2.4-1.6 2.3-1.4 2.4-1.4 2.3-1.3 2.4-1.2 2.4-1.1 2.3-1.1 2.4-1 2.3-.9 2.4-.8 2.4-.7 2.3-.6 2.4-.5 2.3-.5 2.4-.3 2.4-.3 2.3-.2 2.4-.1 2.3 0 2.4 .1 2.4 .2 2.3 .2 2.4 .3 2.3 .4 2.4 .4 2.4 .6 2.3 .5 2.4 .7 2.3 .7 2.4 .7 2.4 .8 2.3 .9 2.4 .9 2.3 .9 2.4 .9 2.4 1 2.3 .9 2.4 1 2.3 1 2.4 1 2.4 1 2.3 1 2.4 1 2.3 1 2.4 .9 2.4 .9 2.3 .9 2.4 .8 2.3 .8 2.4 .7 2.4 .7 2.3 .7 2.4 .5 2.3 .5 2.4 .5 2.4 .3 2.3 .3 2.4 .3 2.3 .1 2.4 .1 2.4-.1 2.3-.1 2.4-.2 2.3-.2 2.4-.4 2.4-.5 2.3-.5 2.4-.7 2.3-.7 2.4-.8 2.4-.9" fill="none" stroke="#c9ccd3" stroke-opacity="0.18" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" mask="url(#pt-wps-pf)"/><path d="M92.6 218.5l.9 1.6 .8 1.3 .6 1.1 .5 .8 .3 .5 0 .4-.1 .2-.4 .2-.6 .2-.8 .2-1 .3-1.3 .5-1.5 .7-1.8 .9-1.9 1.1-2 1.4-2.3 1.6-2.3 1.8-2.5 2-2.6 2.1-2.6 2.2-2.6 2.2-2.6 2.2-2.6 2-2.5 1.8-2.4 1.6-2.4 1.3-2.2 1-2.1 .6-2 .2-1.8-.2-1.6-.6-1.5-1-1.4-1.3-1.2-1.6-1.1-1.8-1-2-.9-2.2-.7-2.2-.8-2.2-.6-2.1-.7-2-.6-1.8-.6-1.6-.7-1.4-.7-1.1-.7-.9-.8-.7-.8-.5-.9-.3-1-.2-1-.2-1.1-.2-1.1-.2-1.2-.4-1.1-.5-1.2-.8-1.1-1.1-1.1-1.3-1-1.6-.8-1.9-.8-2.3-.6-2.5-.5-2.7-.3-2.9-.1-3 .2-3.2 .3-3.1 .6-3 .9-2.9 1-2.7 1.3-2.4 1.5-2.2 1.7-1.8 1.9-1.4 2.1-1.1 2.3-.7 2.3-.4 2.5 0 2.5 .3 2.6 .4 2.7 .7 2.6 .8 2.5 .8 2.6 .9 2.4 .7 2.4 .7 2.2 .5 2.1 .3 1.9 .1 1.9-.1 1.6-.3 1.5-.5 1.4-.7 1.2-.7 1.1-.9 1-.8 .8-.8 .8-.7 .7-.4 .7-.3 .6 0 .7 .4 .6 .7 .7 1.1 .6 1.4 .8 1.8 .8 2.2 .8 2.4 .9 2.7 1 2.9 1 3 1.1 3.1 1.1 3.2 1.2 3 1.1 2.9 1.2 2.7 1.1 2.5 1.1 2.3z" fill="url(#pt-wps-plk)"/><path d="M92.6 218.5l.9 1.6 .8 1.3 .6 1.1 .5 .8 .3 .5 0 .4-.1 .2-.4 .2-.6 .2-.8 .2-1 .3-1.3 .5-1.5 .7-1.8 .9-1.9 1.1-2 1.4-2.3 1.6-2.3 1.8-2.5 2-2.6 2.1-2.6 2.2-2.6 2.2-2.6 2.2-2.6 2-2.5 1.8-2.4 1.6-2.4 1.3-2.2 1-2.1 .6-2 .2-1.8-.2-1.6-.6-1.5-1-1.4-1.3-1.2-1.6-1.1-1.8-1-2-.9-2.2-.7-2.2-.8-2.2-.6-2.1-.7-2-.6-1.8-.6-1.6-.7-1.4-.7-1.1-.7-.9-.8-.7-.8-.5-.9-.3-1-.2-1-.2-1.1-.2-1.1-.2-1.2-.4-1.1-.5-1.2-.8-1.1-1.1-1.1-1.3-1-1.6-.8-1.9-.8-2.3-.6-2.5-.5-2.7-.3-2.9-.1-3 .2-3.2 .3-3.1 .6-3 .9-2.9 1-2.7 1.3-2.4 1.5-2.2 1.7-1.8 1.9-1.4 2.1-1.1 2.3-.7 2.3-.4 2.5 0 2.5 .3 2.6 .4 2.7 .7 2.6 .8 2.5 .8 2.6 .9 2.4 .7 2.4 .7 2.2 .5 2.1 .3 1.9 .1 1.9-.1 1.6-.3 1.5-.5 1.4-.7 1.2-.7 1.1-.9 1-.8 .8-.8 .8-.7 .7-.4 .7-.3 .6 0 .7 .4 .6 .7 .7 1.1 .6 1.4 .8 1.8 .8 2.2 .8 2.4 .9 2.7 1 2.9 1 3 1.1 3.1 1.1 3.2 1.2 3 1.1 2.9 1.2 2.7 1.1 2.5 1.1 2.3 .9 1.9" fill="none" stroke="#c9ccd3" stroke-opacity="0.5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/><text x="56.6" y="267.5" class="lab" text-anchor="middle">Lake Keepit</text><path class="d" d="M70.8,263.1 L89.2,237"/><path class="fh" d="M92 233l-2.2 7-3.6-2.6z"/><path class="d" d="M80.2 241.6l18.5-26.1"/><path class="fh" d="M101.5 211.5l-2.2 7-3.7-2.6z"/><path class="d" d="M89.7 220.1l18.4-26.1"/><path class="fh" d="M110.9 190l-2.2 7-3.6-2.6z"/><text x="26.6" y="285.5" class="sub">Wind vom See</text><path class="g" d="M85 194.3c2.3-12.9 26.7-30.1 42.4-43 15.8-12.9 36.2-28.7 52-34.4 15.7-5.7 32.2-4.3 42.4 0 10.3 4.3 20.1 15.8 18.9 25.8-1.2 10-13.4 24.4-25.9 34.4-12.6 10-32.7 17.2-49.6 25.8-16.9 8.6-38.5 27.2-51.9 25.8-13.4-1.4-30.7-21.5-28.3-34.4z"/><path d="M85 194.3c2.3-12.9 26.7-30.1 42.4-43 15.8-12.9 36.2-28.7 52-34.4 15.7-5.7 32.2-4.3 42.4 0 10.3 4.3 20.1 15.8 18.9 25.8-1.2 10-13.4 24.4-25.9 34.4-12.6 10-32.7 17.2-49.6 25.8-16.9 8.6-38.5 27.2-51.9 25.8-13.4-1.4-30.7-21.5-28.3-34.4z" fill="url(#pt-wps-pt)"/><path class="g" d="M171.2 159.9c0 1.4-.8 3.2-1.8 4.2-1 1-2.8 1.8-4.2 1.8-1.4 0-3.2-.8-4.2-1.8-1-1-1.8-2.8-1.8-4.2 0-1.4 .8-3.2 1.8-4.2 1-1 2.8-1.8 4.2-1.8 1.4 0 3.2 .8 4.2 1.8 1 1 1.8 2.8 1.8 4.2z"/><path class="g" d="M204.2 142.7c0 1.4-.7 3.2-1.7 4.2-1 1-2.8 1.8-4.3 1.8-1.4 0-3.2-.8-4.2-1.8-1-1-1.8-2.8-1.8-4.2 0-1.4 .8-3.2 1.8-4.2 1-1 2.8-1.8 4.2-1.8 1.5 0 3.3 .8 4.3 1.8 1 1 1.7 2.8 1.7 4.2z"/><path class="g" d="M147.6 185.7c0 1.4-.8 3.2-1.8 4.2-1 1-2.8 1.8-4.2 1.8-1.4 0-3.2-.8-4.2-1.8-1-1-1.8-2.8-1.8-4.2 0-1.4 .8-3.2 1.8-4.2 1-1 2.8-1.8 4.2-1.8 1.4 0 3.2 .8 4.2 1.8 1 1 1.8 2.8 1.8 4.2z"/><circle cx="273.8" cy="93.7" r="20" fill="url(#pt-wps-pth2100)"/><path class="a" d="M266.8,99.7 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"/><path class="a" d="M273.8 89.7l0-15.1"/><path class="fa" d="M273.8 69.7l2.2 7-4.5 0z"/><circle cx="297.4" cy="171.1" r="20" fill="url(#pt-wps-pth2200)"/><path class="a" d="M290.4,177.1 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"/><path class="a" d="M297.4 167.1l0-15.1"/><path class="fa" d="M297.4 147.1l2.2 7-4.5 0z"/><circle cx="113.3" cy="76.5" r="20" fill="url(#pt-wps-pth1420)"/><path class="a" d="M106.3,82.5 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"/><path class="a" d="M113.3 72.5l0-15.1"/><path class="fa" d="M113.3 52.5l2.2 7-4.5 0z"/><circle class="fw" cx="193.5" cy="228.7" r="4.5"/><text x="203.5" y="232.7" class="lab">Manilla</text><path class="fa" d="M219.6 39l7-13 7 13z"/><text x="214.6" y="37" class="lab" text-anchor="end">Startplatz Mount Borah</text><text x="6" y="113.9" class="lab">das blaue Loch von Keepit</text><text x="6" y="128.9" class="sub">kühle Luft, zerrissene Thermik</text><text x="6" y="142.9" class="sub">ab etwa 1 Uhr nachmittags</text><path class="d" d="M328 280.3l0-19.1"/><path class="fh" d="M328 256.3l2.3 7-4.5 0z"/><text x="328" y="250.3" class="sub" text-anchor="middle">N</text></svg><!--/kb--></div><figcaption class="bf-q"><span class="kicker">Ortskenntnis</span><p class="qt">Die Vorhersage kann einen perfekten Tag in Manilla versprechen. Aber wenn der Wind vom Lake Keepit kommt, gießt der See ab etwa ein Uhr mittags kalte Luft in das Tal vor dem Startplatz, und die Thermik zerfällt. Jeder Einheimische wird dir sagen: Sei in der Luft, bevor das blaue Loch einsetzt.</p><p class="who">Ivelin Kalushkov <a href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c11">Folge 42, sinngemäß wiedergegeben</a></p><p class="cap">Lake Keepit, südwestlich von Manilla: ein lokaler Effekt, den keines der Modelle vorhersagt. Schematisch.</p></figcaption></figure><section class="k-sec card" id="k-local-knowledge"><div class="band"><div class="l"><span class="num">04</span><span class="kicker">Ortskenntnis</span><h2>Was die Modelle nicht sehen</h2><p class="short">Kein Modell weiß, dass der Lake Keepit nach dem Mittagessen die Thermik vor dem Startplatz von Manilla abwürgt oder dass ein nach Süden ausgerichtetes bulgarisches Fluggebiet bei Nordwind am besten fliegt. Ortskenntnis gewinnt nach wie vor, und Live-Daten helfen dir, die Vorhersage mit dem Himmel abzugleichen.</p></div><div class="r"><p class="k-lead">Ivelin Kalushkovs Vorhersage für Manilla sah hervorragend aus: Wind aus Süd bis Südwest, Wolkenbasis um 2.500 Meter, ein richtiger Start nach etwa 10 Uhr und eine mögliche Flugstrecke von etwa 200 Kilometern. Aber er weiß etwas, das keines der Modelle berechnet. Wenn der Wind vom Lake Keepit südwestlich der Stadt her weht, schiebt der See ab etwa ein Uhr mittags kalte Luft in das Tal vor dem Startplatz und zerreißt die Thermik; die Piloten vor Ort nennen das <strong>das blaue Loch von Keepit</strong> und raten dir, in der Luft zu sein, bevor es einsetzt. In seinem Heimatfluggebiet <strong>Sopot</strong>, auf der Südseite eines Berges, sehen viele erfahrene Piloten Nordwind in der Vorhersage und schreiben den Tag ab, doch starke <strong>Hangaufwinde</strong> am Tag können ihn überwinden und sehr gutes Fliegen bringen. Informiere dich also über ein Fluggebiet, bevor du hinfährst, und nutze Ortskenntnis, wo es sie gibt; wo nicht, schau dir das Gelände an, stell dir vor, wie die Luft strömen wird, und <strong>geh es vorsichtig an</strong>. In Wettbewerben, meint er, haben Einheimische, die diese Effekte kennen, einen <strong>echten Vorteil</strong>.</p><details class="v4-fold k-more"><summary>Weiterlesen</summary><p>Live-Daten sind die andere Kontrolle. Das Regenradar von Windy ist <strong>nahezu live</strong>, sagt er, und er beobachtet es beim Guiden oder Fliegen, um zu sehen, wohin die Schauer ziehen; manche Flug-Apps können inzwischen eine Vorhersage auf dem Bildschirm einblenden, sodass du auf eine vorhergesagte <strong>Konvergenz</strong>linie zufliegen kannst. Die Konvergenzkarte von SkySight zeigt, wo Winde aufeinandertreffen und Luft nach oben drücken, was bis zu etwa einem Meter pro Sekunde zusätzliches Steigen ohne Thermik bringt, oft mit gestapelten Wolken oder Wolkenstraßen; plane eine Route durch sie hindurch und weg von den <strong>Divergenz</strong>gebieten, die starkes Sinken und zerrissene Thermik bringen. Und lern immer weiter. Obwohl er <strong>seit 2007</strong> fliegt, überrascht ihn das Wetter noch immer; besser wirst du, indem du deine eigene Vorhersage erstellst, sie mit dem vergleichst, was passiert, und über das Gleitschirmfliegen hinaus liest, auch darüber, was Segelflieger gelernt haben. Besucher sind bei den morgendlichen Briefings von Sky Nomad in <strong>Sopot</strong> willkommen.</p></details><div class="chips"><span class="lab">Ab</span><a href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html">Ivelin Kalushkov</a></div></div></div></section><section class="k-sec bg" id="takeaways"><div class="k-head"><h2>Gut zu merken</h2><span class="kicker">Jeder Punkt führt zu dem Kapitel, in dem es gesagt wird</span></div><div class="check"><div class="ck-l"><span class="kicker">Auf dem Regenradar</span><h3>Was die Farben für Piloten bedeuten</h3><p>Auf einem Live-Regenradar würde Ivelin Kalushkov blasses Blau oft als Nieselregen abtun. Grün oder mehr bedeutet eine Wolke, die schwer geworden ist, und wenn Gewitter vorhergesagt sind, rechne bei allem über Grün mit Regen und möglichen Böenfronten. Was es bedeutet, hängt vom Tag ab: Regen aus der Schichtbewölkung einer Warmfront heißt vielleicht nur schlechtes Wetter, während eine Kaltfront Überentwicklung und Gewitter bringen kann.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c7">Ivelin Kalushkov <span>Worauf du in einer Karte achtest</span></a></div><div class="ck-n"><div><b>12</b><span>Millimeter Regen pro Stunde, wo das Radar Gelb zeigt</span></div><div><b>48</b><span>Millimeter pro Stunde im roten Kern, auf den er zeigte: starker Regen</span></div></div></div><div class="tk-row"><div class="tk-lab"><span class="kicker">01</span><h3>Eine Vorhersage wählen</h3></div><div class="cards"><div class="cardx"><span class="n">01</span><h3>Drei Tage sind die Grenze</h3><p>Jenseits von etwa 72 Stunden ist eine Vorhersage geraten; im Frühling und Herbst kannst du ihr 12 bis 24 Stunden trauen.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c5">Ivelin Kalushkov <span>Welches langfristig am besten ist, welches kurzfristig</span></a></div><div class="cardx"><span class="n">02</span><h3>Du solltest wissen, wann dein Modell aktualisiert wird</h3><p>Eine einzige Neuberechnung kann das längerfristige Bild völlig verändern.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c5">Ivelin Kalushkov <span>Welches langfristig am besten ist, welches kurzfristig</span></a></div><div class="cardx"><span class="n">03</span><h3>Finde das Modell, das zu deiner Gegend passt</h3><p>Vergleiche die Modelle ein paar Tage oder Wochen lang mit dem, was passiert, und stütz dich dann auf das beste.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c6">Ivelin Kalushkov <span>Das Wetter aus der Ferne lesen</span></a></div></div></div><div class="tk-row"><div class="tk-lab"><span class="kicker">02</span><h3>So liest du es</h3></div><div class="cards"><div class="cardx"><span class="n">04</span><h3>Millibar in Schritten von tausend Metern zählen</h3><p>900 sind etwa 1.000 m, 800 etwa 2.000 und 700 etwa 3.000.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c7">Ivelin Kalushkov <span>Worauf du in einer Karte achtest</span></a></div><div class="cardx"><span class="n">05</span><h3>Such den Knick</h3><p>Thermik endet dort, wo die Temperaturkurve abknickt, und eine Inversion beendet sie vorzeitig.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c9">Ivelin Kalushkov <span>Inversionen und die 23-Grad-Frage</span></a></div><div class="cardx"><span class="n">06</span><h3>Die Wolkenbasis liegt dort, wo sich die Kurven treffen</h3><p>Rechne mit Wolken, wo sich der Taupunkt der Lufttemperatur bis auf drei oder vier Grad annähert.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c9">Ivelin Kalushkov <span>Inversionen und die 23-Grad-Frage</span></a></div></div></div><div class="tk-row"><div class="tk-lab"><span class="kicker">03</span><h3>Am Flugtag</h3></div><div class="cards"><div class="cardx"><span class="n">07</span><h3>Prüf den Wind dort, wo du fliegen wirst</h3><p>Schau dir neben dem Bodenwind auch den Wind auf etwa 2.000 m an und wie er sich im Tagesverlauf ändert.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c7">Ivelin Kalushkov <span>Worauf du in einer Karte achtest</span></a></div><div class="cardx"><span class="n">08</span><h3>Behalte das Live-Radar im Blick</h3><p>Das Regenradar von Windy ist nahezu live und zeigt, in welche Richtung die Schauer ziehen.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c6">Ivelin Kalushkov <span>Das Wetter aus der Ferne lesen</span></a></div><div class="cardx"><span class="n">09</span><h3>Frag die Einheimischen</h3><p>Vorhersagen übersehen lokale Effekte wie das blaue Loch von Keepit in Manilla.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c11">Ivelin Kalushkov <span>Die Farbdarstellung lesen</span></a></div></div></div></section><section class="k-sec card" id="questions"><div class="faq"><div class="faq-l"><div class="fq-in"><span class="kicker">FAQ</span><h2>Fragen, die dieses Gespräch beantwortet</h2><p>Jede Antwort führt zu dem Kapitel der Folge, in dem der Gast es sagt.</p><div class="fq-n"><div><b>10</b><span>Fragen</span></div><div><b>1</b><span>Folgen</span></div></div></div></div><div class="faq-r"><details id="q-why-does-windy-show-several-different-weather-models" open><summary><h3>Warum zeigt Windy mehrere verschiedene Wettermodelle an?</h3></summary><p>Weil kein einzelnes Modell in allem am besten ist, sagt Ivelin Kalushkov. Verschiedene Dienste entwickeln Modelle für verschiedene Aufgaben, manche zur Regenvorhersage für die Landwirtschaft, andere für den Wind in der Luftfahrt, manche global und manche regional, und jedes berechnet dieselben Daten auf seine eigene Weise. Für die meisten Orte in Europa gibt es mehr als 15 Modelle, und Apps zeigen nur einige davon. Manche Modelle bilden den Mittelwert aus den anderen.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c3">Ivelin Kalushkov <span>Warum fünf Vorhersagemodelle in einer App</span></a></details><details id="q-which-weather-model-is-best-for-paragliding"><summary><h3>Welches Wettermodell ist zum Gleitschirmfliegen am besten?</h3></summary><p>Es gibt kein universelles Modell, aber Ivelin Kalushkov hat seine Gewohnheiten. Er beginnt mit der Multimodel-Ansicht von Meteoblue, um zu sehen, wie weit die Modelle übereinstimmen, nutzt das NEMS-Modell für den Wind und ICON für Wolken und Regen und wechselt dann zu SkySight, das für den Segelflug entwickelt wurde, für den Temp, die Thermikstärke, die Bewölkung, Konvergenzlinien, Regen, Wolkenbasis und die mögliche Flugstrecke des Tages.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c12">Ivelin Kalushkov <span>Wo Ortskenntnis immer noch gewinnt</span></a></details><details id="q-how-far-ahead-can-you-trust-a-weather-forecast-for-flying"><summary><h3>Wie weit im Voraus kannst du einer Wettervorhersage fürs Fliegen trauen?</h3></summary><p>Höchstens etwa drei Tage, sagt Ivelin Kalushkov. Modellfehler wachsen mit der Zeit exponentiell, deshalb ist nach seiner Erfahrung aus der Luftfahrt alles jenseits von 72 Stunden reine Spekulation. Im Frühling und Herbst, wenn das Wetter dynamischer ist, kann eine Vorhersage schon nach 12 oder 24 Stunden falsch sein; in einem stabilen Sommer hält sie vielleicht länger. Prüf, wann dein Modell aktualisiert wird, denn eine Neuberechnung kann alles ändern.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c5">Ivelin Kalushkov <span>Welches langfristig am besten ist, welches kurzfristig</span></a></details><details id="q-is-it-worth-paying-for-a-paragliding-weather-service"><summary><h3>Lohnt es sich, für einen Gleitschirm-Wetterdienst zu bezahlen?</h3></summary><p>Nicht unbedingt. Ivelin Kalushkov meint, dass der durchschnittliche Pilot ohne kostenpflichtige Dienste auskommt und bei knappem Budget sogar ganz mit kostenlosen. Der einzige, für den er bezahlt, ist SkySight, weil es sich auf Flugwetter wie Thermik und Konvergenz konzentriert und er es in mancher Hinsicht als sehr genau erlebt hat; manchmal lag der vorhergesagte Regen auf ein oder zwei Kilometer richtig. Windy nutzt er vor allem wegen des Live-Radars.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c5">Ivelin Kalushkov <span>Welches langfristig am besten ist, welches kurzfristig</span></a></details><details id="q-what-does-resolution-mean-in-a-weather-model"><summary><h3>Was bedeutet die Auflösung bei einem Wettermodell?</h3></summary><p>Es ist die Fläche, die jeder Vorhersagepunkt abdeckt, erklärt Ivelin Kalushkov. Wenn ein Modell mit einer Auflösung von 22 Kilometern Regen im Zentrum von London vorhersagt und es irgendwo im Umkreis von 22 Kilometern regnet, wertet sich das Modell als richtig. Piloten interessieren sich für lokale Effekte, also ist feiner besser. Seine Zahlen: GFS etwa 22 Kilometer, ECMWF etwa 9 und NEMS von Meteoblue bis hinunter auf 4.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c4">Ivelin Kalushkov <span>Wer diese Modelle betreibt</span></a></details><details id="q-how-do-you-convert-millibars-to-altitude"><summary><h3>Wie rechnet man Millibar in Höhe um?</h3></summary><p>Nutz die Faustregel von Ivelin Kalushkov: 1.000 Millibar auf Meereshöhe, dann für jeweils 100 Millibar weniger etwa 1.000 Meter höher. Also entsprechen 900 Millibar etwa 1.000 Metern, 800 etwa 2.000 und 700 etwa 3.000, das ist der Bereich, den die meisten Flugwettervorhersagen brauchen. Vorhersagen geben den Wind für einen Druck statt für eine Höhe an, weil Wetterballons ihre Daten so melden.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c7">Ivelin Kalushkov <span>Worauf du in einer Karte achtest</span></a></details><details id="q-how-do-you-read-wind-barbs-on-a-weather-chart"><summary><h3>Wie liest man Windfiedern auf einer Wetterkarte?</h3></summary><p>Der Schaft zeigt, woher der Wind kommt, und die Fiedern zeigen seine Stärke in Knoten, sagt Ivelin Kalushkov. Eine kurze Fieder steht für etwa fünf Knoten, eine lange für zehn, eine lange und eine kurze für fünfzehn, und keine Fieder bedeutet weniger als fünf. Für einen groben Wert in Kilometern pro Stunde verdoppelst du die Knoten: Fünf Knoten sind etwa zehn Kilometer pro Stunde.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c8">Ivelin Kalushkov <span>Millibar und tausend Meter</span></a></details><details id="q-how-do-you-spot-an-inversion-on-a-sounding"><summary><h3>Wie erkennst du eine Inversion im Temp?</h3></summary><p>Achte darauf, ob sich die Temperaturkurve in die falsche Richtung neigt, die Luft also mit der Höhe wärmer wird. Ivelin Kalushkov nennt Inversionen Thermikkiller. Früh am Tag sind sie normal, weil über Nacht kalte Luft in die Täler sinkt. Geh die Vorhersage Schritt für Schritt durch den Vormittag und sieh zu, wie die Inversion schrumpft: In Manilla deckelte eine um 10 Uhr die Steigflüge noch bei etwa 1.200 Metern und war bis Mittag verschwunden.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c9">Ivelin Kalushkov <span>Inversionen und die 23-Grad-Frage</span></a></details><details id="q-how-do-you-find-cloud-base-from-a-sounding"><summary><h3>Wie findest du die Wolkenbasis im Temp?</h3></summary><p>Such die Stelle, an der sich die Taupunktkurve der Temperaturkurve bis auf etwa drei oder vier Grad nähert, sagt Ivelin Kalushkov; dort beginnt die Kondensation. In seinem Beispiel aus Manilla wurden die ersten Wolkenfetzen bei etwa 2.000 Metern erwartet und die Wolkenbasis bei etwa 2.200 bis 2.300. Kommen sich die Kurven nie so nahe, wird es ein Blauthermiktag; verlaufen sie bis sehr weit oben zusammen, rechne mit Gewittern oder Regen.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c9">Ivelin Kalushkov <span>Inversionen und die 23-Grad-Frage</span></a></details><details id="q-what-is-a-convergence-line-in-paragliding"><summary><h3>Was ist eine Konvergenzlinie beim Gleitschirmfliegen?</h3></summary><p>Eine Linie, an der zwei Winde aufeinandertreffen und Luft nach oben drücken, sagt Ivelin Kalushkov. Auf der Karte von SkySight kann sie ganz ohne Thermik bis zu etwa einen Meter pro Sekunde Steigen beisteuern, und für Gleitschirmflieger bedeutet das meist gestapelte Wolken oder Wolkenstraßen und leichteres Steigen entlang der Linie. Dunklere Bereiche sind Divergenz, wo die Luft auseinanderströmt: Rechne dort mit starkem Sinken und zerrissener Thermik.</p><a class="src" href="../../episodes/meteorology-101-a-beginners-guide-to-understanding-weather.html#c11">Ivelin Kalushkov <span>Die Farbdarstellung lesen</span></a></details></div></div></section><section class="k-sec bg k-next"><div class="nx"><a class="nx-main" href="flight-mechanics.html"><span class="kicker">Als Nächstes in der Wissensdatenbank</span><strong>Flugmechanik</strong><em>Wie ein Gleitschirm wirklich fliegt, von Auftrieb und Widerstand bis zu Einklappern und Wiederöffnung.</em><i>Lesen →</i></a><a class="nx-card" href="../library.html#s=Weather%20Patterns"><span class="kicker">Hören</span><strong>Die ganze Serie Wettermuster</strong><em>Der komplette Durchgang durch die Vorhersage als Transkript</em></a><a class="nx-card" href="navigators.html"><span class="kicker">Verwandte Themen</span><strong>Navigators</strong><em>Einheimische über das Fliegen in ihren Heimatfluggebieten, auch in Manilla</em></a><a class="nx-card" href="resources-tools-tips.html"><span class="kicker">Verwandte Themen</span><strong>Ressourcen, Werkzeuge &amp; Tipps</strong><em>Ruhig, konzentriert und gut vorbereitet bleiben</em></a><a class="nx-card" href="mailto:aninder@paraglidingatlas.com?subject=Weather%20question"><span class="kicker">Frage stellen</span><strong>Eine Frage, die wir nicht beantwortet haben?</strong><em>Schick sie für die nächste AMA-Folge ein</em></a></div></section>
+<script>
+/* Flight Mechanics: immersive layer. Ambient canvas, reading progress, reveal on
+   scroll, gentle parallax and a pointer light. Transform and opacity only, one
+   rAF per scroll, and it all stands down for prefers-reduced-motion. */
+(function () {
+  var d = document, root = d.documentElement;
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var atm = d.createElement("div"); atm.className = "kb-atmos"; atm.setAttribute("aria-hidden", "true");
+  atm.innerHTML = '<i class="g1"></i><i class="g2"></i><i class="g3"></i>'; d.body.insertBefore(atm, d.body.firstChild);
+  var bar = d.createElement("div"); bar.className = "kb-progress"; bar.setAttribute("aria-hidden", "true"); d.body.appendChild(bar);
+
+  if ("IntersectionObserver" in window && !reduce) {
+    root.classList.add("kr-on");
+    var groups = [".k-head", ".band .l", ".band .r", ".bf-q", ".band-draw", ".check", ".tk-lab", ".tk-row .cardx",
+                  ".faq-l", ".faq-r details", ".nx a", "#episodes .ep-tile"];
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var el = e.target; el.classList.add("in"); io.unobserve(el);
+        /* hand the element back to its own hover transforms once it has arrived */
+        setTimeout(function () { el.classList.remove("kr"); el.style.removeProperty("--d"); }, 1900);
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+    groups.forEach(function (sel) {
+      var list = d.querySelectorAll(sel), parents = [];
+      Array.prototype.forEach.call(list, function (el) {
+        var p = el.parentNode, i = parents.indexOf(p); if (i < 0) { parents.push(p); p._kri = 0; }
+        el.classList.add("kr"); el.style.setProperty("--d", Math.min(p._kri++ * 0.07, 0.42) + "s"); io.observe(el);
+      });
+    });
+    Array.prototype.forEach.call(d.querySelectorAll(".bf-media, .band-draw"), function (el) { el.classList.add("kr-wipe"); if (!el.classList.contains("kr")) { el.classList.add("kr"); io.observe(el); } });
+  }
+
+  var nums = Array.prototype.slice.call(d.querySelectorAll(".band .num")), ticking = false;
+  function frame() {
+    ticking = false;
+    var y = window.scrollY || root.scrollTop, vh = window.innerHeight, h = root.scrollHeight - vh;
+    root.style.setProperty("--p", h > 0 ? Math.min(1, y / h).toFixed(4) : 0);
+    if (reduce) return;
+    atm.style.setProperty("--gy", (-(y * 0.08) % 60).toFixed(1) + "px");
+    atm.style.setProperty("--g1", (Math.sin(y / 1300) * 22 * vh / 100).toFixed(1) + "px");
+    atm.style.setProperty("--g2", (Math.cos(y / 1700) * 18 * vh / 100 + y * 0.02 % 1).toFixed(1) + "px");
+    atm.style.setProperty("--g3", (Math.sin(y / 2100) * 12 * window.innerWidth / 100).toFixed(1) + "px");
+    if (y < vh * 1.2) { root.style.setProperty("--hy", (y * 0.16).toFixed(1) + "px"); root.style.setProperty("--hs", (1 + y * 0.00007).toFixed(4)); }
+    for (var i = 0; i < nums.length; i++) {
+      var r = nums[i].parentNode.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) continue;
+      nums[i].style.setProperty("--py", ((r.top - vh * 0.5) * -0.09).toFixed(1) + "px");
+    }
+  }
+  window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, { passive: true });
+  window.addEventListener("resize", frame, { passive: true }); frame();
+
+  d.addEventListener("pointermove", function (e) {
+    var c = e.target.closest && e.target.closest(".cardx, .nx a, .check"); if (!c) return;
+    var r = c.getBoundingClientRect(); c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px");
+  }, { passive: true });
+})();
+</script>
+
+<!--i18n--><div class="v4-i18n-note" role="note"><p>Aus dem Englischen übersetzt. <a href="../../knowledge-base/weather-patterns.html" hreflang="en" lang="en">Englische Seite lesen</a><span aria-hidden="true"> · </span><a href="../../corrections.html">Übersetzungsfehler melden</a></p><p class="v4-i18n-bind">Unsere Seiten zu Geschäftsbedingungen, Datenschutz und Sicherheit sind auf Englisch. Die englische Fassung ist verbindlich.</p></div><!--/i18n-->
+</main>
+</div><!-- /.page-wrap -->
+
+<footer><!--v4f-->
+  <div class="footer-content v4f-on">
+  <div class="footer-top">
+    <div class="footer-col footer-brand">
+      <a href="../index.html" class="wordmark" aria-label="Paragliding Atlas, Startseite"><img src="../../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100" loading="lazy"></a>
+      <p class="footer-tagline">Touch The Sky With Glory</p>
+      <p class="footer-addr">Paragliding Atlas · Org. nr 937116934<br>Olav Troviks Vei M 68, 0864 Oslo, Norwegen</p>
+    </div>
+    <div class="footer-col">
+      <h2>Hören</h2>
+      <a href="../podcast.html">Podcast</a>
+      <a href="../library.html">Folgenarchiv</a>
+      <a href="../tags.html">Themen</a>
+      <a href="../knowledge-base.html">Wissensdatenbank</a>
+    </div>
+    <div class="footer-col">
+      <h2>Flieg mit uns</h2>
+      <a href="../destinations/kenya.html">Kenia</a>
+      <a href="../destinations/india.html">Indien</a>
+      <a href="../destinations/panchgani.html">Panchgani</a>
+      <a href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Gespräch buchen</a>
+    </div>
+    <div class="footer-col">
+      <h2>Atlas</h2>
+      <a href="../about.html">Über uns</a>
+      <a href="../mission.html">Mission</a>
+      <a href="../partners.html">Partner werden</a>
+      <a href="../media.html">Medien</a>
+      <a href="../../safety-and-disclosure.html" hreflang="en" title="Die englische Fassung ist verbindlich.">Sicherheit &amp; Offenlegung<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+    </div>
+    <div class="footer-col">
+      <h2>Rechtliches</h2>
+      <a href="../../terms.html" hreflang="en" title="Die englische Fassung ist verbindlich.">AGB<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../../privacy-policy.html" hreflang="en" title="Die englische Fassung ist verbindlich.">Datenschutz<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../../participant-agreement.html" hreflang="en" title="Die englische Fassung ist verbindlich.">Teilnahmevereinbarung<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../corrections.html">Korrekturen</a>
+    </div>
+  </div>
+  <div class="v4f-k"><span class="footer-listen-label">Hören auf</span></div>
+  <div class="footer-bottom v4f">
+    <div class="v4f-ls"><a href="https://www.youtube.com/@ParaglidingAtlas" target="_blank" rel="noopener">YouTube</a><a href="https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec" target="_blank" rel="noopener">Spotify</a><a href="https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445" target="_blank" rel="noopener">Castbox</a><a href="https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast" target="_blank" rel="noopener">Podbean</a><a href="https://www.patreon.com/cw/ParaglidingAtlas" target="_blank" rel="noopener">Patreon</a></div>
+    <div class="v4f-lg"><a href="../../cookie-policy.html" hreflang="en" title="Die englische Fassung ist verbindlich.">Cookies<span class="v4-en" lang="en" aria-hidden="true">EN</span></a><a href="../sitemap.html">Sitemap</a><span>© Paragliding Atlas <span data-year>2026</span></span></div>
+  </div>
+  </div>
+<!--/v4f-->
+</footer>
+
+<script src="../../script.js?v=f322c4be"></script>
+<script src="../../episode-modal.js?v=686edaca"></script>
+<!-- nav-menu -->
+<script defer src="../../nav-menu.js?v=001fbbf6"></script>
+<!-- /nav-menu -->
+<!--v4e:open--><script>(function(){function open(){var id=decodeURIComponent(location.hash.slice(1)),el=id&&document.getElementById(id);if(el&&el.tagName==="DETAILS")el.open=true;}open();window.addEventListener("hashchange",open);})();</script><!--/v4e:open-->
+</body>
+</html>

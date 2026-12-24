@@ -26,7 +26,7 @@ import * as THREE from "./lib/three.module.min.js";
   function measureKeep() { KR.read = rectOf(readBox); KR.ctl = rectOf(ctlBox); KR.head = rectOf(head); KR.ch = rectOf(s.querySelector(".v4i-fl-c.is-on")); KR.top = head ? head.offsetHeight + (head.offsetTop || 0) + 10 : 120; KR.gut = head ? head.offsetLeft || 24 : 24;
     function extra(list, on) { var out = []; if (on) list.forEach(function (sel) { var el = s.querySelector(sel); if (!el || el.hidden || !el.getClientRects().length) return; var r = rectOf(el); if (r[2] - r[0] > 17 && r[3] - r[1] > 17) out.push(r); }); return out; }
     if (D.keepFree || D.keepFlight) { KR.free = extra(D.keepFree || [], free); KR.flight = extra(D.keepFlight || [], !free); dirty = true; } }   // a page may keep its own controls clear of the names too, by hand or in flight
-  var KP = [], kpT = 0;                                   // a page may keep the names clear of its own bars over the stage too (D.keepPage), looked at a few times a second
+  var KP = [], kpT = 0, LB = [];                          // LB: the plates and the boxes of the names shown this frame, which the figures keep off (audit 4.3)                                   // a page may keep the names clear of its own bars over the stage too (D.keepPage), looked at a few times a second
   function measurePage() { KP = []; (D.keepPage || []).forEach(function (sel) { var el = document.querySelector(sel); if (!el) return; var cs = getComputedStyle(el); if (cs.display === "none" || cs.visibility === "hidden" || +cs.opacity < 0.05) return; var r = rectOf(el); if (r[2] - r[0] > 17 && r[3] - r[1] > 17 && r[3] > 0 && r[1] < Hh) KP.push(r); }); }
   var ctl = s.querySelector(".v4i-fl-ctl"), dlg = document.getElementById("v4i-fl-dlg"), hint = s.querySelector(".v4i-fl-hint");
   var G = D.grid, mpp = G.mpp, exag = G.exag, base = G.base_m, sizeX = G.w * mpp, sizeY = G.h * mpp;
@@ -455,9 +455,12 @@ import * as THREE from "./lib/three.module.min.js";
     Z.x = px - ratio * (px - Z.x); Z.y = py - ratio * (py - Z.y); Z.s = s1; if (Z.s <= 1.001) { Z.x = Z.y = 0; } lbClampPan(); lbApply();
   }
   function lbShow(im) {                                      // the photograph, its title, and where it sits in its set
-    var fig = im.closest && im.closest("figure"), cap = fig && fig.querySelector("figcaption b");
+    var fig = im.closest && im.closest("figure"), cap = fig && fig.querySelector("figcaption b"), fc = fig && fig.querySelector("figcaption"), long = "";
+    // the long caption too (the words after the title, not its place or its Share), as a phone's rail shows the title alone (audit 4.7)
+    if (fc) [].forEach.call(fc.childNodes, function (nd) { if (nd.nodeType === 3 || (nd.nodeType === 1 && !/^(B|BUTTON)$/.test(nd.tagName) && !nd.classList.contains("v4i-fl-where"))) long += nd.textContent; });
+    long = long.replace(/\s+/g, " ").trim();
     Z.s = 1; Z.x = Z.y = 0; lb.classList.remove("is-zoomed", "is-drag"); lbImg.src = im.src; lbImg.alt = im.alt || "";
-    if (lbCap) { lbCap.textContent = cap ? cap.textContent : ""; if (Z.set.length > 1) { var k = document.createElement("span"); k.className = "v4i-fl-lbi"; k.textContent = (Z.i + 1) + " / " + Z.set.length; lbCap.appendChild(k); } }
+    if (lbCap) { lbCap.textContent = cap ? cap.textContent : ""; if (long) { var lt = document.createElement("span"); lt.className = "v4i-fl-lbt"; lt.textContent = long; lbCap.appendChild(lt); } if (Z.set.length > 1) { var k = document.createElement("span"); k.className = "v4i-fl-lbi"; k.textContent = (Z.i + 1) + " / " + Z.set.length; lbCap.appendChild(k); } }
     if (lbPrev) lbPrev.hidden = Z.i <= 0; if (lbNext) lbNext.hidden = Z.i >= Z.set.length - 1;
     lbApply();
   }
@@ -574,6 +577,9 @@ import * as THREE from "./lib/three.module.min.js";
         lv.set(wx, wy, m.z); var p1 = project(lv), sx = p1[0], sy = p1[1], inn = p1[2] && sx > -30 && sx < W + 30 && sy > -30 && sy < Hh + 30;
         if (!inn || (H && hidden(lv, cam))) { if (m.shown) { m.shown = false; m.el.style.display = "none"; } return; }
         var hh = LS ? Math.min(hb * m.sc, LS.cap || 1e9) : hb * m.sc, sc = hh / 128, fx = k[2] === 0 || m.face === k[2] ? 1 : -1;
+        // a figure that would touch a name on the map is not drawn this frame: the name is read first (audit 4.3)
+        for (var qb = 0, tch = false; qb < LB.length; qb++) { var ob = LB[qb]; if (sx - hh * 0.5 < ob[2] && sx + hh * 0.5 > ob[0] && sy - hh < ob[3] && sy > ob[1]) { tch = true; break; } }
+        if (tch) { if (m.shown) { m.shown = false; m.el.style.display = "none"; } return; }
         m.el.setAttribute("transform", "translate(" + sx.toFixed(1) + " " + sy.toFixed(1) + ") scale(" + (sc * fx).toFixed(4) + " " + sc.toFixed(4) + ") translate(-64 -118)");
         if (!m.shown) { m.shown = true; m.el.style.display = ""; }
         if (LS) { var os = op > 0.98 ? "" : op.toFixed(2); if (m.op !== os) { m.op = os; m.el.style.opacity = os; } }
@@ -666,7 +672,9 @@ import * as THREE from "./lib/three.module.min.js";
     });
     /* the pins: priority order, in frame, near enough, not behind the ground, not on another label or a plate */
     var best = null, bd = 99, boxes = cardBoxes.slice(), shown = 0, cx = W / 2, cy = Hh / 2, keep = [KR.ch, KR.read, KR.ctl, KR.head].concat(free && KR.free ? KR.free : [], !free && KR.flight ? KR.flight : [], KP).filter(Boolean);
-    boxes = boxes.concat(keep);
+    // the figures keep off the same plates as the names (the step card, its readout, the controls, the heading, the
+    // page's own bars), not only off the names: a flamingo stood across "Rift Valley" on a phone (audit 4.3, repair)
+    boxes = boxes.concat(keep); LB = keep.slice();
     function inKeep(x, y) { for (var q = 0; q < keep.length; q++) { var o = keep[q]; if (x > o[0] && x < o[2] && y > o[1] && y < o[3]) return true; } return false; }
     pls.forEach(function (g) {
       var c = g.getAttribute("data-c"), pt = wpWorld[c], pr = project(pt), dist = pt.distanceTo(p.cam), x = pr[0], y = pr[1], tw = g._tw || 60, show = false, side = 0, far = false;
@@ -680,7 +688,7 @@ import * as THREE from "./lib/three.module.min.js";
             var bx2 = side ? x + 9 : x - 9 - tw, box2 = [Math.min(bx2, x) - 8, y - 11, Math.max(bx2 + tw, x) + 8, y + 11]; ok = true;
             for (var q4 = 0; q4 < boxes.length; q4++) { var o4 = boxes[q4]; if (box2[0] < o4[2] && box2[2] > o4[0] && box2[1] < o4[3] && box2[3] > o4[1]) { ok = false; break; } }
             if (ok) { side = 1 - side; box = box2; } }
-          if (ok) { show = true; boxes.push(box); shown++; } }
+          if (ok) { show = true; boxes.push(box); LB.push(box); shown++; } }
       }
       put("pl" + c, show ? x.toFixed(1) + "," + y.toFixed(1) + "," + side + "," + (far ? 1 : 0) : "", function (v) {
         var b = lmBtn[c];
@@ -699,12 +707,15 @@ import * as THREE from "./lib/three.module.min.js";
       var pr = project(o.start), on = pr[2] && pr[0] > 8 && pr[0] < W - 8 && pr[1] > 8 && pr[1] < Hh - 8 && !(H && hidden(o.start, p.cam)) && !inKeep(pr[0], pr[1]);
       put("tp" + i, on ? pr[0].toFixed(0) + "," + pr[1].toFixed(0) : "", function (v) { if (!v) { b.hidden = true; return; } var a2 = v.split(","); b.hidden = false; b.style.transform = "translate(" + a2[0] + "px," + a2[1] + "px)"; });
     });
-    /* the markers: a photograph's place, tappable */
+    /* the markers: a photograph's place, tappable; on a phone at most six at a time, the first six free ones in the
+       page's order (audit 4.10) */
+    var mkLeft = small ? 6 : 1e9;
     mks.forEach(function (b) {
       var c = b.getAttribute("data-c"), g = pls.filter(function (q) { return q.getAttribute("data-c") === c; })[0], m = g && g._mk;
       var on = m && m.on; var under = false;
       if (on) for (var q = 0; q < cardBoxes.length; q++) { var o = cardBoxes[q]; if (m.x > o[0] - 14 && m.x < o[2] + 14 && m.y > o[1] - 14 && m.y < o[3] + 14) under = true; }   // a ring half under a plate is hidden too
       if (on && D.keepMarks) for (var q5 = 0; q5 < keep.length; q5++) { var o5 = keep[q5]; if (m.x > o5[0] - 18 && m.x < o5[2] + 18 && m.y > o5[1] - 18 && m.y < o5[3] + 18) under = true; }
+      if (on && !under) { if (mkLeft > 0) mkLeft--; else under = true; }
       put("mk" + c, on && !under ? m.x.toFixed(0) + "," + m.y.toFixed(0) : "", function (v) { if (!v) { b.hidden = true; return; } var a = v.split(","); b.hidden = false; b.style.transform = "translate(" + a[0] + "px," + a[1] + "px)"; });
     });
     if (ready && lifeG.length) life();

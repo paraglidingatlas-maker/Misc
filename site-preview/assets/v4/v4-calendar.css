@@ -27,10 +27,28 @@
 .cal-open-in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem,5vw,5rem);align-items:center}
 .cal-open h1{font-family:var(--font-display);font-weight:700;font-size:var(--fs-h1);line-height:1.04;letter-spacing:-.01em;color:var(--white);margin:.6rem 0 0;text-wrap:balance}
 .cal-open .kit-intro{color:rgba(246,244,244,.86)}
-.cal-status{margin:var(--sp-3) 0 0;padding-left:.9rem;border-left:2px solid var(--orange);color:var(--white);font-weight:500;max-width:44ch}
 .cal-cta{display:flex;flex-wrap:wrap;gap:.8rem 1rem;margin-top:var(--sp-4)}
+/* the opening's three buttons share one row on a laptop: in the design tokens' face (audit 10.7) they are 514px, wider
+   than the copy column's five twelfths at 1440 (512px), so "See the Pages" stood alone under the other two. From
+   1200px the copy column is at least 33rem (the calendar's cover a little smaller only up to about 1490px); between
+   901 and 1199px, where no column holds three, Add to Calendar leads on its own row and the PDF and the pages share
+   the next, never one button alone under two (audit 6.8, repair) */
+@media (min-width:1200px){ .cal-open-in{grid-template-columns:minmax(33rem,5fr) minmax(0,7fr)} }
+@media (min-width:901px) and (max-width:1199px){
+  .cal-open .cal-cta{display:grid;grid-template-columns:repeat(2,max-content)}   /* at 901 to 904px 2px into the gap, never a label on two lines */
+  .cal-open .cal-cta>.btn-solid{grid-column:1 / -1;justify-self:start}
+}
 .cal-fine{margin:var(--sp-2) 0 0;font-size:var(--fs-small);line-height:1.6;color:var(--gray-light);max-width:56ch}
-.cal-open-sheet{display:block;border-radius:6px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(0,0,0,.85),0 0 0 1px rgba(246,244,244,.08);
+/* the five rounds at a glance, under the opening's buttons (audit 22 Dec 2026, 6.8); the full table stays at the end.
+   One row a round: its number, the place, the dates */
+.cal .cal-glance{margin:var(--sp-3) 0 0;max-width:34rem;border-top:1px solid rgba(246,244,244,.14)}
+.cal-glance li{display:grid;grid-template-columns:1.9rem minmax(0,1fr) auto;align-items:baseline;column-gap:.8rem;padding:.5rem 0;border-bottom:1px solid rgba(246,244,244,.08);font-size:var(--fs-small);line-height:1.35}
+.cal-g-n{font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.08em;color:var(--orange)}
+.cal-g-p b{font-weight:600;color:var(--white)}
+.cal-g-c{color:var(--gray-light)}
+.cal-g-p i{margin-left:.55em;font-style:normal;font-size:var(--fs-micro);letter-spacing:.1em;text-transform:uppercase;color:var(--orange)}
+.cal-g-d{font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.02em;color:var(--white);white-space:nowrap;font-variant-numeric:tabular-nums}
+.cal-open-sheet{display:block;border-radius:var(--r-1);overflow:hidden;box-shadow:0 40px 90px -30px rgba(0,0,0,.85),0 0 0 1px rgba(246,244,244,.08);
   transform:perspective(1600px) rotateY(-7deg) rotateX(2deg);transform-origin:60% 50%;transition:transform .9s var(--cal-ease)}
 .cal-open-sheet:is(:hover,:focus-visible){transform:perspective(1600px) rotateY(0) rotateX(0)}
 .cal-open-sheet img,.cal-page img{display:block;width:100%;height:auto}
@@ -38,7 +56,7 @@
 
 /* the months as a line: the finished ones are links, the rest are dim */
 .cal-rail{margin-top:clamp(2.5rem,6vh,4.5rem);padding:1rem 0 1.2rem;border-top:1px solid rgba(246,244,244,.12)}
-.cal-rail ol{display:flex;gap:.3rem;justify-content:space-between;font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.14em;text-transform:uppercase}
+.cal-rail ol{display:flex;gap:.3rem;justify-content:space-between;margin:0 -.35rem;font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.14em;text-transform:uppercase}
 .cal-rail :is(a,span){display:inline-flex;align-items:center;min-height:44px;padding:0 .35rem;color:var(--white);text-decoration:none;white-space:nowrap}
 .cal-rail a{border-bottom:1px solid transparent;transition:color .2s var(--cal-ease),border-color .2s var(--cal-ease)}
 .cal-rail a:is(:hover,:focus-visible){color:var(--orange);border-color:var(--orange);outline:none}
@@ -49,12 +67,17 @@
    sat 8px left of the logo (88vw); on a phone it runs the full width, square-cornered, its words on the edge */
 .cal-sheets{padding:clamp(1rem,3vw,2rem) 0 var(--sp-section)}
 .cal .cal-sheet{width:min(1500px,calc(100% - 2 * var(--edge-x,var(--gutter))),calc((100svh - 10rem) * 1.415));margin:0 auto;padding:clamp(3rem,8vw,6.5rem) 0 0;scroll-margin-top:1rem}
-.cal-page{display:block;border-radius:6px;overflow:hidden;background:#141519;box-shadow:0 50px 110px -40px rgba(0,0,0,.9),0 0 0 1px rgba(246,244,244,.07);cursor:zoom-in}
+.cal-page{display:block;border-radius:var(--r-1);overflow:hidden;background:#141519;box-shadow:0 50px 110px -40px rgba(0,0,0,.9),0 0 0 1px rgba(246,244,244,.07);cursor:zoom-in}
 .cal-sheet figcaption{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:.2rem 1.2rem;padding:1rem .1rem 0}
 .cal-no{font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
 .cal-sheet h2{font-family:var(--font-display);font-weight:600;font-size:var(--fs-h3);line-height:1.1;color:var(--white)}
-.cal-rd{font-size:var(--fs-small);color:var(--gray-light)}
+/* the round the month's page names in its foot, in one line under every page (6.9): what the page says, readable on a
+   phone, where the page's own foot is tiny */
+.cal-rd{font-size:var(--fs-small);color:var(--gray-light);text-wrap:balance}
 .cal-rd b{color:var(--white);font-weight:600;margin-right:.35em}
+.cal-rd-l{margin-right:.55em;font-size:var(--fs-micro);letter-spacing:.12em;text-transform:uppercase;color:var(--orange)}
+.cal-rd.is-done{font-size:var(--fs-micro);letter-spacing:.12em;text-transform:uppercase}
+.cal-nw{white-space:nowrap}
 .cal-ph{grid-column:1 / 4;font-size:var(--fs-micro);letter-spacing:.06em;color:var(--gray)}
 .cal-act{grid-column:4;grid-row:1 / 3;display:flex;align-items:center;gap:1.2rem}
 .cal-dl{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:0 .2rem;color:var(--white);text-decoration:none;font-size:var(--fs-small);border-bottom:1px solid transparent}
@@ -89,14 +112,13 @@
 
 /* ---------------------------------------------------------------- on their way */
 .cal-wait{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem}
-.cal-wait li{aspect-ratio:2400 / 1696;display:flex;flex-direction:column;justify-content:flex-end;gap:.25rem;padding:1.1rem 1.2rem;border:1px dashed rgba(246,244,244,.22);border-radius:6px;
+.cal-wait li{aspect-ratio:2400 / 1696;display:flex;flex-direction:column;justify-content:flex-end;gap:.25rem;padding:1.1rem 1.2rem;border:1px dashed rgba(246,244,244,.22);border-radius:var(--r-1);
   background:linear-gradient(160deg,rgba(246,244,244,.04),rgba(246,244,244,0) 60%)}
 .cal-wait b{font-family:var(--font-display);font-weight:600;font-size:var(--fs-h3);line-height:1.1;color:rgba(246,244,244,.62)}
 .cal-wait li>span:last-child:not(.cal-no){font-size:var(--fs-small);color:var(--gray-light)}
 .cal-wait .cal-no{color:var(--gray)}
 
 /* ---------------------------------------------------------------- the rounds */
-.cal-r{border-top:1px solid rgba(246,244,244,.12)}
 .cal-r li{display:grid;grid-template-columns:7rem minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.1fr) 7rem;align-items:baseline;gap:.2rem 1.2rem;padding:1.05rem 0;border-bottom:1px solid rgba(246,244,244,.12)}
 .cal-r-n{font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
 .cal-r b{font-family:var(--font-display);font-weight:600;font-size:var(--fs-h4);color:var(--white)}
@@ -108,15 +130,18 @@
 /* ---------------------------------------------------------------- the viewer */
 .cal-lb{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0b0c0e;color:var(--white);overflow:hidden}
 .cal-lb::backdrop{background:#0b0c0e}
-.cal-lb-s{position:absolute;inset:0 0 56px;display:flex;align-items:center;justify-content:safe center;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.cal-lb-s{position:absolute;inset:0 0 56px;display:flex;align-items:center;justify-content:safe center;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+  touch-action:pan-x pan-y}
 .cal-lb-s img{display:block;flex:none;max-width:100%;max-height:100%;width:auto;height:auto;user-select:none;-webkit-user-select:none}
 .cal-lb.is-zoom .cal-lb-s{align-items:safe center}
 .cal-lb.is-zoom .cal-lb-s img{max-width:none;max-height:none;cursor:zoom-out}
 .cal-lb:not(.is-zoom) .cal-lb-s img{cursor:zoom-in}
 .cal-lb-bar{position:absolute;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;gap:1.4rem;padding:0 max(1rem,env(safe-area-inset-right,0px)) 0 max(1rem,env(safe-area-inset-left,0px));
   background:#101114;border-top:1px solid rgba(246,244,244,.1)}
-.cal-lb-c{margin-right:auto;font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.cal-lb-x,.cal-lb-n{position:absolute;width:48px;height:48px;border:0;border-radius:8px;background:rgba(11,12,14,.55);color:var(--white);cursor:pointer}
+/* the viewer's label: the page's number and its name, wrapping onto two lines rather than cut ("FEBRU...", 6.9) */
+.cal-lb-c{margin-right:auto;min-width:0;font-family:var(--font-mono);font-size:var(--fs-micro);line-height:1.35;letter-spacing:.14em;text-transform:uppercase}
+.cal-lb-c span{white-space:nowrap}
+.cal-lb-x,.cal-lb-n{position:absolute;width:48px;height:48px;border:0;border-radius:var(--r-2);background:rgba(11,12,14,.55);color:var(--white);cursor:pointer}
 .cal-lb-x{top:max(.6rem,env(safe-area-inset-top,0px));right:.6rem}
 .cal-lb-x::before,.cal-lb-x::after{content:"";position:absolute;left:14px;top:23px;width:20px;height:1.6px;background:currentColor;transform:rotate(45deg)}
 .cal-lb-x::after{transform:rotate(-45deg)}
@@ -132,9 +157,17 @@
   .cal-open{padding-top:clamp(6rem,14vh,8rem);min-height:0}
   .cal-open-in{grid-template-columns:minmax(0,1fr)}
   .cal-open-sheet{transform:none}
-  .cal-rail{margin-left:calc(-1 * var(--gutter));margin-right:calc(-1 * var(--gutter));overflow-x:auto;scrollbar-width:none}
+  /* the months slide sideways (6.8): each comes to rest with its words on the page's edge, and the line fades out where
+     more months follow (at the right at first, at both ends in between; v4-calendar.js sets which) */
+  .cal-rail{margin-left:calc(-1 * var(--gutter));margin-right:calc(-1 * var(--gutter));overflow-x:auto;scrollbar-width:none;
+    scroll-snap-type:x proximity;scroll-padding-inline:calc(var(--gutter) - .35rem);
+    -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 3.5rem),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 3.5rem),transparent)}
+  .cal-rail.is-mid{-webkit-mask-image:linear-gradient(90deg,transparent,#000 2.5rem,#000 calc(100% - 3.5rem),transparent);mask-image:linear-gradient(90deg,transparent,#000 2.5rem,#000 calc(100% - 3.5rem),transparent)}
+  .cal-rail.is-end{-webkit-mask-image:linear-gradient(90deg,transparent,#000 2.5rem);mask-image:linear-gradient(90deg,transparent,#000 2.5rem)}
+  .cal-rail.is-all{-webkit-mask-image:none;mask-image:none}
   .cal-rail::-webkit-scrollbar{display:none}
-  .cal-rail ol{justify-content:flex-start;gap:.9rem;padding:0 var(--gutter);width:max-content}
+  .cal-rail ol{justify-content:flex-start;gap:.9rem;margin:0;padding:0 calc(var(--gutter) - .35rem);width:max-content}
+  .cal-rail li{scroll-snap-align:start}
   .cal-r li{grid-template-columns:minmax(0,1fr) auto}
   .cal-r-n{grid-column:1 / 3}
   .cal-r-c{grid-column:1}
@@ -151,6 +184,8 @@
   .cal-act{grid-column:1 / 3;grid-row:auto;gap:1.6rem}
   .cal-cta :is(.btn-solid,.btn-lines){flex:1 1 100%;justify-content:center;text-align:center}
   .cal-lb-n{top:auto;bottom:64px}
+  /* the countries wait for the full table at the end, so the rounds at a glance and each page's round stay on one line */
+  .cal-g-c,.cal-rd-c{display:none}
 }
 @media (prefers-reduced-motion:reduce){
   .cal-open-sheet{transform:none;transition:none}

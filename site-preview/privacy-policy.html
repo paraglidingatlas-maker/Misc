@@ -81,11 +81,73 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/dm-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css?v=1f73ef11">
-<link rel="stylesheet" href="styles.css?v=0f20df0d">
-<link rel="stylesheet" href="assets/v4/v2.css?v=bc2f01e8">
-<link rel="stylesheet" href="policies.css?v=255207ee">
+<link rel="stylesheet" href="styles.css?v=1801ed60">
+<link rel="stylesheet" href="assets/v4/v2.css?v=bb99878b">
+<link rel="stylesheet" href="policies.css?v=5ef7cc87">
+<!--v4p:polish--><style>html.v4-toc .pol-toc::after{content:"";position:absolute;left:-2px;top:0;width:2px;height:var(--f,0px);background:var(--orange);box-shadow:0 0 10px rgba(255,117,23,.5)}html.v4-toc .pol-toc a{transition:color .3s var(--ease)}html.v4-toc .pol-toc a.done{color:var(--gray-light)}html.v4-toc .pol-toc a.on{color:var(--white)}@media (max-width:59.99rem){html.v4-toc .pol-toc::after{display:none}}</style><script>(function () {
+  var d = document, html = d.documentElement;
+  /* below 60rem the list folds into "On this page · N sections" (policies.css): the class is set here, in the head,
+     before the page paints, so the long list never shows and then shuts; without this script the list stays open */
+  html.classList.add('v4-tocc');
+  function fold(toc, open) {
+    toc.classList.toggle('is-open', open);
+    var b = toc.querySelector('.pol-toc-b');
+    if (b) b.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  d.addEventListener('click', function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var b = t.closest('.pol-toc-b');
+    if (b) { fold(b.closest('.pol-toc'), !b.closest('.pol-toc').classList.contains('is-open')); return; }
+    /* a section picked from the open list: the list folds first, so the page lands on the section and not a list's
+       height above it */
+    var a = t.closest('.pol-toc a[href^="#"]');
+    if (a && a.closest('.pol-toc').classList.contains('is-open')) fold(a.closest('.pol-toc'), false);
+    /* Print / Save as PDF (the side column, the agreement): the browser's print, which offers Save as PDF */
+    if (t.closest('[data-print]')) { e.preventDefault(); window.print(); }
+  });
+  d.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var toc = d.querySelector('.pol-toc.is-open');
+    if (toc && toc.contains(d.activeElement)) { fold(toc, false); toc.querySelector('.pol-toc-b').focus(); }
+  });
+  function ready(f) { if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', f); else f(); }
+  ready(function () {
+    var toc = d.querySelector('.pol-toc'), body = d.querySelector('.pol-body');
+    var links = toc ? [].slice.call(toc.querySelectorAll('a[href^="#"]')) : [];
+    var heads = links.map(function (a) { return d.getElementById(a.getAttribute('href').slice(1)); });
+    if (!body || !links.length || heads.some(function (h) { return !h; })) return;
+    html.classList.add('v4-toc');
+    var raf = 0, cur = -2;
+    function tick() {
+      raf = 0;
+      var line = window.innerHeight * 0.35, i = -1, tops = heads.map(function (h) { return h.getBoundingClientRect().top; });
+      tops.forEach(function (tp, k) { if (tp <= line) i = k; });
+      var bb = body.getBoundingClientRect(), f;
+      if (i < 0) {
+        f = links[0].offsetTop * Math.min(1, Math.max(0, (line - bb.top) / Math.max(1, tops[0] - bb.top)));
+      } else {
+        var end = i + 1 < tops.length ? tops[i + 1] : bb.bottom;
+        var fr = Math.min(1, Math.max(0, (line - tops[i]) / Math.max(1, end - tops[i])));
+        var a = links[i], nx = links[i + 1];
+        f = a.offsetTop + fr * ((nx ? nx.offsetTop : toc.offsetHeight) - a.offsetTop);
+      }
+      toc.style.setProperty('--f', f.toFixed(1) + 'px');
+      if (i !== cur) {
+        links.forEach(function (a, k) {
+          a.classList.toggle('on', k === i); a.classList.toggle('done', k < i);
+          if (k === i) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+        });
+        cur = i;
+      }
+    }
+    window.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
+    window.addEventListener('resize', function () { if (!raf) raf = requestAnimationFrame(tick); });
+    tick();
+  });
+})();</script><!--/v4p:polish-->
 <!-- site-schema -->
 <script type="application/ld+json">
 {
@@ -138,8 +200,8 @@ setTimeout(show,500)})();</script><!--/v4ld-->
  ]
 }
 </script>
-<!-- /site-schema --><script src="assets/v4/v2.js?v=65d2113c"></script>
-<script src="assets/v4/v2-immersive.js?v=edb42602"></script>
+<!-- /site-schema --><script defer src="assets/v4/v2.js?v=f83a077a"></script>
+<script src="assets/v4/v2-immersive.js?v=5241f4af"></script>
 <!-- app --><link rel="manifest" href="assets/v4/manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -187,6 +249,8 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <div class="pol-wrap">
   <nav class="pol-toc" aria-label="On this page">
     <h2>On This Page</h2>
+    <button type="button" class="pol-toc-b" aria-expanded="false" aria-controls="pol-toc-l"><span>On this page</span><span class="pol-toc-n"><span aria-hidden="true">&middot; </span>10 sections</span></button>
+    <div class="pol-toc-l" id="pol-toc-l">
     <a href="#intro">Introduction</a>
     <a href="#collect">What we collect</a>
     <a href="#why">Why we use it, and our legal basis</a>
@@ -197,6 +261,7 @@ setTimeout(show,500)})();</script><!--/v4ld-->
     <a href="#security">Security</a>
     <a href="#children">Children</a>
     <a href="#changes">Changes</a>
+    </div>
   </nav>
   <div class="pol-body">
 
@@ -218,25 +283,25 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <div class="pol-tablewrap">
 <table>
 <tr><th>Purpose</th><th>Data</th><th>Legal basis</th></tr>
-<tr><td>Replying to your enquiry</td><td>Contact details, what you told us</td><td>Steps taken at your request before a contract</td></tr>
-<tr><td>Running your booking</td><td>Booking and travel data</td><td>Performance of a contract</td></tr>
-<tr><td>Keeping you safe on the trip, including in an emergency</td><td>Emergency contact, insurance, relevant medical information</td><td>Your explicit consent, and protection of vital interests in an emergency</td></tr>
-<tr><td>Meeting accounting and tax obligations</td><td>Transaction records</td><td>Legal obligation under Norwegian law</td></tr>
-<tr><td>Sending the newsletter</td><td>Name, email</td><td>Consent, withdrawable at any time</td></tr>
+<tr><td data-l="Purpose">Replying to your enquiry</td><td data-l="Data">Contact details, what you told us</td><td data-l="Legal basis">Steps taken at your request before a contract</td></tr>
+<tr><td data-l="Purpose">Running your booking</td><td data-l="Data">Booking and travel data</td><td data-l="Legal basis">Performance of a contract</td></tr>
+<tr><td data-l="Purpose">Keeping you safe on the trip, including in an emergency</td><td data-l="Data">Emergency contact, insurance, relevant medical information</td><td data-l="Legal basis">Your explicit consent, and protection of vital interests in an emergency</td></tr>
+<tr><td data-l="Purpose">Meeting accounting and tax obligations</td><td data-l="Data">Transaction records</td><td data-l="Legal basis">Legal obligation under Norwegian law</td></tr>
+<tr><td data-l="Purpose">Sending the newsletter</td><td data-l="Data">Name, email</td><td data-l="Legal basis">Consent, withdrawable at any time</td></tr>
 </table>
 </div>
 <p>Health information is a special category of data under the GDPR. We ask for it only where it genuinely affects your safety in the air or a rescue, we keep it to the people who need it, and we delete it after the trip unless you ask us to keep it for a future booking.</p>
 
 <h2 id="third">4. Who Else Is Involved</h2>
-<p>These are the third parties whose infrastructure this site actually uses. We have checked this list against the site's own code rather than assuming it.</p>
+<p>These are the third parties whose infrastructure this site actually uses. We have checked this list against the site’s own code rather than assuming it.</p>
 <div class="pol-tablewrap">
 <table>
 <tr><th>Service</th><th>What it does</th><th>What reaches them</th></tr>
-<tr><td>GitHub Pages (Microsoft)</td><td>Hosts the site</td><td>IP address and request details, in server logs</td></tr>
-<tr><td>YouTube, in privacy enhanced mode</td><td>Episode video players</td><td>IP address for the thumbnail. Nothing further unless you press play</td></tr>
-<tr><td>Cloudflare Workers</td><td>Fetches the podcast feed so the episode library can show durations</td><td>IP address of the request</td></tr>
-<tr><td>Google Calendar and WhatsApp</td><td>Only if you click "Book a Call" or the WhatsApp link</td><td>Whatever those services collect once you arrive there</td></tr>
-<tr><td>Typeform</td><td>Runs the correction report form, and only if you click "Report it here" on the Corrections page</td><td>Whatever you type into that form, plus your IP address and request details</td></tr>
+<tr><td data-l="Service">GitHub Pages (Microsoft)</td><td data-l="What it does">Hosts the site</td><td data-l="What reaches them">IP address and request details, in server logs</td></tr>
+<tr><td data-l="Service">YouTube, in privacy enhanced mode</td><td data-l="What it does">Episode video players</td><td data-l="What reaches them">IP address for the thumbnail. Nothing further unless you press play</td></tr>
+<tr><td data-l="Service">Cloudflare Workers</td><td data-l="What it does">Fetches the podcast feed so the episode library can show durations</td><td data-l="What reaches them">IP address of the request</td></tr>
+<tr><td data-l="Service">Google Calendar and WhatsApp</td><td data-l="What it does">Only if you click “Book a Call” or the WhatsApp link</td><td data-l="What reaches them">Whatever those services collect once you arrive there</td></tr>
+<tr><td data-l="Service">Typeform</td><td data-l="What it does">Runs the correction report form, and only if you click “Report a correction” on the Corrections page</td><td data-l="What reaches them">Whatever you type into that form, plus your IP address and request details</td></tr>
 </table>
 </div>
 <p>The correction form is not part of this site. It is hosted by Typeform, which contracts through TYPEFORM, S.L. in Barcelona, Spain. Its data processing terms also name affiliated companies in the United States, the United Kingdom and Germany, so we will not tell you that a correction you submit stays inside the EEA, because we have not verified that it does. If you would rather not use it, email the correction to us instead and it reaches the same person.</p>
@@ -251,14 +316,14 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 </ul>
 
 <h2 id="transfers">6. Transfers Outside The EEA</h2>
-<p>Some of the providers above are based in the United States. Where personal data is transferred outside the EEA, we rely on the European Commission's Standard Contractual Clauses and, where it applies, the EU-US Data Privacy Framework.</p>
+<p>Some of the providers above are based in the United States. Where personal data is transferred outside the EEA, we rely on the European Commission’s Standard Contractual Clauses and, where it applies, the EU-US Data Privacy Framework.</p>
 
 <h2 id="rights">7. Your Rights</h2>
 <p>Under the GDPR you can ask us to give you a copy of your data, correct it, delete it, restrict how we use it, or send it to you in a portable format. You can object to processing based on legitimate interests, and you can withdraw consent at any time without affecting what we did before you withdrew it.</p>
 <p>Email <a href="mailto:aninder@paraglidingatlas.com">aninder@paraglidingatlas.com</a> and we will respond within one month. If you are not satisfied, you can complain to the Norwegian Data Protection Authority, Datatilsynet, or to the supervisory authority in the EEA country where you live.</p>
 
 <h2 id="security">8. Security</h2>
-<p>The site is served over HTTPS. Booking correspondence is held in business email and cloud storage accounts protected by two factor authentication, and is shared only with the people running your trip.</p>
+<p>The site is served over HTTPS. Booking correspondence is held in business email and cloud storage accounts protected by two-factor authentication, and is shared only with the people running your trip.</p>
 
 <h2 id="children">9. Children</h2>
 <p>This site is not aimed at children, and we do not knowingly collect data from anyone under 16. Participants under 18 need the consent of a parent or guardian, who must also provide the emergency contact and medical information.</p>
@@ -271,9 +336,25 @@ setTimeout(show,500)})();</script><!--/v4ld-->
   <p>Paragliding Atlas, Olav Troviks Vei M 68, Oslo, Norway. Email <a href="mailto:aninder@paraglidingatlas.com">aninder@paraglidingatlas.com</a>.</p>
 </div>
   </div>
+  <!--v4p:side--><aside class="pol-side" aria-label="This document">
+    <dl class="pol-facts">
+      <div><dt>Last updated</dt><dd>11 September 2026</dd></div>
+      <div><dt>Contact</dt><dd><a href="mailto:aninder@paraglidingatlas.com">aninder@paraglidingatlas.com</a></dd></div>
+    </dl>
+    <button type="button" class="btn-lines pol-print" data-print>Print / Save as PDF</button>
+    <nav class="pol-docs" aria-label="Policies">
+      <h2>Policies</h2>
+      <a href="terms.html">Terms</a>
+      <a href="privacy-policy.html" aria-current="page">Privacy</a>
+      <a href="cookie-policy.html">Cookies</a>
+      <a href="participant-agreement.html">Participant Agreement</a>
+      <a href="safety-and-disclosure.html">Safety &amp; Disclosure</a>
+      <a href="corrections.html">Corrections</a>
+    </nav>
+  </aside><!--/v4p:side-->
 </div>
 
-<section class="v4-next"><div class="v4-next-in"><span class="kit-kicker">Ready To Touch The Sky With Glory?</span><a class="v4-next-a" href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a free <span class="v4-nw">30-minute</span>, no obligation virtual call <i aria-hidden="true">&rarr;</i></a></div></section>
+<section class="v4-next"><div class="v4-next-in"><span class="kit-kicker">Ready To Touch The Sky With Glory?</span><a class="v4-next-a" href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Book a free <span class="v4-nw">30-minute</span>, no obligation virtual <span class="v4-nw">call&nbsp;<i aria-hidden="true">&rarr;</i></span></a></div></section>
 </main>
 </div><!-- /.page-wrap -->
 

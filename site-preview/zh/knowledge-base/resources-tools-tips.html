@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<!--v4ld--><style>.v4ld{position:fixed;inset:0;z-index:2147483000;color:#f6f4f4;opacity:0;transition:opacity .3s cubic-bezier(.16,1,.3,1)}.v4ld.on{opacity:1}.v4ld svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.v4ld-a,.v4ld-b{position:absolute;left:0;right:0;background:#141519;transition:transform .75s cubic-bezier(.16,1,.3,1)}.v4ld-a{top:0}.v4ld-b{bottom:0}.v4ld.open .v4ld-a{transform:translateY(-101%)}.v4ld.open .v4ld-b{transform:translateY(101%)}.v4ld svg,.v4ld-n,.v4ld-p,.v4ld-w{transition:opacity .35s}.v4ld.open svg,.v4ld.open .v4ld-n,.v4ld.open .v4ld-p,.v4ld.open .v4ld-w{opacity:0}.v4ld-n{position:absolute;left:0;right:0;top:27%;text-align:center;padding:0 16px;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.5em;text-indent:.5em;text-transform:uppercase}.v4ld-n small{display:block;margin-top:1.1em;font-size:10px;letter-spacing:.32em;text-indent:.32em;color:#8d8c92}.v4ld-p{position:absolute;font:11px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;color:#c9c7cc;transform:translate(10px,-170%);font-variant-numeric:tabular-nums;white-space:nowrap}.v4ld-p i{font-style:normal;color:#8d8c92}.v4ld-w{position:absolute;left:0;right:0;top:12%;text-align:center;font:800 min(25vw,23rem)/1 Poppins,system-ui,sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(246,244,244,.32);white-space:nowrap}.v4ld-n{text-wrap:balance}@media (max-width:700px){.v4ld-w{top:18%}.v4ld-n{letter-spacing:.3em;text-indent:.3em}.v4ld-n small{letter-spacing:.2em;text-indent:.2em}}</style><script type="application/json" id="v4ld-c">{"k":"page","n":"飞滑翔伞时如何保持冷静专注？"}</script><script>(function(){var d=document,w=window,C=JSON.parse(d.getElementById("v4ld-c").textContent);
+try{if(sessionStorage.getItem("v4ld"))return}catch(e){}
+var ready=false,tR=0,fi=null,el,t0,tl,raf=0,P=0,Pr=-1,reduce=w.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function go(){if(!ready){ready=true;tR=performance.now()}}
+function first(){var a=d.body?d.body.querySelectorAll("img,video[poster]"):[];for(var i=0;i<a.length;i++){var x=a[i];if(x.closest("nav")||(x.tagName=="IMG"&&x.loading=="lazy"))continue;return x}return null}
+function watch(){if(watch.on||d.readyState=="loading")return;watch.on=1;var x=first();if(!x){go();return}
+ if(x.tagName=="VIDEO"){fi=new Image();fi.src=x.poster}else fi=x;
+ if(fi.decode)fi.decode().then(go,go);else if(fi.complete)go();else{fi.addEventListener("load",go);fi.addEventListener("error",go)}}
+d.addEventListener("readystatechange",watch);w.addEventListener("load",go);watch();
+function share(){var im=d.images,n=0,k=0;for(var i=0;i<im.length;i++){if(im[i].loading=="lazy")continue;n++;if(im[i].complete)k++}
+ var f=d.fonts&&d.fonts.status=="loaded"?1:0;return Math.min(.9,(k+f+(d.readyState!="loading"?1:0))/(n+2))}
+function ns(t,a){var e=d.createElementNS("http://www.w3.org/2000/svg",t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function show(){if(ready)return;try{sessionStorage.setItem("v4ld","1")}catch(e){}
+ el=d.createElement("div");el.className="v4ld";el.setAttribute("role","status");el.setAttribute("aria-label","Loading");
+ var W=1000,H=600,s=ns("svg",{viewBox:"0 0 1000 600",preserveAspectRatio:"none","aria-hidden":"true"}),line,len=0,cols=[],tipY=360,x0=0,x1=1000;
+ if(C.k=="trip"){var pts=C.r||[],dd="";if(pts.length){for(var i=0;i<pts.length;i++)dd+=(i?"L":"M")+(i/(pts.length-1)*1000).toFixed(1)+" "+(400-pts[i]*150).toFixed(1)}else dd="M0 360L1000 360";
+  line=ns("path",{d:dd,fill:"none",stroke:"#ff7517","stroke-width":"1.2","stroke-linejoin":"round"});s.appendChild(line)}
+ else if(C.k=="home"){tipY=560;x0=50;x1=950;s.appendChild(ns("line",{x1:50,y1:560,x2:950,y2:560,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  line=ns("line",{x1:50,y1:560,x2:50,y2:560,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ else if(C.k=="listen"){tipY=520;x0=60;x1=940;s.appendChild(ns("line",{x1:60,y1:520,x2:940,y2:520,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  (C.c||[]).forEach(function(c){var l=ns("line",{x1:60+c[0]*880,x2:60+c[0]*880,y1:520,y2:520,stroke:"#ff7517","stroke-width":"1.2","vector-effect":"non-scaling-stroke"});l._h=c[1];l._x=60+c[0]*880;s.appendChild(l);cols.push(l)})}
+ else{tipY=360;x0=300;x1=700;line=ns("line",{x1:300,y1:360,x2:300,y2:360,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ var cut=(C.k=="trip"?400:tipY)/6,A=d.createElement("div"),B=d.createElement("div");A.className="v4ld-a";B.className="v4ld-b";A.style.height=cut+"%";B.style.height=(100-cut)+"%";el.appendChild(A);el.appendChild(B);
+ el.appendChild(s);
+ if(C.k=="home"&&C.w){var wd=d.createElement("div");wd.className="v4ld-w";wd.setAttribute("aria-hidden","true");wd.textContent=C.w;el.appendChild(wd)}
+ var nm=d.createElement("div");nm.className="v4ld-n";nm.textContent=C.n;if(C.f){var sm=d.createElement("small");sm.textContent=C.f;nm.appendChild(sm)}if(C.k!="home")el.appendChild(nm);
+ var pc=d.createElement("div");pc.className="v4ld-p";pc.setAttribute("aria-hidden","true");el.appendChild(pc);
+ (d.body||d.documentElement).appendChild(el);if(line&&line.getTotalLength&&C.k=="trip"){len=line.getTotalLength();line.style.strokeDasharray=len;line.style.strokeDashoffset=len}
+ el.addEventListener("click",out);requestAnimationFrame(function(){el.classList.add("on")});t0=tl=performance.now();
+ function frame(now){var t=now-t0,k=0,x;
+  if(!ready&&fi&&fi.complete&&fi.naturalWidth)go();
+  if(!ready){var a=Math.max(share(),.9*(1-Math.exp(-t/700)));P=reduce?a:P+(a-P)*(1-Math.exp(-Math.max(0,now-tl)/120))}
+  else{if(Pr<0)Pr=P;k=Math.min(1,Math.max(0,(now-tR)/300));P=reduce||k>=1?1:Pr+(1-Pr)*(1-Math.pow(1-k,3))}
+  tl=now;
+  if(C.k=="trip"){line.style.strokeDashoffset=(len*(1-P)).toFixed(1);var pt=line.getPointAtLength(len*P);x=pt.x;tipY=pt.y}
+  else if(C.k=="listen"){x=x0+(x1-x0)*P;cols.forEach(function(l){var k=Math.max(0,Math.min(1,(x-l._x)/80));l.setAttribute("y2",(520-l._h*170*(1-Math.pow(1-k,3))).toFixed(1))})}
+  else{x=x0+(x1-x0)*P;line.setAttribute("x2",x.toFixed(1))}
+  pc.style.left="min("+(x/10)+"%,calc(100% - 3.5rem))";pc.style.top=(tipY/6)+"%";pc.innerHTML=Math.round(P*100)+"<i>%</i>";
+  if((ready&&k>=1)||t>1500){out();return}raf=requestAnimationFrame(frame)}
+ raf=requestAnimationFrame(frame)}
+function out(){if(!el||el._out)return;el._out=1;cancelAnimationFrame(raf);
+ if(reduce)el.classList.remove("on");else el.classList.add("open");setTimeout(function(){if(el&&el.parentNode)el.parentNode.removeChild(el)},reduce?350:850)}
+setTimeout(show,500)})();</script><!--/v4ld-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>滑翔伞心态、拍摄与测评 | Paragliding Atlas</title>
+<meta name="description" content="在滑翔伞运动中保持冷静与专注：呼吸、应对无益的念头和飞行前惯例，还有阅读伞翼测评和拍摄自己的飞行。">
+<link rel="canonical" href="https://paraglidingatlas.com/zh/knowledge-base/resources-tools-tips.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="飞滑翔伞时如何保持冷静专注？">
+<meta property="og:description" content="在滑翔伞运动中保持冷静与专注：呼吸、应对无益的念头和飞行前惯例，还有阅读伞翼测评和拍摄自己的飞行。">
+<meta property="og:image" content="https://paraglidingatlas.com/assets/images/kb-resources-tools-tips.jpg">
+<meta property="og:url" content="https://paraglidingatlas.com/zh/knowledge-base/resources-tools-tips.html">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://paraglidingatlas.com/knowledge-base/resources-tools-tips.html#webpage",
+  "name": "How Do I Stay Calm and Focused When Paragliding?",
+  "url": "https://paraglidingatlas.com/zh/knowledge-base/resources-tools-tips.html",
+  "description": "Stay calm and focused when paragliding: breathing, handling unhelpful thoughts and pre-flight routines, plus reading wing reviews and filming your flights.",
+  "image": "https://paraglidingatlas.com/assets/images/kb-resources-tools-tips.jpg",
+  "isPartOf": {
+    "@id": "https://paraglidingatlas.com/#website"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "url": "https://paraglidingatlas.com/episodes/ziad-bassil-finest-paragliding-reviews-superpower-of.html",
+        "name": "Ziad Bassil : Finest Paragliding Reviews & Superpower of Changing Wings as A Human"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "url": "https://paraglidingatlas.com/episodes/the-art-of-capturing-human-flight-jake-holland-s-guide-to.html",
+        "name": "The Art of Capturing Human Flight | Jake Holland's Guide to Filming Passion Projects in Paragliding"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "url": "https://paraglidingatlas.com/episodes/flying-filming-1-benjamin-jordan.html",
+        "name": "Flying & Filming 1 : Benjamin Jordan"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "url": "https://paraglidingatlas.com/episodes/flying-filming-2-benjamin-kellet.html",
+        "name": "Flying & Filming 2 : Benjamin Kellet"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "url": "https://paraglidingatlas.com/episodes/flying-filming-3-andreas-lattner.html",
+        "name": "Flying & Filming 3 : Andreas Lattner (hochzwei.media)"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "url": "https://paraglidingatlas.com/episodes/science-backed-pre-flight-rituals.html",
+        "name": "Science Backed Pre Flight Rituals to Unlock Laser Sharp Paragliding Clarity: On Demand"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "url": "https://paraglidingatlas.com/episodes/the-silent-mind-in-screaming-winds-unlocking-peak-focus-to.html",
+        "name": "The Silent Mind In Screaming Winds : Unlocking Peak Focus To Attain Flow State In Paragliding"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "url": "https://paraglidingatlas.com/episodes/sports-psychology-for-paragliding-train-your-mind-to-fly.html",
+        "name": "Sports Psychology for Paragliding: Train Your Mind to Fly Better with Yvonne Dathe"
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "url": "https://paraglidingatlas.com/episodes/mastering-the-unknown-neuroscience-of-crisis-management.html",
+        "name": "Mastering the Unknown: Neuroscience of Crisis Management & Neuroplasticity Training"
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "url": "https://paraglidingatlas.com/episodes/ashutosh-chopra-identifying-passion-vs-obsession-an.html",
+        "name": "Ashutosh Chopra: Identifying Passion Vs Obsession: An Aviator’s Approach to Overcoming Adversity, Rebuilding Trust and Finding Joy in the Skies"
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "url": "https://paraglidingatlas.com/episodes/ama-1.html",
+        "name": "AMA #1"
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+  },
+  "inLanguage": "zh-Hans",
+  "dateModified": "2026-09-25"
+}
+</script>
+<link rel="icon" type="image/png" href="../../assets/v4/img/favicon-96.png">
+<link rel="apple-touch-icon" href="../../assets/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#141519">
+<link rel="alternate" type="application/rss+xml" title="Paragliding Atlas播客" href="https://anchor.fm/s/ed1344d8/podcast/rss">
+<link rel="preload" href="../../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/dm-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts.css?v=1f73ef11">
+<link rel="stylesheet" href="../../styles.css?v=1801ed60">
+<link rel="stylesheet" href="../../assets/v4/v2.css?v=bb99878b"><!--v4u-css--><style>@media (max-width:760px){html [data-v2="kb"] #episodes{padding-top:var(--sp-4);padding-bottom:var(--sp-4)}html [data-v2="kb"] #episodes .k-head{margin-bottom:var(--sp-3)}html [data-v2="kb"] #episodes .ep-grid{display:flex;gap:.75rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0 calc(-1 * clamp(1.5rem,5vw,4rem));padding:0 clamp(1.5rem,5vw,4rem) .25rem;scroll-padding-inline:clamp(1.5rem,5vw,4rem)}html [data-v2="kb"] #episodes .ep-grid::-webkit-scrollbar{display:none}html [data-v2="kb"] #episodes .ep-tile{flex:0 0 min(78vw,20rem);scroll-snap-align:start;grid-template-columns:7.5rem minmax(0,1fr);grid-template-rows:auto 1fr auto;padding:.6rem;row-gap:.25rem}html [data-v2="kb"] #episodes .ep-tile .ep-th{grid-row:1 / 4}html [data-v2="kb"] #episodes .ep-tile :is(.ep-stamp,.ep-foot){padding:0;min-height:0;border:0}html [data-v2="kb"] #episodes .ep-tile .ep-tile-body{padding:0}html [data-v2="kb"] #episodes .ep-tile .ep-tile-title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden}html [data-v2="kb"] #episodes .ep-tile .ep-tile-guest{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}html .v4u-jump{position:sticky;top:0;z-index:15;background:rgba(20,21,25,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}html .v4u-jump .dst-jump-in{display:flex;align-items:center;gap:.2rem;overflow-x:auto;padding:0 var(--edge-x);scrollbar-width:none;-webkit-overflow-scrolling:touch}html .v4u-jump .dst-jump-in::-webkit-scrollbar{display:none}html .v4u-jump a{white-space:nowrap;color:var(--gray-light);text-decoration:none;font-size:.86rem;padding:1rem .95rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}html .v4u-jump a:first-child{padding-left:0}html .v4u-jump a:hover,html .v4u-jump a:focus-visible{color:var(--white);border-bottom-color:var(--orange)}@media (pointer:coarse){html .v4u-jump a{min-height:44px;display:inline-flex;align-items:center}}html [data-v2="kb"] :is(.k-sec,.band-fig){scroll-margin-top:3.75rem}html [data-v2="kb"] :is(.faq-r details p,.k-more p,.band .short,.check p,.k-hero p){font-size:var(--fs-body);max-width:31rem}html [data-v2="kb"] .bd-src{max-width:28rem}@media (max-width:760px){html body :is(.band .chips a,.band .chips .lab,.bf-q .cap,.ep-tile .ep-foot,.cardx .n,.ep-audio){font-size:var(--fs-micro)}}</style><!--/v4u-css-->
+<style> and body,
+  and replaces the episode grid with the freshly generated one so episodes stay current.
+-->
+<style>
+
+  .cat-hero{padding:clamp(3.5rem,8vw,5.5rem) clamp(1.5rem,5vw,4rem) clamp(2.5rem,6vw,3.5rem);background:var(--bg);}
+  .breadcrumb{color:var(--gray);font-size:0.8rem;margin-bottom:1.2rem;}
+  .breadcrumb a{color:var(--gray-light);text-decoration:none;}
+  .breadcrumb a:hover{color:var(--orange);}
+  .cat-hero h1{font-family:var(--font-display);font-weight:800;font-size:clamp(1.9rem,4vw,2.8rem);color:var(--white);margin-bottom:1rem;}
+  .cat-hero p{color:var(--gray-light);line-height:1.7;max-width:700px;margin-bottom:1.5rem;}
+  .point-row{display:flex;flex-wrap:wrap;gap:1.5rem;}
+  .point-row span{color:var(--gray-light);font-size:0.82rem;position:relative;padding-left:1rem;}
+  .point-row span::before{content:"▸";position:absolute;left:0;color:var(--orange);}
+  .ep-body{padding:0 clamp(1.5rem,5vw,4rem) clamp(4rem,9vw,6rem);background:var(--bg);}
+  /* Series page figures. Real counts, computed at build time from the episodes
+     actually on the page, so they cannot drift from what is shown below them. */
+  .ep-stats{display:flex;gap:2rem;flex-wrap:wrap;padding:0.85rem 0;margin:0 0 1.2rem;
+    border-top:1px solid rgba(180,180,180,0.16);border-bottom:1px solid rgba(180,180,180,0.16);}
+  .ep-stats span{color:var(--gray);font-size:0.78rem;}
+  .ep-stats b{color:var(--white);font-family:var(--font-display);font-weight:600;
+    font-size:0.95rem;margin-right:0.35rem;font-variant-numeric:tabular-nums;}
+
+  /* The tile. It replaced a flat #8a1c1c gradient box that carried a title and a
+     guest and nothing else, while the data behind it held a still, a runtime and
+     a chapter count. The red was not in the palette either. */
+  .ep-grid{display:grid;grid-template-columns:repeat(auto-fill, minmax(278px, 1fr));gap:1.3rem;max-width:1300px;margin:0 auto;}
+  .ep-tile{
+    display:flex;flex-direction:column;position:relative;cursor:pointer;text-decoration:none;
+    background:var(--card);border:1px solid rgba(180,180,180,0.22);
+    transition:border-color 0.2s ease, var(--t-press);
+  }
+  /* The rise and the brackets are shared: see Feedback in styles.css. */
+  .ep-tile:hover{border-color:rgba(255,117,23,0.45);}
+  .ep-tile::before{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;z-index:4;
+    border-top:2px solid var(--orange);border-left:2px solid var(--orange);}
+  .ep-stamp{display:flex;justify-content:space-between;padding:0.42rem 1rem;font-size:0.6rem;
+    letter-spacing:0.11em;text-transform:uppercase;color:var(--gray);font-variant-numeric:tabular-nums;}
+  .ep-stamp i{font-style:normal;}
+  .ep-th{display:block;position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;
+    border-top:1px solid rgba(180,180,180,0.16);border-bottom:1px solid rgba(180,180,180,0.16);}
+  .ep-th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+  /* Eight episodes were never filmed and carry the placeholder artwork. Labelling
+     them stops that placeholder reading as an image that failed to load. */
+  .ep-audio{position:absolute;z-index:3;top:0.6rem;right:0.6rem;font-size:0.55rem;letter-spacing:0.11em;
+    text-transform:uppercase;color:var(--gray-light);background:rgba(12,13,16,0.8);
+    border:1px solid rgba(180,180,180,0.16);padding:0.16rem 0.4rem;}
+  .ep-tile-body{display:block;padding:0.85rem 1rem 0.7rem;flex:1;}
+  /* Clamped to two lines: titles on this site run from 30 to 133 characters, and
+     without this one card in a row is twice the height of its neighbour. */
+  .ep-tile-title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+    font-family:var(--font-display);font-weight:600;font-size:0.88rem;color:var(--white);line-height:1.32;}
+  .ep-tile-guest{display:block;color:var(--gray-light);font-size:0.78rem;margin-top:0.3rem;}
+  .ep-foot{display:flex;justify-content:space-between;align-items:center;padding:0.5rem 1rem 0.8rem;
+    color:var(--gray);font-size:0.72rem;margin-top:auto;}
+  .ep-foot .dim{opacity:0.55;}
+  .ep-foot i{font-style:normal;color:var(--orange);display:inline-flex;transition:transform 0.18s ease;}
+  .ep-foot i svg{width:14px;height:14px;}
+  .ep-tile:hover .ep-foot i{transform:scale(1.15);}
+  .ep-empty{background:var(--card);border:1px solid rgba(255,117,23,0.2);border-left:3px solid var(--orange);padding:2rem;max-width:1300px;margin:0 auto;color:var(--gray-light);font-size:0.92rem;}
+
+  .cat-hero .kicker{display:block;font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:0.9rem;}
+  .kb-ed,.kb-take,.kb-faq{padding:0 clamp(1.5rem,5vw,4rem);background:var(--bg);}
+  .kb-ed{padding-bottom:clamp(2rem,5vw,3rem);}
+  .kb-ed h2,.kb-take h2,.kb-faq h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.25rem,2.4vw,1.6rem);
+    color:var(--white);max-width:760px;margin:0 0 1rem;}
+  .kb-ed p{color:var(--gray-light);line-height:1.75;font-size:0.98rem;max-width:760px;margin:0 0 1.1rem;}
+  .kb-take{padding-bottom:clamp(3rem,7vw,4.5rem);}
+  .kb-take ol{list-style:none;counter-reset:take;max-width:760px;margin:0;padding:0;}
+  .kb-take li{counter-increment:take;position:relative;padding:1rem 0 1rem 3rem;border-top:1px solid var(--line);}
+  .kb-take li:last-child{border-bottom:1px solid var(--line);}
+  .kb-take li::before{content:counter(take,decimal-leading-zero);position:absolute;left:0;top:1.05rem;
+    font-family:var(--font-display);font-weight:600;font-size:0.8rem;color:var(--orange);font-variant-numeric:tabular-nums;}
+  .kb-take li p{color:var(--gray-light);line-height:1.65;font-size:0.95rem;margin:0 0 0.45rem;}
+  .kb-src{display:inline-block;color:var(--gray);font-size:0.78rem;text-decoration:none;}
+  .kb-src span{color:var(--orange);}
+  .kb-src span::before{content:"\2192  ";}
+
+  .kb-faq{padding-top:clamp(3rem,7vw,4.5rem);padding-bottom:clamp(4rem,9vw,6rem);}
+  .kb-faq h2{margin-bottom:1.5rem;}
+  .kb-qa{max-width:760px;margin:0;padding:1.1rem 0 1.2rem;border-top:1px solid var(--line);}
+  .kb-qa:last-child{border-bottom:1px solid var(--line);}
+  .kb-qa h3{font-family:var(--font-display);font-weight:600;font-size:1.02rem;color:var(--white);margin:0 0 0.5rem;}
+  .kb-qa p{color:var(--gray-light);line-height:1.7;font-size:0.95rem;margin:0 0 0.45rem;}
+  .ep-body .kb-grid-head{max-width:1300px;margin:0 auto 1rem;font-family:var(--font-display);font-weight:700;
+    font-size:clamp(1.25rem,2.4vw,1.6rem);color:var(--white);}
+
+
+  .src{display:inline-block;color:var(--gray);font-size:0.76rem;text-decoration:none;margin-top:.5rem;}
+  .src span{color:var(--orange);} .src span::before{content:"\2192  ";}
+  .k-hero{position:relative;min-height:62vh;display:flex;align-items:flex-end;}
+  .k-hero-media{position:absolute;inset:0;z-index:-2;} .k-hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;}
+  .k-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,21,25,.25) 0%,rgba(20,21,25,1) 100%);}
+  .k-hero-copy{padding:0 clamp(1.5rem,5vw,4rem) 2.4rem;max-width:860px;}
+  .k-hero-copy .breadcrumb{margin-bottom:1.6rem;}
+  .k-hero-copy .kicker{display:block;color:var(--orange);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:.9rem;}
+  .k-hero-copy h1{font-family:var(--font-display);font-weight:800;font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.08;color:var(--white);margin-bottom:1rem;}
+  .k-hero-copy p.lead{color:var(--gray-light);font-size:1.02rem;line-height:1.7;max-width:640px;margin-bottom:1.4rem;}
+  .k-stats{display:flex;gap:2.2rem;flex-wrap:wrap;padding:.9rem 0 0;border-top:1px solid rgba(180,180,180,.16);}
+  .k-stats span{color:var(--gray);font-size:.76rem;} .k-stats b{color:var(--white);font-family:var(--font-display);font-weight:600;font-size:1rem;margin-right:.35rem;font-variant-numeric:tabular-nums;}
+  .k-sec{padding:clamp(3rem,7vw,5rem) clamp(1.5rem,5vw,4rem);} .k-sec.card{background:var(--card);} .k-sec.bg{background:var(--bg);}
+  .k-sec + .k-sec{border-top:1px solid var(--rule);}
+  .k-head{display:flex;align-items:baseline;justify-content:space-between;gap:2rem;max-width:1300px;margin:0 auto 1.6rem;}
+  .k-head h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--white);margin:0;}
+  .k-head .kicker{color:var(--gray);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:1.2rem;max-width:1300px;margin:0 auto;}
+  .cardx{position:relative;background:var(--card);border:1px solid var(--edge);padding:1.5rem 1.4rem 1.3rem;display:flex;flex-direction:column;}
+  .k-sec.card .cardx{background:var(--bg);}
+  .cardx::before{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;border-top:2px solid var(--orange);border-left:2px solid var(--orange);}
+  .cardx .n{font-family:var(--font-display);font-weight:600;font-size:.72rem;color:var(--orange);letter-spacing:.12em;margin-bottom:.8rem;font-variant-numeric:tabular-nums;}
+  .cardx p{color:var(--gray-light);line-height:1.62;font-size:.93rem;margin:0 0 .4rem;flex:1;}
+  .faq{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,2.2fr);gap:3rem;}
+  .faq-l h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--white);margin:0 0 .8rem;position:sticky;top:6rem;}
+  .faq-l p{color:var(--gray);font-size:.85rem;line-height:1.6;}
+  details{border-top:1px solid var(--line);} details:last-child{border-bottom:1px solid var(--line);}
+  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;font-family:var(--font-display);font-weight:600;font-size:1rem;color:var(--white);}
+  summary::-webkit-details-marker{display:none;} summary::after{content:"+";color:var(--orange);font-weight:400;font-size:1.3rem;line-height:1;}
+  details[open] summary::after{content:"\2212";}
+  details p{color:var(--gray-light);line-height:1.7;font-size:.95rem;margin:0 0 .3rem;} details .src{margin:0 0 1.1rem;}
+  @media(max-width:820px){.faq{grid-template-columns:1fr;gap:1rem;} .faq-l h2{position:static;}}
+
+  .band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(2rem,6vw,5rem);max-width:1300px;margin:0 auto;align-items:start;}
+  .band .kicker{display:block;color:var(--orange);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:.8rem;}
+  .band h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.15;color:var(--white);margin:0;}
+  .band p{color:var(--gray-light);line-height:1.78;font-size:1rem;margin:0;}
+  .band-img{position:relative;min-height:46vh;background:#000;}
+  .band-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85;}
+  .band-img .cap{position:absolute;left:clamp(1.5rem,5vw,4rem);bottom:1.6rem;color:var(--gray-light);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;background:rgba(20,21,25,.7);padding:.4rem .7rem;}
+  @media(max-width:820px){.band{grid-template-columns:1fr;gap:1rem;}}
+
+  .k-hero::after{background:linear-gradient(180deg,rgba(20,21,25,.15) 0%,rgba(20,21,25,.55) 45%,rgba(20,21,25,1) 100%),
+    radial-gradient(60% 55% at 12% 100%,rgba(255,117,23,.22) 0%,rgba(255,117,23,0) 70%);}
+  .k-hero-copy h1{font-size:clamp(2.2rem,5.2vw,3.8rem);max-width:820px;}
+  .k-hero-copy p.lead{font-size:1.08rem;color:var(--white);opacity:.9;}
+  .k-hero-copy .sub{color:var(--gray-light);font-size:.95rem;max-width:600px;margin:-.6rem 0 1.4rem;}
+  .k-sec.card{position:relative;overflow:hidden;}
+  .k-sec.card::before{content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(50% 60% at 100% 0%,rgba(255,117,23,.07) 0%,rgba(255,117,23,0) 70%);}
+  .band{position:relative;}
+  .band .num{position:absolute;left:-.1em;top:-.55em;font-family:var(--font-display);font-weight:800;font-size:7rem;line-height:1;
+    color:transparent;-webkit-text-stroke:1px rgba(180,180,180,.13);pointer-events:none;user-select:none;}
+  .band .l{position:relative;padding-top:1.6rem;}
+  .band .kicker{color:var(--orange);}
+  .band .short{color:var(--white);font-size:1.02rem;line-height:1.6;margin:1.1rem 0 0;font-weight:500;max-width:30rem;}
+  .band .r p{color:var(--gray-light);line-height:1.8;font-size:1.02rem;margin:0 0 1.1rem;max-width:44rem;}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.4rem;}
+  .chips a{font-size:.74rem;letter-spacing:.04em;color:var(--gray-light);text-decoration:none;border:1px solid var(--edge);padding:.32rem .7rem;transition:border-color .2s,color .2s,var(--t-press);}
+  .chips a:hover{border-color:var(--live);color:var(--white);}
+  .chips .lab{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);align-self:center;margin-right:.3rem;}
+  .band-img{min-height:52vh;}
+  .band-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,21,25,.65) 0%,rgba(20,21,25,0) 60%);}
+  .band-img .q{position:absolute;left:clamp(1.5rem,5vw,4rem);bottom:2.4rem;z-index:1;max-width:520px;color:var(--white);font-family:var(--font-display);font-weight:600;font-size:clamp(1.1rem,2.2vw,1.55rem);line-height:1.3;}
+  .band-img .q small{display:block;color:var(--orange);font-family:var(--font-body);font-weight:500;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;margin-top:.7rem;}
+  .cardx h3{font-family:var(--font-display);font-weight:600;font-size:1rem;color:var(--white);margin:0 0 .5rem;line-height:1.3;}
+  .cardx{transition:border-color .2s,var(--t-press);} .cardx:hover{border-color:var(--live);}
+  .cardx .n{margin-bottom:.6rem;}
+  details[open]{border-left:2px solid var(--orange);padding-left:1rem;margin-left:-1.15rem;}
+  details[open] summary{color:var(--orange);}
+  @media(max-width:820px){.band .num{font-size:5rem;} .band-img .q{font-size:1.1rem;bottom:1.4rem;}}
+
+  .band-fig{position:relative;margin:0;background:var(--bg);border-top:1px solid var(--rule);overflow:hidden;}
+  .bf-media{position:relative;aspect-ratio:12/5;max-height:640px;width:100%;}
+  .bf-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center;}
+  .bf-q{position:absolute;left:clamp(1.5rem,5vw,4rem);top:50%;transform:translateY(-50%);width:min(34%,440px);}
+  .bf-q .kicker{display:block;color:var(--orange);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:1rem;}
+  .bf-q .qt{font-family:var(--font-display);font-weight:600;font-size:clamp(1.15rem,1.9vw,1.6rem);line-height:1.32;color:var(--white);margin:0 0 1rem;}
+  .bf-q .qt::before{content:"\201C";color:var(--orange);margin-right:.08em;} .bf-q .qt::after{content:"\201D";color:var(--orange);margin-left:.04em;}
+  .bf-q .who{color:var(--gray-light);font-size:.85rem;margin:0 0 1.2rem;} .bf-q .who a{color:var(--orange);text-decoration:none;display:block;width:fit-content;margin-top:.2rem;font-size:.78rem;}
+  .bf-q .cap{color:var(--gray);font-size:.74rem;line-height:1.55;border-top:1px solid var(--line);padding-top:.8rem;margin:0;}
+  @media(max-width:900px){.bf-media{aspect-ratio:auto;height:62vw;} .bf-media img{object-fit:cover;object-position:80% center;} .bf-q{position:static;transform:none;width:auto;padding:1.4rem clamp(1.5rem,5vw,4rem) 2.4rem;}}
+
+  .band .r strong{color:var(--white);font-weight:600;}
+  .band-draw{max-width:1300px;margin:clamp(2rem,4vw,3rem) auto 0;}
+  .band-draw img{display:block;width:100%;height:auto;}
+  .bd-caps{display:grid;gap:1.4rem;margin-top:.4rem;}
+  .bd-caps.c3{grid-template-columns:repeat(3,1fr);} .bd-caps.c2{grid-template-columns:repeat(2,1fr);}
+  .bd-caps div{color:var(--gray-light);font-size:.9rem;line-height:1.6;padding-right:1rem;}
+  .bd-caps div span{display:block;font-family:var(--font-display);font-weight:600;color:var(--white);font-size:.95rem;margin-bottom:.3rem;}
+  .bd-caps div span::before{content:"";display:inline-block;width:18px;height:2px;background:var(--orange);vertical-align:middle;margin-right:.6rem;}
+  .bd-src{grid-column:1/-1;color:var(--gray);font-size:.76rem;margin:.2rem 0 0;border-top:1px solid var(--line);padding-top:.8rem;}
+  .bd-src a{color:var(--orange);text-decoration:none;}
+  .check{max-width:1300px;margin:0 auto 2.6rem;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:2rem;align-items:center;
+    position:relative;background:linear-gradient(120deg,rgba(255,117,23,.12) 0%,rgba(255,117,23,.03) 55%,rgba(255,117,23,0) 100%),var(--card);
+    border:1px solid rgba(255,117,23,.35);border-left:3px solid var(--orange);padding:1.8rem 2rem;}
+  .check h3{font-family:var(--font-display);font-weight:700;font-size:clamp(1.25rem,2.2vw,1.6rem);color:var(--white);margin:.4rem 0 .6rem;}
+  .check .kicker{color:var(--orange);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;}
+  .check p{color:var(--gray-light);line-height:1.65;font-size:.95rem;margin:0 0 .4rem;max-width:36rem;}
+  .ck-n{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;}
+  .ck-n div{border-left:1px solid var(--edge);padding-left:1.2rem;}
+  .ck-n b{display:block;font-family:var(--font-display);font-weight:800;font-size:clamp(2.6rem,5vw,3.8rem);line-height:1;color:var(--white);font-variant-numeric:tabular-nums;}
+  .ck-n b small{font-size:.38em;font-weight:600;color:var(--orange);margin-left:.15em;}
+  .ck-n span{display:block;color:var(--gray-light);font-size:.82rem;line-height:1.5;margin-top:.5rem;}
+  .tk-row{max-width:1300px;margin:0 auto 1.4rem;display:grid;grid-template-columns:170px minmax(0,1fr);gap:1.6rem;align-items:start;}
+  .tk-lab{padding-top:1.3rem;border-top:1px solid var(--edge-hi);}
+  .tk-lab .kicker{color:var(--orange);font-size:.7rem;letter-spacing:.14em;}
+  .tk-lab h3{font-family:var(--font-display);font-weight:700;font-size:1.1rem;color:var(--white);margin:.3rem 0 0;}
+  .tk-row .cards{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .faq-l h2{position:static;}
+  .fq-in{position:sticky;top:6rem;}
+  .fq-n{display:flex;gap:2rem;margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid var(--line);}
+  .fq-n b{display:block;font-family:var(--font-display);font-weight:800;font-size:2.2rem;line-height:1;color:var(--white);}
+  .fq-n span{color:var(--gray);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;}
+  .k-next{padding-top:clamp(3rem,6vw,4.5rem);padding-bottom:clamp(3rem,6vw,4.5rem);}
+  .nx{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem;} .nx-main{grid-column:span 2;}
+  .nx a{position:relative;display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--edge);background:var(--card);padding:1.6rem 1.5rem;transition:border-color .2s,var(--t-press);}
+  .nx a:hover{border-color:var(--live);}
+  .nx a::before{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;border-top:2px solid var(--orange);border-left:2px solid var(--orange);}
+  .nx .kicker{color:var(--gray);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.8rem;}
+  .nx strong{font-family:var(--font-display);font-weight:700;color:var(--white);font-size:1.15rem;line-height:1.25;margin-bottom:.5rem;}
+  .nx em{font-style:normal;color:var(--gray-light);font-size:.88rem;line-height:1.55;}
+  .nx-main{background:linear-gradient(135deg,rgba(255,117,23,.14) 0%,rgba(255,117,23,0) 60%),var(--card)!important;}
+  .nx-main strong{font-size:clamp(1.5rem,2.8vw,2.1rem);}
+  .nx-main .kicker{color:var(--orange);}
+  .nx-main i{font-style:normal;color:var(--orange);font-weight:600;font-size:.9rem;margin-top:auto;padding-top:1.2rem;}
+  @media(max-width:980px){.check{grid-template-columns:1fr;} .tk-row{grid-template-columns:1fr;gap:.8rem;} .tk-row .cards{grid-template-columns:1fr;} .nx{grid-template-columns:1fr 1fr;} .nx-main{grid-column:1/-1;}} @media(max-width:600px){.nx{grid-template-columns:1fr;}}
+  @media(max-width:760px){.bd-caps.c3,.bd-caps.c2{grid-template-columns:1fr;gap:1rem;} .band-draw{overflow-x:auto;} .band-draw picture{display:block;min-width:720px;}}
+.k-hero{min-height:clamp(470px,37.5vw,680px);align-items:center;}
+ .k-hero-media{background:var(--bg);} .k-hero-media img{object-fit:contain;object-position:right center;}
+ .k-hero-copy{padding-top:2rem;padding-bottom:2rem;max-width:640px;} .k-hero-copy p.lead,.k-hero-copy .sub{max-width:470px;}
+ .k-hero-copy h1{font-size:clamp(2rem,3.5vw,3.3rem);max-width:520px;}
+ .k-hero::after{background:linear-gradient(90deg,rgba(20,21,25,.95) 0%,rgba(20,21,25,.75) 30%,rgba(20,21,25,0) 46%),linear-gradient(180deg,rgba(20,21,25,0) 80%,rgba(20,21,25,1) 100%);}
+ @media(max-width:980px){.k-hero{align-items:flex-end;min-height:78vh;} .k-hero-media img{object-fit:cover;object-position:62% center;} .k-hero::after{background:linear-gradient(180deg,rgba(20,21,25,.5) 0%,rgba(20,21,25,.82) 45%,rgba(20,21,25,1) 100%);}}
+  summary h3{font:inherit;color:inherit;margin:0;display:inline;}
+
+  /* ===================== immersive pass ===================== */
+  /* One continuous canvas: no section switches colour; depth comes from a fixed
+     blueprint grid and slow ambient light that drift as you read. */
+  .kb-atmos{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;}
+  .kb-atmos::before{content:"";position:absolute;inset:-60px;
+    background-image:linear-gradient(rgba(180,180,180,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(180,180,180,.045) 1px,transparent 1px);
+    background-size:60px 60px;transform:translate3d(0,var(--gy,0px),0);
+    -webkit-mask-image:radial-gradient(ellipse 80% 75% at 62% 45%,#000 15%,transparent 78%);mask-image:radial-gradient(ellipse 80% 75% at 62% 45%,#000 15%,transparent 78%);}
+  .kb-atmos i{position:absolute;border-radius:50%;will-change:transform;}
+  .kb-atmos .g1{width:80vmax;height:80vmax;left:-38vmax;top:18vh;background:radial-gradient(circle,rgba(255,117,23,.11) 0%,rgba(255,117,23,.03) 35%,rgba(255,117,23,0) 62%);transform:translate3d(0,var(--g1,0px),0);}
+  .kb-atmos .g2{width:70vmax;height:70vmax;right:-34vmax;top:-10vh;background:radial-gradient(circle,rgba(255,154,82,.07) 0%,rgba(255,154,82,0) 60%);transform:translate3d(0,var(--g2,0px),0);}
+  .kb-atmos .g3{width:60vmax;height:60vmax;left:35vw;top:55vh;background:radial-gradient(circle,rgba(170,185,210,.045) 0%,rgba(170,185,210,0) 60%);transform:translate3d(var(--g3,0px),0,0);}
+  .k-sec,.k-sec.bg,.k-sec.card,.band-fig{background:transparent!important;border-top:0!important;}
+  .k-sec{position:relative;}
+  .k-sec.card::before{background:radial-gradient(ellipse 70% 60% at 50% 50%,rgba(255,255,255,.022) 0%,rgba(255,255,255,0) 72%)!important;}
+  .k-sec.card .cardx{background:var(--card);}
+  /* sections are separated by a soft hairline that fades out at both ends */
+  .k-sec + .k-sec::after,.band-fig + .k-sec::after,.k-sec + .band-fig::after{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);
+    width:min(1100px,86%);height:1px;background:linear-gradient(90deg,rgba(180,180,180,0),rgba(180,180,180,.13) 50%,rgba(180,180,180,0));pointer-events:none;}
+  /* the hero hands off into the canvas instead of ending on an edge */
+  #episodes{position:relative;}
+  #episodes::before{content:"";position:absolute;left:0;right:0;top:0;height:240px;background:linear-gradient(180deg,var(--bg) 0%,rgba(20,21,25,0) 100%);pointer-events:none;}
+  #episodes > *{position:relative;}
+  .k-next{position:relative;}
+  /* .k-next::before, a 220px fade to the solid ground, is gone: it ended in a straight line across the page's glow, above the footer's ridge (audit 22 Dec 2026, 1.10, knowledge-1) */
+  .k-next .nx{position:relative;}
+  /* diagrams dissolve into the canvas: the grid shows through their background */
+  .bf-media img,.band-draw img{mix-blend-mode:lighten;}
+  .bf-media{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);}
+  /* reading progress */
+  .kb-progress{position:fixed;top:0;left:0;right:0;height:2px;transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:9999;pointer-events:none;
+    background:linear-gradient(90deg,var(--orange),var(--orange-lite));box-shadow:0 0 12px rgba(255,117,23,.55);}
+  /* reveal on scroll (only when JS is running, so nothing is hidden without it) */
+  .kr-on .kr{opacity:0;transform:translate3d(0,26px,0);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s);}
+  .kr-on .kr.in{opacity:1;transform:none;}
+  .kr-on .kr-wipe img{clip-path:inset(0 100% 0 0);transition:clip-path 1.8s cubic-bezier(.65,0,.2,1) .15s;}
+  .kr-on .kr-wipe.in img{clip-path:inset(0 0 0 0);}
+  .band .l .kicker::before{content:"";display:inline-block;vertical-align:middle;height:1px;width:22px;margin-right:.6rem;background:var(--orange);transition:width .8s ease .35s,margin .8s ease .35s;}
+  .kr-on .band .l.kr:not(.in) .kicker::before{width:0;margin-right:0;}
+  /* depth: ghost numerals and the hero drawing move at their own pace */
+  .band .num{transform:translate3d(0,var(--py,0px),0);will-change:transform;}
+  .k-hero{overflow:hidden;}
+  .k-hero-media img{transform:translate3d(0,var(--hy,0px),0) scale(var(--hs,1));transform-origin:70% 50%;will-change:transform;}
+  /* a soft light follows the pointer across cards */
+  .cardx,.nx a,.check{background-image:radial-gradient(280px circle at var(--mx,50%) var(--my,-60%),rgba(255,117,23,.10),rgba(255,117,23,0) 65%);}
+  .check{background-image:radial-gradient(360px circle at var(--mx,20%) var(--my,-60%),rgba(255,117,23,.12),rgba(255,117,23,0) 65%),linear-gradient(120deg,rgba(255,117,23,.12) 0%,rgba(255,117,23,.03) 55%,rgba(255,117,23,0) 100%);}
+  @media(prefers-reduced-motion:reduce){
+    .kr-on .kr{opacity:1;transform:none;transition:none;} .kr-on .kr-wipe img{clip-path:none;transition:none;}
+    .band .num,.k-hero-media img,.kb-atmos::before,.kb-atmos i{transform:none!important;}
+  }
+
+  /* ===== Horizon (PROJECT_HANDOFF.md 68, 75) ================================
+     Light is never cut, lines fade at their ends, panels are lit rather than
+     boxed. A lighter section fades in and out instead of being a grey slab
+     with two cut edges; section rules fade; cards are lit from the bracket
+     corner; the "check" box is lit from its orange edge with no drawn frame. */
+  .k-sec.card{background:linear-gradient(180deg,transparent 0%,var(--card) 16%,var(--card) 84%,transparent 100%);}
+  .k-sec + .k-sec,.band-fig{border-image:linear-gradient(90deg,transparent,var(--rule) 12%,var(--rule) 88%,transparent) 1;}
+  .kb-take li,.kb-qa,details{border-image:linear-gradient(90deg,var(--line),var(--line) 70%,transparent) 1;}
+  .cardx,.k-sec.card .cardx,.nx a{
+    background:radial-gradient(120% 120% at 0% 0%,rgba(180,180,180,.075) 0%,rgba(180,180,180,.025) 45%,transparent 78%);
+    border:0;border-top:1px solid;border-image:linear-gradient(90deg,var(--edge-hi),var(--line) 55%,transparent) 1;}
+  .nx a:hover{background:radial-gradient(120% 120% at 0% 0%,rgba(255,117,23,.09) 0%,rgba(180,180,180,.03) 45%,transparent 78%);}
+  .check{background:radial-gradient(90% 160% at 0% 50%,rgba(255,117,23,.13) 0%,rgba(255,117,23,.04) 50%,transparent 85%);
+    border:0;border-left:3px solid var(--orange);}
+</style>
+<!--v4p:polish--><style>html body .k-hero{overflow:hidden}@media (min-width:1200px){html body .k-hero-media:not(:has(text)){transform:scale(1.28);transform-origin:88% 50%}html body .k-hero-copy h1{font-size:clamp(2.6rem,4.6vw,4.4rem);max-width:15ch}}@media (min-width:761px) and (max-width:1199px){html body .k-hero-media{transform:scale(.72);transform-origin:100% 50%}}@media (min-width:1200px) and (max-width:1439px){html body .k-hero-media:has(text){transform:scale(.86);transform-origin:100% 50%}}html body .faq-r summary{padding:1.35rem 0;font-size:clamp(1.08rem,1.5vw,1.3rem);line-height:1.35}html body .faq-r details[open]{padding-left:1.5rem;margin-left:-1.625rem}html body[data-v2] .faq .faq-r details p{font-size:clamp(1rem,.55vw + .8rem,1.1rem);line-height:1.7;max-width:46rem}html body .faq-r details{border-image:linear-gradient(90deg,var(--line),var(--line) 92%,transparent) 1}html body .faq-r details[open]{border-image:none;border-top-color:transparent;border-left:2px solid var(--orange);background:linear-gradient(90deg,var(--line),var(--line) 92%,transparent) border-box 0 0/100% 1px no-repeat}html body .faq-r details[open]:last-child{border-bottom-color:transparent;background:linear-gradient(90deg,var(--line),var(--line) 92%,transparent) border-box 0 0/100% 1px no-repeat,linear-gradient(90deg,var(--line),var(--line) 92%,transparent) border-box 0 100%/100% 1px no-repeat}html body .faq-r details .src{font-size:var(--fs-body)}html body .faq-r details .src span{font-size:inherit}html body .faq-r details .src{display:inline-block;margin-bottom:1.3rem}html body .faq .faq-l p{font-size:var(--fs-body);line-height:1.65;color:var(--gray-light)}@media (max-width:760px){html body .faq-r details[open]{margin-left:0;padding-left:1rem}html body .faq-r details .src{display:block;margin:0 0 .5rem}html body .faq-r details .src + .src{margin-left:0}html body .faq-r details .src:last-of-type{margin-bottom:1.3rem}}html.v4-kbc .k-hero-media{perspective:1200px}html.v4-kbc .k-hero-media>:is(svg,canvas){transform:translate3d(0,var(--py,0px),0) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .9s var(--ease);will-change:transform}html.v4-kbc .faq-r details{overflow:hidden}</style><script>(function () {
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var html = document.documentElement; html.classList.add('v4-kbc');
+  function ready(f) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', f); else f(); }
+  ready(function () {
+    /* the hero drawing (or the encyclopedia's moving wing): drifts slower than the page, and on a desktop leans towards the mouse */
+    var media = document.querySelector('.k-hero-media'), art = media && media.querySelector(':scope > svg, :scope > canvas'), raf = 0;
+    function tick() {
+      raf = 0; if (!art) return;
+      var y = Math.min(window.scrollY, window.innerHeight);
+      art.style.setProperty('--py', (y * 0.25).toFixed(1) + 'px');
+    }
+    if (art) {
+      window.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
+      if (window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        var hero = document.querySelector('.k-hero');
+        hero.addEventListener('pointermove', function (e) {
+          if (e.pointerType !== 'mouse') return;
+          var r = hero.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, yy = (e.clientY - r.top) / r.height - 0.5;
+          art.style.setProperty('--ry', (x * 6).toFixed(2) + 'deg'); art.style.setProperty('--rx', (-yy * 4).toFixed(2) + 'deg');
+        });
+        hero.addEventListener('pointerleave', function () { art.style.removeProperty('--rx'); art.style.removeProperty('--ry'); });
+      }
+    }
+    /* the questions glide open and closed */
+    var EASE = 'cubic-bezier(.2,.8,.2,1)';
+    document.querySelectorAll('.faq-r details').forEach(function (d) {
+      var sum = d.querySelector('summary'); if (!sum || !d.animate) return;
+      var anim = null;
+      sum.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (anim) anim.cancel();
+        var start = d.offsetHeight;
+        if (d.open) {
+          var end = sum.offsetHeight;
+          anim = d.animate({ height: [start + 'px', end + 'px'] }, { duration: 380, easing: EASE });
+          anim.onfinish = function () { d.open = false; anim = null; d.style.height = ''; };
+        } else {
+          d.style.height = start + 'px'; d.open = true;
+          var full = d.scrollHeight; d.style.height = '';
+          anim = d.animate({ height: [start + 'px', full + 'px'] }, { duration: 460, easing: EASE });
+          anim.onfinish = function () { anim = null; };
+          var kids = [].slice.call(d.children).filter(function (k) { return k !== sum; });
+          kids.forEach(function (k, i) { k.animate({ opacity: [0, 1], transform: ['translateY(6px)', 'none'] }, { duration: 420, delay: 80 + i * 40, easing: EASE, fill: 'backwards' }); });
+        }
+      });
+    });
+  });
+})();</script><!--/v4p:polish-->
+<!-- site-schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://paraglidingatlas.com/#organization",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "email": "aninder@paraglidingatlas.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://paraglidingatlas.com/assets/logo/atlas-logo-white.png"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Aninder Singh"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Olav Troviks Vei M 68",
+    "postalCode": "0864",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+   },
+   "identifier": "937116934",
+   "sameAs": [
+    "https://www.youtube.com/@ParaglidingAtlas",
+    "https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803",
+    "https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec",
+    "https://www.patreon.com/cw/ParaglidingAtlas",
+    "https://www.instagram.com/anindersingh13",
+    "https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445",
+    "https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://paraglidingatlas.com/#website",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "inLanguage": "zh-Hans",
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://paraglidingatlas.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Knowledge Base",
+     "item": "https://paraglidingatlas.com/knowledge-base.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Competitions & Performance",
+     "item": "https://paraglidingatlas.com/knowledge-base/competitions.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Resources, Tools & Tips",
+     "item": "https://paraglidingatlas.com/knowledge-base/resources-tools-tips.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I stay calm when I get scared while paragliding?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use your breath. Sports psychologist Yvonne Dathe explains that under stress the rational part of the brain works poorly, so decisions suffer. A deep breath into the belly activates the system that counters the stress reaction, and an out-breath longer than the in-breath relaxes you further. That buys time and lets the thinking brain come back. Simply noticing the breath works too."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I stop negative thoughts while flying?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Stop trying to stop them. Yvonne Dathe used to teach pilots to shout stop and switch to a positive thought, and found it only works for minor thoughts. Suppressing one that matters makes it grow. Instead, accept that it is there, drop the struggle with it, and bring your attention back to the next waypoint or climb. Prepare outside distractions, like phone sounds, before launch."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does visualisation help paragliding pilots?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, if you do it properly. Yvonne Dathe warns that visualising only the goal can activate the brain's reward system as if you had already achieved it, which reduces the drive to act. Visualise the goal, then the obstacles on the way and the plan for each. She also suggests rehearsing how you will handle a distraction in the air, such as putting the phone away."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a good pre-flight routine for paragliding?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "One you repeat every time, says Grant Smith, the way a rugby kicker does before a big kick. It can start the night before: study the forecast so you arrive with a picture of the day, and pack your kit so nothing is missing at launch. The safety checks are part of it, but the real value is arriving with a still, undistracted mind."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I know if my fear of flying is rational?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ask whether it is grounded, says Ashutosh Chopra. A rational fear reflects a real increase in risk: his example is flying a wing with broken lines, where the chance of something going wrong has genuinely gone up. An irrational fear, where nothing about the situation justifies it, means your mind needs straightening out before you fly. Each calls for a different response."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I change paragliding instructors?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If you are not learning, you can. Ashutosh Chopra points out that being a good pilot does not make someone a good instructor, and that a good teacher and a good student can still be a bad match, for example a quiet student with a shouting teacher. Nothing stops you from finding someone you learn better with. Question your instructors and weigh their answers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are there real performance differences between EN B paragliders?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Very little, according to reviewer Ziad Bassil, who flies more wings than almost anyone. Over two years of testing B wings he found no real performance difference; the difference came from the pilot. He sees more variation in how wings handle turbulence and turning, which is why he tests low in rough air rather than on the strongest days."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do paraglider reviews ever publish bad scores?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ziad Bassil is open about his own practice. After manufacturers objected to critical reviews early on, he decided that a wing he rates below 5 out of 10 goes into his personal notes rather than being published, because one pilot's experience could sink a small company's product. So when a wing is missing from a reviewer's list, that absence may be telling you something."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What camera do paragliding filmmakers use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Less than you might think. Benjamin Jordan shoots about three quarters of his ground footage on a Sony RX100 compact on a tripod, with GoPros in the air and drone shots flown by his wife. Jake Holland carries a Sony full frame body with 16 to 35 and 24 to 105 lenses, plus action and 360 cameras to put the viewer beside the pilot."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many followers do I need to get a paragliding sponsor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no number, says Benjamin Kellet, one of the most followed paraglider pilots on Instagram. He would not tell anyone to wait for 10,000 followers. What brands respond to is a respected, likeable member of the community who makes interesting videos and gets on well with people. Benjamin Jordan's advice is to pitch projects that fit what a sponsor already spends on."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- /site-schema --><script defer src="../../assets/v4/v2.js?v=f83a077a"></script>
+<script src="../../assets/v4/v2-immersive.js?v=5241f4af"></script>
+<!-- app --><link rel="manifest" href="../../assets/v4/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/v4/img/app-180.png">
+<script defer src="../../assets/v4/pwa.js?v=7c836a4a"></script><!-- /app -->
+<!--i18n-->
+<link rel="alternate" hreflang="en" href="https://paraglidingatlas.com/knowledge-base/resources-tools-tips.html">
+<link rel="alternate" hreflang="de" href="https://paraglidingatlas.com/de/knowledge-base/resources-tools-tips.html">
+<link rel="alternate" hreflang="fr" href="https://paraglidingatlas.com/fr/knowledge-base/resources-tools-tips.html">
+<link rel="alternate" hreflang="es" href="https://paraglidingatlas.com/es/knowledge-base/resources-tools-tips.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://paraglidingatlas.com/zh/knowledge-base/resources-tools-tips.html">
+<link rel="alternate" hreflang="x-default" href="https://paraglidingatlas.com/knowledge-base/resources-tools-tips.html">
+<link rel="stylesheet" href="../../assets/v4/v4-i18n.css?v=ba8320ff">
+<script defer src="../../assets/v4/v4-lang-hint.js?v=52f72baa"></script>
+<script type="application/json" id="v4-i18n-d">{"lang":"zh-Hans","exact":{"How Do I Stay Calm and Focused When Paragliding?":"飞滑翔伞时如何保持冷静专注？","Paragliding Mindset, Filming and Reviews | Paragliding Atlas":"滑翔伞心态、拍摄与测评 | Paragliding Atlas","Stay calm and focused when paragliding: breathing, handling unhelpful thoughts and pre-flight routines, plus reading wing reviews and filming your flights.":"在滑翔伞运动中保持冷静与专注：呼吸、应对无益的念头和飞行前惯例，还有阅读伞翼测评和拍摄自己的飞行。","Paragliding Atlas Podcast":"Paragliding Atlas播客","Expeditions":"远征","Podcast":"播客","Knowledge Base":"知识库","About":"关于","Speed Record":"速度纪录","SRS 2027 Calendar":"SRS 2027日历","Calendar":"日历","Search":"搜索","Enquire Now":"立即咨询","Slow the breath":"放慢呼吸","in":"吸","longer out":"呼气更长","slow the breath, and the thinking comes back":"放慢呼吸，思考力就回来了","Resources, Tools & Tips":"资源、工具与技巧","How Do I Stay Calm And Focused When Paragliding?":"飞滑翔伞时如何保持冷静和专注？","On this page":"本页内容","The Eleven Conversations":"十一场对话","In the air":"在空中","Before you fly":"飞行之前","Reviews":"测评","Filming":"拍摄","Making a living":"以此为生","Worth Remembering":"值得记住","FAQ":"常见问题","Open any tile for chapters, quotes and links":"点开任一卡片，查看章节、引述和链接","Episode still: Finest Paragliding Reviews & Superpower of Changing Wings as a Human":"节目画面：最出色的滑翔伞评测，以及身为人类能够换翼的超能力","Finest Paragliding Reviews & Superpower of Changing Wings as a Human":"最出色的滑翔伞评测，以及身为人类能够换翼的超能力","Ziad Bassil":"Ziad Bassil","Episode still: The Art of Capturing Human Flight":"节目画面：捕捉人类飞行的艺术","The Art of Capturing Human Flight":"捕捉人类飞行的艺术","Jake Holland":"Jake Holland","Benjamin Jordan":"Benjamin Jordan","Benjamin Kellet":"Benjamin Kellet","Andreas Lattner":"Andreas Lattner","Episode still: Science Backed Pre Flight Rituals to Unlock Laser Sharp Paragliding Clarity: On Demand":"节目画面：有科学依据的飞行前仪式，让你在滑翔伞飞行中随时拥有敏锐清晰的头脑","Audio only":"仅音频","Science Backed Pre Flight Rituals to Unlock Laser Sharp Paragliding Clarity: On Demand":"有科学依据的飞行前仪式，让你在滑翔伞飞行中随时拥有敏锐清晰的头脑","Episode still: The Silent Mind in Screaming Winds: Unlocking Peak Focus to Attain Flow State in Paragliding":"节目画面：呼啸风中的静心：在滑翔伞运动中激发极致专注、进入心流状态","The Silent Mind in Screaming Winds: Unlocking Peak Focus to Attain Flow State in Paragliding":"呼啸风中的静心：在滑翔伞运动中激发极致专注、进入心流状态","Grant Smith":"Grant Smith","Episode still: Sports Psychology for Paragliding: Train Your Mind to Fly Better":"节目画面：滑翔伞运动心理学：训练心智，飞得更好","Sports Psychology for Paragliding: Train Your Mind to Fly Better":"滑翔伞运动心理学：训练心智，飞得更好","Yvonne Dathe":"Yvonne Dathe","Episode still: Mastering the Unknown: Neuroscience of Crisis Management & Neuroplasticity Training":"节目画面：驾驭未知：危机管理的神经科学与神经可塑性训练","Mastering the Unknown: Neuroscience of Crisis Management & Neuroplasticity Training":"驾驭未知：危机管理的神经科学与神经可塑性训练","Episode still: Identifying Passion vs Obsession: An Aviator’s Approach to Overcoming Adversity, Rebuilding Trust and Finding Joy in the Skies":"节目画面：分辨热爱与痴迷：一位飞行者如何战胜逆境、重建信任并在天空中找到快乐","Identifying Passion vs Obsession: An Aviator’s Approach to Overcoming Adversity, Rebuilding Trust and Finding Joy in the Skies":"分辨热爱与痴迷：一位飞行者如何战胜逆境、重建信任并在天空中找到快乐","Ashutosh Chopra":"Ashutosh Chopra","No chapters yet":"暂无章节","Resources, Tools and Tips":"资源、工具与技巧","Introduction":"简介","Success is not the glider alone":"成功靠的不只是伞","Flying in Lebanon":"在黎巴嫩飞行","What he looks for when reviewing a wing":"他测评一款伞时看重什么","Flying at the bottom of the weight range":"在重量范围下限飞行","Paragliding":"滑翔伞运动","Wings":"伞翼","Test Flying":"试飞","Glider Reviews":"滑翔伞测评","Certification":"认证","Two Liners":"两线伞","The vast majority of anything I'd consider my more professional end is never going on my own YouTube channel.":"我认为算是自己比较专业的那部分作品，绝大部分永远不会放到我自己的YouTube频道上。","Why sharing the reality matters more":"为什么分享真实更重要","Magic of Freedom, and shooting in the Karakoram":"《自由的魔力》，以及在喀喇昆仑的拍摄","Making flight feel immersive on screen":"让屏幕上的飞行有身临其境之感","What holds the creatives back":"是什么束缚了创作者","Whether the audience is even there":"到底有没有观众","Storytelling":"讲故事","Drones":"无人机","Himalayas":"喜马拉雅","Adventure":"冒险","Creators":"创作者","Reality":"真实","I feel like the key to so many of the things that I've done being as successful as they were is that somehow finding a way to really make people care about it":"我觉得，我做过的那么多事情能那么成功，关键在于想办法让人们真正在乎它","Three ways to build a narrative":"构建叙事的三种方式","How much to tell people up front":"事先该告诉观众多少","Art directing the shot you need":"为你需要的镜头做美术指导","One picture that says everything":"一张道尽一切的照片","Sponsorship":"赞助合作","Monarch Butterfly":"帝王蝶","I'm doing this because I love flying. You have to find a balance between capturing the moment and enjoying the experience":"我做这件事是因为我热爱飞行。你得在捕捉瞬间和享受体验之间找到平衡","Welcome, and who this is":"欢迎收听，以及本期嘉宾是谁","Motivating viewers to make their own":"激励观众拍自己的作品","Ground suck, and posting vulnerability":"“地面吸力”，以及公开展露脆弱","The DMs, and what they are like":"私信都是些什么样的","When to approach brand sponsorships":"什么时候去找品牌赞助","Community":"社区","Risk Management":"风险管理","Manufacturing":"制造","If you go to an office from nine to five, you won't be open in your mind for jobs like this. They won't come to you because you have no time for them":"如果你朝九晚五去办公室上班，你的心思就不会向这类工作敞开。它们不会找上你，因为你没时间给它们","Leaving the van for somewhere permanent":"从房车搬到固定住处","Working in German and in English":"用德语和英语工作","Working as a team against going solo":"团队合作与单打独斗","Van life with all the equipment":"带着全部装备的房车生活","Camper Van":"房车","Mountaineering":"登山","Hochzwei Media":"Hochzwei Media","Want to elevate your paragliding game ? In this episode, I talk about:":"想让你的滑翔伞水平更上一层楼吗？这一期我会聊到：","Welcome, and the question behind this one":"欢迎收听，以及本期要探讨的问题","Replicating that state of mind before you fly":"在飞行前重现那种心理状态","Mental Game":"心理素质","Physiology":"生理学","Light Exposure":"光照","Visualization":"意象训练","Pre-flight Routine":"飞行前惯例","If you can recognize yourself going off, then it's really about focusing on the breath, trying to bring yourself into that state where your mind becomes still":"如果你能察觉到自己开始走神失控，那关键就是专注于呼吸，努力让自己进入心静下来的状态","Oslo, and a quieter kind of introspection":"Oslo，以及一种更安静的内省","Improving as a person, not just a pilot":"不只作为飞行员进步，也作为人进步","Chasing things, and controlling the wanting":"追逐目标，以及控制欲求","Going out for fun, with the goal as a bonus":"为了乐趣出门，达成目标算是额外收获","Breathing":"呼吸","Self-awareness":"自我觉察","Almost nobody, at any stage in their career, talks about the mental side of things.":"几乎没有人在职业生涯的任何阶段谈论心理层面。","What WinMental means, and flexibility over strength":"WinMental是什么意思，以及灵活胜于刚强","Visualising goals, and where that goes wrong":"目标视觉化，以及它在哪里会出问题","Gaggle pressure and racing the start":"伞群压力与抢开始时间","How to stop fighting your thoughts and fly with them":"如何停止与念头对抗，带着它们飞","Simple breathing exercises that calm the nervous system":"让神经系统平静下来的简单呼吸练习","Sports Psychology":"运动心理学","Mental Flexibility":"心理灵活性","Visualisation":"视觉化","Focus":"专注","Launch Anxiety":"起飞焦虑","Between stimulus and response, there is a space. And in that space is our power to choose our response":"在刺激与反应之间，有一个空间。在那个空间里，我们有能力选择自己的反应","Welcome, and what actually happened":"欢迎收听，以及到底发生了什么","Do I have to do all of it again":"我得全部重做一遍吗","Being aware of yourself":"觉察自己","Just another day, or taking it seriously":"只当又一个平常日子，还是认真对待","Making sense of what is going on":"弄明白正在发生什么","Neuroplasticity":"神经可塑性","Amygdala":"杏仁核","Training":"训练","Competing in a sport with no retirement age":"在一项没有退役年龄的运动中参赛","Being reasonable about the time you give it":"合理看待投入的时间","Turning a flaw into a fixable instruction":"把缺点变成可改进的指令","A fatal crash, and what followed":"一场致命事故，以及之后的事","Aviation":"航空","Fear":"恐惧","Passion":"热爱","Fighter Pilot":"战斗机飞行员","Ask Me Anything":"有问必答","Listener Questions":"听众提问","You Cannot Switch Off A Thought, Only The Fight With It":"念头关不掉，能关掉的只有与它的对抗","Read more":"阅读更多","From":"起价","Pushed against, or let be":"抗拒它，还是任它存在","time in the air":"滞空时间","how loud the thought is":"念头有多强烈","pushed against: it grows":"越对抗：它越强","noticed and let be: it passes":"觉察并任它去：它会过去","Unhelpful thoughts":"无益的念头","Thoughts and feelings will come in the air, and you cannot simply switch them off. What you can switch off is the struggle with them.":"在空中，念头和情绪总会出现，你无法简单地把它们关掉。你能关掉的，是与它们的较劲。","Schematic: a thought you fight tends to grow; one you notice and let be tends to pass.":"示意图：你与之对抗的念头往往会增强；你觉察并任其存在的念头往往会过去。","A Routine, A Reason, And An Honest Read Of The Fear":"一套固定流程、一个理由，以及对恐惧的诚实判断","How To Read A Wing Review":"如何阅读伞翼测评","Decide The Story Before You Press Record":"按下录制键之前，先定好故事","The filmmakers here agree on more than gear: a flight becomes a film when a story is chosen early, and most of that story happens on the ground.":"这里的几位影片制作者的共识不只在器材上：尽早选定故事，一次飞行才能成为一部影片，而故事的大部分发生在地面上。","Where the footage comes from":"素材从哪里来","helmet mount":"头盔支架","easy, but a line can catch it":"方便，但可能挂住伞绳","stick or gimbal":"自拍杆或云台","the pilot in frame":"飞行员入画","drone":"无人机","flown by someone else":"由他人操控","compact camera on a tripod":"三脚架上的便携相机","most of the ground story":"地面故事大多靠它","Brands, Views And Free Wings":"品牌、播放量与免费伞翼","Each one links to the chapter where it is said":"每一条都链接到说出这番话的章节","When it gets tense":"紧张的时候","Breathe into the belly, and out for longer":"吸气到腹部，呼气要更长","levers: breathe deep into the belly, and make the out-breath longer than the in-breath":"个要点：深吸气到腹部，让呼气比吸气更长","Mind":"心态","Stop fighting the thought":"别再和念头较劲","Suppressing a thought that matters makes it louder. Notice it, let it be, fly the next climb.":"压抑一个重要的念头只会让它更响。觉察它，任它存在，去飞下一段爬升。","Visualise the obstacles":"想象障碍","Picturing only success can make the brain feel it has arrived. Plan for what is in the way.":"只想象成功，可能会让大脑觉得自己已经达成。要为途中的阻碍做好计划。","Put the phone away":"把手机收起来","Scrolling other pilots' progress breeds frustration, and frustration can mean training less.":"刷其他飞行员的进步会滋生沮丧，而沮丧可能意味着训练更少。","Preparation":"准备工作","Start the routine the night before":"从前一天晚上开始准备流程","Forecast and kit sorted, so nothing at launch distracts a still mind.":"天气预报和装备都安排妥当，起飞场上就没有什么能打扰平静的内心。","Know why you are pushing":"清楚自己为何进取","Glory is a fine driver. An accident in an ego battle is a meaningless one.":"荣誉是很好的动力。意气之争中的事故毫无意义。","Check whether the fear is grounded":"检查恐惧是否有根据","A rational fear reflects real risk. An irrational one is the mind that needs work.":"理性的恐惧反映真实的风险。非理性的恐惧说明需要调整的是心理。","Tools":"工具","Test wings where it is hard":"在艰难处测试伞翼","Low, in turbulence, trying to turn. Not on the best day.":"低空、乱流中、尝试转弯。而不是挑最好的日子。","Reflex is not about trim":"反射翼型与配平无关","Reflex resists collapse. Trim is about the lines, and thin lines drift.":"反射翼型能抵抗塌陷。配平关乎伞绳，而细伞绳会发生长度变化。","Choose the story early":"尽早选定故事","Start from a real inspiration and let the journey shape it, rather than hunting for a story later.":"从一个真正的灵感出发，让旅程来塑造它，而不是事后再去找故事。","Questions These Conversations Answer":"这些对话回答的问题","Each answer links to the chapter of the episode where the guest says it.":"每个回答都链接到节目中嘉宾讲到该内容的章节。","questions":"个问题","episodes":"节目","How do I stay calm when I get scared while paragliding?":"飞滑翔伞时感到害怕，怎样保持冷静？","How do I stop negative thoughts while flying?":"飞行时怎样停止消极念头？","Does visualisation help paragliding pilots?":"想象训练对滑翔伞飞行员有帮助吗？","What is a good pre-flight routine for paragliding?":"滑翔伞运动中，什么样的飞行前流程是好的？","How do I know if my fear of flying is rational?":"怎么判断我对飞行的恐惧是否理性？","Should I change paragliding instructors?":"我应该换滑翔伞教练吗？","Are there real performance differences between EN B paragliders?":"EN-B级滑翔伞之间有真正的性能差异吗？","Do paraglider reviews ever publish bad scores?":"滑翔伞测评会发表低分吗？","What camera do paragliding filmmakers use?":"滑翔伞影片制作者用什么相机？","How many followers do I need to get a paragliding sponsor?":"要有多少粉丝才能拿到滑翔伞赞助？","Next in the Knowledge Base":"知识库下一篇","Know Your Equipment":"了解你的装备","Reserves, harness protectors, helmets and carabiners, from the people who design, test and repack them.":"备份伞、座袋保护、头盔和主锁，由设计、测试和叠装它们的人来讲。","Read it →":"阅读 →","Listen":"收听","The full Resources, Tools & Tips series":"“资源、工具与技巧”完整系列","Related":"相关内容","Risk vs Reward":"风险与回报","Deciding what a flight is worth, and when to back off":"判断一次飞行值不值得，以及何时该收手","World Cups":"世界杯","How competitions work, and what they teach":"比赛是如何运作的，能教会你什么","Ask":"提问","A question we did not answer?":"有我们没回答到的问题？","Send it in for the next AMA episode":"发给我们，在下一期AMA节目中解答","Paragliding Atlas, home":"Paragliding Atlas，首页","Episode Library":"节目库","Topics":"主题","Fly With Us":"和我们一起飞","Kenya":"肯尼亚","India":"印度","Book a Call":"预约通话","Mission":"使命","Partner With Me":"与我合作","Media":"媒体","Safety & Disclosure":"安全与披露","Legal":"法律","Terms":"条款","Privacy":"隐私","Participant Agreement":"参与者协议","Corrections":"更正","Listen on":"收听平台","Castbox":"Castbox","Podbean":"Podbean","Cookies":"Cookie","Sitemap":"网站地图","Skip to content":"跳到正文","Share":"分享","Copy link":"复制链接","Copy this link":"复制此链接","Link copied":"链接已复制","Install the app":"安装应用","Wind sound":"风声","Loading":"加载中","Next one starts today":"下一团今天出发","Next one starts tomorrow":"下一团明天出发","a second view of Kenya":"再看一眼肯尼亚","footage from Bir Billing":"Bir Billing 的影像","the canyons seen through it":"透过它看峡谷","the coast seen through it":"透过它看海岸","the plateau seen through it":"透过它看高原","Pause: stay on this place":"暂停：停留在此地点","Play: go on to the next places":"播放：继续前往下一个地点","Planned":"计划中","See dates":"查看日期","Play the film":"播放视频","Resume the film":"继续播放视频","Watched":"已观看","Watch again":"再看一遍","See the photos":"查看照片","Copied":"已复制","Copy name":"复制名称","Download":"下载","Downloaded":"已下载","Getting it":"正在获取","Ready: tap to save":"已就绪：点按保存","Saved to Files":"已保存到“文件”","flying today, photos tonight":"今日飞行，今晚发布照片","photos coming":"照片即将发布","Sending…":"正在发送…","That did not go through.":"发送没有成功。","Send it from your own email app instead":"改用你自己的邮件应用发送","Task days, or a rough window":"任务日，或大致时间段","Your Event":"你的赛事","(optional)":"（选填）","Close menu":"关闭菜单","Search episodes, the knowledge base and trips":"搜索节目、知识库和行程","Library":"节目库","Mission Statement":"使命宣言","Now playing":"正在播放","Back 15 seconds":"后退十五秒","Forward 15 seconds":"前进十五秒","Play":"播放","Pause":"暂停","Close the player":"关闭播放器","Southbound, back to land":"向南飞行，返航降落","Could not reach the live feed right now. Every episode is in the":"暂时无法连接实时订阅源。每一集节目都收录在","library":"节目库","Play episode":"播放节目","Series":"系列","Episode":"节目","Runtime":"时长","Chapters":"章节","In series":"所属系列","// Inside":"// 本期内容","// Topics":"// 话题","Open the episode":"打开本期节目","Share this episode":"分享本期节目","Open this episode on the globe":"在地球仪上打开本期节目","Audio episode. This one was never filmed.":"音频节目。本期从未拍摄视频。","Full episode details and show notes coming soon.":"完整的节目详情和节目笔记即将公布。","Copy failed":"复制失败","Sort episodes":"节目排序","Sort":"排序","Newest":"最新","Oldest":"最早","A to Z":"A到Z","Z to A":"Z到A","No conversations match":"没有匹配的对话","clear":"清除","Nothing matches":"没有匹配结果","Conversation":"对话","Hear them say it":"听亲口讲述","Read it in the episode":"在节目中阅读","Playing the clip":"正在播放片段","Hear it again":"再听一遍","Keep listening from the start, in the episode":"在节目中从头继续收听","Another draw":"换一批","Show all":"显示全部","Open menu":"打开菜单"},"pat":[["Thank you, your enquiry is with us. We read every one and usually reply within a couple of days, to {1}.","谢谢，我们已收到你的咨询。每一封我们都会阅读，通常在一两天内回复到{1}。"],["Opening your email app. If nothing happens, your device may have no mail client set up: email {1}","正在打开你的邮件应用。如果没有反应，可能是你的设备没有设置邮件客户端：请发邮件至{1}"],["That message is a little long for an email link. Please shorten it, or send it straight to {1}.","这条留言对邮件链接来说有点长。请缩短一些，或直接发送到{1}。"],["Episode still: Flying & Filming {1#}: Andreas Lattner (hochzwei.media)","节目画面：飞行与拍摄{1}：Andreas Lattner (hochzwei.media)"],["{1#} episodes have no publish date and stay last on date sorts","{1}期节目没有发布日期，按日期排序时始终排在最后"],["{1#} conversations, the first {2#} here, all in the rows below","{1}场对话，此处显示前{2}场，全部见下方列表"],["{1#} episode has no publish date and stays last on date sorts","{1}期节目没有发布日期，按日期排序时始终排在最后"],["Flying & Filming {1#}: Andreas Lattner (hochzwei.media)","飞行与拍摄{1}：Andreas Lattner (hochzwei.media)"],["Hear {1} say it at {2}, a clip of {3#} seconds","在{2}处听{1}亲口讲述，片段时长{3}秒"],["{1}, {2}, {3} photos and the highlights film","{1}，{2}，{3}张照片及精彩集锦视频"],["See {1}, {2} photos and the highlights film","查看{1}，{2}张照片及精彩集锦视频"],["{1}, {2}, {3} photo and the highlights film","{1}，{2}，{3}张照片及精彩集锦视频"],["Keep listening from {1}, in the episode","在节目中从{1}处继续收听"],["{1}, {2}, flying today, photos tonight","{1}，{2}，今日飞行，今晚发布照片"],["Hear {1} say it at {2}, in the episode","在节目{2}处听{1}亲口讲述"],["{1#} conversations, in the rows below","{1}场对话，见下方列表"],["Episode still: Flying & Filming {1#}","节目画面：飞行与拍摄{1}"],["{1#} conversation, in the rows below","{1}场对话，见下方列表"],["{1}, {2}, cancelled, no task flown","{1}，{2}，已取消，没有飞任务"],["{1}, Mexico · photos and videos","{1}，墨西哥 · 照片与视频"],["{1} of {2} constellations found","已找到{2}个星座中的{1}个"],["Hear {1} say it, in the episode","在节目中听{1}亲口讲述"],["Episode {1#} · {2} · {3#} min","第{1}期 · {2} · {3}分钟"],["Read it at {1} in the episode","在节目{1}处阅读"],["All {1} constellations found","{1}个星座已全部找到"],["{1#} episodes, sorted by {2}","共{1}期节目，排序方式：{2}"],["{1#} conversations for “{2}”","与“{2}”相关的{1}场对话"],["{1#} conversations with {2}","与{2}的{1}场对话"],["{1#} conversation for “{2}”","与“{2}”相关的{1}场对话"],["{1#} episodes, {2#}h {3#}m","{1}期，{2}小时{3}分钟"],["{1#} conversation with {2}","与{2}的{1}场对话"],["Watch the film again, {1}","再看一遍视频，{1}"],["Northbound, into Turn {1}","向北飞行，进入第{1}个转弯"],["{1#} conversations in {2}","{2}书架中的{1}场对话"],["{1#} conversations on {2}","关于{2}的{1}场对话"],["Episode still: AMA #{1#}","节目画面：AMA #{1}"],["Resume the film from {1}","从{1}继续播放视频"],["Open listening mode: {1}","打开收听模式：{1}"],["{1#} conversation in {2}","{2}书架中的{1}场对话"],["{1#} conversation on {2}","关于{2}的{1}场对话"],["{1}, {2}, photos coming","{1}，{2}，照片即将发布"],["Point at the name: {1}","指向名称：{1}"],["All {1#} conversations","全部{1}场对话"],["Show {1#} more of {2#}","再显示{1}场（共{2}场）"],["Episode {1#}, {2}, {3}","第{1}期，{2}，{3}"],["Flying & Filming {1#}","飞行与拍摄{1}"],["Hear it again, at {1}","在{1}处再听一遍"],["Next one in {1} days","下一团{1}天后出发"],["Playing on from {1}.","从{1}继续播放。"],["{1}, {2}, {3} photos","{1}，{2}，{3}张照片"],["See {1}, {2} photos","查看{1}，{2}张照片"],["{1}, {2}, {3} photo","{1}，{2}，{3}张照片"],["See all {1} photos","查看全部{1}张照片"],["Episode {1#} · {2}","第{1}期 · {2}"],["Tap the name: {1}","点按名称：{1}"],["{1}, {2}, to come","{1}，{2}，尚未进行"],["Episode {1#}, {2}","第{1}期，{2}"],["{1}, Kenya · {2}","{1}，肯尼亚 · {2}"],["{1}, on YouTube","{1}，在 YouTube 上"],["Hear {1} say it","听{1}亲口讲述"],["{1#} chapters","{1}个章节"],["Paused at {1}","暂停于{1}"],["Episode {1#}","第{1}集"],["Our {1} trip","我们的{1}行程"],["{1#} chapter","{1}个章节"],["{1#} of {2#}","第{1}项，共{2}项"],["{1#}h {2#}m","{1}小时{2}分"],["Photo: {1}","摄影：{1}"],["AMA #{1#}","AMA #{1}"],["{1#} min","{1}分钟"],["Turn {1}","第{1}个转弯"],["{1} min","{1}分钟"],["Mon {1}","周一{1}"],["Tue {1}","周二{1}"],["Wed {1}","周三{1}"],["Thu {1}","周四{1}"],["Fri {1}","周五{1}"],["Sat {1}","周六{1}"],["Sun {1}","周日{1}"],["at {1}","在{1}处"]]}</script>
+<script src="../../assets/v4/v4-i18n.js?v=a5bc1c58"></script>
+<!--/i18n-->
+</head>
+<body data-v2="kb">
+
+<div class="page-wrap">
+
+<nav>
+  <span class="nav-corner-l"></span>
+  <span class="nav-corner-r"></span>
+  <span class="nav-coords">59.9139°N · 10.7522°E</span>
+  <a href="../index.html" class="wordmark"><img src="../../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100"></a>
+  <div class="nav-links v4-nav">
+    <a href="../expeditions.html">远征</a>
+    <span class="nav-sep">|</span>
+    <a href="../podcast.html">播客</a>
+    <span class="nav-sep">|</span>
+    <a href="../knowledge-base.html" aria-current="page" class="is-here">知识库</a>
+    <span class="nav-sep">|</span>
+    <a href="../about.html">关于</a>
+    <span class="nav-sep">|</span>
+    <a class="v4-wr" href="../record-attempt.html" title="速度纪录"><svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M6 1.5h9"/><path d="M2 5h13"/><path d="M8 8.5h7"/></svg>速度纪录</a>
+    <!-- v4:live --><span class="nav-sep">|</span>
+    <a class="v4-live v4-cal" href="../srs-2027-calendar.html" title="SRS 2027日历"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">SRS 2027日历</span><span class="v4-live-s" aria-hidden="true">日历</span></a><!-- /v4:live -->
+  </div>
+  <!--i18n--><details class="v4-lang"><summary aria-label="语言: 简体中文"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>中文</span></summary><ul><li><a href="../../knowledge-base/resources-tools-tips.html" hreflang="en" lang="en">English</a></li><li><a href="../../de/knowledge-base/resources-tools-tips.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../fr/knowledge-base/resources-tools-tips.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../es/knowledge-base/resources-tools-tips.html" hreflang="es" lang="es">Español</a></li><li><a href="resources-tools-tips.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li></ul></details><!--/i18n-->
+  <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="搜索"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>搜索</span></button><!-- /v4:search -->
+  <a href="../enquire.html" class="nav-cta" data-hover><span>立即咨询</span></a>
+</nav>
+<div class="nav-chevron"></div>
+<main id="v4-main">
+
+<header class="k-hero"><div class="k-hero-media"><svg data-kb="kb-resources-tools-tips" class="kbd kbd-hero dk dk-rs-rth" viewBox="0 0 1600 600" preserveAspectRatio="xMaxYMid meet" role="img" aria-labelledby="dk-rs-rth-t dk-rs-rth-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-rs-rth-t">放慢呼吸</title><desc id="dk-rs-rth-d">一条像仪表曲线一样绘出的呼吸轨迹：吸气短、呼气长（每次呼吸中吸气占35%，呼气占65%），波幅向右逐渐平缓，一具小小的滑翔伞飞在较平静的那一端。放慢呼吸，思考能力就回来了。</desc><defs><radialGradient id="rs-rth-g" gradientUnits="userSpaceOnUse" cx="1426.7" cy="266.7" r="260"><stop offset="0" stop-color="#ff7517" stop-opacity="0.12"/><stop offset="0.4" stop-color="#ff7517" stop-opacity="0.041999999999999996"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient><linearGradient id="rs-rth-fl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#141519" stop-opacity="1"/><stop offset="1" stop-color="#141519" stop-opacity="0"/></linearGradient></defs><circle cx="1426.7" cy="266.7" r="260" fill="url(#rs-rth-g)"/><path class="g" d="M666.7 320l893.3 0"/><path class="g" d="M666.7 293.3l893.3 0"/><path class="g" d="M666.7 266.7l893.3 0"/><path class="g" d="M666.7 240l893.3 0"/><path class="g" d="M666.7 213.3l893.3 0"/><path class="g" d="M666.7 186.7l893.3 0"/><path class="h" d="M666.7 346.7l893.3 0"/><path d="M666.7 346.7l1-5.7 1-5.6 .9-5.5 1-5.5 1-5.5 1-5.4 1-5.3 1-5.2 1-5.2 1-5 1-5 1-4.9 1-4.7 1-4.6 1-4.5 .9-4.4 1-4.2 1-4.1 1-3.9 1-3.8 1-3.6 1-3.4 1-3.3 1-3.1 1-3 1-2.7 1-2.6 1-2.4 1-2.2 .9-2 1-1.9 1-1.6 1-1.5 1-1.2 1-1.1 1-.9 1-.7 1-.4 1-.3 1-.1 1 .1 1 .2 .9 .2 1 .3 1 .4 1 .4 1 .5 1 .5 1 .6 1 .6 1 .7 1 .8 1 .7 1 .9 1 .8 1 1 .9 .9 1 1 1 1.1 1 1.1 1 1.2 1 1.2 1 1.2 1 1.3 1 1.3 1 1.4 1 1.4 1 1.4 1 1.5 .9 1.5 1 1.5 1 1.6 1 1.6 1 1.7 1 1.7 1 1.7 1 1.8 1 1.7 1 1.8 1 1.9 1 1.9 1 1.8 1 2 .9 1.9 1 2 1 2 1 2 1 2 1 2.1 1 2.1 1 2.1 1 2.1 1 2.1 1 2.2 1 2.1 1 2.2 .9 2.2 1 2.2 1 2.3 1 2.2 1 2.2 1 2.3 1 2.2 1 2.3 1 2.3 1 2.3 1 2.2 1 2.3 1 2.3 1 2.3 .9 2.3 1 2.3 1 2.3 1 2.3 1 2.3 1 2.3 1 2.3 1 2.3 1 2.3 1 2.2 1 2.3 1 2.3 1-1.1 .9-4.2 1-4.1 1-4.1 1-4.1 1-4.1 1-4 1-4 1-3.9 1-3.9 1-3.8 1-3.7 1-3.7 1-3.6 1-3.5 .9-3.5 1-3.4 1-3.3 1-3.2 1-3.1 1-3 1-3 1-2.8 1-2.7 1-2.7 1-2.5 1-2.4 1-2.3 .9-2.2 1-2 1-2 1-1.8 1-1.8 1-1.6 1-1.4 1-1.4 1-1.2 1-1.1 1-1 1-.9 1-.7 1-.6 .9-.5 1-.4 1-.2 1-.1 1 0 1 .1 1 .2 1 .2 1 .2 1 .3 1 .3 1 .4 1 .4 .9 .4 1 .4 1 .5 1 .5 1 .6 1 .5 1 .6 1 .7 1 .6 1 .7 1 .8 1 .7 1 .8 1 .8 .9 .9 1 .8 1 .9 1 1 1 .9 1 1 1 1 1 1 1 1.1 1 1.1 1 1.1 1 1.1 1 1.1 .9 1.2 1 1.2 1 1.2 1 1.3 1 1.2 1 1.3 1 1.3 1 1.3 1 1.4 1 1.3 1 1.4 1 1.4 1 1.4 1 1.4 .9 1.4 1 1.5 1 1.5 1 1.4 1 1.5 1 1.6 1 1.5 1 1.5 1 1.6 1 1.5 1 1.6 1 1.6 1 1.6 .9 1.6 1 1.6 1 1.6 1 1.6 1 1.7 1 1.6 1 1.6 1 1.7 1 1.7 1 1.6 1 1.7 1 1.7 1 1.6 1 1.7 .9 1.7 1 1.7 1 1.7 1 1.7 1 1.6 1 1.7 1 1.7 1 1.7 1 1.7 1 1.7 1 1.7 1 1.6 1 1.7 .9 1.7 1 1.7 1 1.6 1 1.7 1 1.7 1-1.4 1-3 1-3.1 1-3 1-3 1-3 1-2.9 1-3 1-2.9 .9-2.8 1-2.9 1-2.8 1-2.7 1-2.8 1-2.6 1-2.7 1-2.6 1-2.5 1-2.5 1-2.4 1-2.4 1-2.3 .9-2.3 1-2.2 1-2.1 1-2.1 1-2 1-1.9 1-1.9 1-1.8 1-1.8 1-1.6 1-1.6 1-1.6 1-1.4 1-1.4 .9-1.3 1-1.2 1-1.2 1-1.1 1-.9 1-1 1-.8 1-.8 1-.6 1-.6 1-.6 1-.4 1-.4 .9-.3 1-.2 1-.1 1 0 1 0 1 .1 1 .1 1 .2 1 .2 1 .2 1 .2 1 .2 1 .3 1 .3 .9 .3 1 .3 1 .3 1 .4 1 .4 1 .4 1 .4 1 .5 1 .5 1 .4 1 .5 1 .6 1 .5 .9 .6 1 .6 1 .6 1 .6 1 .6 1 .7 1 .6 1 .7 1 .7 1 .7 1 .8 1 .7 1 .8 1 .8 .9 .8 1 .8 1 .8 1 .8 1 .9 1 .9 1 .8 1 .9 1 .9 1 1 1 .9 1 .9 1 1 .9 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1.1 1 1 1 1.1 1 1.1 1 1.1 1 1.1 1 1.1 .9 1.1 1 1.1 1 1.1 1 1.1 1 1.2 1 1.1 1 1.2 1 1.1 1 1.2 1 1.2 1 1.1 1 1.2 1 1.2 .9 1.2 1 1.2 1 1.2 1 1.2 1 1.2 1 1.2 1 1.2 1 1.2 1 1.2 1 1.2 1 1.3 1 1.2 1 1.2 1 1.2 .9 1.3 1 1.2 1 1.2 1 1.2 1 1.3 1 1.2 1 1.2 1 1.2 1 1.2 1 1.3 1 1.2 1 1.2 1 1.2 .9 1.2 1 1.2 1 1.2 1 1.2 1 1.2 1-.7 1-2.2 1-2.2 1-2.2 1-2.2 1-2.2 1-2.1 1-2.2 1-2.1 .9-2.1 1-2.1 1-2.1 1-2 1-2 1-2 1-2 1-1.9 1-1.9 1-1.9 1-1.9 1-1.8 1-1.8 .9-1.7 1-1.7 1-1.7 1-1.7 1-1.6 1-1.6 1-1.5 1-1.5 1-1.4 1-1.4 1-1.4 1-1.3 1-1.3 1-1.3 .9-1.2 1-1.1 1-1.1 1-1.1 1-1 1-.9 1-.9 1-.9 1-.8 1-.8 1-.7 1-.7 1-.6 .9-.6 1-.5 1-.5 1-.4 1-.4 1-.3 1-.3 1-.2 1-.2 1-.1 1-.1 1 0 1 0 1 .1 .9 .1 1 .1 1 .1 1 .2 1 .1 1 .2 1 .2 1 .2 1 .2 1 .2 1 .2 1 .2 1 .3 .9 .3 1 .3 1 .2 1 .4 1 .3 1 .3 1 .3 1 .4 1 .4 1 .3 1 .4 1 .4 1 .5 1 .4 .9 .4 1 .5 1 .4 1 .5 1 .5 1 .5 1 .5 1 .5 1 .5 1 .5 1 .6 1 .5 1 .6 .9 .6 1 .5 1 .6 1 .6 1 .6 1 .6 1 .7 1 .6 1 .6 1 .7 1 .7 1 .6 1 .7 1 .7 .9 .7 1 .7 1 .7 1 .7 1 .7 1 .7 1 .8 1 .7 1 .7 1 .8 1 .8 1 .7 1 .8 .9 .8 1 .7 1 .8 1 .8 1 .8 1 .8 1 .8 1 .8 1 .9 1 .8 1 .8 1 .8 1 .9 1 .8 .9 .8 1 .9 1 .8 1 .9 1 .8 1 .9 1 .8 1 .9 1 .8 1 .9 1 .9 1 .8 1 .9 .9 .9 1 .9 1 .8 1 .9 1 .9 1 .9 1 .9 1 .8 1 .9 1 .9 1 .9 1 .9 1 .8 1 .9 .9 .9 1 .9 1 .9 1 .8 1 .9 1 .9 1 .9 1 .8 1 .9 1 .9 1 .9 1 .8 1 .9 .9 .9 1 .8 1 .5 1-1.6 1-1.6 1-1.6 1-1.5 1-1.6 1-1.6 1-1.5 1-1.6 1-1.5 1-1.5 1-1.5 .9-1.5 1-1.5 1-1.5 1-1.4 1-1.5 1-1.4 1-1.4 1-1.4 1-1.4 1-1.3 1-1.4 1-1.3 1-1.3 .9-1.3 1-1.2 1-1.3 1-1.2 1-1.2 1-1.1 1-1.2 1-1.1 1-1.1 1-1 1-1.1 1-1 1-1 1-.9 .9-1 1-.9 1-.9 1-.8 1-.8 1-.8 1-.8 1-.7 1-.7 1-.7 1-.7 1-.6 1-.6 .9-.5 1-.6 1-.4 1-.5 1-.4 1-.5 1-.3 1-.4 1-.3 1-.3 1-.2 1-.2 1-.2 1-.2 .9-.1 1-.1 1 0 1-.1 1 0 1 .1 1 0 1 .1 1 .1 1 0 1 .1 1 .1 1 .2 .9 .1 1 .1 1 .1 1 .2 1 .1 1 .2 1 .2 1 .2 1 .1 1 .2 1 .2 1 .2 1 .3 1 .2 .9 .2 1 .3 1 .2 1 .3 1 .2 1 .3 1 .3 1 .3 1 .3 1 .3 1 .3 1 .3 1 .3 .9 .3 1 .4 1 .3 1 .4 1 .3 1 .4 1 .3 1 .4 1 .4 1 .4 1 .4 1 .4 1 .4 1 .4 .9 .4 1 .4 1 .4 1 .5 1 .4 1 .5 1 .4 1 .5 1 .4 1 .5 1 .5 1 .4 1 .5 .9 .5 1 .5 1 .5 1 .5 1 .5 1 .5 1 .5 1 .5 1 .6 1 .5 1 .5 1 .6 1 .5 1 .5 .9 .6 1 .5 1 .6 1 .5 1 .6 1 .6 1 .5 1 .6 1 .6 1 .6 1 .5 1 .6 1 .6 .9 .6 1 .6 1 .6 1 .6 1 .6 1 .6 1 .6 1 .6 1 .6 1 .6 1 .6 1 .6 1 .6 1 .6 .9 .7 1 .6 1 .6 1 .6 1 .6 1 .7 1 .6 1 .6 1 .6 1 .7 1 .6 1 .6 1 .7 .9 .6 1 .6 1 .7 1 .6 1 .6 1 .7 1 .6 1 .6 1 .7 1 .6 1 .6 1 .7 1 .6 1 .6 .9 .6 1 .7 1 .6 1 .6 1 .7 1 .6 1 .6 1 .7 1 .6 1 .6 1 .6 1 .7 1 .6 .9 .6 1-.7 1-1.1 1-1.2 1-1.1 1-1.1 1-1.2 1-1.1 1-1.1 1-1.1 1-1.1 1-1.1 1-1.1 1-1.1 .9-1.1 1-1.1 1-1 1-1.1 1-1 1-1.1 1-1 1-1 1-1 1-1 1-1 1-1 1-.9 .9-1 1-.9 1-.9 1-.9 1-.9 1-.9 1-.9 1-.8 1-.9 1-.8 1-.8 1-.8 1-.7 1-.8 .9-.8 1-.7 1-.7 1-.7 1-.7 1-.6 1-.7 1-.6 1-.6 1-.6 1-.6 1-.5 1-.6 .9-.5 1-.5 1-.5 1-.4 1-.5 1-.4 1-.4 1-.4 1-.4 1-.3 1-.3 1-.4 1-.2 1-.3 .9-.3 1-.2 1-.2 1-.2 1-.2 1-.1 1-.2" fill="none" stroke="#ff7517" stroke-opacity="0.95" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path class="fl fl-slow" d="M666.7 346.7l1-5.7 1-5.6 .9-5.5 1-5.5 1-5.5 1-5.4 1-5.3 1-5.2 1-5.2 1-5 1-5 1-4.9 1-4.7 1-4.6 1-4.5 .9-4.4 1-4.2 1-4.1 1-3.9 1-3.8 1-3.6 1-3.4 1-3.3 1-3.1 1-3 1-2.7 1-2.6 1-2.4 1-2.2 .9-2 1-1.9 1-1.6 1-1.5 1-1.2 1-1.1 1-.9 1-.7 1-.4 1-.3 1-.1 1 .1 1 .2 .9 .2 1 .3 1 .4 1 .4 1 .5 1 .5 1 .6 1 .6 1 .7 1 .8 1 .7 1 .9 1 .8 1 1 .9 .9 1 1 1 1.1 1 1.1 1 1.2 1 1.2 1 1.2 1 1.3 1 1.3 1 1.4 1 1.4 1 1.4 1 1.5 .9 1.5 1 1.5 1 1.6 1 1.6 1 1.7 1 1.7 1 1.7 1 1.8 1 1.7 1 1.8 1 1.9 1 1.9 1 1.8 1 2 .9 1.9 1 2 1 2 1 2 1 2 1 2.1 1 2.1 1 2.1 1 2.1 1 2.1 1 2.2 1 2.1 1 2.2 .9 2.2 1 2.2 1 2.3 1 2.2 1 2.2 1 2.3 1 2.2 1 2.3 1 2.3 1 2.3 1 2.2 1 2.3 1 2.3 1 2.3 .9 2.3 1 2.3 1 2.3 1 2.3 1 2.3 1 2.3 1 2.3 1 2.3 1 2.3 1 2.2 1 2.3 1 2.3 1-1.1 .9-4.2 1-4.1 1-4.1 1-4.1 1-4.1 1-4 1-4 1-3.9 1-3.9 1-3.8 1-3.7 1-3.7 1-3.6 1-3.5 .9-3.5 1-3.4 1-3.3 1-3.2 1-3.1 1-3 1-3 1-2.8 1-2.7 1-2.7 1-2.5 1-2.4 1-2.3 .9-2.2 1-2 1-2 1-1.8 1-1.8 1-1.6 1-1.4 1-1.4 1-1.2 1-1.1 1-1 1-.9 1-.7 1-.6 .9-.5 1-.4 1-.2 1-.1 1 0 1 .1 1 .2 1 .2 1 .2 1 .3 1 .3 1 .4 1 .4 .9 .4 1 .4 1 .5 1 .5 1 .6 1 .5 1 .6 1 .7 1 .6 1 .7 1 .8 1 .7 1 .8 1 .8 .9 .9 1 .8 1 .9 1 1 1 .9 1 1 1 1 1 1 1 1.1 1 1.1 1 1.1 1 1.1 1 1.1 .9 1.2 1 1.2 1 1.2 1 1.3 1 1.2 1 1.3 1 1.3 1 1.3 1 1.4 1 1.3 1 1.4 1 1.4 1 1.4 1 1.4 .9 1.4 1 1.5 1 1.5 1 1.4 1 1.5 1 1.6 1 1.5 1 1.5 1 1.6 1 1.5 1 1.6 1 1.6 1 1.6 .9 1.6 1 1.6 1 1.6 1 1.6 1 1.7 1 1.6 1 1.6 1 1.7 1 1.7 1 1.6 1 1.7 1 1.7 1 1.6 1 1.7 .9 1.7 1 1.7 1 1.7 1 1.7 1 1.6 1 1.7 1 1.7 1 1.7 1 1.7 1 1.7 1 1.7 1 1.6 1 1.7 .9 1.7 1 1.7 1 1.6 1 1.7 1 1.7 1-1.4 1-3 1-3.1 1-3 1-3 1-3 1-2.9 1-3 1-2.9 .9-2.8 1-2.9 1-2.8 1-2.7 1-2.8 1-2.6 1-2.7 1-2.6 1-2.5 1-2.5 1-2.4 1-2.4 1-2.3 .9-2.3 1-2.2 1-2.1 1-2.1 1-2 1-1.9 1-1.9 1-1.8 1-1.8 1-1.6 1-1.6 1-1.6 1-1.4 1-1.4 .9-1.3 1-1.2 1-1.2 1-1.1 1-.9 1-1 1-.8 1-.8 1-.6 1-.6 1-.6 1-.4 1-.4 .9-.3 1-.2 1-.1 1 0 1 0 1 .1 1 .1 1 .2 1 .2 1 .2 1 .2 1 .2 1 .3 1 .3 .9 .3 1 .3 1 .3 1 .4 1 .4 1 .4 1 .4 1 .5 1 .5 1 .4 1 .5 1 .6 1 .5 .9 .6 1 .6 1 .6 1 .6 1 .6 1 .7 1 .6 1 .7 1 .7 1 .7 1 .8 1 .7 1 .8 1 .8 .9 .8 1 .8 1 .8 1 .8 1 .9 1 .9 1 .8 1 .9 1 .9 1 1 1 .9 1 .9 1 1 .9 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1.1 1 1 1 1.1 1 1.1 1 1.1 1 1.1 1 1.1 .9 1.1 1 1.1 1 1.1 1 1.1 1 1.2 1 1.1 1 1.2 1 1.1 1 1.2 1 1.2 1 1.1 1 1.2 1 1.2 .9 1.2 1 1.2 1 1.2 1 1.2 1 1.2 1 1.2 1 1.2 1 1.2 1 1.2 1 1.2 1 1.3 1 1.2 1 1.2 1 1.2 .9 1.3 1 1.2 1 1.2 1 1.2 1 1.3 1 1.2 1 1.2 1 1.2 1 1.2 1 1.3 1 1.2 1 1.2 1 1.2 .9 1.2 1 1.2 1 1.2 1 1.2 1 1.2 1-.7 1-2.2 1-2.2 1-2.2 1-2.2 1-2.2 1-2.1 1-2.2 1-2.1 .9-2.1 1-2.1 1-2.1 1-2 1-2 1-2 1-2 1-1.9 1-1.9 1-1.9 1-1.9 1-1.8 1-1.8 .9-1.7 1-1.7 1-1.7 1-1.7 1-1.6 1-1.6 1-1.5 1-1.5 1-1.4 1-1.4 1-1.4 1-1.3 1-1.3 1-1.3 .9-1.2 1-1.1 1-1.1 1-1.1 1-1 1-.9 1-.9 1-.9 1-.8 1-.8 1-.7 1-.7 1-.6 .9-.6 1-.5 1-.5 1-.4 1-.4 1-.3 1-.3 1-.2 1-.2 1-.1 1-.1 1 0 1 0 1 .1 .9 .1 1 .1 1 .1 1 .2 1 .1 1 .2 1 .2 1 .2 1 .2 1 .2 1 .2 1 .2 1 .3 .9 .3 1 .3 1 .2 1 .4 1 .3 1 .3 1 .3 1 .4 1 .4 1 .3 1 .4 1 .4 1 .5 1 .4 .9 .4 1 .5 1 .4 1 .5 1 .5 1 .5 1 .5 1 .5 1 .5 1 .5 1 .6 1 .5 1 .6 .9 .6 1 .5 1 .6 1 .6 1 .6 1 .6 1 .7 1 .6 1 .6 1 .7 1 .7 1 .6 1 .7 1 .7 .9 .7 1 .7 1 .7 1 .7 1 .7 1 .7 1 .8 1 .7 1 .7 1 .8 1 .8 1 .7 1 .8 .9 .8 1 .7 1 .8 1 .8 1 .8 1 .8 1 .8 1 .8 1 .9 1 .8 1 .8 1 .8 1 .9 1 .8 .9 .8 1 .9 1 .8 1 .9 1 .8 1 .9 1 .8 1 .9 1 .8 1 .9 1 .9 1 .8 1 .9 .9 .9 1 .9 1 .8 1 .9 1 .9 1 .9 1 .9 1 .8 1 .9 1 .9 1 .9 1 .9 1 .8 1 .9 .9 .9 1 .9 1 .9 1 .8 1 .9 1 .9 1 .9 1 .8 1 .9 1 .9 1 .9 1 .8 1 .9 .9 .9 1 .8 1 .5 1-1.6 1-1.6 1-1.6 1-1.5 1-1.6 1-1.6 1-1.5 1-1.6 1-1.5 1-1.5 1-1.5 .9-1.5 1-1.5 1-1.5 1-1.4 1-1.5 1-1.4 1-1.4 1-1.4 1-1.4 1-1.3 1-1.4 1-1.3 1-1.3 .9-1.3 1-1.2 1-1.3 1-1.2 1-1.2 1-1.1 1-1.2 1-1.1 1-1.1 1-1 1-1.1 1-1 1-1 1-.9 .9-1 1-.9 1-.9 1-.8 1-.8 1-.8 1-.8 1-.7 1-.7 1-.7 1-.7 1-.6 1-.6 .9-.5 1-.6 1-.4 1-.5 1-.4 1-.5 1-.3 1-.4 1-.3 1-.3 1-.2 1-.2 1-.2 1-.2 .9-.1 1-.1 1 0 1-.1 1 0 1 .1 1 0 1 .1 1 .1 1 0 1 .1 1 .1 1 .2 .9 .1 1 .1 1 .1 1 .2 1 .1 1 .2 1 .2 1 .2 1 .1 1 .2 1 .2 1 .2 1 .3 1 .2 .9 .2 1 .3 1 .2 1 .3 1 .2 1 .3 1 .3 1 .3 1 .3 1 .3 1 .3 1 .3 1 .3 .9 .3 1 .4 1 .3 1 .4 1 .3 1 .4 1 .3 1 .4 1 .4 1 .4 1 .4 1 .4 1 .4 1 .4 .9 .4 1 .4 1 .4 1 .5 1 .4 1 .5 1 .4 1 .5 1 .4 1 .5 1 .5 1 .4 1 .5 .9 .5 1 .5 1 .5 1 .5 1 .5 1 .5 1 .5 1 .5 1 .6 1 .5 1 .5 1 .6 1 .5 1 .5 .9 .6 1 .5 1 .6 1 .5 1 .6 1 .6 1 .5 1 .6 1 .6 1 .6 1 .5 1 .6 1 .6 .9 .6 1 .6 1 .6 1 .6 1 .6 1 .6 1 .6 1 .6 1 .6 1 .6 1 .6 1 .6 1 .6 1 .6 .9 .7 1 .6 1 .6 1 .6 1 .6 1 .7 1 .6 1 .6 1 .6 1 .7 1 .6 1 .6 1 .7 .9 .6 1 .6 1 .7 1 .6 1 .6 1 .7 1 .6 1 .6 1 .7 1 .6 1 .6 1 .7 1 .6 1 .6 .9 .6 1 .7 1 .6 1 .6 1 .7 1 .6 1 .6 1 .7 1 .6 1 .6 1 .6 1 .7 1 .6 .9 .6 1-.7 1-1.1 1-1.2 1-1.1 1-1.1 1-1.2 1-1.1 1-1.1 1-1.1 1-1.1 1-1.1 1-1.1 1-1.1 .9-1.1 1-1.1 1-1 1-1.1 1-1 1-1.1 1-1 1-1 1-1 1-1 1-1 1-1 1-.9 .9-1 1-.9 1-.9 1-.9 1-.9 1-.9 1-.9 1-.8 1-.9 1-.8 1-.8 1-.8 1-.7 1-.8 .9-.8 1-.7 1-.7 1-.7 1-.7 1-.6 1-.7 1-.6 1-.6 1-.6 1-.6 1-.5 1-.6 .9-.5 1-.5 1-.5 1-.4 1-.5 1-.4 1-.4 1-.4 1-.4 1-.3 1-.3 1-.4 1-.2 1-.3 .9-.3 1-.2 1-.2 1-.2 1-.2 1-.1 1-.2" fill="none" stroke="#f6f4f4" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round" vector-effect="non-scaling-stroke"/><text x="686.7" y="200" class="sub" text-anchor="middle">吸</text><text x="753.3" y="200" class="sub" text-anchor="middle">呼气更长</text><path class="f" d="M1489.3 216l-1.2-2.5-1.7-2.4-2.3-2.3-2.7-2.3-3.3-2.1-3.7-1.9-4.2-1.9-4.5-1.6-4.9-1.5-5.2-1.2-5.5-1.1-5.6-.8-5.9-.6-5.9-.3-6-.2-6 .2-5.9 .3-5.8 .6-5.7 .8-5.5 1.1-5.2 1.2-4.9 1.5-4.5 1.6-4.2 1.8-3.7 2-3.3 2.1-2.8 2.2-2.2 2.4-1.8 2.4-1.1 2.5 0 6.6 1.1-2.4 1.8-2.4 2.2-2.4 2.8-2.2 3.3-2.1 3.7-2 4.2-1.8 4.5-1.7 4.9-1.4 5.2-1.3 5.5-1 5.7-.8 5.8-.6 5.9-.4 6-.1 6 .1 5.9 .4 5.9 .6 5.6 .8 5.5 1 5.2 1.3 4.9 1.5 4.5 1.6 4.2 1.8 3.7 2 3.3 2.1 2.7 2.3 2.3 2.3 1.7 2.4 1.2 2.5z"/><path class="o" d="M1489.3 216l-1.2-2.5-1.7-2.4-2.3-2.3-2.7-2.3-3.3-2.1-3.7-1.9-4.2-1.9-4.5-1.6-4.9-1.5-5.2-1.2-5.5-1.1-5.6-.8-5.9-.6-5.9-.3-6-.2-6 .2-5.9 .3-5.8 .6-5.7 .8-5.5 1.1-5.2 1.2-4.9 1.5-4.5 1.6-4.2 1.8-3.7 2-3.3 2.1-2.8 2.2-2.2 2.4-1.8 2.4-1.1 2.5 0 6.6 1.1-2.4 1.8-2.4 2.2-2.4 2.8-2.2 3.3-2.1 3.7-2 4.2-1.8 4.5-1.7 4.9-1.4 5.2-1.3 5.5-1 5.7-.8 5.8-.6 5.9-.4 6-.1 6 .1 5.9 .4 5.9 .6 5.6 .8 5.5 1 5.2 1.3 4.9 1.5 4.5 1.6 4.2 1.8 3.7 2 3.3 2.1 2.7 2.3 2.3 2.3 1.7 2.4 1.2 2.5z"/><path class="g" d="M1489.3 222.7l-62.6 57.3"/><path class="g" d="M1478.1 211.1l-51.4 68.9"/><path class="g" d="M1455.6 202.9l-28.9 77.1"/><path class="g" d="M1426.7 200l0 80"/><path class="g" d="M1397.8 202.9l28.9 77.1"/><path class="g" d="M1375.3 211.1l51.4 68.9"/><path class="g" d="M1364.1 222.6l62.6 57.4"/><path class="f" d="M1421.7,284 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0"/><path class="o" d="M1421.7,284 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0"/><text x="1560" y="546.7" class="sub" text-anchor="end">放慢呼吸，思考力就回来了</text><rect x="658" y="0" width="60" height="600" fill="url(#rs-rth-fl)"/><rect x="0" y="0" width="659" height="600" fill="#141519"/></svg><!--/kb--></div><div class="k-hero-copy"><p class="breadcrumb"><a href="../knowledge-base.html">知识库</a> / <a href="competitions.html">比赛与竞技表现</a> / 资源、工具与技巧</p><span class="kicker">资源、工具与技巧</span><h1>飞滑翔伞时如何保持冷静和专注？</h1><p class="lead">先由一位运动心理学家和在这方面下过功夫的飞行员谈飞行的心理面，再谈这项运动周边的实用工具：如何阅读伞翼测评、飞行员如何拍摄，以及少数人如何以此为生。</p><p class="sub">共十一期节目。一位运动心理学家谈呼吸和无益的念头，一位飞行员谈心流与飞行前仪式，一位航空飞行员谈热爱、痴迷与恐惧，还有最高产的伞翼测评人，以及四位影像创作者，作品从Instagram短片到远征影片。</p><div class="k-stats"><span><b>11</b>场对话</span><span><b>9小时49分</b></span><span><b>88</b>个章节</span><span><b>99,127</b>个单词的文字稿</span></div></div></header>
+<div class="dst-jump v4u-jump" role="navigation" aria-label="本页内容">
+  <div class="dst-jump-in">
+    <a href="#episodes">十一场对话</a>
+    <a href="#k-in-the-air">在空中</a>
+    <a href="#k-before-you-fly">飞行之前</a>
+    <a href="#k-reviews">测评</a>
+    <a href="#k-filming">拍摄</a>
+    <a href="#k-making-a-living">以此为生</a>
+    <a href="#takeaways">值得记住</a>
+    <a href="#questions">常见问题</a>
+  </div>
+</div>
+<section class="k-sec bg" id="episodes"><div class="k-head"><h2>十一场对话</h2><span class="kicker">点开任一卡片，查看章节、引述和链接</span></div><div class="ep-grid">
+    <a class="ep-tile" href="../../episodes/ziad-bassil-finest-paragliding-reviews-superpower-of.html" data-ep-index="0" data-title="Finest Paragliding Reviews &amp; Superpower of Changing Wings as a Human" data-guest="Ziad Bassil" data-desc="Ziad Bassil test flies more wings than almost anyone in the sport and writes most of them up, working from the thought that birds cannot swap wings but humans can." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">第36集<i>51分钟</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/i-QoHo0ZaPU/maxresdefault.jpg" alt="节目画面：最出色的滑翔伞评测，以及身为人类能够换翼的超能力" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/i-QoHo0ZaPU/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">最出色的滑翔伞评测，以及身为人类能够换翼的超能力</span><span class="ep-tile-guest">Ziad Bassil</span></span><span class="ep-foot">11个章节<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/the-art-of-capturing-human-flight-jake-holland-s-guide-to.html" data-ep-index="1" data-title="The Art of Capturing Human Flight" data-guest="Jake Holland" data-desc="Jake Holland describes what filming flying actually involves, which he likens to herding pigeons: toplanding on a snowy peak and getting a drone airborne before your friends have climbed out of their harnesses." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">第65集<i>65分钟</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/3ZySapU_YLI/maxresdefault.jpg" alt="节目画面：捕捉人类飞行的艺术" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/3ZySapU_YLI/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">捕捉人类飞行的艺术</span><span class="ep-tile-guest">Jake Holland</span></span><span class="ep-foot">10个章节<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/flying-filming-1-benjamin-jordan.html" data-ep-index="2" data-title="Flying &amp; Filming 1" data-guest="Benjamin Jordan" data-desc="The second half of the conversation with Benjamin Jordan turns to storytelling, and how a narrative gets built around a flight rather than bolted onto it afterwards." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">第21集<i>49分钟</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/L2MrAoec24I/maxresdefault.jpg" alt="节目画面：飞行与拍摄1" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/L2MrAoec24I/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">飞行与拍摄1</span><span class="ep-tile-guest">Benjamin Jordan</span></span><span class="ep-foot">7个章节<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/flying-filming-2-benjamin-kellet.html" data-ep-index="3" data-title="Flying &amp; Filming 2" data-guest="Benjamin Kellet" data-desc="Benjamin Kellet is one of the most followed paraglider pilots on Instagram, and this is a straight look at how he makes short form films that actually travel." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">第27集<i>63分钟</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/OiertfSq-6o/maxresdefault.jpg" alt="节目画面：飞行与拍摄2" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/OiertfSq-6o/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">飞行与拍摄2</span><span class="ep-tile-guest">Benjamin Kellet</span></span><span class="ep-foot">9个章节<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/flying-filming-3-andreas-lattner.html" data-ep-index="4" data-title="Flying &amp; Filming 3: Andreas Lattner (hochzwei.media)" data-guest="Andreas Lattner" data-desc="Andreas Lattner of hochzwei.media describes leaving a salaried job to build a living out of flying and filming, in one of the most expensive economies in the world." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">第28集<i>76分钟</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/yUsfGCfI_30/maxresdefault.jpg" alt="节目画面：飞行与拍摄3：Andreas Lattner (hochzwei.media)" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/yUsfGCfI_30/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">飞行与拍摄3：Andreas Lattner (hochzwei.media)</span><span class="ep-tile-guest">Andreas Lattner</span></span><span class="ep-foot">13个章节<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/science-backed-pre-flight-rituals.html" data-ep-index="5" data-title="Science Backed Pre Flight Rituals to Unlock Laser Sharp Paragliding Clarity: On Demand" data-guest="Aninder Singh" data-desc="Want to elevate your paragliding game ? In this episode, I talk about:" data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">第48集<i>16分钟</i></span><span class="ep-th"><picture><source media="(max-width: 760px)" srcset="../../assets/v4/img/art/science-backed-pre-flight-rituals-s.webp" type="image/webp"><source srcset="../../assets/podcast/artwork/science-backed-pre-flight-rituals.webp" type="image/webp"><img loading="lazy" width="1280" height="720" src="../../assets/podcast/artwork/science-backed-pre-flight-rituals.jpg" alt="节目画面：有科学依据的飞行前仪式，让你在滑翔伞飞行中随时拥有敏锐清晰的头脑"></picture><span class="ep-audio">仅音频</span></span><span class="ep-tile-body"><span class="ep-tile-title">有科学依据的飞行前仪式，让你在滑翔伞飞行中随时拥有敏锐清晰的头脑</span><span class="ep-tile-guest">Aninder Singh</span></span><span class="ep-foot">2个章节<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/the-silent-mind-in-screaming-winds-unlocking-peak-focus-to.html" data-ep-index="6" data-title="The Silent Mind in Screaming Winds: Unlocking Peak Focus to Attain Flow State in Paragliding" data-guest="Grant Smith" data-desc="A conversation about flow state and what pulls a pilot out of it, in particular the voices that arrive once you start flying to impress the people watching rather than for reasons of your own." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">第43集<i>102分钟</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/N4OGIzYNnl0/maxresdefault.jpg" alt="节目画面：呼啸风中的静心：在滑翔伞运动中激发极致专注、进入心流状态" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/N4OGIzYNnl0/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">呼啸风中的静心：在滑翔伞运动中激发极致专注、进入心流状态</span><span class="ep-tile-guest">Grant Smith</span></span><span class="ep-foot">12个章节<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/sports-psychology-for-paragliding-train-your-mind-to-fly.html" data-ep-index="7" data-title="Sports Psychology for Paragliding: Train Your Mind to Fly Better" data-guest="Yvonne Dathe" data-desc="Yvonne Dathe is a sports psychologist who works with pilots on stressful moments in the air and on holding focus when it matters." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">第71集<i>68分钟</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/mYG80ZiHIyo/maxresdefault.jpg" alt="节目画面：滑翔伞运动心理学：训练心智，飞得更好" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/mYG80ZiHIyo/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">滑翔伞运动心理学：训练心智，飞得更好</span><span class="ep-tile-guest">Yvonne Dathe</span></span><span class="ep-foot">11个章节<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/mastering-the-unknown-neuroscience-of-crisis-management.html" data-ep-index="8" data-title="Mastering the Unknown: Neuroscience of Crisis Management &amp; Neuroplasticity Training" data-guest="Aninder Singh" data-desc="An attempt at learning the Neuroscience of crises management! Why? Because my cloud storage crashed, recordings vanished! Remember feeling that stomach dropping panic while flying sometimes?" data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">第46集<i>20分钟</i></span><span class="ep-th"><picture><source media="(max-width: 760px)" srcset="../../assets/v4/img/art/mastering-the-unknown-neuroscience-of-crisis-management-s.webp" type="image/webp"><source srcset="../../assets/podcast/artwork/mastering-the-unknown-neuroscience-of-crisis-management.webp" type="image/webp"><img loading="lazy" width="1280" height="720" src="../../assets/podcast/artwork/mastering-the-unknown-neuroscience-of-crisis-management.jpg" alt="节目画面：驾驭未知：危机管理的神经科学与神经可塑性训练"></picture><span class="ep-audio">仅音频</span></span><span class="ep-tile-body"><span class="ep-tile-title">驾驭未知：危机管理的神经科学与神经可塑性训练</span><span class="ep-tile-guest">Aninder Singh</span></span><span class="ep-foot">6个章节<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/ashutosh-chopra-identifying-passion-vs-obsession-an.html" data-ep-index="9" data-title="Identifying Passion vs Obsession: An Aviator’s Approach to Overcoming Adversity, Rebuilding Trust and Finding Joy in the Skies" data-guest="Ashutosh Chopra" data-desc="Ashutosh Chopra, an aviator by profession, works through where passion stops and obsession starts in a sport with no biological retirement age to tell anyone when to stop." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">第34集<i>64分钟</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/jMVTzRFPWNw/maxresdefault.jpg" alt="节目画面：分辨热爱与痴迷：一位飞行者如何战胜逆境、重建信任并在天空中找到快乐" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/jMVTzRFPWNw/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">分辨热爱与痴迷：一位飞行者如何战胜逆境、重建信任并在天空中找到快乐</span><span class="ep-tile-guest">Ashutosh Chopra</span></span><span class="ep-foot">7个章节<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/ama-1.html" data-ep-index="10" data-title="AMA #1" data-guest="Aninder Singh" data-desc="As we soar into 2024, I wanted to kick off the year with a special &quot;Ask Me Anything&quot; episode." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">第8集<i>15分钟</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/zKabIDewXn0/maxresdefault.jpg" alt="节目画面：AMA #1" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/zKabIDewXn0/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">AMA #1</span><span class="ep-tile-guest">Aninder Singh</span></span><span class="ep-foot"><span class="dim">暂无章节</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+  </div>
+  <script type="application/json" id="kbEpisodes">[{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/98948211/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-24%2F395438968-44100-2-801903e97e161.m4a","mb":47,"fmt":"M4A"},"slug":"ziad-bassil-finest-paragliding-reviews-superpower-of","page":"../../episodes/ziad-bassil-finest-paragliding-reviews-superpower-of.html","title":"最出色的滑翔伞评测，以及身为人类能够换翼的超能力","guest":"Ziad Bassil","quote":"我们飞行是为了快乐。别为了证明自己，硬逼自己去飞更高级别的伞。你没什么需要证明的。你只是想笑一笑。这对所有人、对你自己都足够了","summary":"Ziad Bassil试飞过的伞翼几乎比这项运动里任何人都多，大部分他都写了测评，出发点是：鸟儿换不了翅膀，人类却可以。他对整个行业很宽厚，说好品牌确实都很好，小品牌也能做出很不错的伞，还说有些厂家确实会对他发表的内容感到不快。","video":"i-QoHo0ZaPU","epno":"第36集","date":"2025年2月24日","dur":"51分钟","series":"资源、工具与技巧","seriesPage":"resources-tools-tips.html","pos":6,"nser":11,"nchapters":11,"chapters":[{"at":"00:00:00","title":"简介","anchor":null},{"at":"00:00:52","title":"成功靠的不只是伞","anchor":"c2"},{"at":"00:04:36","title":"在黎巴嫩飞行","anchor":"c3"},{"at":"00:12:21","title":"他测评一款伞时看重什么","anchor":"c4"},{"at":"00:16:22","title":"在重量范围下限飞行","anchor":"c5"}],"tags":[{"name":"滑翔伞运动","page":"tags/paragliding.html"},{"name":"伞翼","page":null},{"name":"试飞","page":null},{"name":"滑翔伞测评","page":null},{"name":"认证","page":"tags/certification.html"},{"name":"两线伞","page":"tags/two-liners.html"}],"lon":35.5,"lat":33.9,"shareUrl":"https://paraglidingatlas.com/episodes/ziad-bassil-finest-paragliding-reviews-superpower-of.html","spotify":"","artwork":""},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/113141220/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-26%2F415034806-44100-2-21c35016b242.mp3","mb":60,"fmt":"MP3"},"slug":"the-art-of-capturing-human-flight-jake-holland-s-guide-to","page":"../../episodes/the-art-of-capturing-human-flight-jake-holland-s-guide-to.html","title":"捕捉人类飞行的艺术","guest":"Jake Holland","quote":"我认为算是自己比较专业的那部分作品，绝大部分永远不会放到我自己的YouTube频道上。","summary":"Jake Holland讲述了拍摄飞行到底要做些什么，他把这比作赶鸽子：在积雪的山峰上顶降，赶在朋友们爬出座袋之前把无人机升空。他主张展现真实情况，而不只是美好的一面，理由是一趟事事完美的旅程很少能成为值得一看的故事。","video":"3ZySapU_YLI","epno":"第65集","date":"2025年12月26日","dur":"65分钟","series":"资源、工具与技巧","seriesPage":"resources-tools-tips.html","pos":10,"nser":11,"nchapters":10,"chapters":[{"at":"00:00:39","title":"为什么分享真实更重要","anchor":"c2"},{"at":"00:05:22","title":"《自由的魔力》，以及在喀喇昆仑的拍摄","anchor":"c3"},{"at":"00:11:56","title":"让屏幕上的飞行有身临其境之感","anchor":"c4"},{"at":"00:16:01","title":"是什么束缚了创作者","anchor":"c5"},{"at":"00:22:17","title":"到底有没有观众","anchor":"c6"}],"tags":[{"name":"讲故事","page":"tags/storytelling.html"},{"name":"无人机","page":null},{"name":"喜马拉雅","page":"tags/himalayas.html"},{"name":"冒险","page":"tags/adventure.html"},{"name":"创作者","page":null},{"name":"真实","page":null}],"lon":-2.5,"lat":53.4,"shareUrl":"https://paraglidingatlas.com/episodes/the-art-of-capturing-human-flight-jake-holland-s-guide-to.html","spotify":"","artwork":""},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/92443552/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-1%2F387360020-44100-2-49e5a1e352d01.m4a","mb":46,"fmt":"M4A"},"slug":"flying-filming-1-benjamin-jordan","page":"../../episodes/flying-filming-1-benjamin-jordan.html","title":"飞行与拍摄1","guest":"Benjamin Jordan","quote":"我觉得，我做过的那么多事情能那么成功，关键在于想办法让人们真正在乎它","summary":"与Benjamin Jordan对话的后半部分转向讲故事，谈如何围绕一次飞行构建叙事，而不是事后硬加上去。他逐一介绍影像创作者可以采用的方法，从先出去做这件事、再在剪辑台上寻找故事，到像他的Fly Monarca飞行那样的项目：其中的意义（这次是蝴蝶的迁徙）从一开始就在那里。","video":"L2MrAoec24I","epno":"第21集","date":"2024年10月1日","dur":"49分钟","series":"资源、工具与技巧","seriesPage":"resources-tools-tips.html","pos":2,"nser":11,"nchapters":7,"chapters":[{"at":"00:00:00","title":"简介","anchor":null},{"at":"00:01:01","title":"构建叙事的三种方式","anchor":"c2"},{"at":"00:14:13","title":"事先该告诉观众多少","anchor":"c3"},{"at":"00:20:18","title":"为你需要的镜头做美术指导","anchor":"c4"},{"at":"00:24:40","title":"一张道尽一切的照片","anchor":"c5"}],"tags":[{"name":"滑翔伞运动","page":"tags/paragliding.html"},{"name":"讲故事","page":"tags/storytelling.html"},{"name":"赞助合作","page":null},{"name":"帝王蝶","page":null}],"lon":-106.0,"lat":56.0,"shareUrl":"https://paraglidingatlas.com/episodes/flying-filming-1-benjamin-jordan.html","spotify":"","artwork":""},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/95509767/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-7%2F391158613-44100-2-25f03776502c9.m4a","mb":59,"fmt":"M4A"},"slug":"flying-filming-2-benjamin-kellet","page":"../../episodes/flying-filming-2-benjamin-kellet.html","title":"飞行与拍摄2","guest":"Benjamin Kellet","quote":"我做这件事是因为我热爱飞行。你得在捕捉瞬间和享受体验之间找到平衡","summary":"Benjamin Kellet是Instagram上关注者最多的滑翔伞飞行员之一，这一期直接了当地看他如何制作真正能传播开来的短视频。内容包括背后的手艺、他为什么一直在做，以及从零起步的人需要做些什么。","video":"OiertfSq-6o","epno":"第27集","date":"2024年12月7日","dur":"63分钟","series":"资源、工具与技巧","seriesPage":"resources-tools-tips.html","pos":3,"nser":11,"nchapters":9,"chapters":[{"at":"00:00:06","title":"欢迎收听，以及本期嘉宾是谁","anchor":null},{"at":"00:06:01","title":"激励观众拍自己的作品","anchor":"c2"},{"at":"00:11:08","title":"“地面吸力”，以及公开展露脆弱","anchor":"c3"},{"at":"00:19:33","title":"私信都是些什么样的","anchor":"c4"},{"at":"00:26:17","title":"什么时候去找品牌赞助","anchor":"c5"}],"tags":[{"name":"滑翔伞运动","page":"tags/paragliding.html"},{"name":"讲故事","page":"tags/storytelling.html"},{"name":"社区","page":"tags/community.html"},{"name":"风险管理","page":"tags/risk-management.html"},{"name":"制造","page":"tags/manufacturing.html"}],"lon":-1.9,"lat":52.5,"shareUrl":"https://paraglidingatlas.com/episodes/flying-filming-2-benjamin-kellet.html","spotify":"","artwork":""},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/95833013/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-14%2F391559854-44100-2-aaa92a85f61fc.mp3","mb":70,"fmt":"MP3"},"slug":"flying-filming-3-andreas-lattner","page":"../../episodes/flying-filming-3-andreas-lattner.html","title":"飞行与拍摄3：Andreas Lattner (hochzwei.media)","guest":"Andreas Lattner","quote":"如果你朝九晚五去办公室上班，你的心思就不会向这类工作敞开。它们不会找上你，因为你没时间给它们","summary":"hochzwei.media的Andreas Lattner讲述了他如何辞掉领薪水的工作，在全球生活成本最高的经济体之一靠飞行和拍摄谋生。这场对话谈的是他和搭档如何把这个计划变成真正能挣钱的工作，以及一路上付出了什么。","video":"yUsfGCfI_30","epno":"第28集","date":"2024年12月14日","dur":"76分钟","series":"资源、工具与技巧","seriesPage":"resources-tools-tips.html","pos":4,"nser":11,"nchapters":13,"chapters":[{"at":"00:00:00","title":"简介","anchor":null},{"at":"00:03:31","title":"从房车搬到固定住处","anchor":"c2"},{"at":"00:09:25","title":"用德语和英语工作","anchor":"c3"},{"at":"00:14:56","title":"团队合作与单打独斗","anchor":"c4"},{"at":"00:21:35","title":"带着全部装备的房车生活","anchor":"c5"}],"tags":[{"name":"滑翔伞运动","page":"tags/paragliding.html"},{"name":"房车","page":null},{"name":"讲故事","page":"tags/storytelling.html"},{"name":"登山","page":"tags/mountaineering.html"},{"name":"冒险","page":"tags/adventure.html"},{"name":"Hochzwei Media","page":null}],"lon":10.4,"lat":51.2,"shareUrl":"https://paraglidingatlas.com/episodes/flying-filming-3-andreas-lattner.html","spotify":"","artwork":""},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/105498603/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-14%2F403910670-44100-2-0382eb236ed1e.m4a","mb":15,"fmt":"M4A"},"slug":"science-backed-pre-flight-rituals","page":"../../episodes/science-backed-pre-flight-rituals.html","title":"有科学依据的飞行前仪式，让你在滑翔伞飞行中随时拥有敏锐清晰的头脑","guest":"Aninder Singh","quote":"我们的目标是模拟那个清爽早晨的大脑化学状态和条件，这样无论是上午10点还是下午3点，我们的头脑都清晰、专注，情绪上也做好了准备，不虚此行。","summary":"想让你的滑翔伞水平更上一层楼吗？这一期我会聊到：","video":"","epno":"第48集","date":"2025年7月14日","dur":"16分钟","series":"资源、工具与技巧","seriesPage":"resources-tools-tips.html","pos":9,"nser":11,"nchapters":2,"chapters":[{"at":"00:00:04","title":"欢迎收听，以及本期要探讨的问题","anchor":null},{"at":"00:01:30","title":"在飞行前重现那种心理状态","anchor":"c2"}],"tags":[{"name":"心理素质","page":"tags/mental-game.html"},{"name":"生理学","page":"tags/physiology.html"},{"name":"光照","page":null},{"name":"意象训练","page":"tags/visualization.html"},{"name":"飞行前惯例","page":null},{"name":"滑翔伞运动","page":"tags/paragliding.html"}],"lon":10.75,"lat":59.91,"shareUrl":"https://paraglidingatlas.com/episodes/science-backed-pre-flight-rituals.html","spotify":"https://creators.spotify.com/pod/profile/paragliding-atlas/episodes/Science-Backed-Pre-Flight-Rituals-to-Unlock-Laser-Sharp-Paragliding-Clarity-On-Demand-e35i2hb","artwork":"../../assets/podcast/artwork/science-backed-pre-flight-rituals.jpg"},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/103922144/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-12%2F402033845-44100-2-7fa7530e440c7.m4a","mb":94,"fmt":"M4A"},"slug":"the-silent-mind-in-screaming-winds-unlocking-peak-focus-to","page":"../../episodes/the-silent-mind-in-screaming-winds-unlocking-peak-focus-to.html","title":"呼啸风中的静心：在滑翔伞运动中激发极致专注、进入心流状态","guest":"Grant Smith","quote":"如果你能察觉到自己开始走神失控，那关键就是专注于呼吸，努力让自己进入心静下来的状态","summary":"一场关于心流状态、以及什么会把飞行员拽出心流的对话，尤其是当你开始为了打动旁观者、而不是出于自己的理由飞行时冒出来的那些声音。主张是把注意力放在过程而不是结果上，因为死盯着最终结果，往往正是人们在结果到来之前就放弃的原因。","video":"N4OGIzYNnl0","epno":"第43集","date":"2025年6月12日","dur":"102分钟","series":"资源、工具与技巧","seriesPage":"resources-tools-tips.html","pos":7,"nser":11,"nchapters":12,"chapters":[{"at":"00:00:00","title":"简介","anchor":null},{"at":"00:10:01","title":"Oslo，以及一种更安静的内省","anchor":"c2"},{"at":"00:17:07","title":"不只作为飞行员进步，也作为人进步","anchor":"c3"},{"at":"00:24:25","title":"追逐目标，以及控制欲求","anchor":"c4"},{"at":"00:28:44","title":"为了乐趣出门，达成目标算是额外收获","anchor":"c5"}],"tags":[{"name":"心理素质","page":"tags/mental-game.html"},{"name":"呼吸","page":null},{"name":"自我觉察","page":null}],"lon":-1.9,"lat":52.5,"shareUrl":"https://paraglidingatlas.com/episodes/the-silent-mind-in-screaming-winds-unlocking-peak-focus-to.html","spotify":"","artwork":""},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/117527007/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-26%2F420835471-44100-2-3afef4a7b51be.mp3","mb":62,"fmt":"MP3"},"slug":"sports-psychology-for-paragliding-train-your-mind-to-fly","page":"../../episodes/sports-psychology-for-paragliding-train-your-mind-to-fly.html","title":"滑翔伞运动心理学：训练心智，飞得更好","guest":"Yvonne Dathe","quote":"几乎没有人在职业生涯的任何阶段谈论心理层面。","summary":"Yvonne Dathe是一位运动心理学家，帮助飞行员应对空中的紧张时刻，在关键时候保持专注。她刻意推崇心理灵活性而非心理强度，理由是强度把你固定在一个点上，而飞行要求你对当天实际发生的一切保持开放。","video":"mYG80ZiHIyo","epno":"第71集","date":"2026年3月27日","dur":"68分钟","series":"资源、工具与技巧","seriesPage":"resources-tools-tips.html","pos":11,"nser":11,"nchapters":11,"chapters":[{"at":"00:00:27","title":"WinMental是什么意思，以及灵活胜于刚强","anchor":"c2"},{"at":"00:04:48","title":"目标视觉化，以及它在哪里会出问题","anchor":"c3"},{"at":"00:11:24","title":"伞群压力与抢开始时间","anchor":"c4"},{"at":"00:14:33","title":"如何停止与念头对抗，带着它们飞","anchor":"c5"},{"at":"00:19:41","title":"让神经系统平静下来的简单呼吸练习","anchor":"c6"}],"tags":[{"name":"运动心理学","page":null},{"name":"心理灵活性","page":null},{"name":"呼吸","page":null},{"name":"视觉化","page":null},{"name":"专注","page":null},{"name":"起飞焦虑","page":null}],"lon":10.4,"lat":51.2,"shareUrl":"https://paraglidingatlas.com/episodes/sports-psychology-for-paragliding-train-your-mind-to-fly.html","spotify":"","artwork":""},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/105154165/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-7%2F403466321-44100-2-66b4026fea164.m4a","mb":19,"fmt":"M4A"},"slug":"mastering-the-unknown-neuroscience-of-crisis-management","page":"../../episodes/mastering-the-unknown-neuroscience-of-crisis-management.html","title":"驾驭未知：危机管理的神经科学与神经可塑性训练","guest":"Aninder Singh","quote":"在刺激与反应之间，有一个空间。在那个空间里，我们有能力选择自己的反应","summary":"尝试学习危机管理的神经科学！为什么？因为我的云存储崩溃了，录音全没了！还记得有时飞行中那种心一沉的恐慌感吗？","video":"","epno":"第46集","date":"2025年7月7日","dur":"20分钟","series":"资源、工具与技巧","seriesPage":"resources-tools-tips.html","pos":8,"nser":11,"nchapters":6,"chapters":[{"at":"00:00:03","title":"欢迎收听，以及到底发生了什么","anchor":null},{"at":"00:01:38","title":"我得全部重做一遍吗","anchor":"c2"},{"at":"00:04:26","title":"觉察自己","anchor":"c3"},{"at":"00:08:04","title":"只当又一个平常日子，还是认真对待","anchor":"c4"},{"at":"00:10:46","title":"弄明白正在发生什么","anchor":"c5"}],"tags":[{"name":"神经可塑性","page":null},{"name":"杏仁核","page":null},{"name":"心理素质","page":"tags/mental-game.html"},{"name":"意象训练","page":"tags/visualization.html"},{"name":"训练","page":"tags/training.html"}],"lon":10.75,"lat":59.91,"shareUrl":"https://paraglidingatlas.com/episodes/mastering-the-unknown-neuroscience-of-crisis-management.html","spotify":"https://creators.spotify.com/pod/profile/paragliding-atlas/episodes/Mastering-the-Unknown-Neuroscience-of-Crisis-Management--Neuroplasticity-Training-e357i5l","artwork":"../../assets/podcast/artwork/mastering-the-unknown-neuroscience-of-crisis-management.jpg"},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/97530016/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-24%2F393674000-44100-2-d9a4bf3f4acf9.m4a","mb":59,"fmt":"M4A"},"slug":"ashutosh-chopra-identifying-passion-vs-obsession-an","page":"../../episodes/ashutosh-chopra-identifying-passion-vs-obsession-an.html","title":"分辨热爱与痴迷：一位飞行者如何战胜逆境、重建信任并在天空中找到快乐","guest":"Ashutosh Chopra","quote":"你可不想让原本只是一点点害怕的东西掉过头来变成怪物。而它会的。它会变成一道让你根本无法摆脱的心理障碍。所以处理得越快越好","summary":"职业为航空飞行员的Ashutosh Chopra探讨了：在一项没有生理退役年龄来告诉任何人何时该停下的运动里，热爱在哪里结束，痴迷从哪里开始。他对待恐惧的方法是追问它，而不是把它推开：说出可能出什么问题，弄清自己对哪些有预案，并接受那些根本不在掌控之内的变量。","video":"jMVTzRFPWNw","epno":"第34集","date":"2025年1月24日","dur":"64分钟","series":"资源、工具与技巧","seriesPage":"resources-tools-tips.html","pos":5,"nser":11,"nchapters":7,"chapters":[{"at":"00:00:00","title":"简介","anchor":null},{"at":"00:00:25","title":"在一项没有退役年龄的运动中参赛","anchor":"c2"},{"at":"00:29:22","title":"合理看待投入的时间","anchor":"c3"},{"at":"00:38:35","title":"把缺点变成可改进的指令","anchor":"c4"},{"at":"00:49:15","title":"一场致命事故，以及之后的事","anchor":"c5"}],"tags":[{"name":"航空","page":null},{"name":"滑翔伞运动","page":"tags/paragliding.html"},{"name":"恐惧","page":"tags/fear.html"},{"name":"热爱","page":null},{"name":"战斗机飞行员","page":null},{"name":"生理学","page":"tags/physiology.html"}],"lon":78.9,"lat":20.6,"shareUrl":"https://paraglidingatlas.com/episodes/ashutosh-chopra-identifying-passion-vs-obsession-an.html","spotify":"","artwork":""},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/80748970/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-3%2F362028167-44100-2-2fc8bedb15f1d.m4a","mb":14,"fmt":"M4A"},"slug":"ama-1","page":"../../episodes/ama-1.html","title":"AMA #1","guest":"Aninder Singh","quote":"","summary":"在我们飞入2024年之际，我想用一期特别的“Ask Me Anything”（有问必答）节目开启新的一年。首先，希望你们每个人都度过了一个精彩的假期，充满快乐、冒险，也许还有一点滑翔伞的魔力🥳","video":"zKabIDewXn0","epno":"第8集","date":"2024年1月3日","dur":"15分钟","series":"资源、工具与技巧","seriesPage":"resources-tools-tips.html","pos":1,"nser":11,"nchapters":0,"chapters":[],"tags":[{"name":"有问必答","page":null},{"name":"听众提问","page":null},{"name":"滑翔伞运动","page":"tags/paragliding.html"},{"name":"社区","page":"tags/community.html"}],"lon":10.75,"lat":59.91,"shareUrl":"https://paraglidingatlas.com/episodes/ama-1.html","spotify":"","artwork":""}]</script></section><section class="k-sec bg" id="k-in-the-air"><div class="band"><div class="l"><span class="num">01</span><span class="kicker">在空中</span><h2>念头关不掉，能关掉的只有与它的对抗</h2><p class="short">把无益的念头推开，只会让它更响。运动心理学家Yvonne Dathe教飞行员觉察它、允许它存在，并借助呼吸找回会思考的大脑。</p></div><div class="r"><p class="k-lead">Yvonne Dathe帮助飞行员应对空中的紧张时刻，比起心理强度，她更推崇<strong>心理灵活性</strong>：强度盯住一个点，而飞行中的情况一直在变。她的核心观点与念头有关。她曾教飞行员对无益的念头大喊“停”，再换上一个积极的念头，结果发现这只对小念头有效。试图压制一个要紧的念头或感受，它反而会<strong>越长越大、越来越有力量</strong>。你关不掉这个念头，但可以<strong>关掉与它的搏斗</strong>，觉察它，把注意力带回下一个航点或下一次爬升。外界干扰则不同：起飞前就把它们排除掉，先从<strong>手机提示音</strong>开始。</p><details class="v4-fold k-more"><summary>阅读更多</summary><p>呼吸是她反复提到的工具。在压力下，大脑的理性部分运转不佳，因为审慎决策并不是求生所需要的。深吸一口气<strong>到腹部</strong>，可以激活对抗应激反应的副交感神经系统，而<strong>呼气比吸气更长</strong>能让人进一步放松。这能争取到时间，有了时间就能做出更好的决定。最简单的做法不需要任何技巧：专注于呼吸，在鼻腔、肺部、肩膀处感受它。关于目标，她提醒说，只想象成功可能会让大脑觉得自己已经达成了目标。<strong>也要想象障碍</strong>，以及你会如何应对每一个障碍。</p></details><div class="chips"><span class="lab">起价</span><a href="../../episodes/sports-psychology-for-paragliding-train-your-mind-to-fly.html">Yvonne Dathe</a></div></div></div></section><figure class="band-fig"><div class="bf-media"><svg data-kb="kb-resources-tools-tips-section" class="kbd dk dk-rs-rts" viewBox="0 0 1600 667" preserveAspectRatio="xMaxYMid slice" role="img" aria-labelledby="dk-rs-rts-t dk-rs-rts-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-rs-rts-t">抗拒它，还是任它存在</title><desc id="dk-rs-rts-d">与念头对抗和任它存在：两条曲线表示一个无益念头在空中随时间变得有多“响”。抗拒它，它会增强；觉察它、任它存在，它会升起然后过去。</desc><defs><radialGradient id="rs-rts-g" gradientUnits="userSpaceOnUse" cx="933.3" cy="400" r="260"><stop offset="0" stop-color="#ff7517" stop-opacity="0.12"/><stop offset="0.4" stop-color="#ff7517" stop-opacity="0.041999999999999996"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="933.3" cy="400" r="260" fill="url(#rs-rts-g)"/><path class="d" d="M733.3 520l786.7 0"/><path class="d" d="M733.3 520l0-346.7"/><text x="1520" y="542.7" class="tb" text-anchor="end">滞空时间</text><text x="722.7" y="180" class="tb" text-anchor="end">念头有多强烈</text><path d="M733.3 440l4-2.6 3.9-2.7 3.9-2.6 4-2.3 3.9-2 3.9-1.6 4-1.3 3.9-.8 3.9-.3 4 .1 3.9 .6 3.9 .9 4 1.2 3.9 1.4 3.9 1.6 4 1.6 3.9 1.6 3.9 1.4 4 1.3 3.9 .9 3.9 .5 4 .1 3.9-.3 3.9-.8 4-1.4 3.9-1.8 3.9-2.2 4-2.6 3.9-2.9 3.9-3.2 4-3.2 3.9-3.4 3.9-3.3 4-3.1 3.9-3 3.9-2.6 4-2.2 3.9-1.9 3.9-1.3 4-.9 3.9-.5 3.9 0 4 .4 3.9 .8 3.9 1 4 1.2 3.9 1.3 3.9 1.4 4 1.2 3.9 1 3.9 .8 4 .5 3.9 0 3.9-.4 4-.9 3.9-1.4 3.9-1.8 4-2.3 3.9-2.7 3.9-3 4-3.3 3.9-3.5 3.9-3.5 4-3.6 3.9-3.4 3.9-3.3 4-2.9 3.9-2.6 3.9-2.2 4-1.8 3.9-1.3 3.9-.8 4-.4 3.9 .1 3.9 .4 4 .8 3.9 .9 3.9 1.1 4 1.2 3.9 1.1 3.9 .9 4 .8 3.9 .4 3.9 0 4-.4 3.9-.8 3.9-1.3 4-1.8 3.9-2.3 3.9-2.7 4-3.1 3.9-3.3 3.9-3.6 4-3.6 3.9-3.7 3.9-3.7 4-3.5 3.9-3.2 3.9-2.9 4-2.5 3.9-2.1 3.9-1.7 4-1.1 3.9-.7 3.9-.3 4 .2 3.9 .5 3.9 .7 4 .9 3.9 1 3.9 1.1 4 .9 3.9 .7 3.9 .4 4 .1 3.9-.4 3.9-.7 4-1.3 3.9-1.7 3.9-2.2 4-2.7 3.9-3 3.9-3.4 4-3.6 3.9-3.7 3.9-3.8 4-3.8 3.9-3.7 3.9-3.5 4-3.2 3.9-2.8 3.9-2.4 4-1.9 3.9-1.5 3.9-1 4-.5 3.9-.1 3.9 .2 4 .6 3.9 .7 3.9 .9 4 .9 3.9 .8 3.9 .7 4 .5 3.9 .1 3.9-.2 4-.7 3.9-1.2 3.9-1.6 4-2.1 3.9-2.6 3.9-3 4-3.3 3.9-3.6 3.9-3.8 4-3.9 3.9-4 3.9-3.8 4-3.7 3.9-3.4 3.9-3 4-2.7 3.9-2.2 3.9-1.8 4-1.3 3.9-.8 3.9-.4 4 0 3.9 .4 3.9 .5 4 .8 3.9 .8 3.9 .8 4 .7 3.9 .4 3.9 .2 4-.2 3.9-.6 3.9-1 4-1.5 3.9-2 3.9-2.5 4-2.9 3.9-3.3 3.9-3.6 4-3.8 3.9-4 3.9-4 4-3.9 3.9-3.9 3.9-3.6 4-3.3 3.9-2.9 3.9-2.5 4-2 3.9-1.6 3.9-1.1 4-.6 3.9-.3" fill="none" stroke="#f6f4f4" stroke-opacity="0.8" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path d="M733.3 362.9l4-3.5 3.9-3.6 3.9-3.6 4-3.6 3.9-3.7 3.9-3.7 4-3.7 3.9-3.7 3.9-3.7 4-3.7 3.9-3.7 3.9-3.6 4-3.6 3.9-3.6 3.9-3.5 4-3.4 3.9-3.3 3.9-3.3 4-3.1 3.9-3 3.9-2.9 4-2.7 3.9-2.7 3.9-2.4 4-2.3 3.9-2.1 3.9-2 4-1.7 3.9-1.6 3.9-1.4 4-1.1 3.9-1 3.9-.8 4-.5 3.9-.3 3.9-.1 4 0 3.9 .2 3.9 .3 4 .3 3.9 .5 3.9 .6 4 .8 3.9 .8 3.9 .9 4 1 3.9 1.1 3.9 1.2 4 1.4 3.9 1.4 3.9 1.5 4 1.6 3.9 1.6 3.9 1.8 4 1.8 3.9 1.9 3.9 2 4 2.1 3.9 2.1 3.9 2.2 4 2.2 3.9 2.3 3.9 2.3 4 2.4 3.9 2.4 3.9 2.5 4 2.5 3.9 2.6 3.9 2.5 4 2.6 3.9 2.6 3.9 2.6 4 2.7 3.9 2.6 3.9 2.7 4 2.6 3.9 2.7 3.9 2.6 4 2.7 3.9 2.6 3.9 2.6 4 2.6 3.9 2.6 3.9 2.6 4 2.5 3.9 2.5 3.9 2.5 4 2.4 3.9 2.4 3.9 2.4 4 2.3 3.9 2.3 3.9 2.3 4 2.2 3.9 2.2 3.9 2.1 4 2.1 3.9 2 3.9 2 4 1.9 3.9 1.9 3.9 1.9 4 1.8 3.9 1.7 3.9 1.7 4 1.7 3.9 1.6 3.9 1.5 4 1.5 3.9 1.5 3.9 1.4 4 1.3 3.9 1.3 3.9 1.3 4 1.2 3.9 1.2 3.9 1.1 4 1.1 3.9 1 3.9 1 4 1 3.9 .9 3.9 .9 4 .8 3.9 .8 3.9 .8 4 .7 3.9 .7 3.9 .7 4 .6 3.9 .6 3.9 .6 4 .6 3.9 .5 3.9 .5 4 .5 3.9 .4 3.9 .4 4 .4 3.9 .4 3.9 .3 4 .4 3.9 .3 3.9 .3 4 .3 3.9 .2 3.9 .3 4 .2 3.9 .2 3.9 .3 4 .1 3.9 .2 3.9 .2 4 .2 3.9 .1 3.9 .1 4 .2 3.9 .1 3.9 .1 4 .1 3.9 .1 3.9 .1 4 .1 3.9 .1 3.9 0 4 .1 3.9 .1 3.9 0 4 .1 3.9 0 3.9 .1 4 0 3.9 .1 3.9 0 4 0 3.9 .1 3.9 0 4 0 3.9 0 3.9 .1 4 0 3.9 0 3.9 0 4 0 3.9 .1 3.9 0 4 0 3.9 0 3.9 0 4 0 3.9 0 3.9 0 4 0 3.9 0 3.9 0 4 .1 3.9 0 3.9 0 4 0 3.9 0" fill="none" stroke="#ff7517" stroke-opacity="1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/><text x="1514" y="161.7" class="lab" text-anchor="end">越对抗：它越强</text><text x="1514" y="426" class="val" text-anchor="end">觉察并任它去：它会过去</text></svg><!--/kb--></div><figcaption class="bf-q"><span class="kicker">无益的念头</span><p class="qt">在空中，念头和情绪总会出现，你无法简单地把它们关掉。你能关掉的，是与它们的较劲。</p><p class="who">Yvonne Dathe，运动心理学家<a href="../../episodes/sports-psychology-for-paragliding-train-your-mind-to-fly.html#c4">第71期，转述</a></p><p class="cap">示意图：你与之对抗的念头往往会增强；你觉察并任其存在的念头往往会过去。</p></figcaption></figure><section class="k-sec card" id="k-before-you-fly"><div class="band"><div class="l"><span class="num">02</span><span class="kicker">飞行之前</span><h2>一套固定流程、一个理由，以及对恐惧的诚实判断</h2><p class="short">一套始终如一的飞行前流程能让心在起飞前安静下来。清楚自己为什么飞，能让自我不左右决定。至于恐惧，它要么是理性的，在向你传达某些信息，要么就不是。</p></div><div class="r"><p class="k-lead">Grant Smith把飞行员的<strong>飞行前流程</strong>比作橄榄球踢球手在关键一踢前的固定仪式：反复练习，直到它能告诉身体时候到了。滑翔伞运动本来就有安全检查；他的意思是，这套流程可以从<strong>前一天晚上</strong>就开始，看天气预报、整理装备。带着对当天天气走势的预判到场，所有东西都已打包好，就不会因为少了对讲机而分心，于是<strong>在起飞场时内心是平静的</strong>。谈到动机，他同样很清楚。比赛和荣誉可以是很好的动力，但在他看来，因为意气之争而出的严重事故毫无意义，这和在有意义的飞行中出事不一样，所以对自己为什么要进取保持<strong>自我觉察</strong>很重要。他还说，自己一些最美好的回忆，是和朋友们一起降落。</p><details class="v4-fold k-more"><summary>阅读更多</summary><p>Ashutosh Chopra的职业是飞行员，他探讨了在一项<strong>没有生理退休年龄</strong>的运动中，热爱在哪里会变成痴迷，以及在生活中给它合理份额的必要性。他检验恐惧的方法很实际：问问<strong>它是否有根据</strong>。理性的恐惧，比如用伞绳断裂的伞飞行，反映的是风险确实上升了；非理性的恐惧则意味着需要把心理理顺。他还把技术和教学区分开来：好的飞行员<strong>不一定是好教练</strong>，跟着某位老师学不到东西的学员，可以也应该另找一位。Yvonne Dathe补充了一个现代陷阱：当你被困在工作中时，<strong>刷</strong>其他飞行员的进步会让你沮丧，而沮丧可能意味着训练更少。</p></details><div class="chips"><span class="lab">起价</span><a href="../../episodes/the-silent-mind-in-screaming-winds-unlocking-peak-focus-to.html">Grant Smith</a><a href="../../episodes/ashutosh-chopra-identifying-passion-vs-obsession-an.html">Ashutosh Chopra</a><a href="../../episodes/sports-psychology-for-paragliding-train-your-mind-to-fly.html">Yvonne Dathe</a></div></div></div></section><section class="k-sec bg" id="k-reviews"><div class="band"><div class="l"><span class="num">03</span><span class="kicker">测评</span><h2>如何阅读伞翼测评</h2><p class="short">这项运动中最高产的测评人在颠簸气流中、在低空测试，而不是挑最好的天气。他认为整个B级之间的性能差异很小，评分低于五分的伞翼他不会发表。</p></div><div class="r"><p class="k-lead">Ziad Bassil试飞过的伞翼几乎比任何人都多，并把它们写成测评。他说，有价值的测试不是在最强的气象条件下，而是在<strong>身处低空的乱流中</strong>、还得继续推进和转弯的时候：那时高展弦比的伞翼无法说转就转，伞翼之间的差异也就显现出来。在两年测试B级伞的过程中，他<strong>没有发现真正的性能差异</strong>；差异来自飞行员。在D级中，他认为设计师已经<strong>到达了极限</strong>，用的是同样的伞布、同样的Dyneema和Kevlar伞绳，除非认证框架改变，否则他预计不会有多少变化。</p><details class="v4-fold k-more"><summary>阅读更多</summary><p>阅读任何测评时，有两个细节值得了解。他解释说，反射翼型让翼型更不容易塌陷，<strong>与配平毫无关系</strong>；配平关乎伞绳，现代伞翼上细的无外皮伞绳需要配平，而带配平器的动力伞伞翼使用粗的包皮伞绳，容错度更高。在诚实方面，他坦率地讲了自己如何处理表现差的伞翼：早期受到厂商投诉后，他评分<strong>低于5分（满分10分）</strong>的滑翔伞只记入个人笔记，而不公开发表，因为他不想凭一个飞行员的体验就毁掉一家小公司的产品。对读者来说含义很明显：<strong>缺席的测评</strong>也可能说明问题。</p></details><div class="chips"><span class="lab">起价</span><a href="../../episodes/ziad-bassil-finest-paragliding-reviews-superpower-of.html">Ziad Bassil</a></div></div></div></section><section class="k-sec card" id="k-filming"><div class="band"><div class="l"><span class="num">04</span><span class="kicker">拍摄</span><h2>按下录制键之前，先定好故事</h2><p class="short">这里的几位影片制作者的共识不只在器材上：尽早选定故事，一次飞行才能成为一部影片，而故事的大部分发生在地面上。</p></div><div class="r"><p class="k-lead">Benjamin Jordan介绍了制作飞行影片的<strong>三种方式</strong>：把一切都录下来，事后再找故事；像写剧本一样先写好，再逐一完成场景；或者用他偏爱的方式，从一个<strong>真正的灵感</strong>出发（对他来说是帝王蝶的迁徙），让旅程来塑造它。他的装备很朴素。架在三脚架上的Sony RX100便携相机拍下了他大约<strong>四分之三的地面素材</strong>；空中主要用GoPro，无人机镜头由他的妻子操控拍摄。拍摄远征的Jake Holland带一台Sony全画幅机身，配16至35的广角镜头和24至105的镜头，再加上运动相机和360相机，让观众置身于飞行员的位置，他称现在是消费级器材大有可为的<strong>黄金时代</strong>。</p><details class="v4-fold k-more"><summary>阅读更多</summary><p>Benjamin Kellet是Instagram上关注者最多的滑翔伞飞行员之一，他<strong>用手机剪辑</strong>：GoPro的microSD卡直接插进USB-C读卡器，大约一分钟素材就到了手机上。他戴头盔相机飞行多年，对钩挂风险很淡然，指出你随时可以<strong>解开下巴带</strong>，同时也承认伞绳缠上相机可能影响伞翼的飞行。Holland对分享的内容提出了一点提醒：信息流里充斥着精彩瞬间和一些事故，而构成飞行大部分内容的<strong>平凡过程</strong>被过滤掉了。</p></details><div class="chips"><span class="lab">起价</span><a href="../../episodes/flying-filming-1-benjamin-jordan.html">Benjamin Jordan</a><a href="../../episodes/the-art-of-capturing-human-flight-jake-holland-s-guide-to.html">Jake Holland</a><a href="../../episodes/flying-filming-2-benjamin-kellet.html">Benjamin Kellet</a></div></div></div><figure class="band-draw"><svg data-kb="kb-resources-tools-tips-cameras" class="kbd has-p dk dk-cq-cams" viewBox="0 0 1200 320" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="dk-cq-cams-t dk-cq-cams-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-cq-cams-t">素材从哪里来</title><desc id="dk-cq-cams-d">素材从哪里来。一名飞行中的飞行员，标出了影片制作者描述的相机位置：头盔支架、自拍杆或稳定器、由伙伴操控的无人机，以及地面三脚架上的便携相机。示意图。</desc><defs><radialGradient id="dk-cq-cams-glow"><stop offset="0" stop-color="#ff7517" stop-opacity=".16"/><stop offset=".45" stop-color="#ff7517" stop-opacity=".05"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="575" cy="150" r="280" fill="url(#dk-cq-cams-glow)"/><path class="h" d="M60 260l1080 0"/><path class="f" d="M683.8 69.8l-2.1-3.3-3-3.2-3.9-3-4.8-3-5.7-2.7-6.5-2.6-7.2-2.4-7.9-2.2-8.5-1.9-9-1.6-9.5-1.4-9.8-1.1-10.1-.8-10.3-.4-10.4-.2-10.4 .2-10.3 .4-10.1 .8-9.9 1.1-9.5 1.3-9 1.7-8.5 1.9-7.9 2.1-7.2 2.4-6.5 2.6-5.7 2.8-4.8 2.9-4 3.1-3 3.2-2 3.2 0 7 2-3.2 3-3.2 4-3.1 4.8-2.9 5.7-2.8 6.5-2.6 7.2-2.4 7.9-2.1 8.5-1.9 9-1.7 9.5-1.3 9.9-1.1 10.1-.8 10.3-.4 10.4-.2 10.4 .2 10.3 .4 10.1 .8 9.8 1.1 9.5 1.4 9 1.6 8.5 1.9 7.9 2.2 7.2 2.4 6.5 2.6 5.7 2.7 4.8 3 3.9 3 3 3.2 2.1 3.3z"/><path class="o" d="M683.8 69.8l-2.1-3.3-3-3.2-3.9-3-4.8-3-5.7-2.7-6.5-2.6-7.2-2.4-7.9-2.2-8.5-1.9-9-1.6-9.5-1.4-9.8-1.1-10.1-.8-10.3-.4-10.4-.2-10.4 .2-10.3 .4-10.1 .8-9.9 1.1-9.5 1.3-9 1.7-8.5 1.9-7.9 2.1-7.2 2.4-6.5 2.6-5.7 2.8-4.8 2.9-4 3.1-3 3.2-2 3.2 0 7 2-3.2 3-3.2 4-3.1 4.8-2.9 5.7-2.8 6.5-2.6 7.2-2.4 7.9-2.1 8.5-1.9 9-1.7 9.5-1.3 9.9-1.1 10.1-.8 10.3-.4 10.4-.2 10.4 .2 10.3 .4 10.1 .8 9.8 1.1 9.5 1.4 9 1.6 8.5 1.9 7.9 2.2 7.2 2.4 6.5 2.6 5.7 2.7 4.8 3 3.9 3 3 3.2 2.1 3.3z"/><path class="g" d="M683.8,76.8 L575,150"/><path class="g" d="M664.3,61.6 L575,150"/><path class="g" d="M625.2,50.9 L575,150"/><path class="g" d="M575.1 47l-.1 103"/><path class="g" d="M524.9,50.8 L575,150"/><path class="g" d="M485.8,61.5 L575,150"/><path class="g" d="M466.3,76.7 L575,150"/><path class="f" d="M569,154 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"/><path class="o" d="M569,154 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"/><path class="f" d="M568 160l27 3 10 15-35-2z"/><path class="o" d="M568 160l27 3 10 15-35-2z"/><rect class="fa" x="570" y="142" width="10" height="8"/><text x="555" y="132" class="val" text-anchor="end">头盔支架</text><text x="555" y="148" class="sub" text-anchor="end">方便，但可能挂住伞绳</text><path class="d" d="M590 165l80-35"/><rect class="fa" x="667" y="124" width="10" height="8"/><text x="685" y="128" class="val">自拍杆或云台</text><text x="685" y="144" class="sub">飞行员入画</text><rect class="fa" x="918" y="79.4" width="14" height="11.2"/><path class="d" d="M917 85l-12-5"/><path class="o" d="M911 79l-12 0"/><path class="d" d="M933 85l12-5"/><path class="o" d="M939 79l12 0"/><path class="g" d="M915 90l-280 30"/><text x="925" y="111" class="val" text-anchor="middle">无人机</text><text x="925" y="127" class="sub" text-anchor="middle">由他人操控</text><path class="o" d="M210 220l-17 40"/><path class="o" d="M210 220l0 40"/><path class="o" d="M210 220l17 40"/><rect class="fa" x="201" y="206.8" width="18" height="14.4"/><path class="g" d="M220 215l325-45"/><text x="210" y="284" class="val" text-anchor="middle">三脚架上的便携相机</text><text x="210" y="300" class="sub" text-anchor="middle">地面故事大多靠它</text></svg><svg data-kbp="kb-resources-tools-tips-cameras" class="kbd kbd-p dk dk-cq-cams-p" viewBox="0 0 360 500" role="img" aria-labelledby="dk-cq-cams-p-t dk-cq-cams-p-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-cq-cams-p-t">素材从哪里来</title><desc id="dk-cq-cams-p-d">素材从哪里来。一名飞行中的飞行员，标出了影片制作者描述的相机位置：头盔支架、自拍杆或稳定器、由伙伴操控的无人机，以及地面三脚架上的便携相机。示意图。</desc><path class="f" d="M277.9 47.8l-1.8-2.9-2.7-2.9-3.6-2.7-4.3-2.7-5.1-2.5-5.8-2.3-6.5-2.2-7.1-1.9-7.7-1.7-8.1-1.5-8.5-1.3-8.9-.9-9.1-.7-9.3-.5-9.3-.1-9.4 .1-9.3 .5-9.1 .7-8.8 .9-8.6 1.3-8.1 1.4-7.6 1.8-7.2 1.9-6.5 2.1-5.8 2.4-5.1 2.5-4.4 2.6-3.5 2.8-2.7 2.8-1.9 2.9 0 6.3 1.9-2.9 2.7-2.8 3.5-2.8 4.4-2.6 5.1-2.5 5.8-2.4 6.5-2.1 7.2-1.9 7.6-1.8 8.1-1.4 8.6-1.3 8.8-.9 9.1-.7 9.3-.5 9.4-.1 9.3 .1 9.3 .5 9.1 .7 8.9 .9 8.5 1.3 8.1 1.5 7.7 1.7 7.1 1.9 6.5 2.2 5.8 2.3 5.1 2.5 4.3 2.7 3.6 2.7 2.7 2.9 1.8 2.9z"/><path class="o" d="M277.9 47.8l-1.8-2.9-2.7-2.9-3.6-2.7-4.3-2.7-5.1-2.5-5.8-2.3-6.5-2.2-7.1-1.9-7.7-1.7-8.1-1.5-8.5-1.3-8.9-.9-9.1-.7-9.3-.5-9.3-.1-9.4 .1-9.3 .5-9.1 .7-8.8 .9-8.6 1.3-8.1 1.4-7.6 1.8-7.2 1.9-6.5 2.1-5.8 2.4-5.1 2.5-4.4 2.6-3.5 2.8-2.7 2.8-1.9 2.9 0 6.3 1.9-2.9 2.7-2.8 3.5-2.8 4.4-2.6 5.1-2.5 5.8-2.4 6.5-2.1 7.2-1.9 7.6-1.8 8.1-1.4 8.6-1.3 8.8-.9 9.1-.7 9.3-.5 9.4-.1 9.3 .1 9.3 .5 9.1 .7 8.9 .9 8.5 1.3 8.1 1.5 7.7 1.7 7.1 1.9 6.5 2.2 5.8 2.3 5.1 2.5 4.3 2.7 3.6 2.7 2.7 2.9 1.8 2.9z"/><path class="g" d="M277.9,54.1 L180,120"/><path class="g" d="M260.4,40.4 L180,120"/><path class="g" d="M225.2,30.8 L180,120"/><path class="g" d="M180.1,27.3 L180,120"/><path class="g" d="M134.9,30.8 L180,120"/><path class="g" d="M99.7,40.4 L180,120"/><path class="g" d="M82.1 54l97.9 66"/><path class="f" d="M174.6,123.6 a5.4,5.4 0 1,0 10.8,0 a5.4,5.4 0 1,0 -10.8,0"/><path class="o" d="M174.6,123.6 a5.4,5.4 0 1,0 10.8,0 a5.4,5.4 0 1,0 -10.8,0"/><path class="f" d="M173.7 129l24.3 2.7 9 13.5-31.5-1.8z"/><path class="o" d="M173.7 129l24.3 2.7 9 13.5-31.5-1.8z"/><rect class="fa" x="175" y="112" width="10" height="8"/><path class="d" d="M193 133l73-31"/><rect class="fa" x="263" y="96" width="10" height="8"/><rect class="fa" x="293" y="34.4" width="14" height="11.2"/><path class="o" d="M286 34l-12 0"/><path class="o" d="M314 34l12 0"/><path class="o" d="M60 216l-15 34"/><path class="o" d="M60 216l0 34"/><path class="o" d="M60 216l15 34"/><rect class="fa" x="52" y="203.6" width="16" height="12.8"/><path class="h" d="M16 250l328 0"/><text x="188" y="106" class="vn">1</text><text x="16" y="300" class="vn">1</text><text x="36" y="300" class="val">头盔支架</text><text x="36" y="317" class="sub">方便，但可能挂住伞绳</text><text x="276" y="90" class="vn">2</text><text x="16" y="348" class="vn">2</text><text x="36" y="348" class="val">自拍杆或云台</text><text x="36" y="365" class="sub">飞行员入画</text><text x="308" y="30" class="vn">3</text><text x="16" y="396" class="vn">3</text><text x="36" y="396" class="val">无人机</text><text x="36" y="413" class="sub">由他人操控</text><text x="68" y="200" class="vn">4</text><text x="16" y="444" class="vn">4</text><text x="36" y="444" class="val">三脚架上的便携相机</text><text x="36" y="461" class="sub">地面故事大多靠它</text></svg><!--/kb--><figcaption class="bd-caps c2"><div><span>头盔和自拍杆</span>拍飞行员的视角和入镜的飞行员。头盔支架很方便，但伞绳可能会挂住它。</div><div><span>无人机和三脚架</span>用别人操控的无人机拍大场面；用三脚架上的便携相机拍大部分地面故事。</div><p class="bd-src">根据Benjamin Jordan（<a href="../../episodes/flying-filming-1-benjamin-jordan.html#c6">第21期，第6章节</a>）和Benjamin Kellet（<a href="../../episodes/flying-filming-2-benjamin-kellet.html#c9">第27期，第9章节</a>）。示意图。</p></figcaption></figure></section><section class="k-sec bg" id="k-making-a-living"><div class="band"><div class="l"><span class="num">05</span><span class="kicker">以此为生</span><h2>品牌、播放量与免费伞翼</h2><p class="short">这里没有人需要靠粉丝数才能起步。他们需要的是成为受圈内人尊重的人，提出契合赞助商现有计划的项目，并如实评价自己所飞的伞翼。</p></div><div class="r"><p class="k-lead">Kellet认为接洽品牌前<strong>没有粉丝数门槛</strong>：重要的是做一个<strong>受尊重、讨人喜欢</strong>的圈内成员，视频有意思，大家愿意听你说话。他解释说，当收入确实来自平台时，取决于人们点击缩略图的频率、观看视频的比例，以及<strong>总观看时长</strong>。Jordan争取赞助的方法是研究一家公司已经在哪些方面花钱，然后把项目设计得<strong>契合其现有品牌形象</strong>，这样赞助商买的是更多它本来就在做的事。他说，这就是<strong>阻力最小的路径</strong>。</p><details class="v4-fold k-more"><summary>阅读更多</summary><p>Andreas Lattner和他的伴侣Marlies正是基于这种契合创办了hochzwei.media：她是报社记者，他负责拍照，合作伙伴喜欢一次拿到文字和图片。对于免费或打折的伞翼，他说得很直接：品牌期望换回<strong>营销价值</strong>，而这种交易唯一好的形式，是飞一款你<strong>真心信服</strong>的伞翼并如实说出来。他还提醒，不要跟观众讲他们看不出来的细微差别，就像攀岩者对着一屋子不攀岩的人谈难度10和11的区别，毫无意义。</p></details><div class="chips"><span class="lab">起价</span><a href="../../episodes/flying-filming-2-benjamin-kellet.html">Benjamin Kellet</a><a href="../../episodes/flying-filming-1-benjamin-jordan.html">Benjamin Jordan</a><a href="../../episodes/flying-filming-3-andreas-lattner.html">Andreas Lattner</a></div></div></div></section><section class="k-sec bg" id="takeaways"><div class="k-head"><h2>值得记住</h2><span class="kicker">每一条都链接到说出这番话的章节</span></div><div class="check"><div class="ck-l"><span class="kicker">紧张的时候</span><h3>吸气到腹部，呼气要更长</h3><p>在压力下，大脑负责思考的部分运转不佳。Yvonne Dathe的解决办法是呼吸：深吸气到腹部能平复应激反应，呼气比吸气更长能进一步放松。它能争取时间，而时间能让你重新做出好决定。如果觉得这太难，只需留意鼻腔和肺部的呼吸。</p><a class="src" href="../../episodes/sports-psychology-for-paragliding-train-your-mind-to-fly.html#c6">Yvonne Dathe<span>让神经系统平静下来的简单呼吸练习</span></a></div><div class="ck-n"><div><b>2</b><span>个要点：深吸气到腹部，让呼气比吸气更长</span></div></div></div><div class="tk-row"><div class="tk-lab"><span class="kicker">01</span><h3>心态</h3></div><div class="cards"><div class="cardx"><span class="n">01</span><h3>别再和念头较劲</h3><p>压抑一个重要的念头只会让它更响。觉察它，任它存在，去飞下一段爬升。</p><a class="src" href="../../episodes/sports-psychology-for-paragliding-train-your-mind-to-fly.html#c5">Yvonne Dathe<span>如何停止对抗自己的念头，带着它们飞行</span></a></div><div class="cardx"><span class="n">02</span><h3>想象障碍</h3><p>只想象成功，可能会让大脑觉得自己已经达成。要为途中的阻碍做好计划。</p><a class="src" href="../../episodes/sports-psychology-for-paragliding-train-your-mind-to-fly.html#c3">Yvonne Dathe<span>想象目标，以及它在哪里会出问题</span></a></div><div class="cardx"><span class="n">03</span><h3>把手机收起来</h3><p>刷其他飞行员的进步会滋生沮丧，而沮丧可能意味着训练更少。</p><a class="src" href="../../episodes/sports-psychology-for-paragliding-train-your-mind-to-fly.html#c10">Yvonne Dathe<span>刷手机对专注力的隐性代价</span></a></div></div></div><div class="tk-row"><div class="tk-lab"><span class="kicker">02</span><h3>准备工作</h3></div><div class="cards"><div class="cardx"><span class="n">04</span><h3>从前一天晚上开始准备流程</h3><p>天气预报和装备都安排妥当，起飞场上就没有什么能打扰平静的内心。</p><a class="src" href="../../episodes/the-silent-mind-in-screaming-winds-unlocking-peak-focus-to.html#c7">Grant Smith<span>固定仪式，以及想象一个新场地</span></a></div><div class="cardx"><span class="n">05</span><h3>清楚自己为何进取</h3><p>荣誉是很好的动力。意气之争中的事故毫无意义。</p><a class="src" href="../../episodes/the-silent-mind-in-screaming-winds-unlocking-peak-focus-to.html#c9">Grant Smith <span>收手，以及不要自欺</span></a></div><div class="cardx"><span class="n">06</span><h3>检查恐惧是否有根据</h3><p>理性的恐惧反映真实的风险。非理性的恐惧说明需要调整的是心理。</p><a class="src" href="../../episodes/ashutosh-chopra-identifying-passion-vs-obsession-an.html#c6">Ashutosh Chopra<span>制定计划，并付诸行动</span></a></div></div></div><div class="tk-row"><div class="tk-lab"><span class="kicker">03</span><h3>工具</h3></div><div class="cards"><div class="cardx"><span class="n">07</span><h3>在艰难处测试伞翼</h3><p>低空、乱流中、尝试转弯。而不是挑最好的日子。</p><a class="src" href="../../episodes/ziad-bassil-finest-paragliding-reviews-superpower-of.html#c4">Ziad Bassil <span>评测伞翼时他看什么</span></a></div><div class="cardx"><span class="n">08</span><h3>反射翼型与配平无关</h3><p>反射翼型能抵抗塌陷。配平关乎伞绳，而细伞绳会发生长度变化。</p><a class="src" href="../../episodes/ziad-bassil-finest-paragliding-reviews-superpower-of.html#c9">Ziad Bassil <span>反弯翼型与配平</span></a></div><div class="cardx"><span class="n">09</span><h3>尽早选定故事</h3><p>从一个真正的灵感出发，让旅程来塑造它，而不是事后再去找故事。</p><a class="src" href="../../episodes/flying-filming-1-benjamin-jordan.html#c2">Benjamin Jordan<span>构建叙事的三种方式</span></a></div></div></div></section><section class="k-sec card" id="questions"><div class="faq"><div class="faq-l"><div class="fq-in"><span class="kicker">常见问题</span><h2>这些对话回答的问题</h2><p>每个回答都链接到节目中嘉宾讲到该内容的章节。</p><div class="fq-n"><div><b>10</b><span>个问题</span></div><div><b>11</b><span>节目</span></div></div></div></div><div class="faq-r"><details id="q-how-do-i-stay-calm-when-i-get-scared-while-paragliding" open><summary><h3>飞滑翔伞时感到害怕，怎样保持冷静？</h3></summary><p>利用呼吸。运动心理学家Yvonne Dathe解释说，在压力下大脑的理性部分运转不佳，决策因此受影响。深吸气到腹部能激活对抗应激反应的系统，呼气比吸气更长能让你进一步放松。这能争取时间，让负责思考的大脑重新上线。单纯留意呼吸也有用。</p><a class="src" href="../../episodes/sports-psychology-for-paragliding-train-your-mind-to-fly.html#c6">Yvonne Dathe<span>让神经系统平静下来的简单呼吸练习</span></a></details><details id="q-how-do-i-stop-negative-thoughts-while-flying"><summary><h3>飞行时怎样停止消极念头？</h3></summary><p>别再试图阻止它们。Yvonne Dathe过去教飞行员大喊“停”，然后切换到积极的念头，后来发现这只对无关紧要的念头有效。压抑一个重要的念头只会让它变强。正确的做法是接受它的存在，放下与它的较劲，把注意力带回下一个航点或下一段爬升。手机提示音之类的外部干扰，要在起飞前处理好。</p><a class="src" href="../../episodes/sports-psychology-for-paragliding-train-your-mind-to-fly.html#c5">Yvonne Dathe<span>如何停止对抗自己的念头，带着它们飞行</span></a></details><details id="q-does-visualisation-help-paragliding-pilots"><summary><h3>想象训练对滑翔伞飞行员有帮助吗？</h3></summary><p>有，前提是方法得当。Yvonne Dathe提醒，只想象目标可能会激活大脑的奖赏系统，就好像你已经达成了一样，从而削弱行动的动力。先想象目标，再想象途中的障碍以及应对每个障碍的计划。她还建议预演如何处理空中的分心因素，比如把手机收起来。</p><a class="src" href="../../episodes/sports-psychology-for-paragliding-train-your-mind-to-fly.html#c3">Yvonne Dathe<span>想象目标，以及它在哪里会出问题</span></a></details><details id="q-what-is-a-good-pre-flight-routine-for-paragliding"><summary><h3>滑翔伞运动中，什么样的飞行前流程是好的？</h3></summary><p>Grant Smith说，是每次都重复执行的那一套，就像橄榄球踢球手在关键一踢前所做的那样。它可以从前一天晚上开始：研究天气预报，让自己带着对当天的预判到场；打包好装备，保证起飞场上什么都不缺。安全检查是其中一部分，但真正的价值在于带着平静、不分心的头脑到场。</p><a class="src" href="../../episodes/the-silent-mind-in-screaming-winds-unlocking-peak-focus-to.html#c7">Grant Smith<span>固定仪式，以及想象一个新场地</span></a></details><details id="q-how-do-i-know-if-my-fear-of-flying-is-rational"><summary><h3>怎么判断我对飞行的恐惧是否理性？</h3></summary><p>Ashutosh Chopra说，问问它是否有根据。理性的恐惧反映风险确实增加：他举的例子是用伞绳断裂的伞飞行，出问题的概率确实上升了。非理性的恐惧，也就是当下情况完全不足以引起的恐惧，意味着你在飞行前需要把心理理顺。两者需要不同的应对。</p><a class="src" href="../../episodes/ashutosh-chopra-identifying-passion-vs-obsession-an.html#c6">Ashutosh Chopra<span>制定计划，并付诸行动</span></a></details><details id="q-should-i-change-paragliding-instructors"><summary><h3>我应该换滑翔伞教练吗？</h3></summary><p>如果你学不到东西，可以换。Ashutosh Chopra指出，飞得好不代表教得好，好老师和好学员也可能并不合拍，比如安静的学员遇上大吼大叫的老师。没有什么能阻止你去找一位让你学得更好的人。向你的教练提问，并掂量他们的回答。</p><a class="src" href="../../episodes/ashutosh-chopra-identifying-passion-vs-obsession-an.html#c4">Ashutosh Chopra<span>把缺点变成可据以改正的指令</span></a></details><details id="q-are-there-real-performance-differences-between-en-b-paragliders"><summary><h3>EN-B级滑翔伞之间有真正的性能差异吗？</h3></summary><p>测评人Ziad Bassil认为差异很小，他飞过的伞翼几乎比任何人都多。在两年的B级伞测试中，他没有发现真正的性能差异；差异来自飞行员。他看到各款伞翼在应对乱流和转弯方面差别更大，所以他在低空颠簸气流中测试，而不是挑气流最强的日子。</p><a class="src" href="../../episodes/ziad-bassil-finest-paragliding-reviews-superpower-of.html#c7">Ziad Bassil<span>为什么大家都在造EN-B级伞</span></a></details><details id="q-do-paraglider-reviews-ever-publish-bad-scores"><summary><h3>滑翔伞测评会发表低分吗？</h3></summary><p>Ziad Bassil坦率地讲了自己的做法。早年有厂商对批评性测评提出异议后，他决定，评分低于5分（满分10分）的伞翼只记入个人笔记，不公开发表，因为一个飞行员的体验可能毁掉一家小公司的产品。所以当某款伞翼没有出现在测评人的列表里时，这种缺席可能在告诉你一些事情。</p><a class="src" href="../../episodes/ziad-bassil-finest-paragliding-reviews-superpower-of.html#c11">Ziad Bassil<span>让厂商满意的同时保持诚实</span></a></details><details id="q-what-camera-do-paragliding-filmmakers-use"><summary><h3>滑翔伞影片制作者用什么相机？</h3></summary><p>可能比你想象的简单。Benjamin Jordan大约四分之三的地面素材是用三脚架上的Sony RX100便携相机拍的，空中用GoPro，无人机镜头由他的妻子操控拍摄。Jake Holland带一台Sony全画幅机身，配16至35和24至105的镜头，再加上运动相机和360相机，让观众置身于飞行员身旁。</p><a class="src" href="../../episodes/flying-filming-1-benjamin-jordan.html#c6">Benjamin Jordan和Jake Holland<span>手握刹车手柄时如何拍摄</span></a></details><details id="q-how-many-followers-do-i-need-to-get-a-paragliding-sponsor"><summary><h3>要有多少粉丝才能拿到滑翔伞赞助？</h3></summary><p>Instagram上关注者最多的滑翔伞飞行员之一Benjamin Kellet说，没有固定数字。他不会让任何人等到有了10,000名粉丝再行动。品牌看重的是受尊重、讨人喜欢、能做出有意思的视频、与人相处融洽的圈内成员。Benjamin Jordan的建议是，提出契合赞助商现有投入方向的项目。</p><a class="src" href="../../episodes/flying-filming-2-benjamin-kellet.html#c5">Benjamin Kellet<span>何时接洽品牌赞助</span></a></details></div></div></section><section class="k-sec bg k-next"><div class="nx"><a class="nx-main" href="know-your-equipment.html"><span class="kicker">知识库下一篇</span><strong>了解你的装备</strong><em>备份伞、座袋保护、头盔和主锁，由设计、测试和叠装它们的人来讲。</em><i>阅读 →</i></a><a class="nx-card" href="../library.html#s=Resources%2C%20Tools%20and%20Tips"><span class="kicker">收听</span><strong>“资源、工具与技巧”完整系列</strong><em>11期，9小时49分钟</em></a><a class="nx-card" href="risk-vs-reward.html"><span class="kicker">相关内容</span><strong>风险与回报</strong><em>判断一次飞行值不值得，以及何时该收手</em></a><a class="nx-card" href="world-cups.html"><span class="kicker">相关内容</span><strong>世界杯</strong><em>比赛是如何运作的，能教会你什么</em></a><a class="nx-card" href="mailto:aninder@paraglidingatlas.com?subject=Tips%20question"><span class="kicker">提问</span><strong>有我们没回答到的问题？</strong><em>发给我们，在下一期AMA节目中解答</em></a></div></section>
+<script>
+/* Flight Mechanics: immersive layer. Ambient canvas, reading progress, reveal on
+   scroll, gentle parallax and a pointer light. Transform and opacity only, one
+   rAF per scroll, and it all stands down for prefers-reduced-motion. */
+(function () {
+  var d = document, root = d.documentElement;
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var atm = d.createElement("div"); atm.className = "kb-atmos"; atm.setAttribute("aria-hidden", "true");
+  atm.innerHTML = '<i class="g1"></i><i class="g2"></i><i class="g3"></i>'; d.body.insertBefore(atm, d.body.firstChild);
+  var bar = d.createElement("div"); bar.className = "kb-progress"; bar.setAttribute("aria-hidden", "true"); d.body.appendChild(bar);
+
+  if ("IntersectionObserver" in window && !reduce) {
+    root.classList.add("kr-on");
+    var groups = [".k-head", ".band .l", ".band .r", ".bf-q", ".band-draw", ".check", ".tk-lab", ".tk-row .cardx",
+                  ".faq-l", ".faq-r details", ".nx a", "#episodes .ep-tile"];
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var el = e.target; el.classList.add("in"); io.unobserve(el);
+        /* hand the element back to its own hover transforms once it has arrived */
+        setTimeout(function () { el.classList.remove("kr"); el.style.removeProperty("--d"); }, 1900);
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+    groups.forEach(function (sel) {
+      var list = d.querySelectorAll(sel), parents = [];
+      Array.prototype.forEach.call(list, function (el) {
+        var p = el.parentNode, i = parents.indexOf(p); if (i < 0) { parents.push(p); p._kri = 0; }
+        el.classList.add("kr"); el.style.setProperty("--d", Math.min(p._kri++ * 0.07, 0.42) + "s"); io.observe(el);
+      });
+    });
+    Array.prototype.forEach.call(d.querySelectorAll(".bf-media, .band-draw"), function (el) { el.classList.add("kr-wipe"); if (!el.classList.contains("kr")) { el.classList.add("kr"); io.observe(el); } });
+  }
+
+  var nums = Array.prototype.slice.call(d.querySelectorAll(".band .num")), ticking = false;
+  function frame() {
+    ticking = false;
+    var y = window.scrollY || root.scrollTop, vh = window.innerHeight, h = root.scrollHeight - vh;
+    root.style.setProperty("--p", h > 0 ? Math.min(1, y / h).toFixed(4) : 0);
+    if (reduce) return;
+    atm.style.setProperty("--gy", (-(y * 0.08) % 60).toFixed(1) + "px");
+    atm.style.setProperty("--g1", (Math.sin(y / 1300) * 22 * vh / 100).toFixed(1) + "px");
+    atm.style.setProperty("--g2", (Math.cos(y / 1700) * 18 * vh / 100 + y * 0.02 % 1).toFixed(1) + "px");
+    atm.style.setProperty("--g3", (Math.sin(y / 2100) * 12 * window.innerWidth / 100).toFixed(1) + "px");
+    if (y < vh * 1.2) { root.style.setProperty("--hy", (y * 0.16).toFixed(1) + "px"); root.style.setProperty("--hs", (1 + y * 0.00007).toFixed(4)); }
+    for (var i = 0; i < nums.length; i++) {
+      var r = nums[i].parentNode.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) continue;
+      nums[i].style.setProperty("--py", ((r.top - vh * 0.5) * -0.09).toFixed(1) + "px");
+    }
+  }
+  window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, { passive: true });
+  window.addEventListener("resize", frame, { passive: true }); frame();
+
+  d.addEventListener("pointermove", function (e) {
+    var c = e.target.closest && e.target.closest(".cardx, .nx a, .check"); if (!c) return;
+    var r = c.getBoundingClientRect(); c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px");
+  }, { passive: true });
+})();
+</script>
+
+<!--i18n--><div class="v4-i18n-note" role="note"><p>译自英文。 <a href="../../knowledge-base/resources-tools-tips.html" hreflang="en" lang="en">阅读英文页面</a><span aria-hidden="true"> · </span><a href="../../corrections.html">报告翻译错误</a></p><p class="v4-i18n-bind">我们的条款、隐私和安全页面为英文版。 以英文版本为准。</p></div><!--/i18n-->
+</main>
+</div><!-- /.page-wrap -->
+
+<footer><!--v4f-->
+  <div class="footer-content v4f-on">
+  <div class="footer-top">
+    <div class="footer-col footer-brand">
+      <a href="../index.html" class="wordmark" aria-label="Paragliding Atlas，首页"><img src="../../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100" loading="lazy"></a>
+      <p class="footer-tagline">Touch The Sky With Glory</p>
+      <p class="footer-addr">Paragliding Atlas · Org. nr 937116934<br>Olav Troviks Vei M 68, 0864 Oslo, 挪威</p>
+    </div>
+    <div class="footer-col">
+      <h2>收听</h2>
+      <a href="../podcast.html">播客</a>
+      <a href="../library.html">节目库</a>
+      <a href="../tags.html">主题</a>
+      <a href="../knowledge-base.html">知识库</a>
+    </div>
+    <div class="footer-col">
+      <h2>和我们一起飞</h2>
+      <a href="../destinations/kenya.html">肯尼亚</a>
+      <a href="../destinations/india.html">印度</a>
+      <a href="../destinations/panchgani.html">Panchgani</a>
+      <a href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">预约通话</a>
+    </div>
+    <div class="footer-col">
+      <h2>Atlas</h2>
+      <a href="../about.html">关于</a>
+      <a href="../mission.html">使命</a>
+      <a href="../partners.html">与我合作</a>
+      <a href="../media.html">媒体</a>
+      <a href="../../safety-and-disclosure.html" hreflang="en" title="以英文版本为准。">安全与披露<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+    </div>
+    <div class="footer-col">
+      <h2>法律</h2>
+      <a href="../../terms.html" hreflang="en" title="以英文版本为准。">条款<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../../privacy-policy.html" hreflang="en" title="以英文版本为准。">隐私<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../../participant-agreement.html" hreflang="en" title="以英文版本为准。">参与者协议<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../corrections.html">更正</a>
+    </div>
+  </div>
+  <div class="v4f-k"><span class="footer-listen-label">收听平台</span></div>
+  <div class="footer-bottom v4f">
+    <div class="v4f-ls"><a href="https://www.youtube.com/@ParaglidingAtlas" target="_blank" rel="noopener">YouTube</a><a href="https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec" target="_blank" rel="noopener">Spotify</a><a href="https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445" target="_blank" rel="noopener">Castbox</a><a href="https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast" target="_blank" rel="noopener">Podbean</a><a href="https://www.patreon.com/cw/ParaglidingAtlas" target="_blank" rel="noopener">Patreon</a></div>
+    <div class="v4f-lg"><a href="../../cookie-policy.html" hreflang="en" title="以英文版本为准。">Cookie<span class="v4-en" lang="en" aria-hidden="true">EN</span></a><a href="../sitemap.html">网站地图</a><span>© Paragliding Atlas <span data-year>2026</span></span></div>
+  </div>
+  </div>
+<!--/v4f-->
+</footer>
+
+<script src="../../script.js?v=f322c4be"></script>
+<script src="../../episode-modal.js?v=686edaca"></script>
+<!-- nav-menu -->
+<script defer src="../../nav-menu.js?v=001fbbf6"></script>
+<!-- /nav-menu -->
+<!--v4e:open--><script>(function(){function open(){var id=decodeURIComponent(location.hash.slice(1)),el=id&&document.getElementById(id);if(el&&el.tagName==="DETAILS")el.open=true;}open();window.addEventListener("hashchange",open);})();</script><!--/v4e:open-->
+</body>
+</html>

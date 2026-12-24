@@ -3,7 +3,7 @@
 .page-wrap>nav .v4-lang{order:3;position:relative;z-index:3;margin-left:1rem;flex-shrink:0}
 .v4-lang summary{list-style:none;display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:0 .55rem;
   color:var(--gray-light,#c9c7cc);font:600 .74rem/1 var(--font-body,inherit);letter-spacing:.12em;cursor:pointer;
-  border-radius:3px;-webkit-tap-highlight-color:transparent}
+  border-radius:var(--r-1);-webkit-tap-highlight-color:transparent}
 .v4-lang summary::-webkit-details-marker{display:none}
 .v4-lang summary:hover,.v4-lang[open] summary{color:var(--white,#f6f4f4)}
 .v4-lang summary:focus-visible{outline:2px solid var(--orange,#ff7517);outline-offset:2px}
@@ -35,8 +35,23 @@
   text-underline-offset:.2em}
 
 /* long words: German and French headings break where the language allows, never past the edge */
-html[lang="de"] :is(h1,h2,h3,h4,.kit-kicker,.btn-solid,.btn-lines,legend,label,dt,th),
-html[lang="fr"] :is(h1,h2,h3,h4),html[lang="es"] :is(h1,h2,h3,h4){hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+html[lang="de"] :is(h3,h4,.kit-kicker,.btn-solid,.btn-lines,legend,label,dt,th),
+html[lang="fr"] :is(h3,h4),html[lang="es"] :is(h3,h4){hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word;
+  hyphenate-limit-chars:10 4 4}   /* chat 36: only long words break ("dei-nen", "ap-prendre" did) */
+/* the big titles (h1, h2) break a word only where it is written to (a hyphen or a soft hyphen), never where the
+   browser guesses ("unverbindli-ches" in the booking band's title). Audit 22 Dec 2026, 3.6 (home-11). Below 600px a
+   phone's line is narrower than the longest compounds ("Geschwindigkeitsrekordversuch", "Wissensdatenbank"), which
+   would otherwise break with no hyphen at all: there only a word of 16 letters or more may be hyphenated, with at
+   least 7 letters before the break and 6 after, so "unverbindliches" still never is */
+html:is([lang="de"],[lang="fr"],[lang="es"]) :is(h1,h2){hyphens:manual;-webkit-hyphens:manual;overflow-wrap:break-word}
+@media (max-width:599px){
+  html:is([lang="de"],[lang="fr"],[lang="es"]) :is(h1,h2){hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:16 7 6}
+}
+/* the booking band's title in German: room for its compounds, 40 characters where English has 30 (3.6) */
+html[lang="de"] .v4-call-title{max-width:40ch}
+/* a footer link is one long word in German ("Teilnahmevereinbarung") with its EN mark: it may break where German
+   breaks, so a phone's narrow footer column never runs past the screen (360px: 8px sideways) */
+html:not([lang="en"]) footer a{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
 /* Chinese: the system's own Chinese face (no web font download, which mainland China may block) */
 html[lang="zh-Hans"] body{font-synthesis:none}
 html[lang="zh-Hans"] :is(h1,h2,h3,h4){letter-spacing:0;line-break:strict}
@@ -81,3 +96,29 @@ html[lang="zh-Hans"] :is(.kit-kicker,.op-kicker){letter-spacing:.08em}
   html:not([lang="en"]) .page-wrap>nav .v4-nav a{font-size:.84rem;padding-left:.35rem;padding-right:.35rem}
   html:not([lang="en"]) .page-wrap>nav .nav-cta{padding-left:.9rem;padding-right:.9rem}
 }
+
+/* links to the pages whose English is binding (terms, privacy, cookies, participant agreement, safety):
+   a small EN after the link, and the sentence in the note at the end of the page (chat 28) */
+.v4-en{display:inline-block;margin-left:.3em;padding:.08em .32em;font-size:.68em;line-height:1.2;font-weight:600;
+  letter-spacing:.06em;vertical-align:.12em;border:1px solid currentColor;border-radius:var(--r-1);opacity:.7;text-decoration:none}
+.v4-i18n-note p.v4-i18n-bind{margin-top:.35rem}
+
+/* chat 37 (owner: subtle, not a loud box): a quiet one-line pill, top right under the nav, that offers a visitor's
+   own language on an English page (v4-lang-hint.js sets right and top; hidden while scrolling down) */
+.v4-lhint{position:fixed;z-index:120;right:12px;top:84px;display:flex;align-items:center;max-width:calc(100vw - 24px);
+  padding:0 .2rem 0 0;border-radius:7px;background:rgba(20,21,25,.55);border:1px solid rgba(246,244,244,.16);
+  -webkit-backdrop-filter:blur(12px) saturate(1.2);backdrop-filter:blur(12px) saturate(1.2);
+  opacity:0;translate:0 -4px;transition:opacity .7s ease,translate .7s ease}
+.v4-lhint.is-in{opacity:1;translate:0 0}
+.v4-lhint:not(.is-in){pointer-events:none;transition-duration:.3s}
+.v4-lhint-go{display:inline-flex;align-items:center;gap:.55rem;min-height:40px;padding:0 .35rem 0 .95rem;white-space:nowrap;
+  color:var(--white,#f6f4f4);font-size:.8rem;letter-spacing:.01em;text-decoration:none}
+.v4-lhint-go svg{flex:none;opacity:.6}
+.v4-lhint-go i{font-style:normal;color:var(--orange,#ff7517);transition:translate .25s ease}
+.v4-lhint-go:hover i,.v4-lhint-go:focus-visible i{translate:3px 0}
+.v4-lhint-go:hover span{text-decoration:underline;text-decoration-color:rgba(255,117,23,.6);text-underline-offset:.3em}
+.v4-lhint-x{display:grid;place-items:center;flex:none;width:36px;height:36px;margin-left:.15rem;padding:0;border:0;border-radius:5px;
+  background:none;color:rgba(246,244,244,.45);cursor:pointer;transition:color .2s,background .2s}
+.v4-lhint-x:hover,.v4-lhint-x:focus-visible{color:var(--white,#f6f4f4);background:rgba(246,244,244,.08)}
+.v4-lhint :focus-visible{outline:1px solid var(--orange,#ff7517);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.v4-lhint{transition:opacity .2s;translate:none}}

@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<!--v4ld--><style>.v4ld{position:fixed;inset:0;z-index:2147483000;color:#f6f4f4;opacity:0;transition:opacity .3s cubic-bezier(.16,1,.3,1)}.v4ld.on{opacity:1}.v4ld svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.v4ld-a,.v4ld-b{position:absolute;left:0;right:0;background:#141519;transition:transform .75s cubic-bezier(.16,1,.3,1)}.v4ld-a{top:0}.v4ld-b{bottom:0}.v4ld.open .v4ld-a{transform:translateY(-101%)}.v4ld.open .v4ld-b{transform:translateY(101%)}.v4ld svg,.v4ld-n,.v4ld-p,.v4ld-w{transition:opacity .35s}.v4ld.open svg,.v4ld.open .v4ld-n,.v4ld.open .v4ld-p,.v4ld.open .v4ld-w{opacity:0}.v4ld-n{position:absolute;left:0;right:0;top:27%;text-align:center;padding:0 16px;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.5em;text-indent:.5em;text-transform:uppercase}.v4ld-n small{display:block;margin-top:1.1em;font-size:10px;letter-spacing:.32em;text-indent:.32em;color:#8d8c92}.v4ld-p{position:absolute;font:11px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;color:#c9c7cc;transform:translate(10px,-170%);font-variant-numeric:tabular-nums;white-space:nowrap}.v4ld-p i{font-style:normal;color:#8d8c92}.v4ld-w{position:absolute;left:0;right:0;top:12%;text-align:center;font:800 min(25vw,23rem)/1 Poppins,system-ui,sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(246,244,244,.32);white-space:nowrap}.v4ld-n{text-wrap:balance}@media (max-width:700px){.v4ld-w{top:18%}.v4ld-n{letter-spacing:.3em;text-indent:.3em}.v4ld-n small{letter-spacing:.2em;text-indent:.2em}}</style><script type="application/json" id="v4ld-c">{"k":"page","n":"¿Qué seguridad tiene el parapente de competición y quién es responsable?"}</script><script>(function(){var d=document,w=window,C=JSON.parse(d.getElementById("v4ld-c").textContent);
+try{if(sessionStorage.getItem("v4ld"))return}catch(e){}
+var ready=false,tR=0,fi=null,el,t0,tl,raf=0,P=0,Pr=-1,reduce=w.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function go(){if(!ready){ready=true;tR=performance.now()}}
+function first(){var a=d.body?d.body.querySelectorAll("img,video[poster]"):[];for(var i=0;i<a.length;i++){var x=a[i];if(x.closest("nav")||(x.tagName=="IMG"&&x.loading=="lazy"))continue;return x}return null}
+function watch(){if(watch.on||d.readyState=="loading")return;watch.on=1;var x=first();if(!x){go();return}
+ if(x.tagName=="VIDEO"){fi=new Image();fi.src=x.poster}else fi=x;
+ if(fi.decode)fi.decode().then(go,go);else if(fi.complete)go();else{fi.addEventListener("load",go);fi.addEventListener("error",go)}}
+d.addEventListener("readystatechange",watch);w.addEventListener("load",go);watch();
+function share(){var im=d.images,n=0,k=0;for(var i=0;i<im.length;i++){if(im[i].loading=="lazy")continue;n++;if(im[i].complete)k++}
+ var f=d.fonts&&d.fonts.status=="loaded"?1:0;return Math.min(.9,(k+f+(d.readyState!="loading"?1:0))/(n+2))}
+function ns(t,a){var e=d.createElementNS("http://www.w3.org/2000/svg",t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function show(){if(ready)return;try{sessionStorage.setItem("v4ld","1")}catch(e){}
+ el=d.createElement("div");el.className="v4ld";el.setAttribute("role","status");el.setAttribute("aria-label","Loading");
+ var W=1000,H=600,s=ns("svg",{viewBox:"0 0 1000 600",preserveAspectRatio:"none","aria-hidden":"true"}),line,len=0,cols=[],tipY=360,x0=0,x1=1000;
+ if(C.k=="trip"){var pts=C.r||[],dd="";if(pts.length){for(var i=0;i<pts.length;i++)dd+=(i?"L":"M")+(i/(pts.length-1)*1000).toFixed(1)+" "+(400-pts[i]*150).toFixed(1)}else dd="M0 360L1000 360";
+  line=ns("path",{d:dd,fill:"none",stroke:"#ff7517","stroke-width":"1.2","stroke-linejoin":"round"});s.appendChild(line)}
+ else if(C.k=="home"){tipY=560;x0=50;x1=950;s.appendChild(ns("line",{x1:50,y1:560,x2:950,y2:560,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  line=ns("line",{x1:50,y1:560,x2:50,y2:560,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ else if(C.k=="listen"){tipY=520;x0=60;x1=940;s.appendChild(ns("line",{x1:60,y1:520,x2:940,y2:520,stroke:"rgba(246,244,244,.14)","vector-effect":"non-scaling-stroke"}));
+  (C.c||[]).forEach(function(c){var l=ns("line",{x1:60+c[0]*880,x2:60+c[0]*880,y1:520,y2:520,stroke:"#ff7517","stroke-width":"1.2","vector-effect":"non-scaling-stroke"});l._h=c[1];l._x=60+c[0]*880;s.appendChild(l);cols.push(l)})}
+ else{tipY=360;x0=300;x1=700;line=ns("line",{x1:300,y1:360,x2:300,y2:360,stroke:"#ff7517","stroke-width":"1.4","vector-effect":"non-scaling-stroke"});s.appendChild(line)}
+ var cut=(C.k=="trip"?400:tipY)/6,A=d.createElement("div"),B=d.createElement("div");A.className="v4ld-a";B.className="v4ld-b";A.style.height=cut+"%";B.style.height=(100-cut)+"%";el.appendChild(A);el.appendChild(B);
+ el.appendChild(s);
+ if(C.k=="home"&&C.w){var wd=d.createElement("div");wd.className="v4ld-w";wd.setAttribute("aria-hidden","true");wd.textContent=C.w;el.appendChild(wd)}
+ var nm=d.createElement("div");nm.className="v4ld-n";nm.textContent=C.n;if(C.f){var sm=d.createElement("small");sm.textContent=C.f;nm.appendChild(sm)}if(C.k!="home")el.appendChild(nm);
+ var pc=d.createElement("div");pc.className="v4ld-p";pc.setAttribute("aria-hidden","true");el.appendChild(pc);
+ (d.body||d.documentElement).appendChild(el);if(line&&line.getTotalLength&&C.k=="trip"){len=line.getTotalLength();line.style.strokeDasharray=len;line.style.strokeDashoffset=len}
+ el.addEventListener("click",out);requestAnimationFrame(function(){el.classList.add("on")});t0=tl=performance.now();
+ function frame(now){var t=now-t0,k=0,x;
+  if(!ready&&fi&&fi.complete&&fi.naturalWidth)go();
+  if(!ready){var a=Math.max(share(),.9*(1-Math.exp(-t/700)));P=reduce?a:P+(a-P)*(1-Math.exp(-Math.max(0,now-tl)/120))}
+  else{if(Pr<0)Pr=P;k=Math.min(1,Math.max(0,(now-tR)/300));P=reduce||k>=1?1:Pr+(1-Pr)*(1-Math.pow(1-k,3))}
+  tl=now;
+  if(C.k=="trip"){line.style.strokeDashoffset=(len*(1-P)).toFixed(1);var pt=line.getPointAtLength(len*P);x=pt.x;tipY=pt.y}
+  else if(C.k=="listen"){x=x0+(x1-x0)*P;cols.forEach(function(l){var k=Math.max(0,Math.min(1,(x-l._x)/80));l.setAttribute("y2",(520-l._h*170*(1-Math.pow(1-k,3))).toFixed(1))})}
+  else{x=x0+(x1-x0)*P;line.setAttribute("x2",x.toFixed(1))}
+  pc.style.left="min("+(x/10)+"%,calc(100% - 3.5rem))";pc.style.top=(tipY/6)+"%";pc.innerHTML=Math.round(P*100)+"<i>%</i>";
+  if((ready&&k>=1)||t>1500){out();return}raf=requestAnimationFrame(frame)}
+ raf=requestAnimationFrame(frame)}
+function out(){if(!el||el._out)return;el._out=1;cancelAnimationFrame(raf);
+ if(reduce)el.classList.remove("on");else el.classList.add("open");setTimeout(function(){if(el&&el.parentNode)el.parentNode.removeChild(el)},reduce?350:850)}
+setTimeout(show,500)})();</script><!--/v4ld-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seguridad y gobernanza del parapente de competición | Paragliding Atlas</title>
+<meta name="description" content="Por qué es peligroso el parapente de competición, por qué el grupo vuela con el acelerador a fondo, el debate sobre el accidente del Campeonato del Mundo y la disputa sobre la gobernanza de la CIVL, desde ambos lados.">
+<link rel="canonical" href="https://paraglidingatlas.com/es/knowledge-base/the-dark-side.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="¿Qué seguridad tiene el parapente de competición y quién es responsable?">
+<meta property="og:description" content="Por qué es peligroso el parapente de competición, por qué el grupo vuela con el acelerador a fondo, el debate sobre el accidente del Campeonato del Mundo y la disputa sobre la gobernanza de la CIVL, desde ambos lados.">
+<meta property="og:image" content="https://paraglidingatlas.com/assets/images/kb-the-dark-side.jpg">
+<meta property="og:url" content="https://paraglidingatlas.com/es/knowledge-base/the-dark-side.html">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://paraglidingatlas.com/knowledge-base/the-dark-side.html#webpage",
+  "name": "How Safe Is Competition Paragliding, and Who Is Responsible?",
+  "url": "https://paraglidingatlas.com/es/knowledge-base/the-dark-side.html",
+  "description": "Why competition paragliding is dangerous, why the gaggle flies full bar, the World Championship accident debate and the CIVL governance dispute, from both sides.",
+  "image": "https://paraglidingatlas.com/assets/images/kb-the-dark-side.jpg",
+  "isPartOf": {
+    "@id": "https://paraglidingatlas.com/#website"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "url": "https://paraglidingatlas.com/episodes/bill-belcourt-the-uncomfortable-truth-no-one-is-talking.html",
+        "name": "Bill Belcourt: The Uncomfortable Truth No One is Talking about in the Current Safety Paradox"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "url": "https://paraglidingatlas.com/episodes/survived-15-years-of-flying-then-a-rescue-helicopter.html",
+        "name": "Survived 15 Years of Flying Then a Rescue Helicopter Changed Everything | A Talk With Nick Neynes"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "url": "https://paraglidingatlas.com/episodes/the-unfiltered-truth-about-paragliding-governance-with.html",
+        "name": "The Unfiltered Truth About Paragliding Governance: with Bill Hughes & Goran Dimiskovski"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "url": "https://paraglidingatlas.com/episodes/insights-from-the-gaggle-with-tilen-ceglar-stan.html",
+        "name": "Insights From The Gaggle with Tilen Ceglar & Stan Radzikowski"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "url": "https://paraglidingatlas.com/episodes/what-is-civlresign-with-julien-garcia.html",
+        "name": "What is #CIVLRESIGN with Julien Garcia"
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+  },
+  "inLanguage": "es",
+  "dateModified": "2026-09-25"
+}
+</script>
+<link rel="icon" type="image/png" href="../../assets/v4/img/favicon-96.png">
+<link rel="apple-touch-icon" href="../../assets/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#141519">
+<link rel="alternate" type="application/rss+xml" title="Pódcast de Paragliding Atlas" href="https://anchor.fm/s/ed1344d8/podcast/rss">
+<link rel="preload" href="../../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/dm-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts.css?v=1f73ef11">
+<link rel="stylesheet" href="../../styles.css?v=1801ed60">
+<link rel="stylesheet" href="../../assets/v4/v2.css?v=bb99878b"><!--v4u-css--><style>@media (max-width:760px){html [data-v2="kb"] #episodes{padding-top:var(--sp-4);padding-bottom:var(--sp-4)}html [data-v2="kb"] #episodes .k-head{margin-bottom:var(--sp-3)}html [data-v2="kb"] #episodes .ep-grid{display:flex;gap:.75rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0 calc(-1 * clamp(1.5rem,5vw,4rem));padding:0 clamp(1.5rem,5vw,4rem) .25rem;scroll-padding-inline:clamp(1.5rem,5vw,4rem)}html [data-v2="kb"] #episodes .ep-grid::-webkit-scrollbar{display:none}html [data-v2="kb"] #episodes .ep-tile{flex:0 0 min(78vw,20rem);scroll-snap-align:start;grid-template-columns:7.5rem minmax(0,1fr);grid-template-rows:auto 1fr auto;padding:.6rem;row-gap:.25rem}html [data-v2="kb"] #episodes .ep-tile .ep-th{grid-row:1 / 4}html [data-v2="kb"] #episodes .ep-tile :is(.ep-stamp,.ep-foot){padding:0;min-height:0;border:0}html [data-v2="kb"] #episodes .ep-tile .ep-tile-body{padding:0}html [data-v2="kb"] #episodes .ep-tile .ep-tile-title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden}html [data-v2="kb"] #episodes .ep-tile .ep-tile-guest{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}html .v4u-jump{position:sticky;top:0;z-index:15;background:rgba(20,21,25,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}html .v4u-jump .dst-jump-in{display:flex;align-items:center;gap:.2rem;overflow-x:auto;padding:0 var(--edge-x);scrollbar-width:none;-webkit-overflow-scrolling:touch}html .v4u-jump .dst-jump-in::-webkit-scrollbar{display:none}html .v4u-jump a{white-space:nowrap;color:var(--gray-light);text-decoration:none;font-size:.86rem;padding:1rem .95rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}html .v4u-jump a:first-child{padding-left:0}html .v4u-jump a:hover,html .v4u-jump a:focus-visible{color:var(--white);border-bottom-color:var(--orange)}@media (pointer:coarse){html .v4u-jump a{min-height:44px;display:inline-flex;align-items:center}}html [data-v2="kb"] :is(.k-sec,.band-fig){scroll-margin-top:3.75rem}html [data-v2="kb"] :is(.faq-r details p,.k-more p,.band .short,.check p,.k-hero p){font-size:var(--fs-body);max-width:31rem}html [data-v2="kb"] .bd-src{max-width:28rem}@media (max-width:760px){html body :is(.band .chips a,.band .chips .lab,.bf-q .cap,.ep-tile .ep-foot,.cardx .n,.ep-audio){font-size:var(--fs-micro)}}</style><!--/v4u-css-->
+<style> and body,
+  and replaces the episode grid with the freshly generated one so episodes stay current.
+-->
+<style>
+
+  .cat-hero{padding:clamp(3.5rem,8vw,5.5rem) clamp(1.5rem,5vw,4rem) clamp(2.5rem,6vw,3.5rem);background:var(--bg);}
+  .breadcrumb{color:var(--gray);font-size:0.8rem;margin-bottom:1.2rem;}
+  .breadcrumb a{color:var(--gray-light);text-decoration:none;}
+  .breadcrumb a:hover{color:var(--orange);}
+  .cat-hero h1{font-family:var(--font-display);font-weight:800;font-size:clamp(1.9rem,4vw,2.8rem);color:var(--white);margin-bottom:1rem;}
+  .cat-hero p{color:var(--gray-light);line-height:1.7;max-width:700px;margin-bottom:1.5rem;}
+  .point-row{display:flex;flex-wrap:wrap;gap:1.5rem;}
+  .point-row span{color:var(--gray-light);font-size:0.82rem;position:relative;padding-left:1rem;}
+  .point-row span::before{content:"▸";position:absolute;left:0;color:var(--orange);}
+  .ep-body{padding:0 clamp(1.5rem,5vw,4rem) clamp(4rem,9vw,6rem);background:var(--bg);}
+  /* Series page figures. Real counts, computed at build time from the episodes
+     actually on the page, so they cannot drift from what is shown below them. */
+  .ep-stats{display:flex;gap:2rem;flex-wrap:wrap;padding:0.85rem 0;margin:0 0 1.2rem;
+    border-top:1px solid rgba(180,180,180,0.16);border-bottom:1px solid rgba(180,180,180,0.16);}
+  .ep-stats span{color:var(--gray);font-size:0.78rem;}
+  .ep-stats b{color:var(--white);font-family:var(--font-display);font-weight:600;
+    font-size:0.95rem;margin-right:0.35rem;font-variant-numeric:tabular-nums;}
+
+  /* The tile. It replaced a flat #8a1c1c gradient box that carried a title and a
+     guest and nothing else, while the data behind it held a still, a runtime and
+     a chapter count. The red was not in the palette either. */
+  .ep-grid{display:grid;grid-template-columns:repeat(auto-fill, minmax(278px, 1fr));gap:1.3rem;max-width:1300px;margin:0 auto;}
+  .ep-tile{
+    display:flex;flex-direction:column;position:relative;cursor:pointer;text-decoration:none;
+    background:var(--card);border:1px solid rgba(180,180,180,0.22);
+    transition:border-color 0.2s ease, var(--t-press);
+  }
+  /* The rise and the brackets are shared: see Feedback in styles.css. */
+  .ep-tile:hover{border-color:rgba(255,117,23,0.45);}
+  .ep-tile::before{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;z-index:4;
+    border-top:2px solid var(--orange);border-left:2px solid var(--orange);}
+  .ep-stamp{display:flex;justify-content:space-between;padding:0.42rem 1rem;font-size:0.6rem;
+    letter-spacing:0.11em;text-transform:uppercase;color:var(--gray);font-variant-numeric:tabular-nums;}
+  .ep-stamp i{font-style:normal;}
+  .ep-th{display:block;position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;
+    border-top:1px solid rgba(180,180,180,0.16);border-bottom:1px solid rgba(180,180,180,0.16);}
+  .ep-th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+  /* Eight episodes were never filmed and carry the placeholder artwork. Labelling
+     them stops that placeholder reading as an image that failed to load. */
+  .ep-audio{position:absolute;z-index:3;top:0.6rem;right:0.6rem;font-size:0.55rem;letter-spacing:0.11em;
+    text-transform:uppercase;color:var(--gray-light);background:rgba(12,13,16,0.8);
+    border:1px solid rgba(180,180,180,0.16);padding:0.16rem 0.4rem;}
+  .ep-tile-body{display:block;padding:0.85rem 1rem 0.7rem;flex:1;}
+  /* Clamped to two lines: titles on this site run from 30 to 133 characters, and
+     without this one card in a row is twice the height of its neighbour. */
+  .ep-tile-title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+    font-family:var(--font-display);font-weight:600;font-size:0.88rem;color:var(--white);line-height:1.32;}
+  .ep-tile-guest{display:block;color:var(--gray-light);font-size:0.78rem;margin-top:0.3rem;}
+  .ep-foot{display:flex;justify-content:space-between;align-items:center;padding:0.5rem 1rem 0.8rem;
+    color:var(--gray);font-size:0.72rem;margin-top:auto;}
+  .ep-foot .dim{opacity:0.55;}
+  .ep-foot i{font-style:normal;color:var(--orange);display:inline-flex;transition:transform 0.18s ease;}
+  .ep-foot i svg{width:14px;height:14px;}
+  .ep-tile:hover .ep-foot i{transform:scale(1.15);}
+  .ep-empty{background:var(--card);border:1px solid rgba(255,117,23,0.2);border-left:3px solid var(--orange);padding:2rem;max-width:1300px;margin:0 auto;color:var(--gray-light);font-size:0.92rem;}
+
+  .cat-hero .kicker{display:block;font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:0.9rem;}
+  .kb-ed,.kb-take,.kb-faq{padding:0 clamp(1.5rem,5vw,4rem);background:var(--bg);}
+  .kb-ed{padding-bottom:clamp(2rem,5vw,3rem);}
+  .kb-ed h2,.kb-take h2,.kb-faq h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.25rem,2.4vw,1.6rem);
+    color:var(--white);max-width:760px;margin:0 0 1rem;}
+  .kb-ed p{color:var(--gray-light);line-height:1.75;font-size:0.98rem;max-width:760px;margin:0 0 1.1rem;}
+  .kb-take{padding-bottom:clamp(3rem,7vw,4.5rem);}
+  .kb-take ol{list-style:none;counter-reset:take;max-width:760px;margin:0;padding:0;}
+  .kb-take li{counter-increment:take;position:relative;padding:1rem 0 1rem 3rem;border-top:1px solid var(--line);}
+  .kb-take li:last-child{border-bottom:1px solid var(--line);}
+  .kb-take li::before{content:counter(take,decimal-leading-zero);position:absolute;left:0;top:1.05rem;
+    font-family:var(--font-display);font-weight:600;font-size:0.8rem;color:var(--orange);font-variant-numeric:tabular-nums;}
+  .kb-take li p{color:var(--gray-light);line-height:1.65;font-size:0.95rem;margin:0 0 0.45rem;}
+  .kb-src{display:inline-block;color:var(--gray);font-size:0.78rem;text-decoration:none;}
+  .kb-src span{color:var(--orange);}
+  .kb-src span::before{content:"\2192  ";}
+
+  .kb-faq{padding-top:clamp(3rem,7vw,4.5rem);padding-bottom:clamp(4rem,9vw,6rem);}
+  .kb-faq h2{margin-bottom:1.5rem;}
+  .kb-qa{max-width:760px;margin:0;padding:1.1rem 0 1.2rem;border-top:1px solid var(--line);}
+  .kb-qa:last-child{border-bottom:1px solid var(--line);}
+  .kb-qa h3{font-family:var(--font-display);font-weight:600;font-size:1.02rem;color:var(--white);margin:0 0 0.5rem;}
+  .kb-qa p{color:var(--gray-light);line-height:1.7;font-size:0.95rem;margin:0 0 0.45rem;}
+  .ep-body .kb-grid-head{max-width:1300px;margin:0 auto 1rem;font-family:var(--font-display);font-weight:700;
+    font-size:clamp(1.25rem,2.4vw,1.6rem);color:var(--white);}
+
+
+  .src{display:inline-block;color:var(--gray);font-size:0.76rem;text-decoration:none;margin-top:.5rem;}
+  .src span{color:var(--orange);} .src span::before{content:"\2192  ";}
+  .k-hero{position:relative;min-height:62vh;display:flex;align-items:flex-end;}
+  .k-hero-media{position:absolute;inset:0;z-index:-2;} .k-hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;}
+  .k-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,21,25,.25) 0%,rgba(20,21,25,1) 100%);}
+  .k-hero-copy{padding:0 clamp(1.5rem,5vw,4rem) 2.4rem;max-width:860px;}
+  .k-hero-copy .breadcrumb{margin-bottom:1.6rem;}
+  .k-hero-copy .kicker{display:block;color:var(--orange);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:.9rem;}
+  .k-hero-copy h1{font-family:var(--font-display);font-weight:800;font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.08;color:var(--white);margin-bottom:1rem;}
+  .k-hero-copy p.lead{color:var(--gray-light);font-size:1.02rem;line-height:1.7;max-width:640px;margin-bottom:1.4rem;}
+  .k-stats{display:flex;gap:2.2rem;flex-wrap:wrap;padding:.9rem 0 0;border-top:1px solid rgba(180,180,180,.16);}
+  .k-stats span{color:var(--gray);font-size:.76rem;} .k-stats b{color:var(--white);font-family:var(--font-display);font-weight:600;font-size:1rem;margin-right:.35rem;font-variant-numeric:tabular-nums;}
+  .k-sec{padding:clamp(3rem,7vw,5rem) clamp(1.5rem,5vw,4rem);} .k-sec.card{background:var(--card);} .k-sec.bg{background:var(--bg);}
+  .k-sec + .k-sec{border-top:1px solid var(--rule);}
+  .k-head{display:flex;align-items:baseline;justify-content:space-between;gap:2rem;max-width:1300px;margin:0 auto 1.6rem;}
+  .k-head h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--white);margin:0;}
+  .k-head .kicker{color:var(--gray);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:1.2rem;max-width:1300px;margin:0 auto;}
+  .cardx{position:relative;background:var(--card);border:1px solid var(--edge);padding:1.5rem 1.4rem 1.3rem;display:flex;flex-direction:column;}
+  .k-sec.card .cardx{background:var(--bg);}
+  .cardx::before{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;border-top:2px solid var(--orange);border-left:2px solid var(--orange);}
+  .cardx .n{font-family:var(--font-display);font-weight:600;font-size:.72rem;color:var(--orange);letter-spacing:.12em;margin-bottom:.8rem;font-variant-numeric:tabular-nums;}
+  .cardx p{color:var(--gray-light);line-height:1.62;font-size:.93rem;margin:0 0 .4rem;flex:1;}
+  .faq{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,2.2fr);gap:3rem;}
+  .faq-l h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--white);margin:0 0 .8rem;position:sticky;top:6rem;}
+  .faq-l p{color:var(--gray);font-size:.85rem;line-height:1.6;}
+  details{border-top:1px solid var(--line);} details:last-child{border-bottom:1px solid var(--line);}
+  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;font-family:var(--font-display);font-weight:600;font-size:1rem;color:var(--white);}
+  summary::-webkit-details-marker{display:none;} summary::after{content:"+";color:var(--orange);font-weight:400;font-size:1.3rem;line-height:1;}
+  details[open] summary::after{content:"\2212";}
+  details p{color:var(--gray-light);line-height:1.7;font-size:.95rem;margin:0 0 .3rem;} details .src{margin:0 0 1.1rem;}
+  @media(max-width:820px){.faq{grid-template-columns:1fr;gap:1rem;} .faq-l h2{position:static;}}
+
+  .band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(2rem,6vw,5rem);max-width:1300px;margin:0 auto;align-items:start;}
+  .band .kicker{display:block;color:var(--orange);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:.8rem;}
+  .band h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.15;color:var(--white);margin:0;}
+  .band p{color:var(--gray-light);line-height:1.78;font-size:1rem;margin:0;}
+  .band-img{position:relative;min-height:46vh;background:#000;}
+  .band-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85;}
+  .band-img .cap{position:absolute;left:clamp(1.5rem,5vw,4rem);bottom:1.6rem;color:var(--gray-light);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;background:rgba(20,21,25,.7);padding:.4rem .7rem;}
+  @media(max-width:820px){.band{grid-template-columns:1fr;gap:1rem;}}
+
+  .k-hero::after{background:linear-gradient(180deg,rgba(20,21,25,.15) 0%,rgba(20,21,25,.55) 45%,rgba(20,21,25,1) 100%),
+    radial-gradient(60% 55% at 12% 100%,rgba(255,117,23,.22) 0%,rgba(255,117,23,0) 70%);}
+  .k-hero-copy h1{font-size:clamp(2.2rem,5.2vw,3.8rem);max-width:820px;}
+  .k-hero-copy p.lead{font-size:1.08rem;color:var(--white);opacity:.9;}
+  .k-hero-copy .sub{color:var(--gray-light);font-size:.95rem;max-width:600px;margin:-.6rem 0 1.4rem;}
+  .k-sec.card{position:relative;overflow:hidden;}
+  .k-sec.card::before{content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(50% 60% at 100% 0%,rgba(255,117,23,.07) 0%,rgba(255,117,23,0) 70%);}
+  .band{position:relative;}
+  .band .num{position:absolute;left:-.1em;top:-.55em;font-family:var(--font-display);font-weight:800;font-size:7rem;line-height:1;
+    color:transparent;-webkit-text-stroke:1px rgba(180,180,180,.13);pointer-events:none;user-select:none;}
+  .band .l{position:relative;padding-top:1.6rem;}
+  .band .kicker{color:var(--orange);}
+  .band .short{color:var(--white);font-size:1.02rem;line-height:1.6;margin:1.1rem 0 0;font-weight:500;max-width:30rem;}
+  .band .r p{color:var(--gray-light);line-height:1.8;font-size:1.02rem;margin:0 0 1.1rem;max-width:44rem;}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.4rem;}
+  .chips a{font-size:.74rem;letter-spacing:.04em;color:var(--gray-light);text-decoration:none;border:1px solid var(--edge);padding:.32rem .7rem;transition:border-color .2s,color .2s,var(--t-press);}
+  .chips a:hover{border-color:var(--live);color:var(--white);}
+  .chips .lab{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);align-self:center;margin-right:.3rem;}
+  .band-img{min-height:52vh;}
+  .band-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,21,25,.65) 0%,rgba(20,21,25,0) 60%);}
+  .band-img .q{position:absolute;left:clamp(1.5rem,5vw,4rem);bottom:2.4rem;z-index:1;max-width:520px;color:var(--white);font-family:var(--font-display);font-weight:600;font-size:clamp(1.1rem,2.2vw,1.55rem);line-height:1.3;}
+  .band-img .q small{display:block;color:var(--orange);font-family:var(--font-body);font-weight:500;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;margin-top:.7rem;}
+  .cardx h3{font-family:var(--font-display);font-weight:600;font-size:1rem;color:var(--white);margin:0 0 .5rem;line-height:1.3;}
+  .cardx{transition:border-color .2s,var(--t-press);} .cardx:hover{border-color:var(--live);}
+  .cardx .n{margin-bottom:.6rem;}
+  details[open]{border-left:2px solid var(--orange);padding-left:1rem;margin-left:-1.15rem;}
+  details[open] summary{color:var(--orange);}
+  @media(max-width:820px){.band .num{font-size:5rem;} .band-img .q{font-size:1.1rem;bottom:1.4rem;}}
+
+  .band-fig{position:relative;margin:0;background:var(--bg);border-top:1px solid var(--rule);overflow:hidden;}
+  .bf-media{position:relative;aspect-ratio:12/5;max-height:640px;width:100%;}
+  .bf-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center;}
+  .bf-q{position:absolute;left:clamp(1.5rem,5vw,4rem);top:50%;transform:translateY(-50%);width:min(34%,440px);}
+  .bf-q .kicker{display:block;color:var(--orange);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:1rem;}
+  .bf-q .qt{font-family:var(--font-display);font-weight:600;font-size:clamp(1.15rem,1.9vw,1.6rem);line-height:1.32;color:var(--white);margin:0 0 1rem;}
+  .bf-q .qt::before{content:"\201C";color:var(--orange);margin-right:.08em;} .bf-q .qt::after{content:"\201D";color:var(--orange);margin-left:.04em;}
+  .bf-q .who{color:var(--gray-light);font-size:.85rem;margin:0 0 1.2rem;} .bf-q .who a{color:var(--orange);text-decoration:none;display:block;width:fit-content;margin-top:.2rem;font-size:.78rem;}
+  .bf-q .cap{color:var(--gray);font-size:.74rem;line-height:1.55;border-top:1px solid var(--line);padding-top:.8rem;margin:0;}
+  @media(max-width:900px){.bf-media{aspect-ratio:auto;height:62vw;} .bf-media img{object-fit:cover;object-position:80% center;} .bf-q{position:static;transform:none;width:auto;padding:1.4rem clamp(1.5rem,5vw,4rem) 2.4rem;}}
+
+  .band .r strong{color:var(--white);font-weight:600;}
+  .band-draw{max-width:1300px;margin:clamp(2rem,4vw,3rem) auto 0;}
+  .band-draw img{display:block;width:100%;height:auto;}
+  .bd-caps{display:grid;gap:1.4rem;margin-top:.4rem;}
+  .bd-caps.c3{grid-template-columns:repeat(3,1fr);} .bd-caps.c2{grid-template-columns:repeat(2,1fr);}
+  .bd-caps div{color:var(--gray-light);font-size:.9rem;line-height:1.6;padding-right:1rem;}
+  .bd-caps div span{display:block;font-family:var(--font-display);font-weight:600;color:var(--white);font-size:.95rem;margin-bottom:.3rem;}
+  .bd-caps div span::before{content:"";display:inline-block;width:18px;height:2px;background:var(--orange);vertical-align:middle;margin-right:.6rem;}
+  .bd-src{grid-column:1/-1;color:var(--gray);font-size:.76rem;margin:.2rem 0 0;border-top:1px solid var(--line);padding-top:.8rem;}
+  .bd-src a{color:var(--orange);text-decoration:none;}
+  .check{max-width:1300px;margin:0 auto 2.6rem;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:2rem;align-items:center;
+    position:relative;background:linear-gradient(120deg,rgba(255,117,23,.12) 0%,rgba(255,117,23,.03) 55%,rgba(255,117,23,0) 100%),var(--card);
+    border:1px solid rgba(255,117,23,.35);border-left:3px solid var(--orange);padding:1.8rem 2rem;}
+  .check h3{font-family:var(--font-display);font-weight:700;font-size:clamp(1.25rem,2.2vw,1.6rem);color:var(--white);margin:.4rem 0 .6rem;}
+  .check .kicker{color:var(--orange);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;}
+  .check p{color:var(--gray-light);line-height:1.65;font-size:.95rem;margin:0 0 .4rem;max-width:36rem;}
+  .ck-n{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;}
+  .ck-n div{border-left:1px solid var(--edge);padding-left:1.2rem;}
+  .ck-n b{display:block;font-family:var(--font-display);font-weight:800;font-size:clamp(2.6rem,5vw,3.8rem);line-height:1;color:var(--white);font-variant-numeric:tabular-nums;}
+  .ck-n b small{font-size:.38em;font-weight:600;color:var(--orange);margin-left:.15em;}
+  .ck-n span{display:block;color:var(--gray-light);font-size:.82rem;line-height:1.5;margin-top:.5rem;}
+  .tk-row{max-width:1300px;margin:0 auto 1.4rem;display:grid;grid-template-columns:170px minmax(0,1fr);gap:1.6rem;align-items:start;}
+  .tk-lab{padding-top:1.3rem;border-top:1px solid var(--edge-hi);}
+  .tk-lab .kicker{color:var(--orange);font-size:.7rem;letter-spacing:.14em;}
+  .tk-lab h3{font-family:var(--font-display);font-weight:700;font-size:1.1rem;color:var(--white);margin:.3rem 0 0;}
+  .tk-row .cards{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .faq-l h2{position:static;}
+  .fq-in{position:sticky;top:6rem;}
+  .fq-n{display:flex;gap:2rem;margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid var(--line);}
+  .fq-n b{display:block;font-family:var(--font-display);font-weight:800;font-size:2.2rem;line-height:1;color:var(--white);}
+  .fq-n span{color:var(--gray);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;}
+  .k-next{padding-top:clamp(3rem,6vw,4.5rem);padding-bottom:clamp(3rem,6vw,4.5rem);}
+  .nx{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem;} .nx-main{grid-column:span 2;}
+  .nx a{position:relative;display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--edge);background:var(--card);padding:1.6rem 1.5rem;transition:border-color .2s,var(--t-press);}
+  .nx a:hover{border-color:var(--live);}
+  .nx a::before{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;border-top:2px solid var(--orange);border-left:2px solid var(--orange);}
+  .nx .kicker{color:var(--gray);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.8rem;}
+  .nx strong{font-family:var(--font-display);font-weight:700;color:var(--white);font-size:1.15rem;line-height:1.25;margin-bottom:.5rem;}
+  .nx em{font-style:normal;color:var(--gray-light);font-size:.88rem;line-height:1.55;}
+  .nx-main{background:linear-gradient(135deg,rgba(255,117,23,.14) 0%,rgba(255,117,23,0) 60%),var(--card)!important;}
+  .nx-main strong{font-size:clamp(1.5rem,2.8vw,2.1rem);}
+  .nx-main .kicker{color:var(--orange);}
+  .nx-main i{font-style:normal;color:var(--orange);font-weight:600;font-size:.9rem;margin-top:auto;padding-top:1.2rem;}
+  @media(max-width:980px){.check{grid-template-columns:1fr;} .tk-row{grid-template-columns:1fr;gap:.8rem;} .tk-row .cards{grid-template-columns:1fr;} .nx{grid-template-columns:1fr 1fr;} .nx-main{grid-column:1/-1;}} @media(max-width:600px){.nx{grid-template-columns:1fr;}}
+  @media(max-width:760px){.bd-caps.c3,.bd-caps.c2{grid-template-columns:1fr;gap:1rem;} .band-draw{overflow-x:auto;} .band-draw picture{display:block;min-width:720px;}}
+.k-hero{min-height:clamp(470px,37.5vw,680px);align-items:center;}
+ .k-hero-media{background:var(--bg);} .k-hero-media img{object-fit:contain;object-position:right center;}
+ .k-hero-copy{padding-top:2rem;padding-bottom:2rem;max-width:640px;} .k-hero-copy p.lead,.k-hero-copy .sub{max-width:470px;}
+ .k-hero-copy h1{font-size:clamp(2rem,3.5vw,3.3rem);max-width:520px;}
+ .k-hero::after{background:linear-gradient(90deg,rgba(20,21,25,.95) 0%,rgba(20,21,25,.75) 30%,rgba(20,21,25,0) 46%),linear-gradient(180deg,rgba(20,21,25,0) 80%,rgba(20,21,25,1) 100%);}
+ @media(max-width:980px){.k-hero{align-items:flex-end;min-height:78vh;} .k-hero-media img{object-fit:cover;object-position:62% center;} .k-hero::after{background:linear-gradient(180deg,rgba(20,21,25,.5) 0%,rgba(20,21,25,.82) 45%,rgba(20,21,25,1) 100%);}}
+  summary h3{font:inherit;color:inherit;margin:0;display:inline;}
+
+  /* ===================== immersive pass ===================== */
+  /* One continuous canvas: no section switches colour; depth comes from a fixed
+     blueprint grid and slow ambient light that drift as you read. */
+  .kb-atmos{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;}
+  .kb-atmos::before{content:"";position:absolute;inset:-60px;
+    background-image:linear-gradient(rgba(180,180,180,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(180,180,180,.045) 1px,transparent 1px);
+    background-size:60px 60px;transform:translate3d(0,var(--gy,0px),0);
+    -webkit-mask-image:radial-gradient(ellipse 80% 75% at 62% 45%,#000 15%,transparent 78%);mask-image:radial-gradient(ellipse 80% 75% at 62% 45%,#000 15%,transparent 78%);}
+  .kb-atmos i{position:absolute;border-radius:50%;will-change:transform;}
+  .kb-atmos .g1{width:80vmax;height:80vmax;left:-38vmax;top:18vh;background:radial-gradient(circle,rgba(255,117,23,.11) 0%,rgba(255,117,23,.03) 35%,rgba(255,117,23,0) 62%);transform:translate3d(0,var(--g1,0px),0);}
+  .kb-atmos .g2{width:70vmax;height:70vmax;right:-34vmax;top:-10vh;background:radial-gradient(circle,rgba(255,154,82,.07) 0%,rgba(255,154,82,0) 60%);transform:translate3d(0,var(--g2,0px),0);}
+  .kb-atmos .g3{width:60vmax;height:60vmax;left:35vw;top:55vh;background:radial-gradient(circle,rgba(170,185,210,.045) 0%,rgba(170,185,210,0) 60%);transform:translate3d(var(--g3,0px),0,0);}
+  .k-sec,.k-sec.bg,.k-sec.card,.band-fig{background:transparent!important;border-top:0!important;}
+  .k-sec{position:relative;}
+  .k-sec.card::before{background:radial-gradient(ellipse 70% 60% at 50% 50%,rgba(255,255,255,.022) 0%,rgba(255,255,255,0) 72%)!important;}
+  .k-sec.card .cardx{background:var(--card);}
+  /* sections are separated by a soft hairline that fades out at both ends */
+  .k-sec + .k-sec::after,.band-fig + .k-sec::after,.k-sec + .band-fig::after{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);
+    width:min(1100px,86%);height:1px;background:linear-gradient(90deg,rgba(180,180,180,0),rgba(180,180,180,.13) 50%,rgba(180,180,180,0));pointer-events:none;}
+  /* the hero hands off into the canvas instead of ending on an edge */
+  #episodes{position:relative;}
+  #episodes::before{content:"";position:absolute;left:0;right:0;top:0;height:240px;background:linear-gradient(180deg,var(--bg) 0%,rgba(20,21,25,0) 100%);pointer-events:none;}
+  #episodes > *{position:relative;}
+  .k-next{position:relative;}
+  /* .k-next::before, a 220px fade to the solid ground, is gone: it ended in a straight line across the page's glow, above the footer's ridge (audit 22 Dec 2026, 1.10, knowledge-1) */
+  .k-next .nx{position:relative;}
+  /* diagrams dissolve into the canvas: the grid shows through their background */
+  .bf-media img,.band-draw img{mix-blend-mode:lighten;}
+  .bf-media{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);}
+  /* reading progress */
+  .kb-progress{position:fixed;top:0;left:0;right:0;height:2px;transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:9999;pointer-events:none;
+    background:linear-gradient(90deg,var(--orange),var(--orange-lite));box-shadow:0 0 12px rgba(255,117,23,.55);}
+  /* reveal on scroll (only when JS is running, so nothing is hidden without it) */
+  .kr-on .kr{opacity:0;transform:translate3d(0,26px,0);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s);}
+  .kr-on .kr.in{opacity:1;transform:none;}
+  .kr-on .kr-wipe img{clip-path:inset(0 100% 0 0);transition:clip-path 1.8s cubic-bezier(.65,0,.2,1) .15s;}
+  .kr-on .kr-wipe.in img{clip-path:inset(0 0 0 0);}
+  .band .l .kicker::before{content:"";display:inline-block;vertical-align:middle;height:1px;width:22px;margin-right:.6rem;background:var(--orange);transition:width .8s ease .35s,margin .8s ease .35s;}
+  .kr-on .band .l.kr:not(.in) .kicker::before{width:0;margin-right:0;}
+  /* depth: ghost numerals and the hero drawing move at their own pace */
+  .band .num{transform:translate3d(0,var(--py,0px),0);will-change:transform;}
+  .k-hero{overflow:hidden;}
+  .k-hero-media img{transform:translate3d(0,var(--hy,0px),0) scale(var(--hs,1));transform-origin:70% 50%;will-change:transform;}
+  /* a soft light follows the pointer across cards */
+  .cardx,.nx a,.check{background-image:radial-gradient(280px circle at var(--mx,50%) var(--my,-60%),rgba(255,117,23,.10),rgba(255,117,23,0) 65%);}
+  .check{background-image:radial-gradient(360px circle at var(--mx,20%) var(--my,-60%),rgba(255,117,23,.12),rgba(255,117,23,0) 65%),linear-gradient(120deg,rgba(255,117,23,.12) 0%,rgba(255,117,23,.03) 55%,rgba(255,117,23,0) 100%);}
+  @media(prefers-reduced-motion:reduce){
+    .kr-on .kr{opacity:1;transform:none;transition:none;} .kr-on .kr-wipe img{clip-path:none;transition:none;}
+    .band .num,.k-hero-media img,.kb-atmos::before,.kb-atmos i{transform:none!important;}
+  }
+
+  /* ===== Horizon (PROJECT_HANDOFF.md 68, 75) ================================
+     Light is never cut, lines fade at their ends, panels are lit rather than
+     boxed. A lighter section fades in and out instead of being a grey slab
+     with two cut edges; section rules fade; cards are lit from the bracket
+     corner; the "check" box is lit from its orange edge with no drawn frame. */
+  .k-sec.card{background:linear-gradient(180deg,transparent 0%,var(--card) 16%,var(--card) 84%,transparent 100%);}
+  .k-sec + .k-sec,.band-fig{border-image:linear-gradient(90deg,transparent,var(--rule) 12%,var(--rule) 88%,transparent) 1;}
+  .kb-take li,.kb-qa,details{border-image:linear-gradient(90deg,var(--line),var(--line) 70%,transparent) 1;}
+  .cardx,.k-sec.card .cardx,.nx a{
+    background:radial-gradient(120% 120% at 0% 0%,rgba(180,180,180,.075) 0%,rgba(180,180,180,.025) 45%,transparent 78%);
+    border:0;border-top:1px solid;border-image:linear-gradient(90deg,var(--edge-hi),var(--line) 55%,transparent) 1;}
+  .nx a:hover{background:radial-gradient(120% 120% at 0% 0%,rgba(255,117,23,.09) 0%,rgba(180,180,180,.03) 45%,transparent 78%);}
+  .check{background:radial-gradient(90% 160% at 0% 50%,rgba(255,117,23,.13) 0%,rgba(255,117,23,.04) 50%,transparent 85%);
+    border:0;border-left:3px solid var(--orange);}
+</style>
+<!--v4p:polish--><style>html body .k-hero{overflow:hidden}@media (min-width:1200px){html body .k-hero-media:not(:has(text)){transform:scale(1.28);transform-origin:88% 50%}html body .k-hero-copy h1{font-size:clamp(2.6rem,4.6vw,4.4rem);max-width:15ch}}@media (min-width:761px) and (max-width:1199px){html body .k-hero-media{transform:scale(.72);transform-origin:100% 50%}}@media (min-width:1200px) and (max-width:1439px){html body .k-hero-media:has(text){transform:scale(.86);transform-origin:100% 50%}}html body .faq-r summary{padding:1.35rem 0;font-size:clamp(1.08rem,1.5vw,1.3rem);line-height:1.35}html body .faq-r details[open]{padding-left:1.5rem;margin-left:-1.625rem}html body[data-v2] .faq .faq-r details p{font-size:clamp(1rem,.55vw + .8rem,1.1rem);line-height:1.7;max-width:46rem}html body .faq-r details{border-image:linear-gradient(90deg,var(--line),var(--line) 92%,transparent) 1}html body .faq-r details[open]{border-image:none;border-top-color:transparent;border-left:2px solid var(--orange);background:linear-gradient(90deg,var(--line),var(--line) 92%,transparent) border-box 0 0/100% 1px no-repeat}html body .faq-r details[open]:last-child{border-bottom-color:transparent;background:linear-gradient(90deg,var(--line),var(--line) 92%,transparent) border-box 0 0/100% 1px no-repeat,linear-gradient(90deg,var(--line),var(--line) 92%,transparent) border-box 0 100%/100% 1px no-repeat}html body .faq-r details .src{font-size:var(--fs-body)}html body .faq-r details .src span{font-size:inherit}html body .faq-r details .src{display:inline-block;margin-bottom:1.3rem}html body .faq .faq-l p{font-size:var(--fs-body);line-height:1.65;color:var(--gray-light)}@media (max-width:760px){html body .faq-r details[open]{margin-left:0;padding-left:1rem}html body .faq-r details .src{display:block;margin:0 0 .5rem}html body .faq-r details .src + .src{margin-left:0}html body .faq-r details .src:last-of-type{margin-bottom:1.3rem}}html.v4-kbc .k-hero-media{perspective:1200px}html.v4-kbc .k-hero-media>:is(svg,canvas){transform:translate3d(0,var(--py,0px),0) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .9s var(--ease);will-change:transform}html.v4-kbc .faq-r details{overflow:hidden}</style><script>(function () {
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var html = document.documentElement; html.classList.add('v4-kbc');
+  function ready(f) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', f); else f(); }
+  ready(function () {
+    /* the hero drawing (or the encyclopedia's moving wing): drifts slower than the page, and on a desktop leans towards the mouse */
+    var media = document.querySelector('.k-hero-media'), art = media && media.querySelector(':scope > svg, :scope > canvas'), raf = 0;
+    function tick() {
+      raf = 0; if (!art) return;
+      var y = Math.min(window.scrollY, window.innerHeight);
+      art.style.setProperty('--py', (y * 0.25).toFixed(1) + 'px');
+    }
+    if (art) {
+      window.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
+      if (window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        var hero = document.querySelector('.k-hero');
+        hero.addEventListener('pointermove', function (e) {
+          if (e.pointerType !== 'mouse') return;
+          var r = hero.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, yy = (e.clientY - r.top) / r.height - 0.5;
+          art.style.setProperty('--ry', (x * 6).toFixed(2) + 'deg'); art.style.setProperty('--rx', (-yy * 4).toFixed(2) + 'deg');
+        });
+        hero.addEventListener('pointerleave', function () { art.style.removeProperty('--rx'); art.style.removeProperty('--ry'); });
+      }
+    }
+    /* the questions glide open and closed */
+    var EASE = 'cubic-bezier(.2,.8,.2,1)';
+    document.querySelectorAll('.faq-r details').forEach(function (d) {
+      var sum = d.querySelector('summary'); if (!sum || !d.animate) return;
+      var anim = null;
+      sum.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (anim) anim.cancel();
+        var start = d.offsetHeight;
+        if (d.open) {
+          var end = sum.offsetHeight;
+          anim = d.animate({ height: [start + 'px', end + 'px'] }, { duration: 380, easing: EASE });
+          anim.onfinish = function () { d.open = false; anim = null; d.style.height = ''; };
+        } else {
+          d.style.height = start + 'px'; d.open = true;
+          var full = d.scrollHeight; d.style.height = '';
+          anim = d.animate({ height: [start + 'px', full + 'px'] }, { duration: 460, easing: EASE });
+          anim.onfinish = function () { anim = null; };
+          var kids = [].slice.call(d.children).filter(function (k) { return k !== sum; });
+          kids.forEach(function (k, i) { k.animate({ opacity: [0, 1], transform: ['translateY(6px)', 'none'] }, { duration: 420, delay: 80 + i * 40, easing: EASE, fill: 'backwards' }); });
+        }
+      });
+    });
+  });
+})();</script><!--/v4p:polish-->
+<!-- site-schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://paraglidingatlas.com/#organization",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "email": "aninder@paraglidingatlas.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://paraglidingatlas.com/assets/logo/atlas-logo-white.png"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Aninder Singh"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Olav Troviks Vei M 68",
+    "postalCode": "0864",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+   },
+   "identifier": "937116934",
+   "sameAs": [
+    "https://www.youtube.com/@ParaglidingAtlas",
+    "https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803",
+    "https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec",
+    "https://www.patreon.com/cw/ParaglidingAtlas",
+    "https://www.instagram.com/anindersingh13",
+    "https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445",
+    "https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://paraglidingatlas.com/#website",
+   "name": "Paragliding Atlas",
+   "url": "https://paraglidingatlas.com/",
+   "description": "A talk show on the art and science of free flight. Honest conversations with designers, test pilots, instructors and record holders, published in full with transcripts, alongside small guided paragliding trips.",
+   "inLanguage": "es",
+   "publisher": {
+    "@id": "https://paraglidingatlas.com/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://paraglidingatlas.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Knowledge Base",
+     "item": "https://paraglidingatlas.com/knowledge-base.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Industry & Community",
+     "item": "https://paraglidingatlas.com/knowledge-base/industry.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "The Dark Side",
+     "item": "https://paraglidingatlas.com/knowledge-base/the-dark-side.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is competition paragliding more dangerous than free flying?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Bill Belcourt, who has raced for decades, says serious accidents are nothing new and that racing makes them more likely, because pushing harder than you would alone is the nature of a race. He compares it with downhill mountain biking rather than Formula One. His view is that the sport's risk does not change, but a race changes how much of it pilots are willing to take."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the best way to reduce paragliding fatalities?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Training, ahead of everything else, according to Bill Belcourt. He is direct that some pilots in competitions are racing before they are ready, and that anyone is welcome to race as long as they know their own limits and how to stay out of trouble. He points to climbing, which has no licence to buy gear, as a sport that relies on the same self-knowledge."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why do competition pilots fly at full speed all the time?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because the speed is usable. Belcourt says CCC wings, which replaced open class after 2011, are a good 20 km/h slower at the top than the old open-class wings, and that makes full bar usable in more conditions, so it is used much of the time. Pilots on C or D wings in the same gaggle fly at their limit just to keep up, and lose their margin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is CIVLRESIGN?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A movement asking the Bureau of CIVL, the FAI commission that governs international paragliding competition, to resign and stand for new elections. Julien Garcia, France's CIVL delegate and one of its backers, says it targets no individual and that resignation is not a lifetime ban. Its aim, in his words, is for the institution to acknowledge a systemic failure and adopt new principles and processes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who is responsible after an accident at a paragliding competition?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "That is exactly what is disputed. Julien Garcia argues that the organiser, CIVL and FAI all share responsibility, but no workflow defines who does what when something goes badly wrong, so nobody feels entitled to take it. He stresses that the individuals involved supported the family and did what they could. His demand is that organisers always communicate what happened, whatever the liability."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why is proxy voting at CIVL controversial?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Critics say proxies concentrate power in the hands of the same few people. Bill Hughes notes there were more proxy votes than members present at the last meeting, and Goran Dimiskovski argues that decisions made face to face at a plenary are sounder than remote proxies, which he sees as open to manipulation. Both say the deeper issue is that the sport lacks money."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What went wrong at the paragliding World Championship in Castelo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In Tilen Ceglar's account, the event was moved to Castelo five months beforehand, a site known for a strong sea breeze, and on the day of the fatal accident a new goal was set the evening before and only checked by organisers the next morning. Stan Radzikowski says official landings are normally proven over several earlier events. This is the pilots' view, not an official finding."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Did a World Cup task really fly over a dead pilot?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Bill Hughes, who was competing, says that framing is a gross misrepresentation. A pilot had crashed badly, a helicopter was coming in and the start was minutes away, so organisers let the field fly away from the area rather than land everyone where the helicopter needed space. The death was only known after everyone had landed, and the next day was taken off in memory."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a rescue helicopter injure a paraglider pilot?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nick Neynens believes his did. He spent years assuming his accident was his own fault, then concluded it was the rescue helicopter that blew him down the hill. Rotor downwash is strong, and a pilot lying on a slope with a paraglider still attached can be dragged when the wing refills. His accident left him paraplegic; he now flies sailplanes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should my paragliding insurance cover abroad?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Check three things separately, says Nick Neynens, who was badly hurt flying abroad: whether the policy pays to get you to hospital, whether it pays for the treatment, and whether it pays to get you home, plus any exemption for flying. He was covered at home in Australia, but treatment there would have taken far longer than it did in New Zealand."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- /site-schema --><script defer src="../../assets/v4/v2.js?v=f83a077a"></script>
+<script src="../../assets/v4/v2-immersive.js?v=5241f4af"></script>
+<!-- app --><link rel="manifest" href="../../assets/v4/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/v4/img/app-180.png">
+<script defer src="../../assets/v4/pwa.js?v=7c836a4a"></script><!-- /app -->
+<!--i18n-->
+<link rel="alternate" hreflang="en" href="https://paraglidingatlas.com/knowledge-base/the-dark-side.html">
+<link rel="alternate" hreflang="de" href="https://paraglidingatlas.com/de/knowledge-base/the-dark-side.html">
+<link rel="alternate" hreflang="fr" href="https://paraglidingatlas.com/fr/knowledge-base/the-dark-side.html">
+<link rel="alternate" hreflang="es" href="https://paraglidingatlas.com/es/knowledge-base/the-dark-side.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://paraglidingatlas.com/zh/knowledge-base/the-dark-side.html">
+<link rel="alternate" hreflang="x-default" href="https://paraglidingatlas.com/knowledge-base/the-dark-side.html">
+<link rel="stylesheet" href="../../assets/v4/v4-i18n.css?v=ba8320ff">
+<script defer src="../../assets/v4/v4-lang-hint.js?v=52f72baa"></script>
+<script type="application/json" id="v4-i18n-d">{"lang":"es","exact":{"How Safe Is Competition Paragliding, and Who Is Responsible?":"¿Qué seguridad tiene el parapente de competición y quién es responsable?","Competition Paragliding Safety and Governance | Paragliding Atlas":"Seguridad y gobernanza del parapente de competición | Paragliding Atlas","Why competition paragliding is dangerous, why the gaggle flies full bar, the World Championship accident debate and the CIVL governance dispute, from both sides.":"Por qué es peligroso el parapente de competición, por qué el grupo vuela con el acelerador a fondo, el debate sobre el accidente del Campeonato del Mundo y la disputa sobre la gobernanza de la CIVL, desde ambos lados.","Paragliding Atlas Podcast":"Pódcast de Paragliding Atlas","Expeditions":"Expediciones","Podcast":"Pódcast","Knowledge Base":"Base de conocimiento","About":"Quiénes somos","Speed Record":"Récord de velocidad","SRS 2027 Calendar":"Calendario SRS 2027","Calendar":"Calendario","Search":"Buscar","Enquire Now":"Consulta ahora","Two events a week apart, after Bill Belcourt":"Dos pruebas con una semana de diferencia, según Bill Belcourt","Two events a week apart":"Dos pruebas con una semana de diferencia","Organisers made the calls":"Decidieron los organizadores","many of them, for the field":"muchas decisiones, por todo el grupo","organisers":"organizadores","Pilots chose for themselves":"Cada piloto decidió por sí mismo","weather briefings, no launch-condition rules":"briefings meteo, sin normas de condiciones de despegue","A serious accident":"Un accidente grave","and several close calls":"y varios sustos serios","The only incident: a reserve throw,":"El único incidente: un lanzamiento del emergencia,","no injury":"sin lesiones","The Dark Side":"El lado oscuro","How Safe Is Competition Paragliding, And Who Is Responsible?":"¿Qué seguridad tiene el parapente de competición y quién es responsable?","On this page":"En esta página","The Five Conversations":"Las cinco conversaciones","Risk":"Riesgo","Speed":"Velocidad","The Worlds":"El Mundial","Governance":"Gobernanza","Aftermath":"Las secuelas","Worth Remembering":"Para recordar","FAQ":"Preguntas frecuentes","Open any tile for chapters, quotes and links":"Abre cualquier recuadro para ver capítulos, citas y enlaces","Episode still: The Uncomfortable Truth No One Is Talking About in the Current Safety Paradox":"Fotograma del episodio: La verdad incómoda de la que nadie habla en la actual paradoja de la seguridad","The Uncomfortable Truth No One Is Talking About in the Current Safety Paradox":"La verdad incómoda de la que nadie habla en la actual paradoja de la seguridad","Bill Belcourt":"Bill Belcourt","Nick Neynes":"Nick Neynes","Episode still: The Unfiltered Truth About Paragliding Governance":"Fotograma del episodio: La verdad sin filtros sobre la gobernanza del parapente","The Unfiltered Truth About Paragliding Governance":"La verdad sin filtros sobre la gobernanza del parapente","Bill Hughes & Goran Dimiskovski":"Bill Hughes & Goran Dimiskovski","Episode still: Insights From the Gaggle":"Fotograma del episodio: Lecciones desde el pelotón","Insights From the Gaggle":"Lecciones desde el pelotón","Tilen Ceglar & Stan Radzikowski":"Tilen Ceglar & Stan Radzikowski","Episode still: What Is #CIVLRESIGN":"Fotograma del episodio: Qué es #CIVLRESIGN","What Is #CIVLRESIGN":"Qué es #CIVLRESIGN","Julien Garcia":"Julien Garcia","If you're saying you want less fatalities, I would say the number one thing is training.":"Si dices que quieres que haya menos muertes, yo diría que lo número uno es la formación.","First thoughts on what is going on":"Primeras impresiones sobre lo que está pasando","The decisions are ours, and should be":"Las decisiones son nuestras, y deben serlo","Is survival of the fittest the only way":"¿Es la supervivencia del más apto la única vía?","Stepping back: what are we actually flying":"Con perspectiva: qué estamos volando en realidad","Is glider stability behind these accidents":"¿Está la estabilidad de las velas detrás de estos accidentes?","Paragliding":"Parapente","Safety":"Seguridad","Training":"Formación","Accidents":"Accidentes","Competition":"Competición","Open Class":"Clase Open","Where 'share my joys' came from":"De dónde salió lo de «comparte mis alegrías»","Cameras, and filming properly":"Las cámaras, y filmar como es debido","EN ratings against what the manufacturer says":"La homologación EN frente a lo que dice el fabricante","What tetraplegia actually means":"Lo que significa de verdad la tetraplejia","The first week in hospital":"La primera semana en el hospital","Tetraplegia":"Tetraplejia","Insurance":"Seguros","Recovery":"Recuperación","Storytelling":"Narrativa","Certification":"Homologación","Proxies, and who is actually using them":"Las delegaciones de voto, y quién las está usando en realidad","What happened on the task itself":"Qué pasó en la propia manga","In what way is it a dictatorship":"¿En qué sentido es una dictadura?","Why there is pressure to change":"Por qué hay presión para cambiar","Whether the federations can bridge this":"Si las federaciones pueden salvar esta brecha","Funding":"Financiación","Sponsorship":"Patrocinio","Accessibility":"Accesibilidad","It's not one single mistake that leads to a catastrophe. It is a series of combination of errors":"No es un único error el que lleva a una catástrofe. Es una serie, una combinación de errores","Introduction":"Introducción","Stan's years in the competition scene":"Los años de Stan en el mundo de la competición","Putting what happened on the public record":"Dejar constancia pública de lo ocurrido","Is it actually in the regulations":"¿Está realmente en el reglamento?","Were the manual guidelines being exploited":"¿Se estaban aprovechando las directrices del manual?","Community":"Comunidad","Resignation doesn't mean you quit forever. It's acknowledging and being responsible when things go wrong":"Dimitir no significa que lo dejes para siempre. Es reconocerlo y ser responsable cuando las cosas salen mal","What CIVLRESIGN is, and who is behind it":"Qué es CIVLRESIGN y quién está detrás","The gap between those calling the shots and the pilots":"La distancia entre quienes mandan y los pilotos","Being reprimanded for a post":"Ser amonestado por una publicación","Pilot":"Piloto","Racing Raises The Stakes, And Training Comes First":"Competir sube las apuestas, y la formación es lo primero","Read more":"Leer más","From":"Desde","Nick Neynens":"Nick Neynens","A Slower Top Class, Flown Flat Out":"Una clase reina más lenta, volada a fondo","A slower top class, still at full bar":"Una clase reina más lenta, todavía con el acelerador a fondo","Open class":"Clase Open","what was usually used":"lo que se solía usar","lots of speed, rarely all of it":"mucha velocidad, rara vez toda","CCC":"CCC","EN D":"EN D","pinned at full bar":"clavado a fondo","EN C":"EN C","pace of the lead gaggle":"ritmo del grupo de cabeza","Today":"Hoy","a slower top class, used most of the time":"una categoría top más lenta, usada casi siempre","EN D and EN C: pinned at full bar":"EN D y EN C: clavados a fondo","What Pilots Say Went Wrong In Brazil":"Lo que los pilotos dicen que salió mal en Brasil","The championship in Brazil as two pilots tell it":"El campeonato de Brasil tal como lo cuentan dos pilotos","This championship":"Este campeonato","The venue moved to Castelo":"La sede se trasladó a Castelo","five months before it started":"cinco meses antes de empezar","A new goal set":"Nuevo gol fijado","the evening before":"la tarde anterior","Checked by the organisers":"Revisado por la organización","the next morning":"a la mañana siguiente","Normally":"Normalmente","two or three earlier events":"dos o tres pruebas previas","official landings proven":"aterrizajes oficiales comprobados","The CIVL Dispute, From Both Sides":"La disputa de la CIVL, desde los dos lados","The underlying problem is money, after Bill Hughes and Goran Dimiskovski":"El problema de fondo es el dinero, según Bill Hughes y Goran Dimiskovski","The underlying problem is money":"El problema de fondo es el dinero","Several roles":"Varias funciones","the sport is run on amateur budgets":"el deporte funciona con presupuestos amateur","paid staff":"personal pagado","broadcasting":"retransmisiones","sponsors":"patrocinadores","would change that":"cambiarían eso","Shared responsibility":"Responsabilidad compartida","After The Crash: Rescue, The Record And The Bill":"Después del accidente: el rescate, el relato y la factura","A helicopter can make things worse. A story told wrongly can too. And the insurance question nobody asks until it matters is what the policy actually pays for.":"Un helicóptero puede empeorar las cosas. Una historia mal contada también. Y la pregunta sobre el seguro que nadie se hace hasta que importa es qué paga realmente la póliza.","Each one links to the chapter where it is said":"Cada una enlaza con el capítulo en el que se dice","Before you travel to fly":"Antes de viajar para volar","Read what your insurance pays for":"Lee lo que paga tu seguro","things to check: the rescue to hospital, the treatment, the journey home":"cosas que comprobar: el rescate hasta el hospital, el tratamiento y el viaje de vuelta a casa","Before you race":"Antes de competir","Training comes first":"La formación es lo primero","Belcourt's single answer to fewer fatalities. Some pilots are racing before they are ready.":"La respuesta única de Belcourt para reducir las muertes. Algunos pilotos compiten antes de estar preparados.","Safer is not safe":"Más seguro no es seguro","Doing everything right lowers the odds. It does not make accidents something that only happens to others.":"Hacerlo todo bien reduce las probabilidades. No convierte los accidentes en algo que solo les pasa a otros.","Own the decision":"Asume la decisión","Belcourt saw pilots who chose for themselves come through a hard event better than a field that was managed.":"Belcourt vio que los pilotos que decidieron por sí mismos salieron mejor parados de una prueba dura que un grupo dirigido desde la organización.","In the gaggle":"En el grupo de velas","The pace is set by the fastest wings":"El ritmo lo marcan las velas más rápidas","On a C or D in a CCC gaggle you will be at full bar most of the time. That margin is gone.":"Con una C o una D en un grupo de velas CCC irás con el acelerador a fondo casi todo el tiempo. Ese margen desaparece.","Landings should be proven":"Los aterrizajes deben estar probados","At a championship, official fields are normally checked over earlier events, not the morning of the task.":"En un campeonato, los campos oficiales normalmente se comprueban en pruebas anteriores, no la mañana de la manga.","Ask where the money goes":"Pregunta adónde va el dinero","The costs of running a meet are real. Radzikowski's point is that pilots are entitled to know.":"Los costes de organizar una competición son reales. Lo que plantea Radzikowski es que los pilotos tienen derecho a saberlo.","After an accident":"Después de un accidente","Say what happened":"Cuenta lo que ha pasado","Garcia's central demand: an organiser should always communicate, whatever the liability.":"La exigencia central de Garcia: un organizador debería comunicar siempre, sea cual sea la responsabilidad legal.","Downwash can move a pilot":"El soplido del rotor puede mover a un piloto","Neynens was blown down the hill by the rescue helicopter. A wing still attached can drag.":"A Neynens lo arrastró ladera abajo el soplido del helicóptero de rescate. Una vela que sigue enganchada puede tirar de ti.","Check the facts before repeating them":"Comprueba los hechos antes de repetirlos","Hughes, who was there, disputes the story of a task flown over a dead pilot.":"Hughes, que estaba allí, cuestiona la historia de una manga volada por encima de un piloto muerto.","Questions These Conversations Answer":"Preguntas que responden estas conversaciones","Each answer links to the chapter of the episode where the guest says it.":"Cada respuesta enlaza con el capítulo del episodio en el que el invitado lo dice.","questions":"preguntas","episodes":"episodios","Is competition paragliding more dangerous than free flying?":"¿Es el parapente de competición más peligroso que volar fuera de competición?","What is the best way to reduce paragliding fatalities?":"¿Cuál es la mejor manera de reducir las muertes en parapente?","Why do competition pilots fly at full speed all the time?":"¿Por qué los pilotos de competición vuelan siempre a máxima velocidad?","What is CIVLRESIGN?":"¿Qué es CIVLRESIGN?","Who is responsible after an accident at a paragliding competition?":"¿Quién es responsable tras un accidente en una competición de parapente?","Why is proxy voting at CIVL controversial?":"¿Por qué es polémico el voto delegado en la CIVL?","What went wrong at the paragliding World Championship in Castelo?":"¿Qué salió mal en el Campeonato del Mundo de parapente en Castelo?","Did a World Cup task really fly over a dead pilot?":"¿De verdad una manga de la Copa del Mundo pasó por encima de un piloto muerto?","Can a rescue helicopter injure a paraglider pilot?":"¿Puede un helicóptero de rescate herir a un piloto de parapente?","What should my paragliding insurance cover abroad?":"¿Qué debería cubrir mi seguro de parapente en el extranjero?","Next in the Knowledge Base":"Lo siguiente en la base de conocimiento","Risk vs Reward":"Riesgo frente a recompensa","How pilots decide what a flight is worth, and when to turn back, launch or throw the reserve.":"Cómo deciden los pilotos cuánto vale un vuelo, y cuándo darse la vuelta, despegar o tirar el emergencia.","Read it →":"Léelo →","Listen":"Escuchar","The full Dark Side series":"La serie completa «El lado oscuro»","Related":"Relacionado","World Cups":"Copas del Mundo","Conversations from inside the competition circuit":"Conversaciones desde dentro del circuito de competición","New Technologies":"Nuevas tecnologías","What the certification letter does and does not tell you":"Lo que la letra de la homologación te dice y lo que no","Ask":"Pregunta","A question we did not answer?":"¿Una pregunta que no hemos respondido?","Send it in for the next AMA episode":"Envíala para el próximo episodio de preguntas y respuestas","Paragliding Atlas, home":"Paragliding Atlas, inicio","Episode Library":"Biblioteca de episodios","Topics":"Temas","Fly With Us":"Vuela con nosotros","Kenya":"Kenia","India":"India","Book a Call":"Reserva una llamada","Mission":"Misión","Partner With Me":"Colabora conmigo","Media":"Medios","Safety & Disclosure":"Seguridad y transparencia","Legal":"Legal","Terms":"Condiciones","Privacy":"Privacidad","Participant Agreement":"Acuerdo del participante","Corrections":"Correcciones","Listen on":"Escuchar en","Castbox":"Castbox","Podbean":"Podbean","Cookies":"Cookies","Sitemap":"Mapa del sitio","Skip to content":"Saltar al contenido","Share":"Compartir","Copy link":"Copiar enlace","Copy this link":"Copiar este enlace","Link copied":"Enlace copiado","Install the app":"Instalar la app","Wind sound":"Sonido del viento","Loading":"Cargando","Next one starts today":"La próxima empieza hoy","Next one starts tomorrow":"La próxima empieza mañana","a second view of Kenya":"una segunda vista de Kenia","footage from Bir Billing":"imágenes de Bir Billing","the canyons seen through it":"los cañones vistos a través de él","the coast seen through it":"la costa vista a través de él","the plateau seen through it":"la meseta vista a través de él","Pause: stay on this place":"Pausa: quedarse en este lugar","Play: go on to the next places":"Reproducir: pasar a los siguientes lugares","Planned":"Previsto","See dates":"Ver fechas","Play the film":"Reproducir el vídeo","Resume the film":"Reanudar el vídeo","Watched":"Visto","Watch again":"Volver a ver","See the photos":"Ver las fotos","Copied":"Copiado","Copy name":"Copiar nombre","Download":"Descargar","Downloaded":"Descargada","Getting it":"Obteniéndola","Ready: tap to save":"Lista: toca para guardar","Saved to Files":"Guardada en Archivos","flying today, photos tonight":"hoy se vuela, fotos esta noche","photos coming":"fotos próximamente","Sending…":"Enviando…","That did not go through.":"No se ha podido enviar.","Send it from your own email app instead":"Envíalo en su lugar desde tu propia app de correo","Task days, or a rough window":"Días de manga o un periodo aproximado","Your Event":"Tu evento","(optional)":"(opcional)","Close menu":"Cerrar el menú","Search episodes, the knowledge base and trips":"Buscar en los episodios, la base de conocimiento y los viajes","Library":"Biblioteca","Mission Statement":"Declaración de misión","Now playing":"Reproduciendo ahora","Back 15 seconds":"Retroceder quince segundos","Forward 15 seconds":"Avanzar quince segundos","Play":"Reproducir","Pause":"Pausa","Close the player":"Cerrar el reproductor","Southbound, back to land":"Rumbo sur, de vuelta para aterrizar","Could not reach the live feed right now. Every episode is in the":"Ahora mismo no se ha podido acceder al feed en directo. Todos los episodios están en la","library":"biblioteca","Play episode":"Reproducir episodio","Series":"Series","Episode":"Episodio","Runtime":"Duración","Chapters":"Capítulos","In series":"En la serie","// Inside":"// Dentro","// Topics":"// Temas","Open the episode":"Abrir el episodio","Share this episode":"Compartir este episodio","Open this episode on the globe":"Abrir este episodio en el globo","Audio episode. This one was never filmed.":"Episodio de audio. Este no se llegó a grabar en vídeo.","Full episode details and show notes coming soon.":"Pronto estarán los detalles completos y las notas del episodio.","Copy failed":"No se ha podido copiar","Sort episodes":"Ordenar episodios","Sort":"Ordenar","Newest":"Más reciente","Oldest":"Más antiguos","A to Z":"De la A a la Z","Z to A":"De la Z a la A","No conversations match":"Ninguna conversación coincide","clear":"quitar","Nothing matches":"Sin coincidencias","Conversation":"Conversación","Hear them say it":"Escúchalo de viva voz","Read it in the episode":"Léelo en el episodio","Playing the clip":"Reproduciendo el fragmento","Hear it again":"Volver a escuchar","Keep listening from the start, in the episode":"Sigue escuchando desde el principio, en el episodio","Another draw":"Otra selección","Show all":"Ver todo","Open menu":"Abrir el menú"},"pat":[["Right now everybody is able to operate GoPros because they're so easy to operate, but almost {1#}% of them don't know what to do with the footage.","Ahora mismo todo el mundo puede manejar una GoPro porque son muy fáciles de usar, pero casi el {1}% no sabe qué hacer con las imágenes."],["You need to make it more accessible, but it can't be the F1 where you only bring the {1#} best wing handlers in the world to race.","Hay que hacerlo más accesible, pero no puede ser la Fórmula Uno, donde solo traes a competir a los {1} mejores del mundo manejando la vela."],["Thank you, your enquiry is with us. We read every one and usually reply within a couple of days, to {1}.","Gracias, hemos recibido tu consulta. Las leemos todas y solemos responder en un par de días, a {1}."],["Opening your email app. If nothing happens, your device may have no mail client set up: email {1}","Abriendo tu app de correo. Si no pasa nada, puede que tu dispositivo no tenga un cliente de correo configurado: escribe a {1}"],["That message is a little long for an email link. Please shorten it, or send it straight to {1}.","Ese mensaje es un poco largo para un enlace de correo. Acórtalo o envíalo directamente a {1}."],["Episode still: Survived {1#} Years of Flying Then a Rescue Helicopter Changed Everything","Fotograma del episodio: Sobrevivió {1} años volando y entonces un helicóptero de rescate lo cambió todo"],["Survived {1#} Years of Flying Then a Rescue Helicopter Changed Everything","Sobrevivió {1} años volando y entonces un helicóptero de rescate lo cambió todo"],["{1#} episodes have no publish date and stay last on date sorts","{1} episodios no tienen fecha de publicación y quedan al final al ordenar por fecha"],["{1#} conversations, the first {2#} here, all in the rows below","{1} conversaciones, las primeras {2} aquí, todas en las filas de abajo"],["{1#} episode has no publish date and stays last on date sorts","{1} episodio no tiene fecha de publicación y queda al final al ordenar por fecha"],["After Bill Belcourt, Episode {1#}, chapter {2#}. Schematic.","Según Bill Belcourt, episodio {1}, capítulo {2}. Esquema."],["{1#} episodes, {2#}h {3#}m, every one transcribed","{1} episodios, {2} h {3} min, todos transcritos"],["Hear {1} say it at {2}, a clip of {3#} seconds","Escucha a {1} decirlo en el minuto {2}, un fragmento de {3} segundos"],["{1}, {2}, {3} photos and the highlights film","{1}, {2}, {3} fotos y el vídeo resumen"],["See {1}, {2} photos and the highlights film","Ver {1}, {2} fotos y el vídeo resumen"],["{1}, {2}, {3} photo and the highlights film","{1}, {2}, {3} foto y el vídeo resumen"],["Keep listening from {1}, in the episode","Sigue escuchando desde el minuto {1}, en el episodio"],["{1}, {2}, flying today, photos tonight","{1}, {2}, hoy se vuela, fotos esta noche"],["Hear {1} say it at {2}, in the episode","Escucha a {1} decirlo en el minuto {2}, en el episodio"],["{1#} conversations, in the rows below","{1} conversaciones, en las filas de abajo"],["{1#} conversation, in the rows below","{1} conversación, en las filas de abajo"],["{1}, {2}, cancelled, no task flown","{1}, {2}, cancelada, no se voló ninguna manga"],["{1}, Mexico · photos and videos","{1}, México · fotos y vídeos"],["{1} of {2} constellations found","{1} de {2} constelaciones encontradas"],["Hear {1} say it, in the episode","Escucha a {1} decirlo, en el episodio"],["Episode {1#} · {2} · {3#} min","Episodio {1} · {2} · {3} min"],["Read it at {1} in the episode","Léelo en el minuto {1} del episodio"],["All {1} constellations found","Encontradas las {1} constelaciones"],["{1#} episodes, sorted by {2}","{1} episodios, ordenados por {2}"],["{1#} conversations for “{2}”","{1} conversaciones para «{2}»"],["{1#} conversations with {2}","{1} conversaciones con {2}"],["{1#} conversation for “{2}”","{1} conversación para «{2}»"],["{1#} conversation with {2}","{1} conversación con {2}"],["Watch the film again, {1}","Volver a ver el vídeo, {1}"],["Northbound, into Turn {1}","Rumbo norte, hacia el viraje {1}"],["{1#} conversations in {2}","{1} conversaciones en la estantería {2}"],["{1#} conversations on {2}","{1} conversaciones sobre el tema {2}"],["Resume the film from {1}","Reanudar el vídeo desde {1}"],["Open listening mode: {1}","Abrir el modo de escucha: {1}"],["{1#} conversation in {2}","{1} conversación en la estantería {2}"],["{1#} conversation on {2}","{1} conversación sobre el tema {2}"],["{1}, {2}, photos coming","{1}, {2}, fotos próximamente"],["Point at the name: {1}","Señala el nombre: {1}"],["All {1#} conversations","Las {1} conversaciones"],["Show {1#} more of {2#}","Ver {1} más de {2}"],["Episode {1#}, {2}, {3}","Episodio {1}, {2}, {3}"],["Hear it again, at {1}","Volver a escuchar, en el minuto {1}"],["Next one in {1} days","La próxima, en {1} días"],["Playing on from {1}.","Reproduciendo desde {1}."],["{1}, {2}, {3} photos","{1}, {2}, {3} fotos"],["See {1}, {2} photos","Ver {1}, {2} fotos"],["{1}, {2}, {3} photo","{1}, {2}, {3} foto"],["See all {1} photos","Ver las {1} fotos"],["Episode {1#} · {2}","Episodio {1} · {2}"],["Tap the name: {1}","Toca el nombre: {1}"],["{1}, {2}, to come","{1}, {2}, por venir"],["Episode {1#}, {2}","Episodio {1}, {2}"],["{1}, Kenya · {2}","{1}, Kenia · {2}"],["{1}, on YouTube","{1}, en YouTube"],["Hear {1} say it","Escucha a {1} decirlo"],["{1#} chapters","{1} capítulos"],["Paused at {1}","En pausa en {1}"],["Episode {1#}","Episodio {1}"],["Our {1} trip","Nuestro viaje a {1}"],["{1#} chapter","{1} capítulo"],["{1#} of {2#}","{1} de {2}"],["{1#}h {2#}m","{1} h {2} min"],["Before {1#}","Antes de {1}"],["Photo: {1}","Foto: {1}"],["{1#} min","{1} min"],["Turn {1}","Viraje {1}"],["{1} min","{1} min"],["Mon {1}","Lun. {1}"],["Tue {1}","Mar. {1}"],["Wed {1}","Mié. {1}"],["Thu {1}","Jue. {1}"],["Fri {1}","Vie. {1}"],["Sat {1}","Sáb. {1}"],["Sun {1}","Dom. {1}"],["at {1}","en el minuto {1}"]]}</script>
+<script src="../../assets/v4/v4-i18n.js?v=a5bc1c58"></script>
+<!--/i18n-->
+</head>
+<body data-v2="kb">
+
+<div class="page-wrap">
+
+<nav>
+  <span class="nav-corner-l"></span>
+  <span class="nav-corner-r"></span>
+  <span class="nav-coords">59.9139°N · 10.7522°E</span>
+  <a href="../index.html" class="wordmark"><img src="../../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100"></a>
+  <div class="nav-links v4-nav">
+    <a href="../expeditions.html">Expediciones</a>
+    <span class="nav-sep">|</span>
+    <a href="../podcast.html">Pódcast</a>
+    <span class="nav-sep">|</span>
+    <a href="../knowledge-base.html" aria-current="page" class="is-here">Base de conocimiento</a>
+    <span class="nav-sep">|</span>
+    <a href="../about.html">Quiénes somos</a>
+    <span class="nav-sep">|</span>
+    <a class="v4-wr" href="../record-attempt.html" title="Récord de velocidad"><svg viewBox="0 0 16 10" aria-hidden="true" focusable="false"><path d="M6 1.5h9"/><path d="M2 5h13"/><path d="M8 8.5h7"/></svg>Récord de velocidad</a>
+    <!-- v4:live --><span class="nav-sep">|</span>
+    <a class="v4-live v4-cal" href="../srs-2027-calendar.html" title="Calendario SRS 2027"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 7.2h12M5.5 1.8v3M10.5 1.8v3"/></svg><span class="v4-live-l">Calendario SRS 2027</span><span class="v4-live-s" aria-hidden="true">Calendario</span></a><!-- /v4:live -->
+  </div>
+  <!--i18n--><details class="v4-lang"><summary aria-label="Idioma: Español"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>ES</span></summary><ul><li><a href="../../knowledge-base/the-dark-side.html" hreflang="en" lang="en">English</a></li><li><a href="../../de/knowledge-base/the-dark-side.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../fr/knowledge-base/the-dark-side.html" hreflang="fr" lang="fr">Français</a></li><li><a href="the-dark-side.html" hreflang="es" lang="es" aria-current="true">Español</a></li><li><a href="../../zh/knowledge-base/the-dark-side.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details><!--/i18n-->
+  <!-- v4:search --><button type="button" class="v4-open" aria-expanded="false" aria-label="Buscar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Buscar</span></button><!-- /v4:search -->
+  <a href="../enquire.html" class="nav-cta" data-hover><span>Consulta ahora</span></a>
+</nav>
+<div class="nav-chevron"></div>
+<main id="v4-main">
+
+<header class="k-hero"><div class="k-hero-media"><svg data-kb="kb-the-dark-side" class="kbd kbd-hero dk dk-ds-open" viewBox="0 0 1200 450" preserveAspectRatio="xMaxYMid meet" role="img" aria-labelledby="dk-ds-open-t dk-ds-open-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-ds-open-t">Dos pruebas con una semana de diferencia, según Bill Belcourt</title><desc id="dk-ds-open-d">En una prueba, los organizadores tomaron muchas de las decisiones por los participantes, y hubo un accidente grave y varios sustos. En una carrera de hike&amp;fly con briefings meteorológicos y sin normas sobre las condiciones de despegue, los pilotos decidieron por sí mismos, y el único incidente fue un lanzamiento de emergencia sin lesiones. Bill Belcourt, episodio 59, capítulo 11. Esquema.</desc><defs><radialGradient id="dk-ds-open-glow"><stop offset="0" stop-color="#ff7517" stop-opacity=".16"/><stop offset=".45" stop-color="#ff7517" stop-opacity=".05"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="1010" cy="240" r="260" fill="url(#dk-ds-open-glow)"/><text x="540" y="64" class="vw">Dos pruebas con una semana de diferencia</text><g class="kn"><path class="h" d="M540 84l300 0"/></g><text x="540" y="112" class="lab">Decidieron los organizadores</text><text x="540" y="130" class="sub">muchas decisiones, por todo el grupo</text><path class="f" d="M600 158h180v30h-180z"/><path class="d" d="M600 158h180v30h-180z"/><text x="690" y="178" class="sub" text-anchor="middle">organizadores</text><path class="h" d="M690 188l-120 28"/><path class="h" d="M690 188l-60 28"/><path class="h" d="M690 188l0 28"/><path class="h" d="M690 188l60 28"/><path class="h" d="M690 188l120 28"/><path class="o" d="M547 244c1.9-2.7 5.8-13.3 11.5-16 5.7-2.7 17.3-2.7 23 0 5.7 2.7 9.6 13.3 11.5 16"/><path class="h" d="M550 245l20 29"/><path class="h" d="M590 245l-20 29"/><path class="d" d="M566,278 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/><path class="o" d="M607 244c1.9-2.7 5.8-13.3 11.5-16 5.7-2.7 17.3-2.7 23 0 5.7 2.7 9.6 13.3 11.5 16"/><path class="h" d="M610 245l20 29"/><path class="h" d="M650 245l-20 29"/><path class="d" d="M626,278 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/><path class="o" d="M667 244c1.9-2.7 5.8-13.3 11.5-16 5.7-2.7 17.3-2.7 23 0 5.7 2.7 9.6 13.3 11.5 16"/><path class="h" d="M670 245l20 29"/><path class="h" d="M710 245l-20 29"/><path class="d" d="M686,278 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/><path class="o" d="M727 244c1.9-2.7 5.8-13.3 11.5-16 5.7-2.7 17.3-2.7 23 0 5.7 2.7 9.6 13.3 11.5 16"/><path class="h" d="M730 245l20 29"/><path class="h" d="M770 245l-20 29"/><path class="d" d="M746,278 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/><path class="o" d="M787 244c1.9-2.7 5.8-13.3 11.5-16 5.7-2.7 17.3-2.7 23 0 5.7 2.7 9.6 13.3 11.5 16"/><path class="h" d="M790 245l20 29"/><path class="h" d="M830 245l-20 29"/><path class="d" d="M806,278 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/><g class="kn"><path class="h" d="M540 318l300 0"/></g><g class="kn"><path class="h" d="M880 84l300 0"/></g><text x="880" y="112" class="lab">Cada piloto decidió por sí mismo</text><text x="880" y="130" class="sub">briefings meteo, sin normas de condiciones de despegue</text><path class="a" d="M910 212l-12-30.8"/><path class="fa" d="M896 176l5.3 6.5-4.8 1.9z"/><path class="a" d="M970 212l8.5-30.6"/><path class="fa" d="M980 176l.3 8.4-4.9-1.4z"/><path class="a" d="M1030 212l-3.4-30.4"/><path class="fa" d="M1026 176l3.4 7.7-5.1 .5z"/><path class="a" d="M1090 212l13.7-30.9"/><path class="fa" d="M1106 176l-.9 8.4-4.7-2.1z"/><path class="a" d="M1150 212l-8.5-30.6"/><path class="fa" d="M1140 176l4.6 7-4.9 1.4z"/><path class="o" d="M887 244c1.9-2.7 5.8-13.3 11.5-16 5.7-2.7 17.3-2.7 23 0 5.7 2.7 9.6 13.3 11.5 16"/><path class="h" d="M890 245l20 29"/><path class="h" d="M930 245l-20 29"/><path class="d" d="M906,278 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/><path class="o" d="M947 244c1.9-2.7 5.8-13.3 11.5-16 5.7-2.7 17.3-2.7 23 0 5.7 2.7 9.6 13.3 11.5 16"/><path class="h" d="M950 245l20 29"/><path class="h" d="M990 245l-20 29"/><path class="d" d="M966,278 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/><path class="o" d="M1007 244c1.9-2.7 5.8-13.3 11.5-16 5.7-2.7 17.3-2.7 23 0 5.7 2.7 9.6 13.3 11.5 16"/><path class="h" d="M1010 245l20 29"/><path class="h" d="M1050 245l-20 29"/><path class="d" d="M1026,278 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/><path class="o" d="M1067 244c1.9-2.7 5.8-13.3 11.5-16 5.7-2.7 17.3-2.7 23 0 5.7 2.7 9.6 13.3 11.5 16"/><path class="h" d="M1070 245l20 29"/><path class="h" d="M1110 245l-20 29"/><path class="d" d="M1086,278 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/><path class="o" d="M1127 244c1.9-2.7 5.8-13.3 11.5-16 5.7-2.7 17.3-2.7 23 0 5.7 2.7 9.6 13.3 11.5 16"/><path class="h" d="M1130 245l20 29"/><path class="h" d="M1170 245l-20 29"/><path class="d" d="M1146,278 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/><g class="kn"><path class="h" d="M880 318l300 0"/></g><text x="540" y="346" class="tv">Un accidente grave</text><text x="540" y="364" class="tv">y varios sustos serios</text><text x="880" y="346" class="tv">El único incidente: un lanzamiento del emergencia,</text><text x="880" y="364" class="val">sin lesiones</text><text x="1180" y="420" class="sub" text-anchor="end">Según Bill Belcourt, episodio 59, capítulo 11. Esquema.</text></svg><!--/kb--></div><div class="k-hero-copy"><p class="breadcrumb"><a href="../knowledge-base.html">Base de conocimiento</a> / <a href="industry.html">Industria y comunidad</a> / El lado oscuro</p><span class="kicker">El lado oscuro</span><h1>¿Qué seguridad tiene el parapente de competición y quién es responsable?</h1><p class="lead">Accidentes mortales, la velocidad del grupo de velas actual, un Campeonato del Mundo que salió mal y la lucha por cómo se gobierna este deporte, contados por competidores, organizadores, dirigentes y un piloto que sobrevivió.</p><p class="sub">Cinco conversaciones, y no una sola versión del debate. Un veterano de la competición que pone la formación por delante, dos pilotos de la Copa del Mundo, el delegado que está detrás de CIVLRESIGN, dos personas que responden por la parte que gobierna y Nick Neynens sobre el accidente que puso fin a su vida en parapente.</p><div class="k-stats"><span><b>5</b>conversaciones</span><span><b>5 h 54 min</b></span><span><b>43</b>capítulos</span><span><b>58.204</b>palabras transcritas</span></div></div></header>
+<div class="dst-jump v4u-jump" role="navigation" aria-label="En esta página">
+  <div class="dst-jump-in">
+    <a href="#episodes">Las cinco conversaciones</a>
+    <a href="#k-risk">Riesgo</a>
+    <a href="#k-speed">Velocidad</a>
+    <a href="#k-the-worlds">El Mundial</a>
+    <a href="#k-governance">Gobernanza</a>
+    <a href="#k-aftermath">Las secuelas</a>
+    <a href="#takeaways">Para recordar</a>
+    <a href="#questions">Preguntas frecuentes</a>
+  </div>
+</div>
+<section class="k-sec bg" id="episodes"><div class="k-head"><h2>Las cinco conversaciones</h2><span class="kicker">Abre cualquier recuadro para ver capítulos, citas y enlaces</span></div><div class="ep-grid">
+    <a class="ep-tile" href="../../episodes/bill-belcourt-the-uncomfortable-truth-no-one-is-talking.html" data-ep-index="0" data-title="The Uncomfortable Truth No One Is Talking About in the Current Safety Paradox" data-guest="Bill Belcourt" data-desc="Bill Belcourt's answer to reducing fatalities is training, ahead of everything else, and he is direct that some pilots are racing who are not ready to be racing." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">Episodio 59<i>76 min</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/YyGdTDXC1Lc/maxresdefault.jpg" alt="Fotograma del episodio: La verdad incómoda de la que nadie habla en la actual paradoja de la seguridad" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/YyGdTDXC1Lc/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">La verdad incómoda de la que nadie habla en la actual paradoja de la seguridad</span><span class="ep-tile-guest">Bill Belcourt</span></span><span class="ep-foot">10 capítulos<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/survived-15-years-of-flying-then-a-rescue-helicopter.html" data-ep-index="1" data-title="Survived 15 Years of Flying Then a Rescue Helicopter Changed Everything" data-guest="Nick Neynes" data-desc="Nick Neynens spent fifteen years flying at the top of the sport, in places most pilots only read about, before a rescue helicopter changed the course of it." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">Episodio 68<i>73 min</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/BceEzHgylwo/maxresdefault.jpg" alt="Fotograma del episodio: Sobrevivió 15 años volando y entonces un helicóptero de rescate lo cambió todo" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/BceEzHgylwo/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">Sobrevivió 15 años volando y entonces un helicóptero de rescate lo cambió todo</span><span class="ep-tile-guest">Nick Neynes</span></span><span class="ep-foot">10 capítulos<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/the-unfiltered-truth-about-paragliding-governance-with.html" data-ep-index="2" data-title="The Unfiltered Truth About Paragliding Governance" data-guest="Bill Hughes &amp; Goran Dimiskovski" data-desc="Bill Hughes and Goran Dimiskovski answer claims made elsewhere about how competition paragliding is governed, disputing the framing of a widely quoted remark and the accusations made over proxy voting, and noting there…" data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">Episodio 60<i>86 min</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/VmaPERBK-lo/maxresdefault.jpg" alt="Fotograma del episodio: La verdad sin filtros sobre la gobernanza del parapente" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/VmaPERBK-lo/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">La verdad sin filtros sobre la gobernanza del parapente</span><span class="ep-tile-guest">Bill Hughes &amp; Goran Dimiskovski</span></span><span class="ep-foot">10 capítulos<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/insights-from-the-gaggle-with-tilen-ceglar-stan.html" data-ep-index="3" data-title="Insights From the Gaggle" data-guest="Tilen Ceglar &amp; Stan Radzikowski" data-desc="Tilen Ceglar and Stan Radzikowski give the view from inside the World Cup gaggle on the debate that had been running across the community." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">Episodio 56<i>90 min</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/jdiYdzJ9U5w/maxresdefault.jpg" alt="Fotograma del episodio: Lecciones desde el pelotón" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/jdiYdzJ9U5w/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">Lecciones desde el pelotón</span><span class="ep-tile-guest">Tilen Ceglar &amp; Stan Radzikowski</span></span><span class="ep-foot">9 capítulos<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+    <a class="ep-tile" href="../../episodes/what-is-civlresign-with-julien-garcia.html" data-ep-index="4" data-title="What Is #CIVLRESIGN" data-guest="Julien Garcia" data-desc="Julien Garcia explains what the CIVLRESIGN movement is actually asking for, which he frames as an institution acknowledging a systemic failure rather than any attack on individuals." data-readmore="../podcast.html" data-yt-id=""><span class="ep-stamp">Episodio 54<i>29 min</i></span><span class="ep-th"><img loading="lazy" width="1280" height="720" src="https://i.ytimg.com/vi/jSfQYxxbaWk/maxresdefault.jpg" alt="Fotograma del episodio: Qué es #CIVLRESIGN" onerror="this.onerror=null;this.src=&#39;https://i.ytimg.com/vi/jSfQYxxbaWk/mqdefault.jpg&#39;"></span><span class="ep-tile-body"><span class="ep-tile-title">Qué es #CIVLRESIGN</span><span class="ep-tile-guest">Julien Garcia</span></span><span class="ep-foot">4 capítulos<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5"/><path d="M15 20h5v-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg></i></span></a>
+  </div>
+  <script type="application/json" id="kbEpisodes">[{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/110403881/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-29%2F410221862-44100-2-5f9223ef3027d.mp3","mb":70,"fmt":"MP3"},"slug":"bill-belcourt-the-uncomfortable-truth-no-one-is-talking","page":"../../episodes/bill-belcourt-the-uncomfortable-truth-no-one-is-talking.html","title":"La verdad incómoda de la que nadie habla en la actual paradoja de la seguridad","guest":"Bill Belcourt","quote":"Si dices que quieres que haya menos muertes, yo diría que lo número uno es la formación.","summary":"La respuesta de Bill Belcourt para reducir las muertes es la formación, por delante de todo lo demás, y dice sin rodeos que hay pilotos compitiendo que no están preparados para competir. Su idea de fondo es que la libertad de este deporte es inseparable de asumir sus consecuencias, y que la responsabilidad última es del piloto.","video":"YyGdTDXC1Lc","epno":"Episodio 59","date":"29 de octubre de 2025","dur":"76 min","series":"El lado oscuro","seriesPage":"the-dark-side.html","pos":3,"nser":5,"nchapters":10,"chapters":[{"at":"00:01:56","title":"Primeras impresiones sobre lo que está pasando","anchor":"c2"},{"at":"00:06:52","title":"Las decisiones son nuestras, y deben serlo","anchor":"c3"},{"at":"00:12:47","title":"¿Es la supervivencia del más apto la única vía?","anchor":"c4"},{"at":"00:17:42","title":"Con perspectiva: qué estamos volando en realidad","anchor":"c5"},{"at":"00:24:47","title":"¿Está la estabilidad de las velas detrás de estos accidentes?","anchor":"c6"}],"tags":[{"name":"Parapente","page":"tags/paragliding.html"},{"name":"Seguridad","page":"tags/safety.html"},{"name":"Formación","page":"tags/training.html"},{"name":"Accidentes","page":"tags/accidents.html"},{"name":"Competición","page":"tags/competition.html"},{"name":"Clase Open","page":"tags/open-class.html"}],"lon":-111.6,"lat":40.6,"shareUrl":"https://paraglidingatlas.com/episodes/bill-belcourt-the-uncomfortable-truth-no-one-is-talking.html","spotify":"","artwork":""},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/116439279/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-5%2F419354691-44100-2-f60df23490ae.mp3","mb":67,"fmt":"MP3"},"slug":"survived-15-years-of-flying-then-a-rescue-helicopter","page":"../../episodes/survived-15-years-of-flying-then-a-rescue-helicopter.html","title":"Sobrevivió 15 años volando y entonces un helicóptero de rescate lo cambió todo","guest":"Nick Neynes","quote":"Ahora mismo todo el mundo puede manejar una GoPro porque son muy fáciles de usar, pero casi el 95% no sabe qué hacer con las imágenes.","summary":"Nick Neynens pasó quince años volando al máximo nivel de este deporte, en lugares sobre los que la mayoría de los pilotos solo leen, antes de que un helicóptero de rescate cambiara su rumbo. Habla de ese giro y de lo que ha construido desde entonces, incluida la filosofía detrás del nombre con el que publica, tomado de un viejo libro de montañismo sobre compartir las alegrías.","video":"BceEzHgylwo","epno":"Episodio 68","date":"5 de marzo de 2026","dur":"73 min","series":"El lado oscuro","seriesPage":"the-dark-side.html","pos":5,"nser":5,"nchapters":10,"chapters":[{"at":"00:00:39","title":"De dónde salió lo de «comparte mis alegrías»","anchor":null},{"at":"00:07:00","title":"Las cámaras, y filmar como es debido","anchor":"c3"},{"at":"00:14:45","title":"La homologación EN frente a lo que dice el fabricante","anchor":"c4"},{"at":"00:22:40","title":"Lo que significa de verdad la tetraplejia","anchor":"c5"},{"at":"00:27:39","title":"La primera semana en el hospital","anchor":"c6"}],"tags":[{"name":"Accidentes","page":"tags/accidents.html"},{"name":"Tetraplejia","page":null},{"name":"Seguros","page":null},{"name":"Recuperación","page":null},{"name":"Narrativa","page":"tags/storytelling.html"},{"name":"Homologación","page":"tags/certification.html"}],"lon":4.35,"lat":50.85,"shareUrl":"https://paraglidingatlas.com/episodes/survived-15-years-of-flying-then-a-rescue-helicopter.html","spotify":"","artwork":""},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/110993606/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-11%2F412231852-44100-2-01763ca6dac6d.mp3","mb":79,"fmt":"MP3"},"slug":"the-unfiltered-truth-about-paragliding-governance-with","page":"../../episodes/the-unfiltered-truth-about-paragliding-governance-with.html","title":"La verdad sin filtros sobre la gobernanza del parapente","guest":"Bill Hughes & Goran Dimiskovski","quote":"Hay que hacerlo más accesible, pero no puede ser la Fórmula Uno, donde solo traes a competir a los 20 mejores del mundo manejando la vela.","summary":"Bill Hughes y Goran Dimiskovski responden a afirmaciones hechas en otros espacios sobre cómo se gobierna el parapente de competición: cuestionan el enfoque dado a un comentario muy citado y las acusaciones sobre el voto por delegación, y señalan que en la última reunión hubo más votos delegados que miembros presentes en la sala. Sostienen que la verdadera limitación es el dinero, y que dotar de personal y retransmitir el deporte como es debido es lo que lo haría lo bastante visible para atraer patrocinadores.","video":"VmaPERBK-lo","epno":"Episodio 60","date":"11 de noviembre de 2025","dur":"86 min","series":"El lado oscuro","seriesPage":"the-dark-side.html","pos":4,"nser":5,"nchapters":10,"chapters":[{"at":"00:00:38","title":"Las delegaciones de voto, y quién las está usando en realidad","anchor":"c2"},{"at":"00:07:24","title":"Qué pasó en la propia manga","anchor":"c3"},{"at":"00:13:47","title":"¿En qué sentido es una dictadura?","anchor":"c4"},{"at":"00:19:44","title":"Por qué hay presión para cambiar","anchor":"c5"},{"at":"00:27:50","title":"Si las federaciones pueden salvar esta brecha","anchor":"c6"}],"tags":[{"name":"Gobernanza","page":"tags/governance.html"},{"name":"Competición","page":"tags/competition.html"},{"name":"Financiación","page":null},{"name":"Patrocinio","page":null},{"name":"Accesibilidad","page":null}],"lon":21.7,"lat":41.6,"shareUrl":"https://paraglidingatlas.com/episodes/the-unfiltered-truth-about-paragliding-governance-with.html","spotify":"","artwork":""},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/109492444/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-10%2F409032459-44100-2-2a3cc46f0fa6a.mp3","mb":84,"fmt":"MP3"},"slug":"insights-from-the-gaggle-with-tilen-ceglar-stan","page":"../../episodes/insights-from-the-gaggle-with-tilen-ceglar-stan.html","title":"Lecciones desde el pelotón","guest":"Tilen Ceglar & Stan Radzikowski","quote":"No es un único error el que lleva a una catástrofe. Es una serie, una combinación de errores","summary":"Tilen Ceglar y Stan Radzikowski dan la visión desde dentro del grupo de la Copa del Mundo sobre el debate que recorría la comunidad. Sostienen que el vuelo de competición lleva años manteniendo el statu quo en lugar de evolucionar, y que las cosas solo se han agravado porque los problemas llevaban mucho tiempo acumulándose.","video":"jdiYdzJ9U5w","epno":"Episodio 56","date":"10 de octubre de 2025","dur":"90 min","series":"El lado oscuro","seriesPage":"the-dark-side.html","pos":2,"nser":5,"nchapters":9,"chapters":[{"at":"00:00:00","title":"Introducción","anchor":null},{"at":"00:01:38","title":"Los años de Stan en el mundo de la competición","anchor":null},{"at":"00:07:07","title":"Dejar constancia pública de lo ocurrido","anchor":"c3"},{"at":"00:22:39","title":"¿Está realmente en el reglamento?","anchor":"c4"},{"at":"00:28:54","title":"¿Se estaban aprovechando las directrices del manual?","anchor":"c5"}],"tags":[{"name":"Parapente","page":"tags/paragliding.html"},{"name":"Seguridad","page":"tags/safety.html"},{"name":"Gobernanza","page":"tags/governance.html"},{"name":"Accidentes","page":"tags/accidents.html"},{"name":"Competición","page":"tags/competition.html"},{"name":"Comunidad","page":"tags/community.html"}],"lon":14.8,"lat":46.1,"shareUrl":"https://paraglidingatlas.com/episodes/insights-from-the-gaggle-with-tilen-ceglar-stan.html","spotify":"","artwork":""},{"audio":{"url":"https://anchor.fm/s/ed1344d8/podcast/play/108825915/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-26%2F408161257-44100-2-1cb059472825e.m4a","mb":27,"fmt":"M4A"},"slug":"what-is-civlresign-with-julien-garcia","page":"../../episodes/what-is-civlresign-with-julien-garcia.html","title":"Qué es #CIVLRESIGN","guest":"Julien Garcia","quote":"Dimitir no significa que lo dejes para siempre. Es reconocerlo y ser responsable cuando las cosas salen mal","summary":"Julien Garcia explica qué pide en realidad el movimiento CIVLRESIGN, que él plantea como que una institución reconozca un fallo sistémico y no como un ataque contra personas concretas. Su argumento central es que un organizador debe comunicar siempre lo ocurrido en una competición, sean cuales sean las cuestiones de responsabilidad que lo rodeen.","video":"jSfQYxxbaWk","epno":"Episodio 54","date":"26 de septiembre de 2025","dur":"29 min","series":"El lado oscuro","seriesPage":"the-dark-side.html","pos":1,"nser":5,"nchapters":4,"chapters":[{"at":"00:00:00","title":"Introducción","anchor":null},{"at":"00:01:21","title":"Qué es CIVLRESIGN y quién está detrás","anchor":"c2"},{"at":"00:09:07","title":"La distancia entre quienes mandan y los pilotos","anchor":"c3"},{"at":"00:21:50","title":"Ser amonestado por una publicación","anchor":"c4"}],"tags":[{"name":"Gobernanza","page":"tags/governance.html"},{"name":"Seguridad","page":"tags/safety.html"},{"name":"Accidentes","page":"tags/accidents.html"},{"name":"Piloto","page":null},{"name":"Parapente","page":"tags/paragliding.html"}],"lon":2.35,"lat":48.85,"shareUrl":"https://paraglidingatlas.com/episodes/what-is-civlresign-with-julien-garcia.html","spotify":"","artwork":""}]</script></section><section class="k-sec bg" id="k-risk"><div class="band"><div class="l"><span class="num">01</span><span class="kicker">Riesgo</span><h2>Competir sube las apuestas, y la formación es lo primero</h2><p class="short">Los accidentes en competición no son nada nuevo. Lo que añade competir es la presión de apretar más de lo que lo harías en solitario. La primera respuesta de un competidor con la experiencia de Bill Belcourt es la formación, y conocerte a ti mismo.</p></div><div class="r"><p class="k-lead">El punto de partida de Bill Belcourt es tajante: siempre ha habido accidentes graves, y <strong>competir simplemente los hace más probables</strong>, porque en eso consiste competir: en apretar más de lo que apretarías normalmente. Prefiere la comparación con el descenso en bici de montaña antes que la habitual con la Fórmula Uno. Cuando se le pregunta qué reduciría las muertes, pone <strong>la formación por delante de todo lo demás</strong>, y dice sin rodeos que algunos pilotos del circuito están compitiendo <strong>antes de estar preparados</strong> para ello. En su opinión, todo el mundo es bienvenido a competir, pero tiene que saber de qué es capaz y cómo no meterse en problemas. Rechaza la idea de que la comunidad vea las pérdidas como la supervivencia del más apto: estos deportes dan muchísimo y, por esa misma razón, pueden quitar muchísimo.</p><details class="v4-fold k-more"><summary>Leer más</summary><p>También desconfía de quitarles las decisiones a los pilotos. Compara dos pruebas con una semana de diferencia: una en la que los organizadores tomaron muchas de las decisiones por los participantes y hubo un accidente grave y varios sustos, y una prueba de hike&amp;fly con briefings meteorológicos y sin normas sobre las condiciones de despegue, en la que los pilotos decidieron por sí mismos y el único incidente fue un lanzamiento del emergencia sin heridos. Para él, eso muestra la fuerza que tiene que los pilotos <strong>asuman sus propias decisiones</strong>. Nick Neynens, que voló en la élite del deporte durante quince años, añade la otra mitad: hacerlo todo bien te hace estar <strong>más seguro, no a salvo</strong>, y creer que los accidentes solo les pasan a quienes cometen errores es un consuelo, no un hecho.</p></details><div class="chips"><span class="lab">Desde</span><a href="../../episodes/bill-belcourt-the-uncomfortable-truth-no-one-is-talking.html">Bill Belcourt</a><a href="../../episodes/survived-15-years-of-flying-then-a-rescue-helicopter.html">Nick Neynens</a></div></div></div></section><section class="k-sec card" id="k-speed"><div class="band"><div class="l"><span class="num">02</span><span class="kicker">Velocidad</span><h2>Una clase reina más lenta, volada a fondo</h2><p class="short">Cuando la clase Open terminó en 2011, la velocidad máxima bajó unos 20 km/h. Pero la velocidad que queda es aprovechable, así que se aprovecha, y los pilotos con velas más lentas en el mismo grupo de velas acaban clavados con el acelerador a fondo solo para no quedarse atrás.</p></div><div class="r"><p class="k-lead">Stan Radzikowski, que llegó a la competición después, describe la época de la clase Open como velas que hacían <strong>más de 80 km/h</strong> con los trimmers abiertos y el acelerador pisado, y los diez primeros sacaban entre 15 y 20 km/h a cualquiera que se contuviera. Así que todo el mundo abría los trimmers, dijera lo que dijera el manual de usuario. Belcourt compitió durante ese periodo y describe el cambio que vino después: antes de 2011 a los pilotos les daba miedo ir con el acelerador a fondo y los trimmers abiertos, y <strong>casi nunca lo usaban entero</strong>. Las velas CCC que sustituyeron a la clase Open son unos buenos <strong>20 km/h más lentas</strong> en velocidad máxima, y precisamente porque esa velocidad se puede aprovechar en más condiciones, <strong>se usa</strong>, polea contra polea, gran parte del tiempo.</p><details class="v4-fold k-more"><summary>Leer más</summary><p>El efecto dominó lo sufren los demás. Una competición típica mezcla clases, y un piloto con una C o una D que quiera seguir en la pelea con un grupo de velas CCC vuela <strong>al límite de su propia vela</strong> casi todo el tiempo, mientras que los pilotos de CCC todavía pueden elegir ir más despacio o más rápido. En ese sentido, el cambio de reglas ralentizó el deporte en conjunto, pero no la experiencia del piloto con la vela más lenta, que ha perdido el margen.</p></details><div class="chips"><span class="lab">Desde</span><a href="../../episodes/bill-belcourt-the-uncomfortable-truth-no-one-is-talking.html">Bill Belcourt</a><a href="../../episodes/insights-from-the-gaggle-with-tilen-ceglar-stan.html">Tilen Ceglar &amp; Stan Radzikowski</a></div></div></div><figure class="band-draw"><svg data-kb="kb-the-dark-side-speed" class="kbd has-p dk dk-cp-dss" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="dk-cp-dss-t dk-cp-dss-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-cp-dss-t">Una clase reina más lenta, todavía con el acelerador a fondo</title><desc id="dk-cp-dss-d">Por qué una clase reina más lenta sigue significando acelerador a fondo. Rangos de velocidad, desde el trimado hasta el acelerador a fondo, en forma de barras. Antes de 2011: velas de clase Open con mucha velocidad que rara vez se usaba entera. Hoy: velas CCC unos 20 km/h más lentas en velocidad máxima y usadas a fondo la mayor parte del tiempo, mientras las velas más lentas del mismo grupo de velas van clavadas en su límite. Esquema, sin escala.</desc><defs><radialGradient id="dk-cp-dss-glow"><stop offset="0" stop-color="#ff7517" stop-opacity=".16"/><stop offset=".45" stop-color="#ff7517" stop-opacity=".05"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="860" cy="120" r="300" fill="url(#dk-cp-dss-glow)"/><rect class="fh" x="170" y="104" width="350" height="12" style="fill-opacity:0.18"/><rect class="fa" x="170" y="104" width="215" height="12" style="fill-opacity:0.55"/><rect class="fw" x="518.5" y="99" width="3" height="22"/><text x="158" y="114" class="tv" text-anchor="end">Clase Open</text><path class="o" d="M385 90l0 40"/><text x="385" y="78" class="sub" text-anchor="middle">lo que se solía usar</text><text x="170" y="200" class="lab">Antes de 2011</text><text x="170" y="218" class="sub">mucha velocidad, rara vez toda</text><rect class="fh" x="720" y="74" width="280" height="12" style="fill-opacity:0.18"/><rect class="fa" x="720" y="74" width="260" height="12" style="fill-opacity:0.55"/><rect class="fw" x="998.5" y="69" width="3" height="22"/><text x="708" y="84" class="tv" text-anchor="end">CCC</text><rect class="fh" x="720" y="110" width="235" height="12" style="fill-opacity:0.18"/><rect class="fa" x="720" y="110" width="235" height="12" style="fill-opacity:0.9"/><rect class="fw" x="953.5" y="105" width="3" height="22"/><text x="708" y="120" class="tv" text-anchor="end">EN D</text><text x="992" y="120" class="val">clavado a fondo</text><rect class="fh" x="720" y="146" width="200" height="12" style="fill-opacity:0.18"/><rect class="fa" x="720" y="146" width="200" height="12" style="fill-opacity:0.9"/><rect class="fw" x="918.5" y="141" width="3" height="22"/><text x="708" y="156" class="tv" text-anchor="end">EN C</text><text x="992" y="156" class="val">clavado a fondo</text><path class="a" d="M980 56l0 114"/><text x="980" y="46" class="val" text-anchor="middle">ritmo del grupo de cabeza</text><text x="720" y="200" class="lab">Hoy</text><text x="720" y="218" class="sub">una categoría top más lenta, usada casi siempre</text></svg><svg data-kbp="kb-the-dark-side-speed" class="kbd kbd-p dk dk-cp-dss-p" viewBox="0 0 360 440" role="img" aria-labelledby="dk-cp-dss-p-t dk-cp-dss-p-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-cp-dss-p-t">Una clase reina más lenta, todavía con el acelerador a fondo</title><desc id="dk-cp-dss-p-d">Por qué una clase reina más lenta sigue significando acelerador a fondo. Rangos de velocidad, desde el trimado hasta el acelerador a fondo, en forma de barras. Antes de 2011: velas de clase Open con mucha velocidad que rara vez se usaba entera. Hoy: velas CCC unos 20 km/h más lentas en velocidad máxima y usadas a fondo la mayor parte del tiempo, mientras las velas más lentas del mismo grupo de velas van clavadas en su límite. Esquema, sin escala.</desc><text x="16" y="24" class="lab">Antes de 2011</text><text x="16" y="40" class="sub">mucha velocidad, rara vez toda</text><rect class="fh" x="16" y="90" width="300" height="12" style="fill-opacity:0.18"/><rect class="fa" x="16" y="90" width="184" height="12" style="fill-opacity:0.55"/><rect class="fw" x="314.5" y="85" width="3" height="22"/><text x="16" y="84" class="tv">Clase Open</text><path class="o" d="M200 80l0 32"/><text x="200" y="130" class="sub" text-anchor="middle">lo que se solía usar</text><text x="16" y="190" class="lab">Hoy</text><text x="16" y="206" class="sub">una categoría top más lenta, usada casi siempre</text><rect class="fh" x="16" y="256" width="240" height="12" style="fill-opacity:0.18"/><rect class="fa" x="16" y="256" width="220" height="12" style="fill-opacity:0.55"/><rect class="fw" x="254.5" y="251" width="3" height="22"/><text x="16" y="250" class="tv">CCC</text><rect class="fh" x="16" y="300" width="202" height="12" style="fill-opacity:0.18"/><rect class="fa" x="16" y="300" width="202" height="12" style="fill-opacity:0.9"/><rect class="fw" x="216.5" y="295" width="3" height="22"/><text x="16" y="294" class="tv">EN D</text><rect class="fh" x="16" y="344" width="172" height="12" style="fill-opacity:0.18"/><rect class="fa" x="16" y="344" width="172" height="12" style="fill-opacity:0.9"/><rect class="fw" x="186.5" y="339" width="3" height="22"/><text x="16" y="338" class="tv">EN C</text><path class="a" d="M236 238l0 122"/><text x="236" y="378" class="val" text-anchor="middle">ritmo del grupo de cabeza</text><text x="16" y="404" class="sub">EN D y EN C: clavados a fondo</text></svg><!--/kb--><figcaption class="bd-caps c2"><div><span>Antes de 2011</span>Las velas de clase Open tenían muchísima velocidad, y los pilotos rara vez se atrevían a usarla toda.</div><div><span>Hoy</span>La CCC es más lenta en velocidad máxima y se usa a fondo la mayor parte del tiempo. Las velas más lentas que le siguen el ritmo van en su límite.</div><p class="bd-src">Según Bill Belcourt, <a href="../../episodes/bill-belcourt-the-uncomfortable-truth-no-one-is-talking.html#c8">episodio 59, capítulo 8</a>, y Stan Radzikowski, <a href="../../episodes/insights-from-the-gaggle-with-tilen-ceglar-stan.html#c5">episodio 56, capítulo 5</a>. Esquema, no a escala: la longitud de la barra es el rango de velocidades desde la velocidad de trim hasta el acelerador a fondo.</p></figcaption></figure></section><section class="k-sec bg" id="k-the-worlds"><div class="band"><div class="l"><span class="num">03</span><span class="kicker">El Mundial</span><h2>Lo que los pilotos dicen que salió mal en Brasil</h2><p class="short">Dos pilotos que estaban allí describen una sede cambiada meses antes, una fuerte brisa marina, un campo de gol revisado la mañana después de fijarlo y una respuesta posterior que les pareció insuficiente. Es su versión.</p></div><div class="r"><p class="k-lead">Tilen Ceglar voló el Campeonato del Mundo en el que un piloto belga sufrió heridas mortales. Su versión: la prueba se trasladó a Castelo <strong>cinco meses antes</strong> de empezar, una zona sobre la que pilotos brasileños habían avisado de que la <strong>brisa marina</strong> la complicaría, y resultó ser fuerte, sobre todo abajo. Ese día, con previsión de viento fuerte del noroeste sobre un terreno montañoso donde las opciones de aterrizaje eran abundantes pero no llanas, se fijó un nuevo gol la tarde anterior y <strong>los organizadores no lo revisaron hasta la mañana siguiente</strong>. Stan Radzikowski, que ha trabajado estrechamente con organizadores, dice que así no es como funciona normalmente un campeonato: los aterrizajes oficiales suelen estar probados en <strong>dos o tres pruebas anteriores</strong>.</p><details class="v4-fold k-more"><summary>Leer más</summary><p>Ambos cuestionan lo que ocurre alrededor de un accidente tanto como lo que ocurre antes. Radzikowski describe la cobertura de rescate y médica en algunas sedes como de calidad dudosa, y dice que médicos franceses han cubierto ese hueco una y otra vez en grandes pruebas. Ceglar dice que a los pilotos les dijeron que recibirían una <strong>encuesta de valoración</strong> y, un mes después, no la habían recibido. A Radzikowski le parece de mal gusto la forma en que se trata a los pilotos tras los accidentes graves; Ceglar se cuida de decir que en la mayoría de las ocasiones la actividad se detiene mientras hay un helicóptero en camino, pero que el mínimo exigible debería ser anteponer siempre la seguridad.</p></details><div class="chips"><span class="lab">Desde</span><a href="../../episodes/insights-from-the-gaggle-with-tilen-ceglar-stan.html">Tilen Ceglar &amp; Stan Radzikowski</a></div></div></div><figure class="band-draw"><svg data-kb="kb-the-dark-side-brazil" class="kbd has-p dk dk-ds-brazil" viewBox="0 0 1200 340" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="dk-ds-brazil-t dk-ds-brazil-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-ds-brazil-t">El campeonato de Brasil tal como lo cuentan dos pilotos</title><desc id="dk-ds-brazil-d">La prueba se trasladó a Castelo cinco meses antes de empezar. La tarde anterior a la manga se fijó un nuevo gol y los organizadores no lo revisaron hasta la mañana siguiente. Normalmente, los aterrizajes oficiales se prueban en dos o tres pruebas anteriores. Tilen Ceglar y Stan Radzikowski, episodio 56, capítulo 3. Su versión. Esquema, no a escala.</desc><defs><radialGradient id="dk-ds-brazil-glow"><stop offset="0" stop-color="#ff7517" stop-opacity=".16"/><stop offset=".45" stop-color="#ff7517" stop-opacity=".05"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="980" cy="130" r="220" fill="url(#dk-ds-brazil-glow)"/><text x="80" y="44" class="vw">Este campeonato</text><path class="d" d="M80 130l280 0"/><path class="d" d="M367 139l10-18"/><path class="d" d="M379 139l10-18"/><path class="d" d="M396 130l704 0"/><path class="fh" d="M1116 130l-10 3.2 0-6.4z"/><circle class="fw" cx="160" cy="130" r="4"/><text x="160" y="90" class="lab" text-anchor="middle">La sede se trasladó a Castelo</text><text x="160" y="108" class="sub" text-anchor="middle">cinco meses antes de empezar</text><circle class="fw" cx="800" cy="130" r="4"/><text x="800" y="90" class="lab" text-anchor="middle">Nuevo gol fijado</text><text x="800" y="108" class="sub" text-anchor="middle">la tarde anterior</text><circle class="fa" cx="980" cy="130" r="5"/><text x="980" y="90" class="lab" text-anchor="middle">Revisado por la organización</text><text x="980" y="108" class="val" text-anchor="middle">a la mañana siguiente</text><text x="80" y="234" class="vw">Normalmente</text><path class="h" d="M80 280l540 0"/><circle class="fw" cx="180" cy="280" r="3.2"/><circle class="fw" cx="300" cy="280" r="3.2"/><circle class="fw" cx="420" cy="280" r="3.2"/><text x="300" y="310" class="sub" text-anchor="middle">dos o tres pruebas previas</text><path class="a" d="M440 280l143.7 0"/><path class="fa" d="M590 280l-9 2.9 0-5.8z"/><text x="604" y="285" class="tv">aterrizajes oficiales comprobados</text></svg><svg data-kbp="kb-the-dark-side-brazil" class="kbd kbd-p dk dk-ds-brazil-p" viewBox="0 0 360 520" role="img" aria-labelledby="dk-ds-brazil-p-t dk-ds-brazil-p-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-ds-brazil-p-t">El campeonato de Brasil tal como lo cuentan dos pilotos</title><desc id="dk-ds-brazil-p-d">La prueba se trasladó a Castelo cinco meses antes de empezar. La tarde anterior a la manga se fijó un nuevo gol y los organizadores no lo revisaron hasta la mañana siguiente. Normalmente, los aterrizajes oficiales se prueban en dos o tres pruebas anteriores. Tilen Ceglar y Stan Radzikowski, episodio 56, capítulo 3. Su versión. Esquema, no a escala.</desc><text x="16" y="26" class="vw">Este campeonato</text><path class="d" d="M34 50l0 54"/><path class="d" d="M26 118l16-8"/><path class="d" d="M26 128l16-8"/><path class="d" d="M34 134l0 166"/><path class="fh" d="M34 314l-3.2-10 6.4 0z"/><circle class="fw" cx="34" cy="70" r="4"/><text x="56" y="66" class="lab">La sede se trasladó a Castelo</text><text x="56" y="84" class="sub">cinco meses antes de empezar</text><circle class="fw" cx="34" cy="186" r="4"/><text x="56" y="182" class="lab">Nuevo gol fijado</text><text x="56" y="200" class="sub">la tarde anterior</text><circle class="fa" cx="34" cy="262" r="5"/><text x="56" y="258" class="lab">Revisado por la organización</text><text x="56" y="276" class="val">a la mañana siguiente</text><text x="16" y="366" class="vw">Normalmente</text><path class="h" d="M34 390l0 80"/><circle class="fw" cx="34" cy="398" r="3.2"/><circle class="fw" cx="34" cy="418" r="3.2"/><circle class="fw" cx="34" cy="438" r="3.2"/><text x="56" y="422" class="sub">dos o tres pruebas previas</text><path class="a" d="M34 446l0 33.7"/><path class="fa" d="M34 486l-2.9-9 5.8 0z"/><text x="56" y="490" class="tv">aterrizajes oficiales comprobados</text></svg><!--/kb--><figcaption class="bd-caps c2"><div><span>En Castelo</span>La prueba se trasladó cinco meses antes de empezar; se fijó un nuevo gol la tarde anterior y los organizadores no lo revisaron hasta la mañana siguiente.</div><div><span>Normalmente</span>Los aterrizajes oficiales se prueban en dos o tres pruebas anteriores.</div><p class="bd-src">Según Tilen Ceglar y Stan Radzikowski, <a href="../../episodes/insights-from-the-gaggle-with-tilen-ceglar-stan.html#c3">episodio 56, capítulo 3</a>. Es su versión, no una conclusión oficial. Esquema, no a escala.</p></figcaption></figure></section><section class="k-sec card" id="k-governance"><div class="band"><div class="l"><span class="num">04</span><span class="kicker">Gobernanza</span><h2>La disputa de la CIVL, desde los dos lados</h2><p class="short">Una parte dice que una institución falló y que debería reconocerlo dimitiendo. La otra dice que las acusaciones son infundadas y que el verdadero problema es el dinero. Aquí se dio el micrófono a las dos.</p></div><div class="r"><p class="k-lead">Julien Garcia es el delegado de Francia en la CIVL, la comisión de la FAI que dirige las pruebas de categoría uno y fija las directrices de competición del deporte, y una de las personas que están detrás de CIVLRESIGN. Deja claro que <strong>no va contra ninguna persona</strong>: la gente que estaba sobre el terreno, dice, apoyó a la familia del piloto herido e hizo todo lo que pudo. El fallo que describe es <strong>institucional</strong>. Organizador, CIVL y FAI comparten la responsabilidad, nadie tiene un protocolo definido para una situación así y, por tanto, <strong>nadie se siente con derecho a asumirla</strong>. El movimiento pide que la junta directiva (Bureau) dimita y se presente a nuevas elecciones, lo que, subraya, no es una inhabilitación de por vida, e insiste en que un organizador debería <strong>contar siempre lo que ha pasado</strong>, sea cual sea la responsabilidad legal.</p><details class="v4-fold k-more"><summary>Leer más</summary><p>Bill Hughes y Goran Dimiskovski responden por la otra parte. Hughes rebate las acusaciones de poder centralizado y acuerdos secretos, dice que nadie ha descrito cuáles son esos acuerdos y señala que un miembro de la junta directiva que trabaja para Flymaster fue reelegido habiendo declarado ese <strong>posible conflicto de intereses</strong>. Sobre el voto delegado, apunta que en la última reunión hubo <strong>más votos delegados</strong> que miembros presentes, y Dimiskovski sostiene que las decisiones son más sólidas si se toman cara a cara que mediante delegación a distancia, que considera susceptible de manipulación. Ambos dicen que el problema de fondo es el <strong>dinero</strong>: la gente acumula varios cargos porque el deporte funciona con presupuestos de aficionado, y contar con personal remunerado, retransmisiones y patrocinadores cambiaría eso. Radzikowski plantea la pregunta intermedia: los costes son reales, pero ¿adónde van las cuotas?</p></details><div class="chips"><span class="lab">Desde</span><a href="../../episodes/what-is-civlresign-with-julien-garcia.html">Julien Garcia</a><a href="../../episodes/the-unfiltered-truth-about-paragliding-governance-with.html">Bill Hughes &amp; Goran Dimiskovski</a><a href="../../episodes/insights-from-the-gaggle-with-tilen-ceglar-stan.html">Tilen Ceglar &amp; Stan Radzikowski</a></div></div></div></section><figure class="band-fig"><div class="bf-media"><svg data-kb="kb-the-dark-side-section" class="kbd dk dk-ds-money" viewBox="0 0 1200 500" preserveAspectRatio="xMaxYMid slice" role="img" aria-labelledby="dk-ds-money-t dk-ds-money-d" xmlns="http://www.w3.org/2000/svg"><title id="dk-ds-money-t">El problema de fondo es el dinero, según Bill Hughes y Goran Dimiskovski</title><desc id="dk-ds-money-d">La gente acumula varios cargos porque el deporte funciona con presupuestos de aficionado; el personal remunerado, las retransmisiones y los patrocinadores cambiarían eso. Bill Hughes y Goran Dimiskovski, episodio 60, capítulo 5. Esquema.</desc><defs><radialGradient id="dk-ds-money-glow"><stop offset="0" stop-color="#ff7517" stop-opacity=".16"/><stop offset=".45" stop-color="#ff7517" stop-opacity=".05"/><stop offset="1" stop-color="#ff7517" stop-opacity="0"/></radialGradient></defs><circle cx="900" cy="250" r="260" fill="url(#dk-ds-money-glow)"/><text x="640" y="96" class="vw">El problema de fondo es el dinero</text><path class="o" d="M705,218 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0"/><path class="f" d="M690 262c0-30 60-30 60 0v34h-60z"/><path class="o" d="M690 262c0-30 60-30 60 0v34h-60z"/><path class="f" d="M764 222h58v18h-58z"/><path class="d" d="M764 222h58v18h-58z"/><path class="f" d="M764 248h58v18h-58z"/><path class="d" d="M764 248h58v18h-58z"/><path class="f" d="M764 274h58v18h-58z"/><path class="d" d="M764 274h58v18h-58z"/><text x="684" y="336" class="lab">Varias funciones</text><text x="684" y="354" class="sub">el deporte funciona con presupuestos amateur</text><path class="a" d="M850 250l73 0"/><path class="fa" d="M930 250l-10 3.2 0-6.4z"/><path class="f" d="M960 186h170v34h-170z"/><path class="d" d="M960 186h170v34h-170z"/><text x="980" y="208" class="tv">personal pagado</text><path class="f" d="M960 238h170v34h-170z"/><path class="d" d="M960 238h170v34h-170z"/><text x="980" y="260" class="tv">retransmisiones</text><path class="f" d="M960 290h170v34h-170z"/><path class="d" d="M960 290h170v34h-170z"/><text x="980" y="312" class="tv">patrocinadores</text><text x="960" y="364" class="val">cambiarían eso</text></svg><!--/kb--></div><figcaption class="bf-q"><span class="kicker">Responsabilidad compartida</span><p class="qt">Las personas hicieron lo que pudieron. El problema es institucional: cuando la responsabilidad se reparte entre varios organismos y nadie ha definido quién hace qué, nadie se siente con derecho a asumirla.</p><p class="who">Julien Garcia, delegado francés en la CIVL <a href="../../episodes/what-is-civlresign-with-julien-garcia.html#c3">Episodio 54, parafraseado</a></p><p class="cap">Organizador, CIVL y FAI tienen todos un papel en una prueba de categoría uno. La discusión está en dónde acaba uno y empieza el siguiente. Dibujo según Bill Hughes y Goran Dimiskovski, episodio 60, capítulo 5; esquema.</p></figcaption></figure><section class="k-sec bg" id="k-aftermath"><div class="band"><div class="l"><span class="num">05</span><span class="kicker">Las secuelas</span><h2>Después del accidente: el rescate, el relato y la factura</h2><p class="short">Un helicóptero puede empeorar las cosas. Una historia mal contada también. Y la pregunta sobre el seguro que nadie se hace hasta que importa es qué paga realmente la póliza.</p></div><div class="r"><p class="k-lead">Nick Neynens aprendió a volar en Queensland en 2007 y pasó quince años volando en montañas remotas, gran parte del tiempo solo. Su accidente lo dejó parapléjico, y más tarde llegó a la conclusión de que había sido menos culpa suya de lo que creía: fue el helicóptero de rescate el que <strong>lo arrastró ladera abajo con su soplido</strong>. El <strong>chorro descendente</strong> del rotor es muy potente, y puede arrastrar a un piloto inmóvil que sigue unido a la vela. Habla de lo que eso ha supuesto, de que le digan lo que ya no puede hacer y de volar ahora en veleros, que para él es la mejor forma de volar y la menos libre.</p><details class="v4-fold k-more"><summary>Leer más</summary><p>Contar bien lo ocurrido también importa. Una afirmación repetida en un episodio anterior, que una manga de la Copa del Mundo se voló por encima de un piloto muerto, fue <strong>cuestionada por Bill Hughes</strong>, que estaba compitiendo: un piloto había tenido un accidente muy fuerte, había un helicóptero en camino, faltaban minutos para la salida y los organizadores optaron por dejar que los participantes se alejaran volando de la zona en lugar de hacer aterrizar a todos donde tenía que entrar el helicóptero. La muerte del piloto no se supo hasta que todos habían aterrizado, y <strong>al día siguiente no se voló</strong> en su memoria. Y sobre el seguro, el consejo de Neynens es <strong>leer lo que cubre la póliza</strong>: puede que incluya o no el traslado al hospital, el tratamiento y la repatriación.</p></details><div class="chips"><span class="lab">Desde</span><a href="../../episodes/survived-15-years-of-flying-then-a-rescue-helicopter.html">Nick Neynens</a><a href="../../episodes/the-unfiltered-truth-about-paragliding-governance-with.html">Bill Hughes &amp; Goran Dimiskovski</a></div></div></div></section><section class="k-sec bg" id="takeaways"><div class="k-head"><h2>Para recordar</h2><span class="kicker">Cada una enlaza con el capítulo en el que se dice</span></div><div class="check"><div class="ck-l"><span class="kicker">Antes de viajar para volar</span><h3>Lee lo que paga tu seguro</h3><p>El consejo de Nick Neynens, tras pasar por un accidente grave en el extranjero: una póliza puede cubrir o no el traslado al hospital, la atención médica y la vuelta a casa. Comprueba cada cosa, y cualquier exclusión por volar, antes de que lo necesites. El lugar donde le trataron influyó mucho en la rapidez con la que le atendieron.</p><a class="src" href="../../episodes/survived-15-years-of-flying-then-a-rescue-helicopter.html#c9">Nick Neynens <span>El seguro y lo que de verdad se paga</span></a></div><div class="ck-n"><div><b>3</b><span>cosas que comprobar: el rescate hasta el hospital, el tratamiento y el viaje de vuelta a casa</span></div></div></div><div class="tk-row"><div class="tk-lab"><span class="kicker">01</span><h3>Antes de competir</h3></div><div class="cards"><div class="cardx"><span class="n">01</span><h3>La formación es lo primero</h3><p>La respuesta única de Belcourt para reducir las muertes. Algunos pilotos compiten antes de estar preparados.</p><a class="src" href="../../episodes/bill-belcourt-the-uncomfortable-truth-no-one-is-talking.html#c6">Bill Belcourt <span>¿Está la estabilidad de las velas detrás de estos accidentes?</span></a></div><div class="cardx"><span class="n">02</span><h3>Más seguro no es seguro</h3><p>Hacerlo todo bien reduce las probabilidades. No convierte los accidentes en algo que solo les pasa a otros.</p><a class="src" href="../../episodes/survived-15-years-of-flying-then-a-rescue-helicopter.html#c4">Nick Neynens <span>Las homologaciones EN frente a lo que dice el fabricante</span></a></div><div class="cardx"><span class="n">03</span><h3>Asume la decisión</h3><p>Belcourt vio que los pilotos que decidieron por sí mismos salieron mejor parados de una prueba dura que un grupo dirigido desde la organización.</p><a class="src" href="../../episodes/bill-belcourt-the-uncomfortable-truth-no-one-is-talking.html#c11">Bill Belcourt <span>La libertad del deporte y dónde recae la responsabilidad final</span></a></div></div></div><div class="tk-row"><div class="tk-lab"><span class="kicker">02</span><h3>En el grupo de velas</h3></div><div class="cards"><div class="cardx"><span class="n">04</span><h3>El ritmo lo marcan las velas más rápidas</h3><p>Con una C o una D en un grupo de velas CCC irás con el acelerador a fondo casi todo el tiempo. Ese margen desaparece.</p><a class="src" href="../../episodes/bill-belcourt-the-uncomfortable-truth-no-one-is-talking.html#c8">Bill Belcourt <span>Qué pasó en 2011 con la clase Open</span></a></div><div class="cardx"><span class="n">05</span><h3>Los aterrizajes deben estar probados</h3><p>En un campeonato, los campos oficiales normalmente se comprueban en pruebas anteriores, no la mañana de la manga.</p><a class="src" href="../../episodes/insights-from-the-gaggle-with-tilen-ceglar-stan.html#c3">Stan Radzikowski <span>Dejar constancia pública de lo ocurrido</span></a></div><div class="cardx"><span class="n">06</span><h3>Pregunta adónde va el dinero</h3><p>Los costes de organizar una competición son reales. Lo que plantea Radzikowski es que los pilotos tienen derecho a saberlo.</p><a class="src" href="../../episodes/insights-from-the-gaggle-with-tilen-ceglar-stan.html#c9">Stan Radzikowski <span>El dinero y quién cobra en realidad</span></a></div></div></div><div class="tk-row"><div class="tk-lab"><span class="kicker">03</span><h3>Después de un accidente</h3></div><div class="cards"><div class="cardx"><span class="n">07</span><h3>Cuenta lo que ha pasado</h3><p>La exigencia central de Garcia: un organizador debería comunicar siempre, sea cual sea la responsabilidad legal.</p><a class="src" href="../../episodes/what-is-civlresign-with-julien-garcia.html#c1">Julien Garcia <span>Introducción</span></a></div><div class="cardx"><span class="n">08</span><h3>El soplido del rotor puede mover a un piloto</h3><p>A Neynens lo arrastró ladera abajo el soplido del helicóptero de rescate. Una vela que sigue enganchada puede tirar de ti.</p><a class="src" href="../../episodes/survived-15-years-of-flying-then-a-rescue-helicopter.html#c4">Nick Neynens <span>Las homologaciones EN frente a lo que dice el fabricante</span></a></div><div class="cardx"><span class="n">09</span><h3>Comprueba los hechos antes de repetirlos</h3><p>Hughes, que estaba allí, cuestiona la historia de una manga volada por encima de un piloto muerto.</p><a class="src" href="../../episodes/the-unfiltered-truth-about-paragliding-governance-with.html#c2">Bill Hughes <span>Los proxies y quién los usa en realidad</span></a></div></div></div></section><section class="k-sec card" id="questions"><div class="faq"><div class="faq-l"><div class="fq-in"><span class="kicker">Preguntas frecuentes</span><h2>Preguntas que responden estas conversaciones</h2><p>Cada respuesta enlaza con el capítulo del episodio en el que el invitado lo dice.</p><div class="fq-n"><div><b>10</b><span>preguntas</span></div><div><b>5</b><span>episodios</span></div></div></div></div><div class="faq-r"><details id="q-is-competition-paragliding-more-dangerous-than-free-flying" open><summary><h3>¿Es el parapente de competición más peligroso que volar fuera de competición?</h3></summary><p>Bill Belcourt, que lleva décadas compitiendo, dice que los accidentes graves no son nada nuevo y que competir los hace más probables, porque apretar más de lo que apretarías por tu cuenta está en la naturaleza de la competición. Lo compara con el descenso en bici de montaña más que con la Fórmula Uno. Su opinión es que el riesgo del deporte no cambia, pero una competición cambia cuánto de ese riesgo están dispuestos a asumir los pilotos.</p><a class="src" href="../../episodes/bill-belcourt-the-uncomfortable-truth-no-one-is-talking.html#c2">Bill Belcourt <span>Primeras impresiones sobre lo que está pasando</span></a></details><details id="q-what-is-the-best-way-to-reduce-paragliding-fatalities"><summary><h3>¿Cuál es la mejor manera de reducir las muertes en parapente?</h3></summary><p>La formación, por delante de todo lo demás, según Bill Belcourt. Dice sin rodeos que algunos pilotos en competición están compitiendo antes de estar preparados, y que cualquiera es bienvenido a competir siempre que conozca sus propios límites y sepa cómo no meterse en problemas. Pone como ejemplo la escalada, donde no hace falta licencia para comprar material, un deporte que se apoya en ese mismo conocimiento de uno mismo.</p><a class="src" href="../../episodes/bill-belcourt-the-uncomfortable-truth-no-one-is-talking.html#c6">Bill Belcourt <span>¿Está la estabilidad de las velas detrás de estos accidentes?</span></a></details><details id="q-why-do-competition-pilots-fly-at-full-speed-all-the-time"><summary><h3>¿Por qué los pilotos de competición vuelan siempre a máxima velocidad?</h3></summary><p>Porque la velocidad es aprovechable. Belcourt dice que las velas CCC, que sustituyeron a la clase Open después de 2011, son unos buenos 20 km/h más lentas en velocidad máxima que las antiguas velas Open, y eso permite usar el acelerador a fondo en más condiciones, así que se usa gran parte del tiempo. Los pilotos con velas C o D en el mismo grupo de velas vuelan al límite solo para no quedarse atrás, y pierden su margen.</p><a class="src" href="../../episodes/bill-belcourt-the-uncomfortable-truth-no-one-is-talking.html#c8">Bill Belcourt <span>Qué pasó en 2011 con la clase Open</span></a></details><details id="q-what-is-civlresign"><summary><h3>¿Qué es CIVLRESIGN?</h3></summary><p>Un movimiento que pide que la junta directiva (Bureau) de la CIVL, la comisión de la FAI que regula la competición internacional de parapente, dimita y se presente a nuevas elecciones. Julien Garcia, delegado de Francia en la CIVL y uno de sus impulsores, dice que no va contra ninguna persona y que la dimisión no es una inhabilitación de por vida. Su objetivo, en sus palabras, es que la institución reconozca un fallo sistémico y adopte nuevos principios y procedimientos.</p><a class="src" href="../../episodes/what-is-civlresign-with-julien-garcia.html#c2">Julien Garcia <span>Qué es CIVLRESIGN y quién está detrás</span></a></details><details id="q-who-is-responsible-after-an-accident-at-a-paragliding-competition"><summary><h3>¿Quién es responsable tras un accidente en una competición de parapente?</h3></summary><p>Eso es precisamente lo que se discute. Julien Garcia sostiene que el organizador, la CIVL y la FAI comparten la responsabilidad, pero ningún protocolo define quién hace qué cuando algo sale muy mal, así que nadie se siente con derecho a asumirla. Subraya que las personas implicadas apoyaron a la familia e hicieron lo que pudieron. Su exigencia es que los organizadores comuniquen siempre lo que ha pasado, sea cual sea la responsabilidad legal.</p><a class="src" href="../../episodes/what-is-civlresign-with-julien-garcia.html#c3">Julien Garcia <span>La distancia entre quienes toman las decisiones y los pilotos</span></a></details><details id="q-why-is-proxy-voting-at-civl-controversial"><summary><h3>¿Por qué es polémico el voto delegado en la CIVL?</h3></summary><p>Los críticos dicen que las delegaciones de voto concentran el poder en manos de los mismos pocos. Bill Hughes señala que en la última reunión hubo más votos delegados que miembros presentes, y Goran Dimiskovski sostiene que las decisiones tomadas cara a cara en un pleno son más sólidas que las delegaciones a distancia, que considera susceptibles de manipulación. Ambos dicen que el problema más profundo es que al deporte le falta dinero.</p><a class="src" href="../../episodes/the-unfiltered-truth-about-paragliding-governance-with.html#c5">Bill Hughes &amp; Goran Dimiskovski <span>Por qué hay presión para cambiar</span></a></details><details id="q-what-went-wrong-at-the-paragliding-world-championship-in-castelo"><summary><h3>¿Qué salió mal en el Campeonato del Mundo de parapente en Castelo?</h3></summary><p>Según cuenta Tilen Ceglar, la prueba se trasladó a Castelo cinco meses antes, una zona conocida por su fuerte brisa marina, y el día del accidente mortal se había fijado un nuevo gol la tarde anterior que los organizadores no revisaron hasta la mañana siguiente. Stan Radzikowski dice que los aterrizajes oficiales normalmente se prueban en varias pruebas anteriores. Es la visión de los pilotos, no una conclusión oficial.</p><a class="src" href="../../episodes/insights-from-the-gaggle-with-tilen-ceglar-stan.html#c3">Tilen Ceglar &amp; Stan Radzikowski <span>Dejar constancia pública de lo que ocurrió</span></a></details><details id="q-did-a-world-cup-task-really-fly-over-a-dead-pilot"><summary><h3>¿De verdad una manga de la Copa del Mundo pasó por encima de un piloto muerto?</h3></summary><p>Bill Hughes, que estaba compitiendo, dice que plantearlo así es una grave tergiversación. Un piloto había tenido un accidente muy fuerte, venía un helicóptero y faltaban minutos para la salida, así que los organizadores dejaron que los participantes se alejaran volando de la zona en lugar de hacer aterrizar a todos donde el helicóptero necesitaba espacio. La muerte no se supo hasta que todos habían aterrizado, y al día siguiente no se voló en su memoria.</p><a class="src" href="../../episodes/the-unfiltered-truth-about-paragliding-governance-with.html#c2">Bill Hughes <span>Los proxies y quién los usa en realidad</span></a></details><details id="q-can-a-rescue-helicopter-injure-a-paraglider-pilot"><summary><h3>¿Puede un helicóptero de rescate herir a un piloto de parapente?</h3></summary><p>Nick Neynens cree que el suyo lo hizo. Pasó años dando por hecho que el accidente había sido culpa suya, y después concluyó que fue el helicóptero de rescate el que lo arrastró ladera abajo con su soplido. El chorro descendente del rotor es fuerte, y un piloto tumbado en una ladera que sigue enganchado al parapente puede ser arrastrado cuando la vela vuelve a inflarse. Su accidente lo dejó parapléjico; ahora vuela en veleros.</p><a class="src" href="../../episodes/survived-15-years-of-flying-then-a-rescue-helicopter.html#c4">Nick Neynens <span>Las homologaciones EN frente a lo que dice el fabricante</span></a></details><details id="q-what-should-my-paragliding-insurance-cover-abroad"><summary><h3>¿Qué debería cubrir mi seguro de parapente en el extranjero?</h3></summary><p>Comprueba tres cosas por separado, dice Nick Neynens, que resultó gravemente herido volando en el extranjero: si la póliza paga tu traslado al hospital, si paga el tratamiento y si paga tu vuelta a casa, además de cualquier exclusión por volar. Él tenía cobertura en su país, Australia, pero recibir tratamiento allí habría tardado mucho más de lo que tardó en Nueva Zelanda.</p><a class="src" href="../../episodes/survived-15-years-of-flying-then-a-rescue-helicopter.html#c9">Nick Neynens <span>El seguro y lo que de verdad se paga</span></a></details></div></div></section><section class="k-sec bg k-next"><div class="nx"><a class="nx-main" href="risk-vs-reward.html"><span class="kicker">Lo siguiente en la base de conocimiento</span><strong>Riesgo frente a recompensa</strong><em>Cómo deciden los pilotos cuánto vale un vuelo, y cuándo darse la vuelta, despegar o tirar el emergencia.</em><i>Léelo →</i></a><a class="nx-card" href="../library.html#s=The%20Dark%20Side"><span class="kicker">Escuchar</span><strong>La serie completa «El lado oscuro»</strong><em>5 episodios, 5 h 54 min, todos transcritos</em></a><a class="nx-card" href="world-cups.html"><span class="kicker">Relacionado</span><strong>Copas del Mundo</strong><em>Conversaciones desde dentro del circuito de competición</em></a><a class="nx-card" href="new-technologies.html"><span class="kicker">Relacionado</span><strong>Nuevas tecnologías</strong><em>Lo que la letra de la homologación te dice y lo que no</em></a><a class="nx-card" href="mailto:aninder@paraglidingatlas.com?subject=Dark%20Side%20question"><span class="kicker">Pregunta</span><strong>¿Una pregunta que no hemos respondido?</strong><em>Envíala para el próximo episodio de preguntas y respuestas</em></a></div></section>
+<script>
+/* Flight Mechanics: immersive layer. Ambient canvas, reading progress, reveal on
+   scroll, gentle parallax and a pointer light. Transform and opacity only, one
+   rAF per scroll, and it all stands down for prefers-reduced-motion. */
+(function () {
+  var d = document, root = d.documentElement;
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var atm = d.createElement("div"); atm.className = "kb-atmos"; atm.setAttribute("aria-hidden", "true");
+  atm.innerHTML = '<i class="g1"></i><i class="g2"></i><i class="g3"></i>'; d.body.insertBefore(atm, d.body.firstChild);
+  var bar = d.createElement("div"); bar.className = "kb-progress"; bar.setAttribute("aria-hidden", "true"); d.body.appendChild(bar);
+
+  if ("IntersectionObserver" in window && !reduce) {
+    root.classList.add("kr-on");
+    var groups = [".k-head", ".band .l", ".band .r", ".bf-q", ".band-draw", ".check", ".tk-lab", ".tk-row .cardx",
+                  ".faq-l", ".faq-r details", ".nx a", "#episodes .ep-tile"];
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var el = e.target; el.classList.add("in"); io.unobserve(el);
+        /* hand the element back to its own hover transforms once it has arrived */
+        setTimeout(function () { el.classList.remove("kr"); el.style.removeProperty("--d"); }, 1900);
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+    groups.forEach(function (sel) {
+      var list = d.querySelectorAll(sel), parents = [];
+      Array.prototype.forEach.call(list, function (el) {
+        var p = el.parentNode, i = parents.indexOf(p); if (i < 0) { parents.push(p); p._kri = 0; }
+        el.classList.add("kr"); el.style.setProperty("--d", Math.min(p._kri++ * 0.07, 0.42) + "s"); io.observe(el);
+      });
+    });
+    Array.prototype.forEach.call(d.querySelectorAll(".bf-media, .band-draw"), function (el) { el.classList.add("kr-wipe"); if (!el.classList.contains("kr")) { el.classList.add("kr"); io.observe(el); } });
+  }
+
+  var nums = Array.prototype.slice.call(d.querySelectorAll(".band .num")), ticking = false;
+  function frame() {
+    ticking = false;
+    var y = window.scrollY || root.scrollTop, vh = window.innerHeight, h = root.scrollHeight - vh;
+    root.style.setProperty("--p", h > 0 ? Math.min(1, y / h).toFixed(4) : 0);
+    if (reduce) return;
+    atm.style.setProperty("--gy", (-(y * 0.08) % 60).toFixed(1) + "px");
+    atm.style.setProperty("--g1", (Math.sin(y / 1300) * 22 * vh / 100).toFixed(1) + "px");
+    atm.style.setProperty("--g2", (Math.cos(y / 1700) * 18 * vh / 100 + y * 0.02 % 1).toFixed(1) + "px");
+    atm.style.setProperty("--g3", (Math.sin(y / 2100) * 12 * window.innerWidth / 100).toFixed(1) + "px");
+    if (y < vh * 1.2) { root.style.setProperty("--hy", (y * 0.16).toFixed(1) + "px"); root.style.setProperty("--hs", (1 + y * 0.00007).toFixed(4)); }
+    for (var i = 0; i < nums.length; i++) {
+      var r = nums[i].parentNode.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) continue;
+      nums[i].style.setProperty("--py", ((r.top - vh * 0.5) * -0.09).toFixed(1) + "px");
+    }
+  }
+  window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, { passive: true });
+  window.addEventListener("resize", frame, { passive: true }); frame();
+
+  d.addEventListener("pointermove", function (e) {
+    var c = e.target.closest && e.target.closest(".cardx, .nx a, .check"); if (!c) return;
+    var r = c.getBoundingClientRect(); c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px");
+  }, { passive: true });
+})();
+</script>
+
+<!--i18n--><div class="v4-i18n-note" role="note"><p>Traducido del inglés. <a href="../../knowledge-base/the-dark-side.html" hreflang="en" lang="en">Leer la página en inglés</a><span aria-hidden="true"> · </span><a href="../../corrections.html">Informar de un error de traducción</a></p><p class="v4-i18n-bind">Nuestras páginas de condiciones, privacidad y seguridad están en inglés. La versión en inglés es la vinculante.</p></div><!--/i18n-->
+</main>
+</div><!-- /.page-wrap -->
+
+<footer><!--v4f-->
+  <div class="footer-content v4f-on">
+  <div class="footer-top">
+    <div class="footer-col footer-brand">
+      <a href="../index.html" class="wordmark" aria-label="Paragliding Atlas, inicio"><img src="../../assets/logo/atlas-logo-white.png" alt="Paragliding Atlas" class="logo-img" width="480" height="100" loading="lazy"></a>
+      <p class="footer-tagline">Touch The Sky With Glory</p>
+      <p class="footer-addr">Paragliding Atlas · Org. nr 937116934<br>Olav Troviks Vei M 68, 0864 Oslo, Noruega</p>
+    </div>
+    <div class="footer-col">
+      <h2>Escuchar</h2>
+      <a href="../podcast.html">Pódcast</a>
+      <a href="../library.html">Biblioteca de episodios</a>
+      <a href="../tags.html">Temas</a>
+      <a href="../knowledge-base.html">Base de conocimiento</a>
+    </div>
+    <div class="footer-col">
+      <h2>Vuela con nosotros</h2>
+      <a href="../destinations/kenya.html">Kenia</a>
+      <a href="../destinations/india.html">India</a>
+      <a href="../destinations/panchgani.html">Panchgani</a>
+      <a href="https://calendar.app.google/HaJMYuiomt5Db9eh8" target="_blank" rel="noopener">Reserva una llamada</a>
+    </div>
+    <div class="footer-col">
+      <h2>Atlas</h2>
+      <a href="../about.html">Quiénes somos</a>
+      <a href="../mission.html">Misión</a>
+      <a href="../partners.html">Colabora conmigo</a>
+      <a href="../media.html">Medios</a>
+      <a href="../../safety-and-disclosure.html" hreflang="en" title="La versión en inglés es la vinculante.">Seguridad y transparencia<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+    </div>
+    <div class="footer-col">
+      <h2>Legal</h2>
+      <a href="../../terms.html" hreflang="en" title="La versión en inglés es la vinculante.">Condiciones<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../../privacy-policy.html" hreflang="en" title="La versión en inglés es la vinculante.">Privacidad<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../../participant-agreement.html" hreflang="en" title="La versión en inglés es la vinculante.">Acuerdo del participante<span class="v4-en" lang="en" aria-hidden="true">EN</span></a>
+      <a href="../corrections.html">Correcciones</a>
+    </div>
+  </div>
+  <div class="v4f-k"><span class="footer-listen-label">Escuchar en</span></div>
+  <div class="footer-bottom v4f">
+    <div class="v4f-ls"><a href="https://www.youtube.com/@ParaglidingAtlas" target="_blank" rel="noopener">YouTube</a><a href="https://podcasts.apple.com/us/podcast/paragliding-atlas-by-aninder-singh/id1735782803" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://open.spotify.com/show/16jBM3RfjVERukNHJrIRec" target="_blank" rel="noopener">Spotify</a><a href="https://castbox.fm/channel/Paragliding-Atlas-by-Aninder-Singh-id6075445" target="_blank" rel="noopener">Castbox</a><a href="https://www.podbean.com/podcast-detail/tb6yq-2f5cd4/Paragliding-Atlas-by-Aninder-Singh-Podcast" target="_blank" rel="noopener">Podbean</a><a href="https://www.patreon.com/cw/ParaglidingAtlas" target="_blank" rel="noopener">Patreon</a></div>
+    <div class="v4f-lg"><a href="../../cookie-policy.html" hreflang="en" title="La versión en inglés es la vinculante.">Cookies<span class="v4-en" lang="en" aria-hidden="true">EN</span></a><a href="../sitemap.html">Mapa del sitio</a><span>© Paragliding Atlas <span data-year>2026</span></span></div>
+  </div>
+  </div>
+<!--/v4f-->
+</footer>
+
+<script src="../../script.js?v=f322c4be"></script>
+<script src="../../episode-modal.js?v=686edaca"></script>
+<!-- nav-menu -->
+<script defer src="../../nav-menu.js?v=001fbbf6"></script>
+<!-- /nav-menu -->
+<!--v4e:open--><script>(function(){function open(){var id=decodeURIComponent(location.hash.slice(1)),el=id&&document.getElementById(id);if(el&&el.tagName==="DETAILS")el.open=true;}open();window.addEventListener("hashchange",open);})();</script><!--/v4e:open-->
+</body>
+</html>

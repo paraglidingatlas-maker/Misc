@@ -80,10 +80,10 @@ setTimeout(show,500)})();</script><!--/v4ld-->
 <link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/dm-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css?v=1f73ef11">
-<link rel="stylesheet" href="styles.css?v=0f20df0d">
-<link rel="stylesheet" href="assets/v4/v2.css?v=bc2f01e8"><!--v4u-css--><style>.v4u-hold + .kit-intro{margin-top:var(--sp-4)}.v4u-hold{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-3) var(--sp-4);margin:var(--sp-4) 0 0;padding:var(--sp-3) 0 0;border-top:1px solid var(--edge);max-width:44rem}@media (min-width:700px){.v4u-hold{grid-template-columns:repeat(4,minmax(0,auto))}}.v4u-hold[hidden]{display:none}.v4u-hold p{margin:0}.v4u-hold .l{display:block;font-size:var(--fs-micro);font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin-bottom:.35rem}.v4u-hold .v{display:block;font-family:var(--font-display);font-weight:600;color:var(--white);font-size:var(--fs-body);line-height:1.35}html.v4u-holding .enq-wrap>div{display:flex;flex-direction:column}html.v4u-holding .enq-quick{order:2;margin-top:var(--sp-5)}html.v4u-holding #enqForm{margin-top:0 !important}.enq-err{margin:.45rem 0 0;color:var(--orange);font-size:var(--fs-small);line-height:1.5}html .enq-field :is(input,select,textarea)[aria-invalid=true]{border-color:var(--orange)}html .enq-consent:has(input[aria-invalid=true]) + .enq-err{margin-top:-.4rem}</style><!--/v4u-css-->
+<link rel="stylesheet" href="styles.css?v=1801ed60">
+<link rel="stylesheet" href="assets/v4/v2.css?v=bb99878b"><!--v4u-css--><style>.v4u-hold + .kit-intro{margin-top:var(--sp-4)}.v4u-hold{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-3) var(--sp-4);margin:var(--sp-4) 0 0;padding:var(--sp-3) 0 0;border-top:1px solid var(--edge);max-width:44rem}@media (min-width:700px){.v4u-hold{grid-template-columns:repeat(4,minmax(0,auto))}}.v4u-hold[hidden]{display:none}.v4u-hold p{margin:0}.v4u-hold .l{display:block;font-size:var(--fs-micro);font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin-bottom:.35rem}.v4u-hold .v{display:block;font-family:var(--font-display);font-weight:600;color:var(--white);font-size:var(--fs-body);line-height:1.35}html.v4u-holding .enq-wrap>div{display:flex;flex-direction:column}html.v4u-holding .enq-quick{order:2;margin-top:var(--sp-5)}html.v4u-holding #enqForm{margin-top:0 !important}.enq-err{margin:.45rem 0 0;color:var(--orange);font-size:var(--fs-small);line-height:1.5}html .enq-field :is(input,select,textarea)[aria-invalid=true]{border-color:var(--orange)}html .enq-consent:has(input[aria-invalid=true]) + .enq-err{margin-top:-.4rem}</style><!--/v4u-css-->
 <style>
 /* Enquiry page. Tokens and chrome come from styles.css.
    The form deliberately has no backend and no third party form service: it
@@ -147,12 +147,14 @@ legend{font-family:var(--font-display);font-weight:600;color:var(--white);font-s
   outline:none;border-color:var(--orange);}
 .enq-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:0 1.1rem;}
 
-.enq-consent{display:flex;gap:.75rem;align-items:flex-start;border:0;border-top:1px solid;
+/* the consent: the box and its sentence are one label, so a tap anywhere on the sentence ticks it, and the box is
+   22px, on the sentence's first line (audit 22 Dec 2026, 4.6) */
+.enq-consent{display:flex;gap:.85rem;align-items:flex-start;border:0;border-top:1px solid;cursor:pointer;
   border-image:linear-gradient(90deg,var(--rule),transparent) 1;
   background:radial-gradient(120% 140% at 0% 0%,rgba(180,180,180,.05),transparent 75%);
   padding:1.1rem 1.2rem;margin:0 0 1.5rem;}
-.enq-consent input{margin-top:.25rem;flex:0 0 auto;width:1rem;height:1rem;accent-color:var(--orange);}
-.enq-consent label{color:var(--gray-light);font-size:.88rem;line-height:1.7;}
+.enq-consent input{margin:.05rem 0 0;flex:0 0 auto;width:22px;height:22px;accent-color:var(--orange);cursor:pointer;}
+.enq-consent-t{color:var(--gray-light);font-size:.88rem;line-height:1.7;}
 .enq-consent a{color:var(--orange);}
 .enq-status{color:var(--gray-light);font-size:.9rem;line-height:1.7;margin:1rem 0 0;min-height:1.2rem;}
 .enq-status.bad{color:var(--orange);}
@@ -230,8 +232,8 @@ legend{font-family:var(--font-display);font-weight:600;color:var(--white);font-s
  ]
 }
 </script>
-<!-- /site-schema --><script src="assets/v4/v2.js?v=65d2113c"></script>
-<script src="assets/v4/v2-immersive.js?v=edb42602"></script>
+<!-- /site-schema --><script defer src="assets/v4/v2.js?v=f83a077a"></script>
+<script src="assets/v4/v2-immersive.js?v=5241f4af"></script>
 <!--v4u-holding--><script>/[?&]trip=/.test(location.search) && /[?&]when=/.test(location.search) && document.documentElement.classList.add('v4u-holding');</script><!--/v4u-holding-->
 <!-- app --><link rel="manifest" href="assets/v4/manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -247,7 +249,8 @@ legend{font-family:var(--font-display);font-weight:600;color:var(--white);font-s
 <link rel="alternate" hreflang="es" href="https://paraglidingatlas.com/es/enquire.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://paraglidingatlas.com/zh/enquire.html">
 <link rel="alternate" hreflang="x-default" href="https://paraglidingatlas.com/enquire.html">
-<link rel="stylesheet" href="assets/v4/v4-i18n.css?v=5b6b7865">
+<link rel="stylesheet" href="assets/v4/v4-i18n.css?v=ba8320ff">
+<script defer src="assets/v4/v4-lang-hint.js?v=52f72baa"></script>
 <!--/i18n-->
 </head>
 <body class="enq" data-v2="pg">
@@ -338,8 +341,9 @@ if (/[?&]trip=media(?:&|$)/i.test(location.search)) { document.documentElement.c
             <option>Kenya</option>
             <option>Panchgani</option>
             <option>India (Bir Billing)</option>
-            <option>Peru</option>
             <option>Kazakhstan</option>
+            <option>Norway</option>
+            <option>Peru</option>
             <option value="media">Media coverage</option>
           </select>
         </div>
@@ -416,10 +420,10 @@ if (/[?&]trip=media(?:&|$)/i.test(location.search)) { document.documentElement.c
         </div>
       </fieldset>
 
-      <div class="enq-consent">
+      <label class="enq-consent" for="consent">
         <input type="checkbox" id="consent" name="consent" required>
-        <label for="consent">I am happy for Paragliding Atlas to use these details to answer my enquiry. I understand they are kept for up to 24 months <span data-enq="trip">if this does not become a booking</span><span data-enq="media">if no coverage is agreed</span>, that they are not sold or shared for marketing, and that I can ask for them to be deleted at any time. See the <a href="privacy-policy.html">Privacy Policy</a>.</label>
-      </div>
+        <span class="enq-consent-t">I am happy for Paragliding Atlas to use these details to answer my enquiry. I understand they are kept for up to 24 months <span data-enq="trip">if this does not become a booking</span><span data-enq="media">if no coverage is agreed</span>, that they are not sold or shared for marketing, and that I can ask for them to be deleted at any time. See the <a href="privacy-policy.html">Privacy Policy</a>.</span>
+      </label>
       <!-- Media mode, arriving from the Media page's dates form with the event already filled: the second of two steps -->
       <div class="enq-step" id="enqStep" hidden>
         <p><b>Step 2 of 2.</b> Your event is filled in from the Media page: check it, tick the box and send.</p>
@@ -831,7 +835,7 @@ if (/[?&]trip=media(?:&|$)/i.test(location.search)) { document.documentElement.c
   });
 })();
 </script>
-<!--v4u-hold--><script type="application/json" id="v4uHoldData">{"india":{"len":"10 days","deps":[{"title":"India Tour 1","when":"15 to 24 March 2027","label":"Per pilot","price":"€1,300"},{"title":"India Tour 2","when":"25 March to 3 April 2027","label":"Per pilot","price":"€1,300"},{"title":"India Tour 3","when":"21 to 30 October 2027","label":"Per pilot","price":"€1,300"},{"title":"India Tour 4","when":"3 to 12 November 2027","label":"Per pilot","price":"€1,300"}]},"kenya":{"len":"12 days","deps":[{"title":"Kenya Tour 1","when":"18 to 29 January 2028","label":"Starting from","price":"US$2,100"},{"title":"Kenya Tour 2","when":"1 to 12 February 2028","label":"Starting from","price":"US$2,100"}]},"panchgani":{"len":"8 days","deps":[{"title":"Panchgani Tour","when":"14 to 21 February 2028","label":"Starting from","price":"Coming soon"}]},"norway":{"len":"11 days","deps":[{"title":"Norway Tour","when":"June 2027","label":"Starting from","price":"Coming soon"}]}}</script>
+<!--v4u-hold--><script type="application/json" id="v4uHoldData">{"india":{"len":"10 days","deps":[{"title":"India Tour 1","when":"15 to 24 March 2027","label":"Per pilot","price":"€1,300"},{"title":"India Tour 2","when":"25 March to 3 April 2027","label":"Per pilot","price":"€1,300"},{"title":"India Tour 3","when":"21 to 30 October 2027","label":"Per pilot","price":"€1,300"},{"title":"India Tour 4","when":"3 to 12 November 2027","label":"Per pilot","price":"€1,300"}]},"kenya":{"len":"12 days","deps":[{"title":"Kenya Tour 1","when":"18 to 29 January 2028","label":"Starting from","price":"US$2,100"},{"title":"Kenya Tour 2","when":"1 to 12 February 2028","label":"Starting from","price":"US$2,100"}]},"panchgani":{"len":"8 days","deps":[{"title":"Panchgani Tour","when":"14 to 21 February 2028","label":"Price","price":"To follow"}]},"norway":{"len":"11 days","deps":[{"title":"Norway Tour","when":"7 to 17 June 2027","label":"Price","price":"To follow"}]}}</script>
 <script>
 /* v4, the usability pass (4): arriving from "Hold a place" (?trip=..&when=..), the
    page opens on that departure: the trip, its dates, its length and its price as
@@ -853,9 +857,9 @@ if (/[?&]trip=media(?:&|$)/i.test(location.search)) { document.documentElement.c
   put('trip', dep.title + (place ? ' (' + place + ')' : ''));
   put('when', dep.when);
   put('len', t.len);
-  put('price', /from$/i.test(dep.label) ? 'From ' + dep.price : dep.price + ' ' + dep.label.toLowerCase());
-  /* a price the owner has still to give (Panchgani) shows as the site's to-supply mark, not as a price */
-  if (dep.price === 'Coming soon') box.querySelector('[data-k="price"]').innerHTML = '<i class="v2-tbd">Coming soon</i>';
+  /* a price the owner has still to give (Norway, Panchgani: no figure in it) reads "To follow" under the box's "Price",
+     as on the trip's own departure card (audit 2.3) */
+  put('price', !/\d/.test(dep.price) ? 'To follow' : /from$/i.test(dep.label) ? 'From ' + dep.price : dep.price + ' ' + dep.label.toLowerCase());
   box.hidden = false;
   var m = document.getElementById('message'), lab = document.querySelector('label[for="message"]');
   if (m) m.required = false;

@@ -48,7 +48,8 @@ function set(c) {
 if (c === cur) return;
 cur = c;
 links.forEach(function (a, k) { if (k === c) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
-if (sc.scrollWidth > sc.clientWidth + 1) {
+var a = links[c], l = a.offsetLeft - sc.scrollLeft;
+if (sc.scrollWidth > sc.clientWidth + 1 && (l < 0 || l + a.offsetWidth > sc.clientWidth)) {
 sx = sc.scrollLeft;
 tx = Math.max(0, Math.min(sc.scrollWidth - sc.clientWidth, links[Math.max(0, c - 1)].offsetLeft - links[0].offsetLeft));
 kick();
@@ -240,6 +241,16 @@ mob.classList.toggle("show", !seen.length);
 watch.forEach(function (el) { io.observe(el); });
 if (call) new IO(note, { rootMargin: "0px 0px -35% 0px", threshold: 0 }).observe(call);
 }
+var p1 = d.querySelector(".kfly-slide.is-on picture");
+if (p1) {
+var wake1 = function () {
+[].forEach.call(p1.querySelectorAll("[data-v4-src],[data-v4-srcset]"), function (x) {
+if (x.dataset.v4Srcset) { x.srcset = x.dataset.v4Srcset; x.removeAttribute("data-v4-srcset"); }
+if (x.dataset.v4Src) { x.loading = "eager"; x.src = x.dataset.v4Src; x.removeAttribute("data-v4-src"); }
+});
+};
+if (d.readyState === "complete") wake1(); else w.addEventListener("load", wake1, { once: true });
+}
 var kf = d.getElementById("kfly");
 if (kf && IO) {
 var steps = [].slice.call(kf.querySelectorAll(".kfly-step")), slides = kf.querySelectorAll(".kfly-slide"), marks = kf.querySelectorAll(".kfly-marks i"), at = 0;
@@ -258,11 +269,12 @@ steps.forEach(function (s) { so.observe(s); });
 }
 }
 var tg = d.getElementById("etqToggle"), body = d.getElementById("etqBody"), txt = tg && tg.querySelector(".etq-toggle-txt");
+var shut = txt ? txt.textContent : "";
 if (tg && body) tg.addEventListener("click", function () {
 var open = body.hidden;
 body.hidden = !open;
 tg.setAttribute("aria-expanded", open ? "true" : "false");
-if (txt) txt.textContent = open ? "Hide the rules" : "Read the nine rules";
+if (txt) txt.textContent = open ? "Hide the rules" : shut;
 });
 }
 function init() {
